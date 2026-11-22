@@ -52,10 +52,15 @@ documents/               Extracted PDFs and images (not committed)
 - `nara_items`, `nara_documents` — RG 615 catalog metadata and downloaded PDFs.
 - `nara_references` — NARA topic and collection links.
 - `sources` — provenance table: source, URL, access method, coverage, retrieval time.
+- `search_index` — SQLite FTS5 full-text index over every extractable document excerpt (1,042 rows).
 
 ## Example queries
 
 ```sql
+-- full-text search across every document
+SELECT source, title, snippet(search_index, 3, '[', ']', '…', 12)
+FROM search_index WHERE search_index MATCH 'radar' LIMIT 10;
+
 -- records per agency
 SELECT agency, COUNT(*) FROM records GROUP BY agency ORDER BY 2 DESC;
 
