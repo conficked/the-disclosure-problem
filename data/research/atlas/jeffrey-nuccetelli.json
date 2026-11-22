@@ -1,0 +1,130 @@
+{
+  "person_id": "jeffrey-nuccetelli",
+  "prepared_at": "2026-11-22T18:42:39Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Sept 9 2025",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-five-incidents",
+      "claim_date": "2003-2005",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "Between 2003 and 2005, five UAP incidents occurred at Vandenberg Air Force Base",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "location,date_specific",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE plus claimed documentation. No released USAF record located in this pass; PURSUE DB title search for Vandenberg 2003-2005 found none (not exhaustive).",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-red-square",
+      "claim_date": "2003-10-14",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "The incursions began on October 14, 2003, when Boeing contractors reported a massive glowing red square silently hovering over two missile defense sites.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "second_hand,date_specific,location",
+      "verification_status": "unverified",
+      "verification_notes": "Second-hand (contractor reports relayed). He states official records are held by AARO and FBI; no public release located.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-records-held",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "Official Air Force records of this event are in possession by AARO and the FBI.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "government_coverup",
+      "verification_status": "unverified",
+      "verification_notes": "Checkable via FOIA to AARO/FBI; no result located.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-triangle-entry-point",
+      "claim_date": "2003-10",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "I talked to five shaken witnesses who described a massive triangular craft larger than a football field that hovered silently for about 45 seconds over their entry control point before shooting away at impossible speed.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "second_hand,nhi_craft",
+      "verification_status": "unverified",
+      "verification_notes": "Second-hand witness interviews; he responded but did not see the object.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-witnesses-intimidated",
+      "claim_date": "2003",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "The witnesses to this event were threatened and intimidated afterward.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "retaliation,second_hand",
+      "verification_status": "unverified",
+      "verification_notes": "No named person or record.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-own-sphere-2005",
+      "claim_date": "2005",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "It was a 30-foot diameter sphere of light.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE: off-duty first-hand sighting from his backyard; size estimate of an unknown-distance light is unreliable. PROSAIC (speculative): his own description starts with 'what first appeared to be a satellite'; Vandenberg is an active launch/test range, but no record ties a specific launch to these dates.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "jeffrey-nuccetelli-2025-nro-launches",
+      "claim_date": "2003-2005",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "we were conducting launches deemed by the National Reconnaissance Office as the most important in 25 years.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "date_specific",
+      "verification_status": "unverified",
+      "verification_notes": "Context claim. CLASSIFIED-PROGRAM (speculative, undocumented): Vandenberg hosted missile-defense and classified NRO launch activity in 2003-2005; that is the obvious hypothesis to test against these sightings, but no public record links any sighting to a specific US test.",
+      "related_record_ids": "",
+      "person_id": "jeffrey-nuccetelli",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    }
+  ],
+  "evidence": [],
+  "gaps": [
+    "No USAF/AARO/FBI documents on Vandenberg 2003-2005 located; FOIA search (Black Vault) not done.",
+    "Vandenberg launch manifest for Oct 2003 not checked against the red-square date."
+  ]
+}

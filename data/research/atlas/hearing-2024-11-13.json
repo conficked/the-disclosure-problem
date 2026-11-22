@@ -1,6 +1,6 @@
 {
   "person_id": "hearing-2024-11-13",
-  "prepared_at": "2026-11-22T18:41:26Z",
+  "prepared_at": "2026-11-22T18:43:00Z",
   "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
   "sources_consulted": [
     {
@@ -27,7 +27,7 @@
       "verification_notes": "Procedural: report entered into the hearing record. Content status: see michael-shellenberger.json.",
       "related_record_ids": "",
       "person_id": "nancy-mace",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     }
   ],
   "evidence": [],

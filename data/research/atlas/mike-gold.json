@@ -1,6 +1,6 @@
 {
   "person_id": "mike-gold",
-  "prepared_at": "2026-11-22T18:41:26Z",
+  "prepared_at": "2026-11-22T18:43:00Z",
   "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
   "sources_consulted": [
     {
@@ -27,7 +27,7 @@
       "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.]",
       "related_record_ids": "",
       "person_id": "mike-gold",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "mike-gold-2024-asrs-recommend",
@@ -39,11 +39,11 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "first_hand_witness",
-      "verification_status": "unverified",
-      "verification_notes": "Should be checkable against the NASA UAP Independent Study Team final report (Sept 2023); report text in repo DB is an excerpt only and was not confirmed for this specific recommendation.",
+      "verification_status": "corroborated",
+      "verification_notes": "RECORD: NASA UAP IST final report discusses harnessing ASRS (which NASA administers for the FAA) for UAP reporting.",
       "related_record_ids": "",
       "person_id": "mike-gold",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "mike-gold-2024-asrs-2m",
@@ -55,11 +55,11 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "date_specific",
-      "verification_status": "unverified",
-      "verification_notes": "Factual statistic about ASRS; NASA ASRS program pages not fetched.",
+      "verification_status": "corroborated",
+      "verification_notes": "RECORD: NASA IST report: 'With 47 years of confidential safety reporting, ASRS has received more than 1,940,000 reports'.",
       "related_record_ids": "",
       "person_id": "mike-gold",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "mike-gold-2024-faa-guidance-unknown",
@@ -75,22 +75,32 @@
       "verification_notes": "Opinion.",
       "related_record_ids": "",
       "person_id": "mike-gold",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     }
   ],
   "evidence": [
     {
       "claim_id": "mike-gold-2024-asrs-recommend",
-      "relationship": "contextual",
+      "relationship": "supports",
       "source_kind": "academic",
       "source_title": "NASA UAP Independent Study Team Final Report",
       "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
       "source_date": "2023-09-14",
-      "excerpt": "NASA report on UAP data and reporting; see repo agency_reports table.",
+      "excerpt": "Reporting System (ASRS), which NASA administers for the FAA ... Although not initially designed for UAP collection, better harnessing it for",
+      "notes": ""
+    },
+    {
+      "claim_id": "mike-gold-2024-asrs-2m",
+      "relationship": "supports",
+      "source_kind": "academic",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "With 47 years of confidential safety reporting, ASRS has received more than 1,940,000 reports",
       "notes": ""
     }
   ],
   "gaps": [
-    "Gold claims are mostly policy; NASA report not fully parsed to confirm ASRS recommendation; NASA harassment acknowledgement link not fetched."
+    "Gold claims are mostly policy; NASA harassment acknowledgement link not fetched."
   ]
 }

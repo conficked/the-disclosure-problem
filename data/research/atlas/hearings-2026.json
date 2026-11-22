@@ -1,0 +1,60 @@
+{
+  "person_id": "hearings-2026",
+  "prepared_at": "2026-11-22T18:45:02Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Sentinel (Oct 12 2026)",
+      "url": "https://www.sentinel-news.org/p/congress-eyes-a-new-uap-hearing"
+    },
+    {
+      "title": "Redacted Weekly (Nov 10 2026)",
+      "url": "https://redactedweekly.com/house-oversight-uap-hearing-november-lame-duck/"
+    },
+    {
+      "title": "UAP Press timeline (checked Nov 9 2026)",
+      "url": "https://uappress.com/briefings/uap-hearings-timeline.html"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "hearings-2026-comer-november-hearing",
+      "claim_date": "2026-09-16",
+      "venue": "interview",
+      "venue_detail": "Rep. James Comer to Ask a Pol (Matt Laslo), Capitol grounds, Sept 16 2026",
+      "quote_text": "So we'll, we'll try to pick it back up in November.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.sentinel-news.org/p/congress-eyes-a-new-uap-hearing",
+      "primary_source_title": "Sentinel: Congress Eyes a New UAP Hearing (Oct 12 2026)",
+      "claim_type": "date_specific",
+      "verification_status": "unverified",
+      "verification_notes": "As of the latest checks found (Nov 9-10, 2026 per secondary trackers) no 2026 House or Senate UAP hearing had been noticed on committee calendars. Source quotes are from secondary outlets relaying Ask a Pol video; primary Ask a Pol video and committee calendar not fetched directly. Not re-verified live on 2026-11-22.",
+      "related_record_ids": "",
+      "person_id": "james-comer",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "hearings-2026-comer-november-hearing",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Redacted Weekly: no November hearing on calendar (Nov 10 2026)",
+      "source_url": "https://redactedweekly.com/house-oversight-uap-hearing-november-lame-duck/",
+      "source_date": "2026-11-10",
+      "excerpt": "As of 10 November, the public Oversight record still shows no such hearing.",
+      "notes": "Outlet reliability not established; treat as pointer only."
+    }
+  ],
+  "gaps": [
+    "No 2026 congressional UAP hearing found as of searches on 2026-11-22; committee calendars (oversight.house.gov, armed-services.senate.gov, intelligence committees) not checked directly.",
+    "Sources for 2026 status are small/unknown-reliability outlets; replace with Ask a Pol primary video and committee calendar captures.",
+    "2026 legislative UAP actions (FY2027 NDAA provisions; Task Force March 2026 video request) not sourced.",
+    "PURSUE releases May-Nov 2026 are in the repo DB (records table, tranches 1-8) and not duplicated here."
+  ],
+  "hearing_metadata": {
+    "year": 2026,
+    "hearings_found": 0,
+    "checked_on": "2026-11-22"
+  }
+}

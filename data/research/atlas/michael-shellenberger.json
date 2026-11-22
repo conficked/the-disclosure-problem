@@ -1,6 +1,6 @@
 {
   "person_id": "michael-shellenberger",
-  "prepared_at": "2026-11-22T18:41:26Z",
+  "prepared_at": "2026-11-22T18:43:00Z",
   "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
   "sources_consulted": [
     {
@@ -39,7 +39,7 @@
       "verification_notes": "Second-hand: attributed to an anonymous whistleblower report entered into the record. DoD spokesperson Sue Gough: DoD 'has no record, present or historical, of any type of SAP called IMMACULATE CONSTELLATION.' An ODNI FOIA-released memo records that denial. Status is 'contradicted' by an official denial, but official denial of a USAP is weak evidence on its own; no primary document or imagery establishing the program has been released.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-laws-broken",
@@ -55,7 +55,7 @@
       "verification_notes": "Attributed to unnamed current/former officials. No IG, GAO or court finding located.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-ic-imagery-types",
@@ -71,7 +71,7 @@
       "verification_notes": "That DoD holds classified UAP imagery is consistent with AARO statements that it holds classified sensor data; the specific database/USAP framing is unverified.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-f22-orbs",
@@ -87,7 +87,7 @@
       "verification_notes": "No date, location, unit given; untestable as stated without further detail. Listed unverified rather than unfalsifiable because a dated record could exist.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-carrier-orange-sphere",
@@ -103,7 +103,7 @@
       "verification_notes": "Undated, unnamed carrier.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-kuwait-orb-video",
@@ -119,7 +119,7 @@
       "verification_notes": "Second-hand from an unnamed source; video not produced. Not found in PURSUE releases by title search (not exhaustive).",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-navy-sept-2022-denial",
@@ -135,7 +135,7 @@
       "verification_notes": "Likely RECORD (via FOIA): The Black Vault's Navy FOIA response (Sept 2022) withholding UAP videos as classified was widely reported. Would corroborate withholding, not anomalous content. [Navy letter itself not fetched in this pass.]",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "michael-shellenberger-2024-trump-obama-said",
@@ -151,7 +151,7 @@
       "verification_notes": "Attribution of public remarks; primary interview links not fetched in this pass.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
-      "ingested_at": "2026-11-22T18:41:26Z"
+      "ingested_at": "2026-11-22T18:43:00Z"
     }
   ],
   "evidence": [
