@@ -1,0 +1,7 @@
+id,name,url,kind,access_method,coverage,retrieved_at
+1,WAR.GOV PURSUE database,https://www.war.gov/UFO/,portal,headed browser + same-origin fetch,"8 tranches, 519 records, 2026-05-08 to 2026-11-20",2026-11-22T17:20:55+00:00
+2,WAR.GOV PURSUE document bundles,https://www.war.gov/medialink/ufo/,documents,browser download,"8 zip bundles, 368 files, 583 PDFs incl. AppleDouble metadata files",2026-11-22T17:20:55+00:00
+3,AARO,https://www.aaro.mil/,agency,headed browser,"case resolution reports, records research, imagery links",2026-11-22T17:20:55+00:00
+4,DVIDS,https://www.dvidshub.net/,media,DVIDS API via war.gov origin,152 PURSUE-linked assets + 191 keyword search results,2026-11-22T17:20:55+00:00
+5,NARA UAP topics,https://www.archives.gov/research/topics/uaps,archive,headed browser,RG 615 and related catalog references,2026-11-22T17:20:55+00:00
+6,FBI Vault UFO,https://vault.fbi.gov/UFO,archive,Internet Archive mirror,"16 parts, 1,616 pages",2026-11-22T17:20:55+00:00
