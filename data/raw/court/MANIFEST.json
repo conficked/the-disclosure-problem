@@ -1,0 +1,52 @@
+[
+ {
+  "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+  "local_path": "data/raw/court/lazar-1982-los-alamos-monitor.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 35697,
+  "fetched_at": "2026-11-22T19:07:17+00:00",
+  "archive_url": "http://web.archive.org/web/20261110034026/https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+  "note": "1982 Los Alamos Monitor article scan page (Lazar jetcar)"
+ },
+ {
+  "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/the-lazar-synopsis/",
+  "local_path": "data/raw/court/lazar-synopsis-otherhand.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 83213,
+  "fetched_at": "2026-11-22T19:07:18+00:00",
+  "archive_url": "http://web.archive.org/web/20260722163441/https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/the-lazar-synopsis/",
+  "note": "Lazar synopsis incl. LANL phonebook and employment claims"
+ },
+ {
+  "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education-huffs-response/",
+  "local_path": "data/raw/court/lazar-education-flaws-huff-response.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 46281,
+  "fetched_at": "2026-11-22T19:07:18+00:00",
+  "archive_url": "http://web.archive.org/web/20260722165723/https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education-huffs-response/",
+  "note": "Lazar education claims, Huff response"
+ },
+ {
+  "url": "https://www.v-j-enterprises.com/sflazar.html",
+  "local_path": "data/raw/court/friedman-my-take-on-bob-lazar.html",
+  "http_status": "200",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 11136,
+  "fetched_at": "2026-11-22T19:07:20+00:00",
+  "archive_url": "http://web.archive.org/web/20251011203616/http://www.v-j-enterprises.com/sflazar.html",
+  "note": "Stanton Friedman, My Take on Bob Lazar"
+ },
+ {
+  "url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+  "local_path": "data/raw/court/lazar-1990-03-14-lanl-correspondence.html",
+  "http_status": "200",
+  "content_type": "text/html",
+  "bytes": 26936,
+  "fetched_at": "2026-11-22T19:07:23+00:00",
+  "archive_url": "http://web.archive.org/web/20261110042825/https://www.papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+  "note": "Lazar-LANL correspondence, March 14 1990"
+ }
+]
