@@ -1,148 +1,148 @@
 {
-  "person_id": "hearing-2025-09-09",
-  "prepared_at": "2026-11-22T18:42:39Z",
-  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
-  "sources_consulted": [
-    {
-      "title": "Hearing transcript (govinfo)",
-      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
-    },
-    {
-      "title": "Oversight hearing page",
-      "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/"
-    },
-    {
-      "title": "TWZ",
-      "url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing"
-    },
-    {
-      "title": "CBS",
-      "url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/"
-    },
-    {
-      "title": "NBC",
-      "url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199"
-    },
-    {
-      "title": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/"
-    }
-  ],
-  "claims": [
-    {
-      "claim_id": "hearing-2025-09-09-burlison-yemen-video",
-      "claim_date": "2024-10-30",
-      "venue": "hearing_qa",
-      "venue_detail": "Sept 9 2025 hearing, Rep. Burlison questioning",
-      "quote_text": "This video is of an MQ-9 drone tracking an orb, or this object, off the coast of Yemen. You will see that another MQ-9 launched a hellfire missile.",
-      "quote_type": "exact",
-      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
-      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
-      "claim_type": "sensor_data,second_hand,date_specific,location",
-      "verification_status": "unverified",
-      "verification_notes": "Video supplied by an unnamed whistleblower; DoD declined to authenticate ('We do not have anything to provide on this' to TWZ; no comment to CBS; 'we have nothing for you on that' to Washington Times). Not identified in PURSUE releases. Object identity unresolved; secondary frame analyses suggesting a slow balloon-like object are not official.",
-      "related_record_ids": "",
-      "person_id": "eric-burlison",
-      "ingested_at": "2026-11-22T18:42:39Z"
-    },
-    {
-      "claim_id": "hearing-2025-09-09-knapp-bounced-off",
-      "claim_date": "2025-09-09",
-      "venue": "hearing_qa",
-      "venue_detail": "Sept 9 2025 hearing, George Knapp answer",
-      "quote_text": "that is a hellfire missile smacking into that UFO and just bounced right off, and it kept going.",
-      "quote_type": "exact",
-      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
-      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
-      "claim_type": "sensor_data,nhi_craft",
-      "verification_status": "unverified",
-      "verification_notes": "Interpretation of the video by a witness who said he had heard of the event but did not have the video. NBC describes the object as continuing but deforming and tumbling with fragments coming off, which is not obviously 'bounced right off'.",
-      "related_record_ids": "",
-      "person_id": "george-knapp",
-      "ingested_at": "2026-11-22T18:42:39Z"
-    }
-  ],
-  "evidence": [
-    {
-      "claim_id": "hearing-2025-09-09-burlison-yemen-video",
-      "relationship": "contextual",
-      "source_kind": "news",
-      "source_title": "TWZ: MQ-9 Reapers engaging aerial targets revealed at UAP hearing",
-      "source_url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing",
-      "source_date": "2025-09-09",
-      "excerpt": "\"We do not have anything to provide on this,\" a U.S. defense official has told TWZ.",
-      "notes": ""
-    },
-    {
-      "claim_id": "hearing-2025-09-09-burlison-yemen-video",
-      "relationship": "contextual",
-      "source_kind": "news",
-      "source_title": "CBS News",
-      "source_url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/",
-      "source_date": "2025-09-09",
-      "excerpt": "Pentagon officials told CBS News they have no comment.",
-      "notes": ""
-    },
-    {
-      "claim_id": "hearing-2025-09-09-burlison-yemen-video",
-      "relationship": "contextual",
-      "source_kind": "news",
-      "source_title": "Washington Times",
-      "source_url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/",
-      "source_date": "2025-09-10",
-      "excerpt": "The authenticity of the footage could not be independently verified.",
-      "notes": ""
-    },
-    {
-      "claim_id": "hearing-2025-09-09-knapp-bounced-off",
-      "relationship": "contextual",
-      "source_kind": "news",
-      "source_title": "NBC News",
-      "source_url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199",
-      "source_date": "2025-09-09",
-      "excerpt": "the object, which continues but deforms and tumbles, and smaller objects (one of them very faint) come off the back.",
-      "notes": ""
-    }
-  ],
-  "gaps": [
-    "Member opening statements (Luna, Crockett) and Q&A not fully mined.",
-    "George Knapp opening statement indexed only (other worker owns george-knapp.json)."
-  ],
-  "hearing_metadata": {
-    "date": "2025-09-09",
-    "title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection",
-    "committee": "House Oversight and Government Reform, Task Force on the Declassification of Federal Secrets (chair Anna Paulina Luna)",
-    "location": "HVC-210",
-    "transcript_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
-    "transcript_pdf": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
-    "hearing_page": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/",
-    "sworn": true
+ "person_id": "hearing-2025-09-09",
+ "prepared_at": "2026-11-22T18:42:39Z",
+ "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+ "sources_consulted": [
+  {
+   "title": "Hearing transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
   },
-  "witness_index": [
-    {
-      "person_id": "jeffrey-nuccetelli",
-      "file": "jeffrey-nuccetelli.json",
-      "summary": "Vandenberg 2003-2005 incidents incl. red square"
-    },
-    {
-      "person_id": "alexandro-wiggins",
-      "file": "alexandro-wiggins.json",
-      "summary": "USS Jackson W-291 Feb 15 2023 tic-tacs from ocean"
-    },
-    {
-      "person_id": "george-knapp",
-      "file": "george-knapp.json (other worker)",
-      "summary": "Journalist; Lazar/Skinwalker/AAWSAP history"
-    },
-    {
-      "person_id": "dylan-borland",
-      "file": "dylan-borland.json",
-      "summary": "Langley 2012 triangle; legacy crash retrieval exposure; retaliation"
-    },
-    {
-      "person_id": "joe-spielberger",
-      "file": "joe-spielberger.json",
-      "summary": "POGO minority witness; whistleblower protections"
-    }
-  ]
+  {
+   "title": "Oversight hearing page",
+   "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/"
+  },
+  {
+   "title": "TWZ",
+   "url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing"
+  },
+  {
+   "title": "CBS",
+   "url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/"
+  },
+  {
+   "title": "NBC",
+   "url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199"
+  },
+  {
+   "title": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "claim_date": "2024-10-30",
+   "venue": "hearing_qa",
+   "venue_detail": "Sept 9 2025 hearing, Rep. Burlison questioning",
+   "quote_text": "This video is of an MQ-9 drone tracking an orb, or this object, off the coast of Yemen. You will see that another MQ-9 launched a hellfire missile.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+   "claim_type": "sensor_data,second_hand,date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "Video supplied by an unnamed whistleblower; DoD declined to authenticate ('We do not have anything to provide on this' to TWZ; no comment to CBS; 'we have nothing for you on that' to Washington Times). Not identified in PURSUE releases. Object identity unresolved; secondary frame analyses suggesting a slow balloon-like object are not official.",
+   "related_record_ids": "",
+   "person_id": "eric-burlison",
+   "ingested_at": "2026-11-22T18:42:39Z"
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-bounced-off",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "Sept 9 2025 hearing, George Knapp answer",
+   "quote_text": "that is a hellfire missile smacking into that UFO and just bounced right off, and it kept going.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+   "claim_type": "sensor_data,nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "Interpretation of the video by a witness who said he had heard of the event but did not have the video. NBC describes the object as continuing but deforming and tumbling with fragments coming off, which is not obviously 'bounced right off'.",
+   "related_record_ids": "",
+   "person_id": "george-knapp",
+   "ingested_at": "2026-11-22T18:42:39Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: MQ-9 Reapers engaging aerial targets revealed at UAP hearing",
+   "source_url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing",
+   "source_date": "2025-09-09",
+   "excerpt": "\"We do not have anything to provide on this,\" a U.S. defense official has told TWZ.",
+   "notes": ""
+  },
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "CBS News",
+   "source_url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/",
+   "source_date": "2025-09-09",
+   "excerpt": "Pentagon officials told CBS News they have no comment.",
+   "notes": ""
+  },
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Washington Times",
+   "source_url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/",
+   "source_date": "2025-09-10",
+   "excerpt": "The authenticity of the footage could not be independently verified.",
+   "notes": ""
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-bounced-off",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NBC News",
+   "source_url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199",
+   "source_date": "2025-09-09",
+   "excerpt": "the object, which continues but deforms and tumbles, and smaller objects (one of them very faint) come off the back.",
+   "notes": ""
+  }
+ ],
+ "gaps": [
+  "Member opening statements (Luna, Crockett) and Q&A not fully mined.",
+  "George Knapp opening statement indexed only (other worker owns george-knapp.json)."
+ ],
+ "hearing_metadata": {
+  "date": "2025-09-09",
+  "title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection",
+  "committee": "House Oversight and Government Reform, Task Force on the Declassification of Federal Secrets (chair Anna Paulina Luna)",
+  "location": "HVC-210",
+  "transcript_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+  "transcript_pdf": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+  "hearing_page": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/",
+  "sworn": true
+ },
+ "witness_index": [
+  {
+   "person_id": "jeffrey-nuccetelli",
+   "file": "jeffrey-nuccetelli.json",
+   "summary": "Vandenberg 2003-2005 incidents incl. red square"
+  },
+  {
+   "person_id": "alexandro-wiggins",
+   "file": "alexandro-wiggins.json",
+   "summary": "USS Jackson W-291 Feb 15 2023 tic-tacs from ocean"
+  },
+  {
+   "person_id": "george-knapp",
+   "file": "george-knapp.json (other worker)",
+   "summary": "Journalist; Lazar/Skinwalker/AAWSAP history"
+  },
+  {
+   "person_id": "dylan-borland",
+   "file": "dylan-borland.json",
+   "summary": "Langley 2012 triangle; legacy crash retrieval exposure; retaliation"
+  },
+  {
+   "person_id": "joe-spielberger",
+   "file": "joe-spielberger.json",
+   "summary": "POGO minority witness; whistleblower protections"
+  }
+ ]
 }

@@ -25,6 +25,34 @@
   {
    "title": "DOW-UAP-D183 Reid letter",
    "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf"
+  },
+  {
+   "title": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (CBS transcript, May 16 2021)",
+   "url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/"
+  },
+  {
+   "title": "Black Vault: New Emails Reveal Pentagon Effort to Align Messaging on AATIP and Luis Elizondo (2026)",
+   "url": "https://www.theblackvault.com/documentarchive/new-emails-reveal-pentagon-effort-to-align-messaging-on-aatip-and-luis-elizondo"
+  },
+  {
+   "title": "Black Vault: AATIP and the Pentagon: The Struggle Over UFO Program Records (Apr 23 2024)",
+   "url": "https://www.theblackvault.com/documentarchive/aatip-and-the-pentagon-the-struggle-over-ufo-program-records/"
+  },
+  {
+   "title": "POLITICO: Ex-official who revealed UFO project accuses Pentagon of 'disinformation' campaign (May 26 2021)",
+   "url": "https://www.politico.com/news/2021/05/26/ufo-whistleblower-ig-complaint-pentagon-491098"
+  },
+  {
+   "title": "AP: Book Review: Former Pentagon insider says U.S. unwilling to release all its UFO info (Oct 2024)",
+   "url": "https://apnews.com/article/imminent-ufos-luis-elizondo-book-review-2d55255f6c8ce730a62040c9529258a0"
+  },
+  {
+   "title": "Skeptic: The Aliens Are Here (Again)! A Review of The Age of Disclosure (2025)",
+   "url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/"
+  },
+  {
+   "title": "AARO FY2025 Consolidated Annual Report on UAP",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf"
   }
  ],
  "claims": [
@@ -395,6 +423,134 @@
    "verification_notes": "ANECDOTE: a judgment about releasability, not a checkable inventory of still-classified UAP files. He distinguished 'blue force' technology, which he would not discuss, from other UAP information.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-beyond-real",
+   "person_id": "luis-elizondo",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021, interview with Bill Whitaker",
+   "quote_text": "Bill, I think we're beyond that already. The government has already stated for the record that they're real. I'm not telling you that. The United States government is telling you that.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (transcript)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "RECORD: the transcript shows he said this. The underlying claim ('the government has stated they are real') is a characterization: DoD has confirmed that UAP reports are real and that videos are unidentified, not that any phenomenon is non-human. No official statement matching his stronger reading was located.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "person_id": "luis-elizondo",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Seconds, CBS, May 16 2021",
+   "quote_text": "The mission of AATIP was quite simple. It was to collect and analyze information involving anomalous aerial vehicles, what I guess in the vernacular you call them UFOs. We call them UAPs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (transcript)",
+   "claim_type": "program_name",
+   "verification_status": "unverified",
+   "verification_notes": "The existence of AATIP is officially acknowledged. That it was chartered to analyze UAP is contested: DoD public affairs statements (Sherwood 2018, Gough 2019) say Elizondo had no assigned AATIP responsibilities. The program's charter documents are not public.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-observables",
+   "person_id": "luis-elizondo",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021",
+   "quote_text": "Imagine a technology that can do 6-to-700 g-forces, that can fly at 13,000 miles an hour, that can evade radar and that can fly through air and water and possibly space.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (transcript)",
+   "claim_type": "nhi_craft,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "No released sensor dataset shows a track at those accelerations. AARO's resolutions of specific cases (GoFast, Puerto Rico, Western US, Eglin) attribute apparent performance to range, parallax, and sensor artifacts, but AARO has not published a case-by-case rebuttal of this composite description.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-simple-explanations-exist",
+   "person_id": "luis-elizondo",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021",
+   "quote_text": "In some cases there are simple explanations for what people are witnessing. But there are some that, that are not.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (transcript)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "PROSAIC_EXPLANATION: AARO's published case resolutions and its FY2024/FY2025 annual reports independently confirm that most resolved cases are balloons, birds, aircraft, satellites, UAS, and sensor artifacts, while a minority remain unresolved. The statement itself is a concession that mundane explanations cover part of the dataset.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
+   "person_id": "luis-elizondo",
+   "claim_date": "2017-09-25",
+   "venue": "article",
+   "venue_detail": "Email released under FOIA case 21-FR-0964, quoted by The Black Vault",
+   "quote_text": "Per SECDEF's Front Office guidance to you and me, I took the liberty of drafting a memo… that helps you better assume the new responsibilities for AATIP.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theblackvault.com/documentarchive/aatip-and-the-pentagon-the-struggle-over-ufo-program-records/",
+   "primary_source_title": "AATIP and the Pentagon: The Struggle Over UFO Program Records (Black Vault)",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: DoD released the email in FOIA case 21-FR-0964 after an appeal, though the release letter states the department 'cannot validate the authenticity of the material contained in this record.' The text as released supports that he was handing AATIP responsibilities to Neill Tipton. This corroborates the email's content, not the scope of his role.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-ig-complaint",
+   "person_id": "luis-elizondo",
+   "claim_date": "2021-05-03",
+   "venue": "article",
+   "venue_detail": "64-page complaint to the DoD Inspector General, reported by POLITICO and the NY Post",
+   "quote_text": "malicious activities, coordinated disinformation, professional misconduct, whistleblower reprisal and explicit threats perpetrated by certain senior-level Pentagon officials",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.politico.com/news/2021/05/26/ufo-whistleblower-ig-complaint-pentagon-491098",
+   "primary_source_title": "POLITICO: Ex-official who revealed UFO project accuses Pentagon of 'disinformation' campaign",
+   "claim_type": "retaliation",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: the filing and its central allegation are documented by two outlets and by the Black Vault's document archive. That the conduct occurred is unverified; the existence of the complaint is not. The DoD IG opened an evaluation into Pentagon UAP 'actions' the day after the filing (POLITICO). The Black Vault later reported the complaint was closed with no action taken.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-legacy-program-secrecy",
+   "person_id": "luis-elizondo",
+   "claim_date": "2024-08-20",
+   "venue": "book",
+   "venue_detail": "Imminent: Inside the Pentagon's Hunt for UFOs (William Morrow, 2024), as quoted in review coverage",
+   "quote_text": "The 'Legacy Program' was so secret that it was withheld from the Secretary of Defense, Congress, and even the President of the United States.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "primary_source_title": "Skeptic review quoting the film/book language",
+   "claim_type": "legacy_program,government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Framed so that no public record could test it: a program withheld from the Secretary of Defense, Congress and the President leaves no oversight paper trail by construction. AARO's 2024 historical report found no evidence of such a program. The wording is quoted via a review that also quotes the film; the book text itself was not in the local set.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-visitors-security-issue",
+   "person_id": "luis-elizondo",
+   "claim_date": "2024-08-20",
+   "venue": "book",
+   "venue_detail": "Imminent (2024), as summarized in the AP review",
+   "quote_text": "Elizondo concludes that the visitors' capabilities make them a 'very serious national security issue.'",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://apnews.com/article/imminent-ufos-luis-elizondo-book-review-2d55255f6c8ce730a62040c9529258a0",
+   "primary_source_title": "AP: Book Review: Former Pentagon insider says U.S. unwilling to release all its UFO info",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "Paraphrase of the book's conclusion as characterized by AP. No supporting data release accompanies it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
  "evidence": [
@@ -507,6 +663,46 @@
    "source_date": "2021-06-25",
    "excerpt": "Most of the UAP reported probably do represent physical objects ... Other potential explanations include ... USG or industry developmental programs, foreign adversary systems, or other.",
    "notes": "Official categories include U.S. and foreign systems. Contextual, not a case resolution of Elizondo's monitoring claim."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-uap-are-real",
+   "relationship": "contextual",
+   "source_kind": "testimony",
+   "source_title": "60 Minutes transcript, May 16 2021",
+   "source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "source_date": "2021-05-16",
+   "excerpt": "Bill, I think we're beyond that already. The government has already stated for the record that they're real.",
+   "notes": "Shows the same formulation was used three years before the 2024 hearing."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "Black Vault: Pentagon effort to align AATIP messaging",
+   "source_url": "https://www.theblackvault.com/documentarchive/new-emails-reveal-pentagon-effort-to-align-messaging-on-aatip-and-luis-elizondo",
+   "source_date": "2026-10-24",
+   "excerpt": "Elizondo had no assigned responsibilities for this program… Elizondo worked for me from 2010 to early 2012.",
+   "notes": "Quotes a May 7 2019 email from Neill Tipton, Director for Defense Intelligence, Collection and Special Programs. The scope is limited to Elizondo's time under Tipton in OUSD(I)."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-victim-of-suppression",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Black Vault: AATIP and the Pentagon records struggle",
+   "source_url": "https://www.theblackvault.com/documentarchive/aatip-and-the-pentagon-the-struggle-over-ufo-program-records/",
+   "source_date": "2024-04-23",
+   "excerpt": "I understand it was closed by the IG, and no action taken",
+   "notes": "The questioner's characterization, not an IG finding. The complaint's closure without action is relevant context for the retaliation claim."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-government-ran-crash-retrievals",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2025 Consolidated Annual Report on UAP",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+   "source_date": "2025-11-01",
+   "excerpt": "AARO assesses that all resolved cases are attributable to prosaic objects such as balloons, satellites, birds, aircraft, and unmanned aerial systems (UAS).",
+   "notes": "AARO's cumulative resolutions. Does not address his specific classified-program assertions, which are not testable from public data."
   }
  ],
  "gaps": [

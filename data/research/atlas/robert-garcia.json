@@ -1,0 +1,38 @@
+{
+ "person_id": "robert-garcia",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Hearing transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+  },
+  {
+   "title": "congress.gov event",
+   "url": "https://www.congress.gov/event/118th-congress/house-event/117721"
+  },
+  {
+   "title": "House Oversight joint subcommittee transcript, November 13 2024",
+   "url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "hearing-2024-11-13-garcia-evidence-standard",
+   "person_id": "robert-garcia",
+   "claim_date": "2024-11-13",
+   "venue": "hearing_qa",
+   "venue_detail": "Rep. Robert Garcia, ranking member opening, Nov 13 2024",
+   "quote_text": "We should always ground these conversations in facts, evidence, and the data in front of us.",
+   "quote_type": "exact",
+   "primary_source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
+   "primary_source_title": "Hearing transcript, Nov 13 2024",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: spoken by the ranking member at the hearing. Recorded as a member framing statement, not a factual claim about UAP.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": []
+}
