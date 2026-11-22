@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Apply expansion tables and load seed CSVs. Additive only; never drops existing data."""
+"""Apply expansion tables and load seed CSVs. Additive for keyed tables.
+
+people, hearings, and official_findings use natural primary keys, so rows
+are upserted with INSERT OR REPLACE. hearing_appearances has only a
+surrogate id and the seed CSV has no id column, so that table is replaced
+from the CSV on each run (delete-then-insert) to avoid duplicates.
+Never drops or rewrites records, documents, claims, claim_evidence, or
+x_sources.
+"""
 import csv, os, sqlite3
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,11 +22,15 @@ LOAD = {
     "official_findings": "official_findings.csv",
 }
 
+# Tables whose seed CSV has no natural key. Re-running INSERT OR REPLACE
+# would append a new surrogate row every time.
+REPLACE_TABLES = {"hearing_appearances"}
+
+
 def main():
     con = sqlite3.connect(DB)
     con.execute("PRAGMA foreign_keys = ON")
     con.executescript(open(SCHEMA, encoding="utf-8").read())
-    # counts before
     before = {t: con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
               for t in ["records", "documents", "people", "hearings", "hearing_appearances", "official_findings", "claims", "claim_evidence", "x_sources"]}
     for table, filename in LOAD.items():
@@ -26,6 +38,8 @@ def main():
         rows = list(csv.DictReader(open(path, encoding="utf-8")))
         if not rows:
             continue
+        if table in REPLACE_TABLES:
+            con.execute(f"DELETE FROM {table}")
         cols = list(rows[0].keys())
         placeholders = ",".join(["?"] * len(cols))
         colnames = ",".join(cols)
