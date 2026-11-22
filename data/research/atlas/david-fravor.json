@@ -29,6 +29,22 @@
   {
    "title": "DOW-UAP-D175 BAASS self-assessment (excerpt in repo DB; official PDF fetch was access-denied)",
    "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf"
+  },
+  {
+   "title": "DoD statement on the release of historical Navy videos, April 27 2020 (defense.gov; Wayback copy)",
+   "url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
+  },
+  {
+   "title": "Guardian: Pentagon releases three UFO videos taken by US Navy pilots (Apr 27 2020)",
+   "url": "https://www.theguardian.com/world/apr/27/pentagon-releases-three-ufo-videos-taken-by-us-navy-pilots"
+  },
+  {
+   "title": "Black Vault: The 'Tic-Tac' Incident, November 14 2004 (case file)",
+   "url": "https://theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004"
+  },
+  {
+   "title": "Black Vault: U.S. Navy Denies Request To Release Key UFO Documents",
+   "url": "https://theblackvault.com/documentarchive/u-s-navy-denies-request-to-release-key-ufo-documents"
   }
  ],
  "claims": [
@@ -439,6 +455,46 @@
    "source_date": "2024-03-08",
    "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have recovered and are reverse-engineering crashed off-world craft, and that they have been concealing this from the United States Congress and the public.",
    "notes": "Does not resolve the 2004 sighting itself. Relevant to inferences that the object was off-world technology in government custody."
+  },
+  {
+   "claim_id": "david-fravor-2004-later-crew-video",
+   "relationship": "official_finding",
+   "source_kind": "dod_statement",
+   "source_title": "DoD release, April 27 2020",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "the aerial phenomena observed in the videos remain characterized as 'unidentified'",
+   "notes": "Quoted verbatim by the Guardian from the DoD statement. The defense.gov page is a JS shell whose HTML carries only the first paragraph; the remaining wording is taken from the outlet that quoted it."
+  },
+  {
+   "claim_id": "david-fravor-2019-navy-confirms-2004-video",
+   "relationship": "official_finding",
+   "source_kind": "dod_statement",
+   "source_title": "DoD release, April 27 2020",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "The Department of Defense has authorized the release of three unclassified Navy videos, one taken in November 2004 and the other two in January 2015",
+   "notes": "First paragraph verified from the official page metadata."
+  },
+  {
+   "claim_id": "david-fravor-2004-controller-80k-tracks",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Black Vault Tic Tac case file",
+   "source_url": "https://theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004",
+   "source_date": "2025-01-01",
+   "excerpt": "The Vault Files: The 'Tic-Tac' Incident, November 14, 2004",
+   "notes": "Compiles the released radar/ATFLIR records and FOIA correspondence for the event."
+  },
+  {
+   "claim_id": "david-fravor-unofficial-official-report",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Black Vault: Navy denies request to release key UFO documents",
+   "source_url": "https://theblackvault.com/documentarchive/u-s-navy-denies-request-to-release-key-ufo-documents",
+   "source_date": "2020-01-01",
+   "excerpt": "The United States Navy has just denied access to multiple UFO related documents requested via the Freedom of Information Act (FOIA).",
+   "notes": "Shows the underlying Nimitz records remain classified; relevant to why his account is not independently documented."
   }
  ],
  "gaps": [

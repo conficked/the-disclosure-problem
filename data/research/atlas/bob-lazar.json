@@ -41,6 +41,26 @@
   {
    "title": "Out There (KNPR Desert Companion, Nov 2014; Knapp is an interested party) — consulted",
    "url": "https://knpr.org/desert-companion/2014-11/out-there"
+  },
+  {
+   "title": "1982 Los Alamos Monitor, 'LA Man Joins The Jet Set – At 200 Miles An Hour' (June 27 1982), transcript",
+   "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/"
+  },
+  {
+   "title": "Lazar-LANL correspondence, March 14 and April 6 1990 (transcription)",
+   "url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence"
+  },
+  {
+   "title": "Stanton Friedman, My Take on Bob Lazar",
+   "url": "https://www.v-j-enterprises.com/sflazar.html"
+  },
+  {
+   "title": "Gene Huff reply to 'The Lazar Flaws' (May 1995), quoting the 7/27/90 pre-sentence report",
+   "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education-huffs-response/"
+  },
+  {
+   "title": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs",
+   "url": "https://www.cia.gov/readingroom/docs/2002-07-16.pdf"
   }
  ],
  "claims": [
@@ -95,16 +115,16 @@
   {
    "claim_id": "bob-lazar-1982-los-alamos-physicist",
    "person_id": "bob-lazar",
-   "claim_date": "1982-01-01",
+   "claim_date": "1982-06-27",
    "venue": "article",
-   "venue_detail": "1982 Los Alamos Monitor article, as described in later sources (scan not fetched)",
+   "venue_detail": "Los Alamos Monitor, June 27 1982, page A1",
    "quote_text": "A 1982 Los Alamos Monitor article identified him as a physicist at the Los Alamos Meson Physics Facility.",
    "quote_type": "paraphrase",
-   "primary_source_url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/",
-   "primary_source_title": "The Strange Case of Bob Lazar (Skeptic, Apr 23, 2026)",
+   "primary_source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+   "primary_source_title": "LA Man Joins The Jet Set – At 200 Miles An Hour (Los Alamos Monitor, June 27 1982)",
    "claim_type": "first_hand_witness,location,date_specific",
-   "verification_status": "unverified",
-   "verification_notes": "RECORD (secondary): Skeptic reports that a 1982 Los Alamos Monitor article identified Lazar as a physicist at LAMPF, years before the UFO story, and that even skeptical archival work concedes he was 'in the Los Alamos world,' a user facility that hosted many outside researchers and contractors. The Monitor scan itself and a LANL/Kirk-Mayer phonebook entry were not fetched (gap). This does not independently establish that he was a staff physicist as opposed to a contractor or a journalistic mislabel.",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: the article's text is transcribed in full at the source URL: 'To Lazar, a physicist at the Los Alamos Meson Physics Facility, the important thing is the jet engine.' This corroborates the newspaper's description of him in 1982. It does not establish that LANL employed him as a physicist: LANL's 1990 reply to his own records request found no personnel or medical record and placed him in security records only as a Kirk-Mayer contractor.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -395,6 +415,38 @@
    "verification_notes": "This is the program-level implication of Lazar's S-4 account, restated so it can be linked to AARO's 2024 finding of no empirical evidence that the USG or private companies recovered and are reverse-engineering crashed off-world craft. AARO does not name Lazar. Tightness: it addresses the same class of claim (U.S. recovery/reverse-engineering of off-world craft), not each S-4 anecdote.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-lanl-records-request",
+   "person_id": "bob-lazar",
+   "claim_date": "1990-03-14",
+   "venue": "written_statement",
+   "venue_detail": "Letter to Los Alamos National Laboratory, March 14 1990",
+   "quote_text": "I was employed as a physicist at the Los Alamos National Lab, Meson facility in 1982.",
+   "quote_type": "exact",
+   "primary_source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "primary_source_title": "Bob Lazar-Los Alamos National Laboratory correspondence (1990)",
+   "claim_type": "first_hand_witness,location,date_specific",
+   "verification_status": "contradicted",
+   "verification_notes": "The laboratory's April 6 1990 reply states it could not locate any personnel or medical records, and that its security records show a Z Number issued May 18 1982 'for Kirk-Mayer'. The 1982 phone book listed him as a Kirk-Mayer employee. A contractor badge is consistent with on-site work; 'employed as a physicist' by the laboratory is not supported.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-kirk-mayer-contractor",
+   "person_id": "bob-lazar",
+   "claim_date": "1990-04-06",
+   "venue": "written_statement",
+   "venue_detail": "Los Alamos National Laboratory reply to Lazar, April 6 1990",
+   "quote_text": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you. Our search through Laboratory security records indicate you were issued a Z Number of 094729 on May 18, 1982, for Kirk-Mayer.",
+   "quote_type": "exact",
+   "primary_source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "primary_source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
+   "claim_type": "location,date_specific,classified_program_misID",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: a contemporaneous laboratory letter. It establishes a 1982 on-site presence as a Kirk-Mayer contractor, and the phone-book listing. It does not establish any role beyond contractor status, and it undercuts 'staff physicist at Los Alamos'. CLASSIFIED_PROGRAM_EXPLANATION is not applicable here; the point is a mundane contractor arrangement, not a classified program.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
  "evidence": [
@@ -527,6 +579,66 @@
    "source_date": "2021-06-01",
    "excerpt": "Lazar surfaced publicly in 1989, when he was interviewed by my former colleague George Knapp of KLAS-TV, Las Vegas. At first, Lazar spoke only in silhouette, and used the pseudonym “Dennis”. Later, he came forward under his own name and with no disguise.",
    "notes": "Nevada Current author covered Lazar's 1990 criminal case and is writing as a journalist, not as Knapp."
+  },
+  {
+   "claim_id": "bob-lazar-1982-los-alamos-physicist",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Los Alamos Monitor, June 27 1982 (transcription)",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+   "source_date": "1982-06-27",
+   "excerpt": "To Lazar, a physicist at the Los Alamos Meson Physics Facility, the important thing is the jet engine.",
+   "notes": "Transcription by Tom Mahood, posted 1994; the article text and photo captions are reproduced in full."
+  },
+  {
+   "claim_id": "bob-lazar-1990-lanl-records-request",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "LANL reply, April 6 1990",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you.",
+   "notes": "Released/transcribed by the Papoose Lake archive; the underlying scans were not retrievable (the site's PDF links returned stubs)."
+  },
+  {
+   "claim_id": "bob-lazar-1990-kirk-mayer-contractor",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "LANL reply, April 6 1990",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
+   "notes": ""
+  },
+  {
+   "claim_id": "bob-lazar-1989-mit-masters",
+   "relationship": "contextual",
+   "source_kind": "academic",
+   "source_title": "Stanton Friedman, My Take on Bob Lazar",
+   "source_url": "https://www.v-j-enterprises.com/sflazar.html",
+   "source_date": "1990-01-01",
+   "excerpt": "I checked all four schools. Pierce said he had taken",
+   "notes": "Friedman's own account of his institutional checks. He is a UFO researcher and an interested party, not a registrar."
+  },
+  {
+   "claim_id": "bob-lazar-1989-caltech-masters",
+   "relationship": "contextual",
+   "source_kind": "academic",
+   "source_title": "Gene Huff reply (1995) quoting the 7/27/90 pre-sentence report",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education-huffs-response/",
+   "source_date": "1995-05-14",
+   "excerpt": "1982, Masters of Science in Physics, MIT, Cambridge, Massachusetts. 1985, Masters of Science in Electronic Technology, Cal Tech, California.",
+   "notes": "The pre-sentence report in the 1990 pandering case records these degrees as Lazar related them to the probation officer. It is a court document recording his statement, not proof of the degrees."
+  },
+  {
+   "claim_id": "bob-lazar-area-51-exists",
+   "relationship": "supports",
+   "source_kind": "academic",
+   "source_title": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs",
+   "source_url": "https://www.cia.gov/readingroom/docs/2002-07-16.pdf",
+   "source_date": "2013-08-16",
+   "excerpt": "U-2 and later OXCART flights accounted for more than one-half of all UFO reports during the late 1950s and most of the 1960s.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: the CIA history documents Groom Lake as a U-2/OXCART test site and ties a majority of contemporaneous UFO reports to those flights. It does not mention S-4."
   }
  ],
  "gaps": [

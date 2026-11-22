@@ -1,0 +1,89 @@
+{
+ "person_id": "alex-dietrich",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
+   "url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "alex-dietrich-2021-unidentified-unsettling",
+   "person_id": "alex-dietrich",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021 - her first public account",
+   "quote_text": "It was unidentified. And that's why it was so unsettling to us. Because we weren't expecting it. We couldn't classify it,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: the transcript corroborates that she said it and that this was her first public account ('Dietrich, a former F/A-18F pilot, has never before spoken publicly about what she saw that day'). Her account is consistent with Fravor's and with the Princeton radar operators' descriptions, but no sensor record of the visual object has been released.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-no-predictable-movement",
+   "person_id": "alex-dietrich",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021",
+   "quote_text": "No predictable movement, no predictable trajectory,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "Eyewitness description; no instrument record released to test it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-unarmed-vulnerability",
+   "person_id": "alex-dietrich",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021",
+   "quote_text": "I felt the vulnerability of not having anything to defend ourselves. And then I felt confused when it disappeared.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: 60 Minutes states the aircraft were unarmed when they encountered the object; the feeling described is hers and is reported verbatim.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-no-official-investigation",
+   "person_id": "alex-dietrich",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "60 Minutes, CBS, May 16 2021",
+   "quote_text": "While they debriefed the encounter, as far as they know, there was no official investigation, the pilots said.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/",
+   "primary_source_title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "Paraphrase of the broadcast's summary. The Navy has since acknowledged the videos and AARO reviewed the incident, so 'no investigation' is a statement about 2004, not the present.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "alex-dietrich-2021-unidentified-unsettling",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "DoD release of the Navy videos, April 27 2020",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "the aerial phenomena observed in the videos remain characterized as 'unidentified'",
+   "notes": "DoD's own characterization matches hers, but covers the videos, not her visual sighting."
+  }
+ ],
+ "gaps": []
+}

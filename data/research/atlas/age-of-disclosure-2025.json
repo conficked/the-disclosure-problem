@@ -46,6 +46,10 @@
   {
    "title": "DefenseScoop 2024-11-14",
    "url": "https://defensescoop.com/2024/11/14/aaro-ufo-uap-annual-report-2024/"
+  },
+  {
+   "title": "Guardian: sceptics push back on The Age of Disclosure (Dec 15 2025)",
+   "url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary"
   }
  ],
  "claims": [
@@ -442,6 +446,26 @@
    "source_date": "2025",
    "excerpt": "Now, to be sure, the U.S. government (along with other governments) have such programs to study downed and crashed ai",
    "notes": "CLASSIFIED_PROGRAM_EXPLANATION: foreign materiel exploitation of crashed adversary aircraft, per the reviewer. Plausible analogue; no official document ties it to the 'Legacy' claims."
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Guardian, Dec 15 2025",
+   "source_url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+   "source_date": "2025-12-15",
+   "excerpt": "It was an interview that was done almost, like, maybe three or four years ago when I was in the senate.",
+   "notes": "Rubio's own clarification that the interview was older and that he was relaying allegations, not firsthand knowledge."
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Guardian, Dec 15 2025",
+   "source_url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+   "source_date": "2025-12-15",
+   "excerpt": "It features interviews with 34 individuals from US government, military and intelligence backgrounds.",
+   "notes": "First independent count of the 34 figure; still not a named roster."
   }
  ],
  "gaps": [

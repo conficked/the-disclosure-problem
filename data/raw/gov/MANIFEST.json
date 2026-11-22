@@ -1,0 +1,244 @@
+[
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/Dr_Jon_Kosloski_Statement_for_the_Record_SASC_Open_Hearing_Nov2024.pdf",
+  "local_path": "data/raw/gov/kosloski-statement-sasc-2024-11.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 164837,
+  "fetched_at": "2026-11-22T19:04:00+00:00",
+  "archive_url": "http://web.archive.org/web/20260921013225/https://www.aaro.mil/Portals/136/PDFs/Dr_Jon_Kosloski_Statement_for_the_Record_SASC_Open_Hearing_Nov2024.pdf",
+  "note": "Kosloski statement for the record"
+ },
+ {
+  "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+  "local_path": "data/raw/gov/aaro-fy2024-annual-report.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 897041,
+  "fetched_at": "2026-11-22T19:05:15+00:00",
+  "archive_url": "http://web.archive.org/web/20261016163631/https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+  "note": "AARO FY2024 consolidated annual report"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+  "local_path": "data/raw/gov/aaro-fy2025-annual-report.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 1033150,
+  "fetched_at": "2026-11-22T19:05:17+00:00",
+  "archive_url": "http://web.archive.org/web/20261103180349/https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+  "note": "AARO FY2025 consolidated annual report"
+ },
+ {
+  "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+  "local_path": "data/raw/gov/dod-statement-navy-videos-navy-mil.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 92139,
+  "fetched_at": "2026-11-22T19:05:56+00:00",
+  "archive_url": "http://web.archive.org/web/20260509111454/https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+  "note": "DoD statement on release of historical Navy videos (navy.mil copy)"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-eglin-uap-2.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 416263,
+  "fetched_at": "2026-11-22T19:08:25+00:00",
+  "archive_url": "http://web.archive.org/web/20261113191531/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+  "note": "AARO Eglin UAP 2 case resolution"
+ },
+ {
+  "url": "https://www.fbi.gov/news/press-releases/dhs-fbi-faa-and-dod-joint-statement-on-ongoing-response-to-reported-drone-sightings",
+  "local_path": "data/raw/gov/dhs-fbi-faa-dod-drone-joint-statement-2024-12.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 86760,
+  "fetched_at": "2026-11-22T19:08:36+00:00",
+  "archive_url": "http://web.archive.org/web/20260128020312/https://www.fbi.gov/news/press-releases/dhs-fbi-faa-and-dod-joint-statement-on-ongoing-response-to-reported-drone-sightings",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.fbi.gov/news/press-releases/joint-dhs-fbi-statement-on-reports-of-drones-in-new-jersey",
+  "local_path": "data/raw/gov/dhs-fbi-new-jersey-drones-statement-2024-12.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 64318,
+  "fetched_at": "2026-11-22T19:08:37+00:00",
+  "archive_url": "http://web.archive.org/web/20260714125653/https://www.fbi.gov/news/press-releases/joint-dhs-fbi-statement-on-reports-of-drones-in-new-jersey",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
+  "local_path": "data/raw/gov/aaro-case-resolution-reports-index.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 58173,
+  "fetched_at": "2026-11-22T19:09:04+00:00",
+  "archive_url": "http://web.archive.org/web/20261007064027/https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
+  "note": "AARO case resolution reports index"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Al_Taqaddam_Case_Resolution_Final.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-al-taqaddam.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 891454,
+  "fetched_at": "2026-11-22T19:09:25+00:00",
+  "archive_url": "http://web.archive.org/web/20261117033844/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Al_Taqaddam_Case_Resolution_Final.pdf",
+  "note": "AARO Al Taqaddum case resolution"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Mt-Etna-Object.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-mt-etna.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 1055755,
+  "fetched_at": "2026-11-22T19:09:28+00:00",
+  "archive_url": "http://web.archive.org/web/20261008145710/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Mt-Etna-Object.pdf",
+  "note": "AARO Mt Etna case resolution"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Puerto_Rico_UAP_Case_Resolution.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-puerto-rico.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 803740,
+  "fetched_at": "2026-11-22T19:09:30+00:00",
+  "archive_url": "http://web.archive.org/web/20261029155436/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Puerto_Rico_UAP_Case_Resolution.pdf",
+  "note": "AARO Puerto Rico case resolution"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Atmospheric_Wakes_508-02262024.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-atmospheric-wakes.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 701311,
+  "fetched_at": "2026-11-22T19:09:31+00:00",
+  "archive_url": "http://web.archive.org/web/20261003225207/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Atmospheric_Wakes_508-02262024.pdf",
+  "note": "AARO atmospheric wakes case resolution"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Southeast_Asia_Triangles_508-02262024.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-se-asia-triangles.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 708029,
+  "fetched_at": "2026-11-22T19:09:33+00:00",
+  "archive_url": "http://web.archive.org/web/20260508180641/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Southeast_Asia_Triangles_508-02262024.pdf",
+  "note": "AARO Southeast Asia triangles case resolution"
+ },
+ {
+  "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Western_United_States_Uap_508-02262024.pdf",
+  "local_path": "data/raw/gov/aaro-case-resolution-western-us.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 514473,
+  "fetched_at": "2026-11-22T19:09:35+00:00",
+  "archive_url": "http://web.archive.org/web/20261117045841/https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Western_United_States_Uap_508-02262024.pdf",
+  "note": "AARO western US case resolution"
+ },
+ {
+  "url": "https://www.cia.gov/readingroom/docs/2002-07-16.pdf",
+  "local_path": "data/raw/gov/cia-u2-oxcart-overhead-reconnaissance-blackvault.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 38452815,
+  "fetched_at": "2026-11-22T19:18:37+00:00",
+  "archive_url": "http://web.archive.org/web/20250325002819/https://www.cia.gov/readingroom/docs/2002-07-16.pdf",
+  "note": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs (declassified 2013). Official CIA URL https://www.cia.gov/readingroom/docs/2002-07-16.pdf returned a PDF at fetch time (43,360,201 bytes) but that duplicate was not committed; as of 2026-11-22 review the CIA URL redirects to the reading-room homepage. The committed file is the Black Vault scan.",
+  "not_committed_official_fetch_bytes": 43360201,
+  "mirror_url": "https://documents.theblackvault.com/documents/ufos/CIAOverheadRecon-u2-oxcart.pdf"
+ },
+ {
+  "url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+  "local_path": "data/raw/gov/cia-role-study-ufos-1947-90.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 1548680,
+  "fetched_at": "2026-11-22T19:18:38+00:00",
+  "archive_url": "http://web.archive.org/web/20261114141049/https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+  "note": "CIA, 'CIA's Role in the Study of UFOs, 1947-90' (Studies in Intelligence, 1997)"
+ },
+ {
+  "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/RoswellReportCaseClosed.pdf",
+  "local_path": "data/raw/gov/usaf-roswell-report-case-closed-1997.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 10911459,
+  "fetched_at": "2026-11-22T19:18:41+00:00",
+  "archive_url": "http://web.archive.org/web/20261016175139/https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/RoswellReportCaseClosed.pdf",
+  "note": "USAF, The Roswell Report: Case Closed (1997)"
+ },
+ {
+  "url": "https://archive.org/stream/DTIC_ADA326148/DTIC_ADA326148_djvu.txt",
+  "local_path": "data/raw/gov/usaf-roswell-report-fact-vs-fiction-1995.txt",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 1555167,
+  "fetched_at": "2026-11-22T19:18:42+00:00",
+  "archive_url": null,
+  "note": "USAF, The Roswell Report: Fact versus Fiction in the New Mexico Desert (1995), DTIC ADA326148 full text"
+ },
+ {
+  "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104482/b-2-spirit/",
+  "local_path": "data/raw/gov/af-b2-spirit-fact-sheet.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 158983,
+  "fetched_at": "2026-11-22T19:18:43+00:00",
+  "archive_url": "http://web.archive.org/web/20261022225959/https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104482/b-2-spirit/",
+  "note": "Air Force B-2 Spirit fact sheet"
+ },
+ {
+  "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198056/lockheed-f-117a-nighthawk/",
+  "local_path": "data/raw/gov/af-museum-f117a-nighthawk-fact-sheet.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 150964,
+  "fetched_at": "2026-11-22T19:18:44+00:00",
+  "archive_url": "http://web.archive.org/web/20261011053323/https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198056/lockheed-f-117a-nighthawk/",
+  "note": "National Museum of the USAF, Lockheed F-117A Nighthawk fact sheet"
+ },
+ {
+  "url": "https://oversight.house.gov/hearings/",
+  "local_path": "data/raw/gov/oversight-house-hearings-index-2026.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 68632,
+  "fetched_at": "2026-11-22T19:18:54+00:00",
+  "archive_url": "http://web.archive.org/web/20250205191828/https://oversight.house.gov/hearings/",
+  "note": "House Oversight hearings index, checked for 2026 UAP hearings"
+ },
+ {
+  "url": "https://www.armed-services.senate.gov/hearings",
+  "local_path": "data/raw/gov/sasc-hearings-index-2026.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 135227,
+  "fetched_at": "2026-11-22T19:18:56+00:00",
+  "archive_url": "http://web.archive.org/web/20261121190025/https://www.armed-services.senate.gov/hearings",
+  "note": "Senate Armed Services hearings index, checked for 2026 UAP hearings"
+ },
+ {
+  "url": "https://documents.theblackvault.com/documents/ufos/CIAOverheadRecon-u2-oxcart.pdf",
+  "local_path": "data/raw/gov/cia-u2-oxcart-overhead-reconnaissance-blackvault.pdf",
+  "http_status": "200",
+  "content_type": "application/pdf",
+  "bytes": 38452815,
+  "fetched_at": "2026-11-22T19:19:04+00:00",
+  "archive_url": "http://web.archive.org/web/20261024000533/https://documents.theblackvault.com/documents/ufos/CIAOverheadRecon-u2-oxcart.pdf",
+  "note": "CIA U-2/OXCART history (Black Vault mirror of the 1992 declassified study)"
+ },
+ {
+  "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/rq-170-sentinel/",
+  "local_path": "data/raw/gov/af-rq170-sentinel-fact-sheet.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 153956,
+  "fetched_at": "2026-11-22T19:19:07+00:00",
+  "archive_url": null,
+  "note": "Air Force RQ-170 Sentinel fact sheet"
+ }
+]

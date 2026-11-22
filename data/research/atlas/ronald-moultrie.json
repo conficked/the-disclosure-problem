@@ -1,0 +1,67 @@
+{
+ "person_id": "ronald-moultrie",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "House Intelligence subcommittee hearing transcript, May 17 2022",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "ronald-moultrie-2022-open-to-all-hypotheses",
+   "person_id": "ronald-moultrie",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Permanent Select Committee on Intelligence, May 17 2022, responding to Chairman Carson",
+   "quote_text": "So we are open to all hypotheses. We are open to any conclusions that we may encounter.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "Hearing transcript, May 17 2022",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: he said it under oath in response to a question about following the facts. It is a statement of method; how it was applied is a separate question, and AARO's later resolutions show prosaic attributions were in fact pursued.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "ronald-moultrie-2022-secdef-chartered-office",
+   "person_id": "ronald-moultrie",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence subcommittee, May 17 2022",
+   "quote_text": "First and foremost, the Secretary of Defense is chartering this effort. This is not someone lower in the Department of Defense.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "Hearing transcript, May 17 2022",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: DoD announced the establishment of the Airborne Object Identification and Management Synchronization Group (AOIMSG) in Nov 2021, then AARO in July 2022, reporting to the Under Secretary for Intelligence and Security.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "ronald-moultrie-2022-open-to-all-hypotheses",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "HPSCI hearing transcript, May 17 2022",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "So we are open to all hypotheses. We are open to any conclusions that we may encounter.",
+   "notes": "Verbatim from the transcript that carries the claim."
+  },
+  {
+   "claim_id": "ronald-moultrie-2022-secdef-chartered-office",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "HPSCI hearing transcript, May 17 2022",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "First and foremost, the Secretary of Defense is chartering this effort. This is not someone lower in the Department of Defense.",
+   "notes": "Verbatim from the transcript that carries the claim."
+  }
+ ],
+ "gaps": []
+}

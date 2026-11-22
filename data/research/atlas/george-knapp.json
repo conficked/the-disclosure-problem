@@ -58,6 +58,38 @@
   {
    "title": "DOW-UAP-D172",
    "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
+  },
+  {
+   "title": "Hearing transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "Oversight hearing page",
+   "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/"
+  },
+  {
+   "title": "TWZ",
+   "url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing"
+  },
+  {
+   "title": "CBS",
+   "url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/"
+  },
+  {
+   "title": "NBC",
+   "url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199"
+  },
+  {
+   "title": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/"
+  },
+  {
+   "title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
+   "url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence"
+  },
+  {
+   "title": "Los Alamos Monitor, June 27 1982 (transcription)",
+   "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/"
   }
  ],
  "claims": [
@@ -252,6 +284,22 @@
    "verification_notes": "Peabody award also reported independently by the Las Vegas Review-Journal. The Emmy count comes from his employer's bio.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-money-follow",
+   "person_id": "george-knapp",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "George Knapp answering Rep. Burchett, Sept 9 2025",
+   "quote_text": "I think you have got to unleash the dogs and go track down the money and where it goes because a lot of this stuff has been moved out of government",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "Hearing transcript, Sept 9 2025",
+   "claim_type": "government_coverup,legacy_program",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Names no program, contract, or appropriation that could be checked; framed around material moved to unnamed private contractors.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
  "evidence": [
@@ -493,6 +541,26 @@
    "source_url": "https://www.reviewjournal.com/news/knapp-decides-to-stay-home-klas/",
    "source_date": null,
    "excerpt": "Landing Knapp, a Peabody Award-winning investigative reporter",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2014-lanl-phonebook",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
+   "notes": "LANL itself confirms the 1982 phone-book entry Knapp described. Confirms the document, not the physicist title."
+  },
+  {
+   "claim_id": "george-knapp-2014-los-alamos-newspaper",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Los Alamos Monitor, June 27 1982 (transcription)",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+   "source_date": "1982-06-27",
+   "excerpt": "To Lazar, a physicist at the Los Alamos Meson Physics Facility, the important thing is the jet engine.",
    "notes": ""
   }
  ],

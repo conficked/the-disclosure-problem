@@ -1,0 +1,73 @@
+{
+ "person_id": "chad-underwood",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
+   "url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "chad-underwood-2019-bolo-task",
+   "person_id": "chad-underwood",
+   "claim_date": "2019-12-19",
+   "venue": "interview",
+   "venue_detail": "Interview reported by The Independent, December 2019",
+   "quote_text": "Dave Fravor was like, 'Hey, dude. BOLO,' like, be on the lookout for just something weird,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
+   "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: he gave the interview and describes being tasked to the area after Fravor's flight. Consistent with Fravor's account of the second sortie.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "chad-underwood-2019-did-not-see-object",
+   "person_id": "chad-underwood",
+   "claim_date": "2019-12-19",
+   "venue": "interview",
+   "venue_detail": "Interview reported by The Independent, December 2019",
+   "quote_text": "He said he did not see the object with his own eyes because he was focused on capturing video footage for intelligence to analyse later.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
+   "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
+   "claim_type": "sensor_data,first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "Important limit on the FLIR1 video: the pilot who filmed it did not visually observe the object. It corroborates that the video is a sensor product, not a corroborated visual observation.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "chad-underwood-2019-little-green-men",
+   "person_id": "chad-underwood",
+   "claim_date": "2019-12-19",
+   "venue": "interview",
+   "venue_detail": "Interview reported by The Independent, December 2019",
+   "quote_text": "attached to the 'little green men' crazies that are out there",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
+   "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "Explains his 15-year silence; relevant to the stigma discussion, not to the object's nature.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "chad-underwood-2019-did-not-see-object",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Black Vault: The 'Tic-Tac' Incident case file",
+   "source_url": "https://theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004",
+   "source_date": "2025-01-01",
+   "excerpt": "The Vault Files: The 'Tic-Tac' Incident, November 14, 2004",
+   "notes": "Collects the released FLIR1 video and accompanying records."
+  }
+ ],
+ "gaps": []
+}

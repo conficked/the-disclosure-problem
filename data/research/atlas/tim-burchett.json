@@ -1,0 +1,50 @@
+{
+ "person_id": "tim-burchett",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Hearing transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "Oversight hearing page",
+   "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/"
+  },
+  {
+   "title": "TWZ",
+   "url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing"
+  },
+  {
+   "title": "CBS",
+   "url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/"
+  },
+  {
+   "title": "NBC",
+   "url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199"
+  },
+  {
+   "title": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "hearing-2025-09-09-burchett-government-has-something",
+   "person_id": "tim-burchett",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "Rep. Tim Burchett, questioning, Sept 9 2025",
+   "quote_text": "the government has something, and they need to turn it over to us",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "Hearing transcript, Sept 9 2025",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "A member assertion without evidence introduced at the hearing; recorded as a member claim, not corroborated.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": []
+}

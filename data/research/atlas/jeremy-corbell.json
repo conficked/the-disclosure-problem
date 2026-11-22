@@ -38,6 +38,14 @@
   {
    "title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
    "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "WEAPONIZED with Jeremy Corbell & George Knapp (podcast feed, episode list)",
+   "url": "https://feeds.megaphone.fm/weaponized"
+  },
+  {
+   "title": "NewsNation: Pentagon issues statement in response to 'jellyfish' UAP questions (Jan 2024)",
+   "url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/"
   }
  ],
  "claims": [
@@ -168,6 +176,22 @@
    "verification_notes": "Self-description; no financial records checked. Corbell sells films and runs a podcast; treat as anecdote.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2024-jellyfish-uap",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2024-01-10",
+   "venue": "x_post",
+   "venue_detail": "Video released by Corbell and discussed on NewsNation, January 2024",
+   "quote_text": "a 'jellyfish' UAP was allegedly recorded by the U.S. military over a U.S. joint operations base in Iraq around 2018 and released by investigative journalist Jeremy Corbell",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+   "primary_source_title": "NewsNation: Pentagon issues statement in response to 'jellyfish' UAP questions",
+   "claim_type": "nhi_craft,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "NewsNation's description of his claim. DoD declined to comment on authenticity; AARO has not published a case resolution for it. No sensor metadata, chain-of-custody, or origin record has been released.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
  "evidence": [
@@ -290,6 +314,16 @@
    "source_date": "2024-03-08",
    "excerpt": "In many cases, the interviewees named authentic USG classified programs well-known and understood to those appropriately accessed to them in the Executive Branch and Legislative Branch; however, the interviewees mistakenly associated these authentic USG programs with alien and extraterrestrial activity.",
    "notes": "CLASSIFIED_PROGRAM_EXPLANATION: AARO says named programs were real classified USG programs that interviewees misassociated with ET activity. Fits generally; specific programs not named publicly."
+  },
+  {
+   "claim_id": "jeremy-corbell-2024-jellyfish-uap",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement to NewsNation (Sue Gough)",
+   "source_url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+   "source_date": "2024-01-10",
+   "excerpt": "do not comment on the authenticity of alleged DOD material that may have been leaked",
+   "notes": "Refusal to confirm or deny, not corroboration. The same statement says AARO will publish case resolutions and methods as cases close."
   }
  ],
  "gaps": [

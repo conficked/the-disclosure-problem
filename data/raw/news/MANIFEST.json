@@ -1,0 +1,272 @@
+[
+ {
+  "url": "https://www.newsnationnow.com/space/ufo/we-are-not-alone-the-ufo-whistleblower-speaks/",
+  "local_path": "data/raw/news/newsnation-grusch-2023-06-11.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 531250,
+  "fetched_at": "2026-11-22T19:05:35+00:00",
+  "archive_url": "http://web.archive.org/web/20260320030426/https://www.newsnationnow.com/space/ufo/we-are-not-alone-the-ufo-whistleblower-speaks/",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+  "local_path": "data/raw/news/newsnation-pentagon-jellyfish-2024.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 414434,
+  "fetched_at": "2026-11-22T19:05:37+00:00",
+  "archive_url": "http://web.archive.org/web/20251027120905/https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+  "local_path": "data/raw/news/60-minutes-ufo-report-2021-05-16.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 664584,
+  "fetched_at": "2026-11-22T19:05:48+00:00",
+  "archive_url": "http://web.archive.org/web/20261120154432/https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+  "note": "60 Minutes: UFOs regularly spotted in restricted U.S. airspace (transcript), 2021-05-16"
+ },
+ {
+  "url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/",
+  "local_path": "data/raw/news/60-minutes-navy-ufo-sighting-2021-05-16.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 630359,
+  "fetched_at": "2026-11-22T19:05:50+00:00",
+  "archive_url": null,
+  "note": "60 Minutes: Navy pilots recall 2004 UAP sighting (transcript), 2021-05-16"
+ },
+ {
+  "url": "https://www.popularmechanics.com/military/research/a63549222/navy-ufo-witnesses-nimitz-encounter/",
+  "local_path": "data/raw/news/popmech-nimitz-witnesses.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 843247,
+  "fetched_at": "2026-11-22T19:07:27+00:00",
+  "archive_url": "http://web.archive.org/web/20261028164505/https://www.popularmechanics.com/military/research/a63549222/navy-ufo-witnesses-nimitz-encounter/",
+  "note": "Popular Mechanics: Nimitz encounter witnesses"
+ },
+ {
+  "url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
+  "local_path": "data/raw/news/independent-underwood-tic-tac.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 278206,
+  "fetched_at": "2026-11-22T19:07:29+00:00",
+  "archive_url": "http://web.archive.org/web/20251228040202/https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
+  "note": "Independent: Chad Underwood breaks silence"
+ },
+ {
+  "url": "https://openminds.tv/kevin-day-ufos-observed-on-navy-radar-systems-may-14-2019",
+  "local_path": "data/raw/news/openminds-kevin-day-2019.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 157635,
+  "fetched_at": "2026-11-22T19:07:31+00:00",
+  "archive_url": "http://web.archive.org/web/20260718002534/https://openminds.tv/kevin-day-ufos-observed-on-navy-radar-systems-may-14-2019/",
+  "note": "Kevin Day on Navy radar tracking"
+ },
+ {
+  "url": "https://nypost.com/2021/05/26/pentagon-leader-who-revealed-ufos-accuses-govt-of-smear-campaign",
+  "local_path": "data/raw/news/nypost-elizondo-ig-complaint-2021-05-26.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 785928,
+  "fetched_at": "2026-11-22T19:08:06+00:00",
+  "archive_url": "http://web.archive.org/web/20260328120601/https://nypost.com/2021/05/26/pentagon-leader-who-revealed-ufos-accuses-govt-of-smear-campaign/",
+  "note": "NY Post: Elizondo accuses government of smear campaign"
+ },
+ {
+  "url": "https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell",
+  "local_path": "data/raw/news/fox-pentagon-denies-2023-06.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 520683,
+  "fetched_at": "2026-11-22T19:08:17+00:00",
+  "archive_url": "http://web.archive.org/web/20260714125537/https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell",
+  "note": "Fox News: Pentagon denies secret UFO retrieval program"
+ },
+ {
+  "url": "https://www.liberationtimes.com/home/unclassified-version-of-david-gruschs-ufo-related-reprisal-complaint-released",
+  "local_path": "data/raw/news/liberationtimes-grusch-reprisal-complaint.html",
+  "http_status": "200",
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 142007,
+  "fetched_at": "2026-11-22T19:08:20+00:00",
+  "archive_url": "http://web.archive.org/web/20260714125527/https://www.liberationtimes.com/home/unclassified-version-of-david-gruschs-ufo-related-reprisal-complaint-released",
+  "note": "Liberation Times: Grusch reprisal complaint released"
+ },
+ {
+  "url": "https://www.politico.com/news/2021/05/26/ufo-whistleblower-ig-complaint-pentagon-491098",
+  "local_path": "data/raw/news/politico-elizondo-ig-complaint-2021-05-26.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 237231,
+  "fetched_at": "2026-11-22T19:08:34+00:00",
+  "archive_url": "http://web.archive.org/web/20250626043439/https://www.politico.com/news/2021/05/26/ufo-whistleblower-ig-complaint-pentagon-491098",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://thehill.com/opinion/4038159-stunning-ufo-crash-retrieval-allegations-deemed-credible-urgent",
+  "local_path": "data/raw/news/thehill-icig-credible-urgent.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 321972,
+  "fetched_at": "2026-11-22T19:08:35+00:00",
+  "archive_url": "http://web.archive.org/web/20250505161753/https://thehill.com/opinion/4038159-stunning-ufo-crash-retrieval-allegations-deemed-credible-urgent/",
+  "note": "direct fetch blocked (403); local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-age-of-disclosure-review-ufos-aliens-dan-farah-1236158783",
+  "local_path": "data/raw/news/thr-age-of-disclosure-review.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 624058,
+  "fetched_at": "2026-11-22T19:08:53+00:00",
+  "archive_url": "http://web.archive.org/web/20260609015737/https://www.hollywoodreporter.com/movies/movie-reviews/the-age-of-disclosure-review-ufos-aliens-dan-farah-1236158783/",
+  "note": "THR review: The Age of Disclosure"
+ },
+ {
+  "url": "https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637",
+  "local_path": "data/raw/news/variety-age-of-disclosure-review.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 577659,
+  "fetched_at": "2026-11-22T19:08:54+00:00",
+  "archive_url": "http://web.archive.org/web/20261114141134/https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637/",
+  "note": "Variety review: The Age of Disclosure"
+ },
+ {
+  "url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+  "local_path": "data/raw/news/skeptic-age-of-disclosure-review.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 213712,
+  "fetched_at": "2026-11-22T19:08:56+00:00",
+  "archive_url": "http://web.archive.org/web/20261028133821/https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+  "note": "Skeptic review: The Age of Disclosure"
+ },
+ {
+  "url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/",
+  "local_path": "data/raw/news/defensescoop-mellon-drone-uap-2025-05-02.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 127263,
+  "fetched_at": "2026-11-22T19:08:59+00:00",
+  "archive_url": "http://web.archive.org/web/20261023194647/https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/",
+  "note": "DefenseScoop: former officials on drone and UAP threats"
+ },
+ {
+  "url": "https://thehill.com/opinion/congress-blog/4712445-key-senators-believe-the-pentagons-ufo-office-is-lying/",
+  "local_path": "data/raw/news/thehill-mellon-ufo-office-lying.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 338594,
+  "fetched_at": "2026-11-22T19:09:13+00:00",
+  "archive_url": "http://web.archive.org/web/20250301113933/https://thehill.com/opinion/congress-blog/4712445-key-senators-believe-the-pentagons-ufo-office-is-lying/",
+  "note": "direct fetch blocked; local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://thehill.com/policy/defense/5942796-pentagon-us-bases-ufo-sightings/",
+  "local_path": "data/raw/news/thehill-mellon-bases-ufo-sightings.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 7884,
+  "fetched_at": "2026-11-22T19:09:15+00:00",
+  "archive_url": "http://web.archive.org/web/20260301000000/https://thehill.com/policy/defense/5942796-pentagon-us-bases-ufo-sightings/",
+  "note": "direct fetch blocked; local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary",
+  "local_path": "data/raw/news/guardian-age-of-disclosure-2025-03-12.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 370037,
+  "fetched_at": "2026-11-22T19:09:16+00:00",
+  "archive_url": "http://web.archive.org/web/20250901000000/https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary",
+  "note": "direct fetch blocked; local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.theguardian.com/world/2020/apr/27/pentagon-releases-three-ufo-videos-taken-by-us-navy-pilots",
+  "local_path": "data/raw/news/guardian-pentagon-ufo-videos-2020-04-27.html",
+  "http_status": "200 (wayback)",
+  "content_type": "text/html",
+  "bytes": 743290,
+  "fetched_at": "2026-11-22T19:09:17+00:00",
+  "archive_url": "http://web.archive.org/web/20200428032802/https:/www.theguardian.com/world/2020/apr/27/pentagon-releases-three-ufo-videos-taken-by-us-navy-pilots",
+  "note": "direct fetch blocked; local copy captured from the Wayback snapshot"
+ },
+ {
+  "url": "https://www.nytimes.com/1997/07/27/us/flares-caused-old-sky-lights-air-guard-says.html",
+  "local_path": "data/raw/news/nyt-phoenix-lights-flares-1997-07-27.html",
+  "http_status": "403",
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 771,
+  "fetched_at": "2026-11-22T19:18:45+00:00",
+  "archive_url": "http://web.archive.org/web/20240718004400/https://www.nytimes.com/1997/07/27/us/flares-caused-old-sky-lights-air-guard-says.html",
+  "note": "NYT, 'Flares Caused Old Sky Lights, Air Guard Says' (July 27, 1997)"
+ },
+ {
+  "url": "https://lasvegassun.com/news/1997/jul/25/military-now-says-flares-may-be-cause-of-mysteriou/",
+  "local_path": "data/raw/news/lasvegassun-phoenix-lights-flares-1997-07-25.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 50790,
+  "fetched_at": "2026-11-22T19:18:46+00:00",
+  "archive_url": "http://web.archive.org/web/20251103075707/https://lasvegassun.com/news/1997/jul/25/military-now-says-flares-may-be-cause-of-mysteriou/",
+  "note": "Las Vegas Sun, military says flares may explain Arizona lights (July 25, 1997)"
+ },
+ {
+  "url": "https://apnews.com/article/imminent-ufos-luis-elizondo-book-review-2d55255f6c8ce730a62040c9529258a0",
+  "local_path": "data/raw/news/ap-imminent-book-review-2024-10.html",
+  "http_status": "403",
+  "content_type": "text/html;",
+  "bytes": 5928,
+  "fetched_at": "2026-11-22T19:18:47+00:00",
+  "archive_url": "http://web.archive.org/web/20260410015448/https://apnews.com/article/imminent-ufos-luis-elizondo-book-review-2d55255f6c8ce730a62040c9529258a0",
+  "note": "AP book review of Elizondo's Imminent"
+ },
+ {
+  "url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+  "local_path": "data/raw/news/guardian-age-of-disclosure-skeptics-2025-12-15.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 3038,
+  "fetched_at": "2026-11-22T19:18:47+00:00",
+  "archive_url": null,
+  "note": "Guardian, sceptics push back on The Age of Disclosure"
+ },
+ {
+  "url": "http://web.archive.org/web/2024/https://www.nytimes.com/1997/07/27/us/flares-caused-old-sky-lights-air-guard-says.html",
+  "local_path": "data/raw/news/nyt-phoenix-lights-flares-1997-07-27.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 234993,
+  "fetched_at": "2026-11-22T19:19:11+00:00",
+  "archive_url": null,
+  "note": "NYT on Air Guard flare explanation for the Phoenix Lights"
+ },
+ {
+  "url": "http://web.archive.org/web/2024/https://apnews.com/article/imminent-ufos-luis-elizondo-book-review-2d55255f6c8ce730a62040c9529258a0",
+  "local_path": "data/raw/news/ap-imminent-book-review-2024-10.html",
+  "http_status": "200",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 366326,
+  "fetched_at": "2026-11-22T19:19:13+00:00",
+  "archive_url": null,
+  "note": "AP review of Imminent"
+ },
+ {
+  "url": "http://web.archive.org/web/2025/https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+  "local_path": "data/raw/news/guardian-age-of-disclosure-skeptics-2025-12-15.html",
+  "http_status": "200",
+  "content_type": "text/html;",
+  "bytes": 345143,
+  "fetched_at": "2026-11-22T19:19:15+00:00",
+  "archive_url": null,
+  "note": "Guardian: sceptics push back on The Age of Disclosure"
+ }
+]

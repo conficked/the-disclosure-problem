@@ -29,6 +29,26 @@
   {
    "title": "DOW-UAP-D183 Reid letter, June 24, 2009",
    "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf"
+  },
+  {
+   "title": "The Hill: Claims that UFO information was inappropriately withheld from Congress deemed 'credible,' 'urgent' (2023)",
+   "url": "https://thehill.com/opinion/4038159-stunning-ufo-crash-retrieval-allegations-deemed-credible-urgent"
+  },
+  {
+   "title": "Fox News: Pentagon denies secret UFO retrieval program after whistleblower bombshell (June 2023)",
+   "url": "https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell"
+  },
+  {
+   "title": "NewsNation: We are not alone: The UFO whistleblower speaks (June 2023)",
+   "url": "https://www.newsnationnow.com/space/ufo/we-are-not-alone-the-ufo-whistleblower-speaks/"
+  },
+  {
+   "title": "Liberation Times: Unclassified version of David Grusch's UFO-related reprisal complaint released",
+   "url": "https://www.liberationtimes.com/home/unclassified-version-of-david-gruschs-ufo-related-reprisal-complaint-released"
+  },
+  {
+   "title": "AARO FY2024 Consolidated Annual Report on UAP",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
   }
  ],
  "claims": [
@@ -485,6 +505,66 @@
    "source_date": "2024-03-08",
    "excerpt": "AARO has no evidence for the USG reverse-engineering narrative provided by interviewees and has been able to disprove the majority of the interviewees’ claims. Some claims are still under evaluation.",
    "notes": "Later official finding consistent with the Kirkpatrick testimony Grusch disputed, with the same residual caveat that some claims remained under evaluation."
+  },
+  {
+   "claim_id": "david-grusch-2023-icig-credible-and-urgent",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "The Hill (opinion), Aug 2023",
+   "source_url": "https://thehill.com/opinion/4038159-stunning-ufo-crash-retrieval-allegations-deemed-credible-urgent",
+   "source_date": "2023-08-29",
+   "excerpt": "the powerful internal investigative body that oversees the nation's intelligence agencies found a whistleblower's assertion that UFO-related information was inappropriately concealed from Congress 'urgent and credible.'",
+   "notes": "An opinion column summarizing earlier reporting, not the ICIG determination itself. The determination has not been published."
+  },
+  {
+   "claim_id": "david-grusch-2023-informed-of-crash-retrievals",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement to Fox News (Susan Gough), June 2023",
+   "source_url": "https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell",
+   "source_date": "2023-06-06",
+   "excerpt": "To date, AARO has not discovered any verifiable information to substantiate claims that any programs regarding the possession or reverse-engineering of extraterrestrial materials have existed in the past or exist currently.",
+   "notes": "Official denial of the program class, not of Grusch's state of mind. AARO does not name him."
+  },
+  {
+   "claim_id": "david-grusch-2023-us-possesses-uaps",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement to Fox News (Susan Gough), June 2023",
+   "source_url": "https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell",
+   "source_date": "2023-06-06",
+   "excerpt": "To date, AARO has not discovered any verifiable information to substantiate claims that any programs regarding the possession or reverse-engineering of extraterrestrial materials have existed in the past or exist currently.",
+   "notes": ""
+  },
+  {
+   "claim_id": "david-grusch-2023-suffered-retaliation",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Liberation Times on the unclassified reprisal complaint",
+   "source_url": "https://www.liberationtimes.com/home/unclassified-version-of-david-gruschs-ufo-related-reprisal-complaint-released",
+   "source_date": "2024-01-01",
+   "excerpt": "Unclassified Version Of David Grusch's UFO-Related Reprisal Complaint Released",
+   "notes": "Establishes that a reprisal complaint exists and was released in unclassified form; does not establish the merits."
+  },
+  {
+   "claim_id": "david-grusch-2023-nonhuman-biologics",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NewsNation interview, June 2023",
+   "source_url": "https://www.newsnationnow.com/space/ufo/we-are-not-alone-the-ufo-whistleblower-speaks/",
+   "source_date": "2023-06-11",
+   "excerpt": "We are not alone: The UFO whistleblower speaks",
+   "notes": "The interview in which he first said 'biologics' came with recoveries; he repeated it under oath on July 26 2023."
+  },
+  {
+   "claim_id": "david-grusch-2023-informed-of-crash-retrievals",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "all 174 cases have been finalized as resolved to prosaic objects including balloons, birds, UAS, satellites, and aircraft",
+   "notes": "Covers the resolution backlog, not the existence of a retrieval program; the direct denial is the June 2023 DoD statement."
   }
  ],
  "gaps": [
