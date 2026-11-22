@@ -1,0 +1,82 @@
+{
+  "data": [
+    {
+      "author_id": "72198806",
+      "conversation_id": "1625152039083712512",
+      "created_at": "2023-02-13T15:16:55.000Z",
+      "edit_history_tweet_ids": [
+        "1625152043080900610"
+      ],
+      "id": "1625152043080900610",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 76034,
+        "like_count": 365,
+        "quote_count": 10,
+        "reply_count": 43,
+        "retweet_count": 60
+      },
+      "text": "This congressionally-mandated report released last month highlights why it's so important to reduce stigma for reporting unidentified sightings, and why AARO, the office I helped create, is protecting our safety by rigorously investigating those reports. https://t.co/2UzDcjZCMi",
+      "url": "https://x.com/SenGillibrand/status/1625152043080900610"
+    },
+    {
+      "author_id": "72198806",
+      "conversation_id": "1548740478098628610",
+      "created_at": "2022-07-17T18:44:38.000Z",
+      "edit_history_tweet_ids": [
+        "1548740478098628610"
+      ],
+      "id": "1548740478098628610",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 87,
+        "quote_count": 1,
+        "reply_count": 16,
+        "retweet_count": 21
+      },
+      "text": "It's time to break the predatory culture of silence that keeps survivors from coming forward and sharing their stories. This week I introduced the #SpeakOutAct to ban pre-dispute non-disclosure agreements for survivors of workplace sexual abuse and sexual harassment.",
+      "url": "https://x.com/SenGillibrand/status/1548740478098628610"
+    },
+    {
+      "author_id": "72198806",
+      "conversation_id": "1308778755868053506",
+      "created_at": "2020-09-23T14:42:25.000Z",
+      "edit_history_tweet_ids": [
+        "1308778755868053506"
+      ],
+      "id": "1308778755868053506",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 54
+      },
+      "text": "RT @taragolshan: New: @SenGillibrand and @RepKatiePorter propose requiring disclosure when federal officials apply for federal loans, subsi…",
+      "url": "https://x.com/SenGillibrand/status/1308778755868053506"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "72198806",
+        "name": "Kirsten Gillibrand",
+        "username": "SenGillibrand",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1625152043080900610",
+    "next_token": "b26v89c19zqg8o3fos5vyp2vsf50da0pfw2t712lllbb1",
+    "oldest_id": "1308778755868053506",
+    "result_count": 3
+  },
+  "_capture_query": "from:SenGillibrand (UAP OR UFO OR AARO OR \"UAP Disclosure\" OR Disclosure) start=2020-01-01"
+}

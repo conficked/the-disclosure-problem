@@ -30,6 +30,8 @@ AUTHOR_TYPE = {
     "rosscoulthart": ("named_journalist", "NewsNation"),
     "lesliekean": ("named_journalist", "independent journalist; NYT and other outlets"),
     "shellenberger": ("named_journalist", "Public"),
+    "helenecooper": ("named_journalist", "The New York Times"),
+    "HouseIntel": ("official_account", "House Permanent Select Committee on Intelligence (majority)"),
     "LueElizondo": ("principal", "former DoD official / AATIP claimant"),
     "JeremyCorbell": ("principal", "filmmaker / journalist"),
     "uncertainvector": ("principal", "Ryan Graves, former Navy pilot"),
@@ -37,6 +39,16 @@ AUTHOR_TYPE = {
     "ChrisKMellon": ("principal", "former DASD Intelligence"),
 }
 # Hard rejects even if they appear in a payload.
+OFFTOPIC_POST_IDS = {
+    # Honor Flight / keyword-collision posts, not UAP content
+    "2115090114514649101", "2115090060852748567",
+    "1548740478098628610", "1308778755868053506",
+    "1891508048780509208",
+    "2037460257669054898", "1975975459650523196", "1743432481120944629",
+    "1592918598900940800", "1347613404387823616", "1336810741417058304", "1309460642907201537",
+    "2106899035919471103", "2105342175990956183", "2103225757690458190",
+    "2098485189911425081", "2098462239808172373",
+}
 REJECT = {"DoD_AARO", "HouseOversight", "gknapp", "GKnapp", "GeorgeKnapp",
           "ChrisMellon", "MellonChris", "BobLazar", "Tim_Gallaudet", "TheWarZone"}
 
@@ -82,6 +94,9 @@ def main():
             author = users.get(t.get("author_id") or "", {})
             username = author.get("username") or t.get("username") or ""
             if username in REJECT or username not in AUTHOR_TYPE:
+                rejected += 1
+                continue
+            if str(t.get("id")) in OFFTOPIC_POST_IDS:
                 rejected += 1
                 continue
             atype, aff = AUTHOR_TYPE[username]

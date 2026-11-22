@@ -1,0 +1,333 @@
+{
+  "person_id": "tim-gallaudet",
+  "prepared_at": "2026-11-22T18:40:45Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Nov 13 2024",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+    },
+    {
+      "title": "Gallaudet written statement",
+      "url": "https://docs.house.gov/meetings/GO/GO12/20241113/117721/HHRG-118-GO12-Wstate-GallaudetPhDRearAdmiralUSNavyRetT-20241113.pdf"
+    },
+    {
+      "title": "AARO GoFast case resolution",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf"
+    },
+    {
+      "title": "DoD Apr 27 2020 video release statement",
+      "url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
+    },
+    {
+      "title": "AARO Historical Record Report, Volume I",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+    },
+    {
+      "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "tim-gallaudet-2024-email-urgent-safety",
+      "claim_date": "2015-01",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "I received an email on the Navy's secure network from the operations officer of U.S. Fleet Forces Command. The email was addressed to all the subordinate commanders, and the subject line read, in all capital letters, \"URGENT SAFETY OF FLIGHT ISSUE.\"",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "first_hand_witness,date_specific,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE: first-hand account of receiving an email in Jan 2015. No FOIA release or Navy statement located that confirms or denies the email. Checkable in principle via Navy records.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-near-midair-collisions",
+      "claim_date": "2015-01",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "We are having multiple near midair collisions",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand,date_specific",
+      "verification_status": "unverified",
+      "verification_notes": "Paraphrase-of-a-paraphrase: Gallaudet said the email text was 'words to the effect' of this. Navy hazard reports from 2014-2015 East Coast ranges (see ryan-graves.json) document near-miss reports with unknown objects in the same era, which is context, not confirmation of this email.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-attached",
+      "claim_date": "2015-01",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Attached to the email is what is now known as the Go Fast video captured on the forward-looking infrared sensor of one of the Navy F/A-18 aircraft participating in the exercise.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "sensor_data,first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "That the GoFast video is genuine Navy FLIR footage from Jan 2015 is RECORD (DoD Apr 27 2020 statement). That it was attached to this particular email is Gallaudet's uncorroborated recollection.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "The now declassified video showed an unidentified object exhibiting flight and structural characteristics unlike anything in our arsenal.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "sensor_data,nhi_craft",
+      "verification_status": "contradicted",
+      "verification_notes": "PROSAIC: AARO's GoFast case resolution assessed with high confidence the object did not demonstrate anomalous performance: altitude ~13,000 ft, speed in the tens of mph (wind-dependent), with apparent speed an artifact of parallax. The 'flight characteristics' part is contradicted; 'structural characteristics' cannot be assessed from the low-resolution FLIR image. Note DoD's 2020 statement also says the videos were unclassified, not 'declassified'.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-not-classified-tech-demo",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Because the DoD policy is to rigorously deconflict such demonstrations with live exercises, I was confident this was not the case.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "classified_program_misID",
+      "verification_status": "unverified",
+      "verification_notes": "CLASSIFIED-PROGRAM (speculative, undocumented): Gallaudet himself raises and dismisses the classified-test explanation based on policy, not on records. No public record ties GoFast or the 2014-15 East Coast reports to a US test program; AARO's resolution is a slow-moving object (e.g., balloon-like), not a US program.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-email-disappeared",
+      "claim_date": "2015-01",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "The very next day, that email disappeared from my account and those of the other recipients without explanation.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "government_coverup,first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE. He can attest to his own inbox; the claim about other recipients' accounts is second-hand/inferred. No records request result located.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-sap-inference",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "I concluded that the UAP information must have been classified within a special access program managed by an intelligence agency.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "government_coverup,program_name",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Explicitly an inference ('I concluded'); names no program, agency or document. AARO HRR Vol. I reports no evidence of a hidden UAP program; that is contextual, not a direct test.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-mellon-satellite-imagery",
+      "claim_date": "2024-11",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "I learned from former DoD official Chris Mellon that satellite imagery of UAP from a few years ago still has not been shared with Congress.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand,sensor_data,government_coverup",
+      "verification_status": "unverified",
+      "verification_notes": "Second-hand (Mellon via Gallaudet). No imagery, date or system identified. See christopher-mellon.json.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-disinformation-campaign",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "elements of the government are engaged in a disinformation campaign, to include personal attacks designed to discredit UAP whistleblowers.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "government_coverup,retaliation",
+      "verification_status": "unverified",
+      "verification_notes": "Attributes this to the 2023 hearing, which contained allegations (Grusch), not findings. No IG or official finding located.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-never-signed-nda",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Having never signed a nondisclosure agreement regarding UAPs",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "Biographical self-report. AARO HRR Vol. I separately says AARO found no evidence of UAP-specific NDAs, which is consistent but not a test of his personal status.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-uso-in-ocean",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Now that we know UAP are interacting with humanity, and these include unidentified submerged objects in the ocean",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "nhi_craft",
+      "verification_status": "unverified",
+      "verification_notes": "Asserted as known fact without cited evidence in the testimony. AARO's mandate includes transmedium objects, but no AARO or Navy finding confirming anomalous USOs was located; AARO FY2024 report states no evidence of extraterrestrial activity or technology.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-confirmation-real",
+      "claim_date": "2015-01",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Confirmation that UAPs are real came to me in January 2015",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "corroborated",
+      "verification_notes": "Narrow reading only: that the Navy recorded objects it could not identify in Jan 2015 is RECORD (DoD 2020: phenomena 'remain characterized as unidentified'). This does NOT corroborate that the objects were anomalous; AARO resolved GoFast as non-anomalous.",
+      "related_record_ids": "",
+      "person_id": "tim-gallaudet",
+      "ingested_at": "2026-11-22T18:40:45Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "relationship": "contradicts",
+      "source_kind": "case_resolution",
+      "source_title": "AARO \"Go Fast\" Case Resolution (Feb 6, 2025)",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "source_date": "2025-02-06",
+      "excerpt": "Summary of Findings: High confidence the object did not demonstrate anomalous performance characteristics ... The object's altitude was approximately 13,000 feet.",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "relationship": "official_finding",
+      "source_kind": "dod_statement",
+      "source_title": "DoD statement on release of historical Navy videos",
+      "source_url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+      "source_date": "2020-04-27",
+      "excerpt": "The Department of Defense has authorized the release of three unclassified Navy videos ... The aerial phenomena observed in the videos remain characterized as \"unidentified.\"",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-attached",
+      "relationship": "supports",
+      "source_kind": "dod_statement",
+      "source_title": "DoD statement on release of historical Navy videos",
+      "source_url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+      "source_date": "2020-04-27",
+      "excerpt": "one taken in November 2004 and the other two in January 2015",
+      "notes": "Supports authenticity/date of GoFast footage only."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-confirmation-real",
+      "relationship": "supports",
+      "source_kind": "dod_statement",
+      "source_title": "DoD statement on release of historical Navy videos",
+      "source_url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+      "source_date": "2020-04-27",
+      "excerpt": "The aerial phenomena observed in the videos remain characterized as \"unidentified.\"",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-confirmation-real",
+      "relationship": "contextual",
+      "source_kind": "case_resolution",
+      "source_title": "AARO \"Go Fast\" Case Resolution",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "source_date": "2025-02-06",
+      "excerpt": "AARO cannot definitively identify the object, but it displayed no anomalous performance characteristics.",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-not-classified-tech-demo",
+      "relationship": "contextual",
+      "source_kind": "case_resolution",
+      "source_title": "AARO \"Go Fast\" Case Resolution",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "source_date": "2025-02-06",
+      "excerpt": "AARO cannot definitively identify the object, but it displayed no anomalous performance characteristics.",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-sap-inference",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "AARO Historical Record Report, Volume I",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+      "source_date": "2024-03-08",
+      "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-never-signed-nda",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "AARO Historical Record Report, Volume I",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+      "source_date": "2024-03-08",
+      "excerpt": "UAP Nondisclosure Agreements (NDA): AARO has found no evidence of any ...",
+      "notes": "Excerpt truncated at source line break."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-uso-in-ocean",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+      "notes": ""
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-email-urgent-safety",
+      "relationship": "contextual",
+      "source_kind": "testimony",
+      "source_title": "Gallaudet written statement, Nov 13, 2024",
+      "source_url": "https://docs.house.gov/meetings/GO/GO12/20241113/117721/HHRG-118-GO12-Wstate-GallaudetPhDRearAdmiralUSNavyRetT-20241113.pdf",
+      "source_date": "2024-11-13",
+      "excerpt": "Written statement repeats the email account.",
+      "notes": "URL from docs.house.gov committee repository naming pattern; file was downloaded by an earlier job (scratch/househ) and contains the same account."
+    }
+  ],
+  "gaps": [
+    "No FOIA result found for the Jan 2015 Fleet Forces Command email; Black Vault/Navy FOIA not searched in depth.",
+    "Q&A portion of Gallaudet testimony not mined for additional claims.",
+    "SOL Foundation and Age of Disclosure statements not covered (other worker / not fetched).",
+    "Gallaudet written-statement URL reconstructed from docs.house.gov naming; verify."
+  ]
+}

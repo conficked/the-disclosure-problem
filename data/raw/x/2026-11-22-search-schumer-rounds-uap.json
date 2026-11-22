@@ -1,0 +1,106 @@
+{
+  "data": [
+    {
+      "author_id": "17494010",
+      "created_at": "2026-05-08T17:49:06.000Z",
+      "edit_history_tweet_ids": [
+        "2052808022158618763"
+      ],
+      "id": "2052808022158618763",
+      "public_metrics": {
+        "bookmark_count": 296,
+        "impression_count": 1461800,
+        "like_count": 2457,
+        "quote_count": 522,
+        "reply_count": 2847,
+        "retweet_count": 335
+      },
+      "referenced_tweets": [
+        {
+          "id": "2052757413258801348",
+          "type": "quoted"
+        }
+      ],
+      "text": "For decades, UFO disclosure has been a distant object — unidentified and unexplained. \n\nThat’s starting to change. I’ll keep pushing until we land on the truth. https://t.co/3SZpWrufJA",
+      "url": "https://x.com/SenSchumer/status/2052808022158618763"
+    },
+    {
+      "author_id": "17494010",
+      "created_at": "2025-02-17T15:20:36.000Z",
+      "edit_history_tweet_ids": [
+        "1891508048780509208"
+      ],
+      "id": "1891508048780509208",
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 59190,
+        "like_count": 208,
+        "quote_count": 32,
+        "reply_count": 551,
+        "retweet_count": 76
+      },
+      "referenced_tweets": [
+        {
+          "id": "1891282262861168865",
+          "type": "quoted"
+        }
+      ],
+      "text": "You don’t want people rummaging through your wallets, and you don’t want people rummaging through your tax returns. \n\nLet’s be clear: Improper access or disclosure of Americans tax returns is a crime.\n\nDOGE says they are transparent—prove it: We demand answers on why DOGE is https://t.co/8pPOgqJhBA",
+      "url": "https://x.com/SenSchumer/status/1891508048780509208"
+    },
+    {
+      "author_id": "17494010",
+      "created_at": "2023-12-14T01:31:37.000Z",
+      "edit_history_tweet_ids": [
+        "1735110259520217257"
+      ],
+      "id": "1735110259520217257",
+      "public_metrics": {
+        "bookmark_count": 75,
+        "impression_count": 145306,
+        "like_count": 1344,
+        "quote_count": 46,
+        "reply_count": 239,
+        "retweet_count": 320
+      },
+      "text": "The House refused to work with us on all the important elements of the UAP Disclosure Act, but we were able to make progress on UAP transparency in the NDAA we just passed.\n\nWatch: https://t.co/5zbmVMh1NN",
+      "url": "https://x.com/SenSchumer/status/1735110259520217257"
+    },
+    {
+      "author_id": "17494010",
+      "created_at": "2023-12-13T18:38:29.000Z",
+      "edit_history_tweet_ids": [
+        "1735006291808969029"
+      ],
+      "id": "1735006291808969029",
+      "public_metrics": {
+        "bookmark_count": 331,
+        "impression_count": 811929,
+        "like_count": 3767,
+        "quote_count": 228,
+        "reply_count": 759,
+        "retweet_count": 1082
+      },
+      "text": "It is an outrage the House didn’t work with us on our UAP proposal for a review board.\n\nThis means declassification of UAP records will be up to the same entities that have blocked and obfuscated their disclosure for decades.\n\nWe will keep working to change the status quo. https://t.co/SaMnOVBVmw",
+      "url": "https://x.com/SenSchumer/status/1735006291808969029"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "17494010",
+        "name": "Chuck Schumer",
+        "username": "SenSchumer",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2052808022158618763",
+    "next_token": "b26v89c19zqg8o3fr5kfbnebnct5bkwbt5ckywxk2l6yl",
+    "oldest_id": "1735006291808969029",
+    "result_count": 4
+  },
+  "_capture_query": "from:SenSchumer OR from:SenatorRounds (UAP OR UFO OR AARO OR \"UAP Disclosure\" OR Disclosure) start=2020-01-01"
+}

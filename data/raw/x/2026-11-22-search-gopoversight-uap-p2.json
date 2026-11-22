@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "author_id": "22508473",
+      "created_at": "2023-07-26T13:49:54.000Z",
+      "edit_history_tweet_ids": [
+        "1684199366322446336"
+      ],
+      "id": "1684199366322446336",
+      "public_metrics": {
+        "bookmark_count": 11,
+        "impression_count": 13604,
+        "like_count": 126,
+        "quote_count": 8,
+        "reply_count": 14,
+        "retweet_count": 49
+      },
+      "text": "📺Tune In @ 10am📺\n\nToday, our Subcommittee on National Security, the Border, &amp; Foreign Affairs will explore firsthand accounts of unidentified anomalous phenomena.\n\nThe hearing will also highlight legislative efforts to boost UAP transparency. https://t.co/bYrrpPAQgW",
+      "url": "https://x.com/GOPoversight/status/1684199366322446336"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "22508473",
+        "name": "Oversight Committee",
+        "username": "GOPoversight",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1684199366322446336",
+    "next_token": "b26v89c19zqg8o3fqkozg7nknexozqk43hne44vqc4b5p",
+    "oldest_id": "1684199366322446336",
+    "result_count": 1
+  },
+  "_capture_query": "from:GOPoversight (UAP OR UFO OR AARO) recency start=2022-01-01 page2"
+}
