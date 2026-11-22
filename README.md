@@ -87,6 +87,18 @@ SELECT title, duration, url FROM dvids_assets WHERE duration > 60 ORDER BY durat
 - Dates are normalized only where unambiguous; values such as `Undated` and date ranges are preserved as published.
 - Nothing here is an interpretation of the records. It is an index.
 
+
+## Claim, hearing, and X expansion (in progress)
+
+Phase 1 adds source-linked tables for people, discrete claims, congressional hearings, official findings, and allowlisted X posts. This is data intake only; there is no app or analysis layer in this repository.
+
+- Schema: `scripts/schema_expansion.sql` (additive; existing tables are not dropped)
+- Seeds and migrate: `data/seed/`, `python3 scripts/migrate_expansion.py`
+- Plan and Atlas brief: `docs/EXPANSION_PLAN.md`, `docs/ATLAS_BRIEF.md`
+- X raw payloads and account policy: `data/raw/x/`
+
+The original government-records tables are unchanged.
+
 ## Licensing
 
 U.S. government works are generally not subject to domestic copyright. The compilation, schema, and scripts in this repository are released under CC0. Attribution to the originating agencies is expected when reusing the records.

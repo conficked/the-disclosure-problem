@@ -1,0 +1,20 @@
+hearing_id,person_id,sworn,role,opening_statement_url,truth_in_testimony_url,notes
+house-intel-2022-05-17,ronald-moultrie,,witness,,,USD(I&S). Opened the official presentation of the Department's UAP effort.
+house-intel-2022-05-17,scott-bray,,witness,,,DDNI. Discussed Navy range incursions and the UAPTF.
+house-intel-2022-05-17,andre-carson,0,member,https://docs.house.gov/meetings/IG/IG05/20220517/114761/HHRG-117-IG05-MState-C001072-20220517.pdf,,"Subcommittee chairman, presiding."
+sasc-etc-2023-04-19,sean-kirkpatrick,,witness,,,Then Director of AARO. Sole public witness.
+sasc-etc-2023-04-19,kirsten-gillibrand,0,member,,,Confirm presiding/attendance from the transcript.
+house-oversight-2023-07-26,ryan-graves,1,witness,,,Sworn. Written statement and Truth in Testimony are linked from https://www.congress.gov/event/118th-congress/house-event/116282
+house-oversight-2023-07-26,david-grusch,1,witness,,,Sworn. Former NRO representative to UAPTF. Written statement and Truth in Testimony on the event page.
+house-oversight-2023-07-26,david-fravor,1,witness,,,Sworn. Written statement and Truth in Testimony on the event page.
+house-oversight-2024-11-13,tim-gallaudet,1,witness,,,"Sworn. Bio, statement, addendum, and Truth in Testimony on https://www.congress.gov/event/118th-congress/house-event/117721"
+house-oversight-2024-11-13,luis-elizondo,1,witness,,,"Sworn. Statement, addendum, and Truth in Testimony on the event page."
+house-oversight-2024-11-13,michael-shellenberger,1,witness,,,Sworn. Entered a document into the hearing record. Statement and Truth in Testimony on the event page.
+house-oversight-2024-11-13,mike-gold,1,witness,,,Sworn. Statement and Truth in Testimony on the event page.
+sasc-etc-2024-11-19,jon-kosloski,,witness,,,Director of AARO. Sole public witness. Statement for the record is listed on AARO's Congressional/Press Products page.
+sasc-etc-2024-11-19,kirsten-gillibrand,0,member,,,"Subcommittee chair, presiding, per transcript."
+house-oversight-2025-09-09,jeffrey-nuccetelli,,witness,,,Confirm sworn status from the official record. Vandenberg 2003-2005 account.
+house-oversight-2025-09-09,alexandro-wiggins,,witness,,,"Confirm sworn status from the official record. USS Jackson, Feb 15, 2023, W-291."
+house-oversight-2025-09-09,george-knapp,,witness,,,Identified in the hearing record as UAP journalist. Confirm sworn status from the official record.
+house-oversight-2025-09-09,dylan-borland,,witness,,,Confirm sworn status from the official record.
+house-oversight-2025-09-09,joe-spielberger,,minority_witness,,,"Minority witness, Project on Government Oversight."

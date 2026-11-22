@@ -1,0 +1,199 @@
+{
+  "data": [
+    {
+      "author_id": "1606342594765590528",
+      "conversation_id": "2123064213765763398",
+      "created_at": "2026-11-18T14:42:07.000Z",
+      "edit_history_tweet_ids": [
+        "2123064213765763398"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Congressman Eric Burlison (MO-07) announced today that U.S. Air Force Veteran and UAP whistleblower Jake Barber has joined his office as a senior adviser on unidentified anomalous phenomena (UAP).",
+            "display_url": "burlison.house.gov/media/press-re…",
+            "end": 264,
+            "expanded_url": "https://burlison.house.gov/media/press-releases/burlison-names-uap-whistleblower-jake-barber-senior-adviser",
+            "images": [
+              {
+                "height": 480,
+                "url": "https://pbs.twimg.com/news_img/2123064219881086976/zJeCbzbT?format=png&name=orig",
+                "width": 480
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123064219881086976/zJeCbzbT?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 241,
+            "status": 200,
+            "title": "Burlison Names UAP Whistleblower Jake Barber Senior Adviser | Representative Burlison",
+            "unwound_url": "https://burlison.house.gov/media/press-releases/burlison-names-uap-whistleblower-jake-barber-senior-adviser",
+            "url": "https://t.co/VqrEL7GEwH"
+          }
+        ]
+      },
+      "id": "2123064213765763398",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 159,
+        "impression_count": 91424,
+        "like_count": 2476,
+        "quote_count": 66,
+        "reply_count": 266,
+        "retweet_count": 398
+      },
+      "text": "UAP whistleblower and U.S. Air Force veteran Jake Barber is joining my office as a senior adviser.\n\nJake brings firsthand experience to our work uncovering what the government knows about UAPs and what it has kept from the American people.\n\nhttps://t.co/VqrEL7GEwH",
+      "url": "https://x.com/RepEricBurlison/status/2123064213765763398"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2115090001494990848",
+          "3_2115090019475918848",
+          "3_2115090038769807360"
+        ]
+      },
+      "author_id": "1606342594765590528",
+      "conversation_id": "2115090114514649101",
+      "created_at": "2026-10-27T14:35:54.000Z",
+      "edit_history_tweet_ids": [
+        "2115090060852748567",
+        "2115090114514649101"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/SQIENUHC0g",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090114514649101/photo/1",
+            "media_key": "3_2115090001494990848",
+            "start": 241,
+            "url": "https://t.co/SQIENUHC0g"
+          },
+          {
+            "display_url": "pic.x.com/SQIENUHC0g",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090114514649101/photo/2",
+            "media_key": "3_2115090019475918848",
+            "start": 241,
+            "url": "https://t.co/SQIENUHC0g"
+          },
+          {
+            "display_url": "pic.x.com/SQIENUHC0g",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090114514649101/photo/3",
+            "media_key": "3_2115090038769807360",
+            "start": 241,
+            "url": "https://t.co/SQIENUHC0g"
+          }
+        ]
+      },
+      "id": "2115090114514649101",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1151,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 2
+      },
+      "text": "Last week, I had the privilege of spending time with our veterans at Honor Flight of the Ozarks.\n\nHearing their stories and thanking them personally is always a reminder of the incredible sacrifices these men and women made for our country. https://t.co/SQIENUHC0g",
+      "url": "https://x.com/RepEricBurlison/status/2115090114514649101"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2115089977415458816",
+          "3_2115090001494990848",
+          "3_2115090019475918848",
+          "3_2115090038769807360"
+        ]
+      },
+      "author_id": "1606342594765590528",
+      "conversation_id": "2115090060852748567",
+      "created_at": "2026-10-27T14:35:41.000Z",
+      "edit_history_tweet_ids": [
+        "2115090060852748567",
+        "2115090114514649101"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/lS6NlukjYC",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090060852748567/photo/1",
+            "media_key": "3_2115089977415458816",
+            "start": 241,
+            "url": "https://t.co/lS6NlukjYC"
+          },
+          {
+            "display_url": "pic.x.com/lS6NlukjYC",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090060852748567/photo/2",
+            "media_key": "3_2115090001494990848",
+            "start": 241,
+            "url": "https://t.co/lS6NlukjYC"
+          },
+          {
+            "display_url": "pic.x.com/lS6NlukjYC",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090060852748567/photo/3",
+            "media_key": "3_2115090019475918848",
+            "start": 241,
+            "url": "https://t.co/lS6NlukjYC"
+          },
+          {
+            "display_url": "pic.x.com/lS6NlukjYC",
+            "end": 264,
+            "expanded_url": "https://x.com/RepEricBurlison/status/2115090060852748567/photo/4",
+            "media_key": "3_2115090038769807360",
+            "start": 241,
+            "url": "https://t.co/lS6NlukjYC"
+          }
+        ]
+      },
+      "id": "2115090060852748567",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 450,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Last week, I had the privilege of spending time with our veterans at Honor Flight of the Ozarks.\n\nHearing their stories and thanking them personally is always a reminder of the incredible sacrifices these men and women made for our country. https://t.co/lS6NlukjYC",
+      "url": "https://x.com/RepEricBurlison/status/2115090060852748567"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "description": "Father and Congressman Representing Missouri's 7th Congressional District - Member of @GOPoversight, @TransportGOP, & @FreedomCaucus",
+        "id": "1606342594765590528",
+        "name": "Rep. Eric Burlison",
+        "public_metrics": {
+          "followers_count": 64008,
+          "following_count": 811,
+          "like_count": 4572,
+          "listed_count": 494,
+          "media_count": 2118,
+          "tweet_count": 5814
+        },
+        "username": "RepEricBurlison",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2123064213765763398",
+    "next_token": "b26v89c19zqg8o3juzlxntwksfhmff437i9hva62f6hrx",
+    "oldest_id": "2115090060852748567",
+    "result_count": 3
+  },
+  "_capture_query": "House members UAP/hearing (noisy hearing term; Honor Flight posts should be filtered if off-topic)"
+}
