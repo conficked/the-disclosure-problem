@@ -141,13 +141,15 @@
  },
  {
   "url": "https://www.cia.gov/readingroom/docs/2002-07-16.pdf",
-  "local_path": "data/raw/gov/cia-oxcart-u2-overhead-reconnaissance.pdf",
+  "local_path": "data/raw/gov/cia-u2-oxcart-overhead-reconnaissance-blackvault.pdf",
   "http_status": "200",
   "content_type": "application/pdf",
-  "bytes": 43360201,
+  "bytes": 38452815,
   "fetched_at": "2026-11-22T19:18:37+00:00",
   "archive_url": "http://web.archive.org/web/20250325002819/https://www.cia.gov/readingroom/docs/2002-07-16.pdf",
-  "note": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs (declassified 2013)"
+  "note": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs (declassified 2013). Official CIA URL https://www.cia.gov/readingroom/docs/2002-07-16.pdf returned a PDF at fetch time (43,360,201 bytes) but that duplicate was not committed; as of 2026-11-22 review the CIA URL redirects to the reading-room homepage. The committed file is the Black Vault scan.",
+  "not_committed_official_fetch_bytes": 43360201,
+  "mirror_url": "https://documents.theblackvault.com/documents/ufos/CIAOverheadRecon-u2-oxcart.pdf"
  },
  {
   "url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
