@@ -33,6 +33,17 @@
    "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "hearing-2024-11-13-garcia-evidence-standard",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight joint subcommittee transcript, Nov 13 2024",
+   "source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
+   "source_date": "2024-11-13",
+   "excerpt": "We should always ground these conversations in facts, evidence, and the data in front of us.",
+   "notes": "Verbatim from the transcript that carries the claim."
+  }
+ ],
  "gaps": []
 }

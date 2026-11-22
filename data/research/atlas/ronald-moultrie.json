@@ -41,6 +41,27 @@
    "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "ronald-moultrie-2022-open-to-all-hypotheses",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "HPSCI hearing transcript, May 17 2022",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "So we are open to all hypotheses. We are open to any conclusions that we may encounter.",
+   "notes": "Verbatim from the transcript that carries the claim."
+  },
+  {
+   "claim_id": "ronald-moultrie-2022-secdef-chartered-office",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "HPSCI hearing transcript, May 17 2022",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "First and foremost, the Secretary of Defense is chartering this effort. This is not someone lower in the Department of Defense.",
+   "notes": "Verbatim from the transcript that carries the claim."
+  }
+ ],
  "gaps": []
 }
