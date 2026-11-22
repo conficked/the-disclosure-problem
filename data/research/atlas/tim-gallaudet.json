@@ -1,6 +1,6 @@
 {
   "person_id": "tim-gallaudet",
-  "prepared_at": "2026-11-22T18:40:45Z",
+  "prepared_at": "2026-11-22T18:41:21Z",
   "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
   "sources_consulted": [
     {
@@ -43,7 +43,7 @@
       "verification_notes": "ANECDOTE: first-hand account of receiving an email in Jan 2015. No FOIA release or Navy statement located that confirms or denies the email. Checkable in principle via Navy records.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-near-midair-collisions",
@@ -59,7 +59,7 @@
       "verification_notes": "Paraphrase-of-a-paraphrase: Gallaudet said the email text was 'words to the effect' of this. Navy hazard reports from 2014-2015 East Coast ranges (see ryan-graves.json) document near-miss reports with unknown objects in the same era, which is context, not confirmation of this email.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-gofast-attached",
@@ -75,7 +75,7 @@
       "verification_notes": "That the GoFast video is genuine Navy FLIR footage from Jan 2015 is RECORD (DoD Apr 27 2020 statement). That it was attached to this particular email is Gallaudet's uncorroborated recollection.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
@@ -91,7 +91,7 @@
       "verification_notes": "PROSAIC: AARO's GoFast case resolution assessed with high confidence the object did not demonstrate anomalous performance: altitude ~13,000 ft, speed in the tens of mph (wind-dependent), with apparent speed an artifact of parallax. The 'flight characteristics' part is contradicted; 'structural characteristics' cannot be assessed from the low-resolution FLIR image. Note DoD's 2020 statement also says the videos were unclassified, not 'declassified'.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-not-classified-tech-demo",
@@ -107,7 +107,7 @@
       "verification_notes": "CLASSIFIED-PROGRAM (speculative, undocumented): Gallaudet himself raises and dismisses the classified-test explanation based on policy, not on records. No public record ties GoFast or the 2014-15 East Coast reports to a US test program; AARO's resolution is a slow-moving object (e.g., balloon-like), not a US program.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-email-disappeared",
@@ -123,7 +123,7 @@
       "verification_notes": "ANECDOTE. He can attest to his own inbox; the claim about other recipients' accounts is second-hand/inferred. No records request result located.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-sap-inference",
@@ -139,7 +139,7 @@
       "verification_notes": "Explicitly an inference ('I concluded'); names no program, agency or document. AARO HRR Vol. I reports no evidence of a hidden UAP program; that is contextual, not a direct test.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-mellon-satellite-imagery",
@@ -155,7 +155,7 @@
       "verification_notes": "Second-hand (Mellon via Gallaudet). No imagery, date or system identified. See christopher-mellon.json.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-disinformation-campaign",
@@ -171,7 +171,7 @@
       "verification_notes": "Attributes this to the 2023 hearing, which contained allegations (Grusch), not findings. No IG or official finding located.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-never-signed-nda",
@@ -187,7 +187,7 @@
       "verification_notes": "Biographical self-report. AARO HRR Vol. I separately says AARO found no evidence of UAP-specific NDAs, which is consistent but not a test of his personal status.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-uso-in-ocean",
@@ -203,7 +203,7 @@
       "verification_notes": "Asserted as known fact without cited evidence in the testimony. AARO's mandate includes transmedium objects, but no AARO or Navy finding confirming anomalous USOs was located; AARO FY2024 report states no evidence of extraterrestrial activity or technology.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     },
     {
       "claim_id": "tim-gallaudet-2024-confirmation-real",
@@ -219,7 +219,7 @@
       "verification_notes": "Narrow reading only: that the Navy recorded objects it could not identify in Jan 2015 is RECORD (DoD 2020: phenomena 'remain characterized as unidentified'). This does NOT corroborate that the objects were anomalous; AARO resolved GoFast as non-anomalous.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
-      "ingested_at": "2026-11-22T18:40:45Z"
+      "ingested_at": "2026-11-22T18:41:21Z"
     }
   ],
   "evidence": [
@@ -321,13 +321,12 @@
       "source_url": "https://docs.house.gov/meetings/GO/GO12/20241113/117721/HHRG-118-GO12-Wstate-GallaudetPhDRearAdmiralUSNavyRetT-20241113.pdf",
       "source_date": "2024-11-13",
       "excerpt": "Written statement repeats the email account.",
-      "notes": "URL from docs.house.gov committee repository naming pattern; file was downloaded by an earlier job (scratch/househ) and contains the same account."
+      "notes": "URL returned HTTP 200 on 2026-11-22."
     }
   ],
   "gaps": [
     "No FOIA result found for the Jan 2015 Fleet Forces Command email; Black Vault/Navy FOIA not searched in depth.",
     "Q&A portion of Gallaudet testimony not mined for additional claims.",
-    "SOL Foundation and Age of Disclosure statements not covered (other worker / not fetched).",
-    "Gallaudet written-statement URL reconstructed from docs.house.gov naming; verify."
+    "SOL Foundation and Age of Disclosure statements not covered (other worker / not fetched)."
   ]
 }
