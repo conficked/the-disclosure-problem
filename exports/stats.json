@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T17:33:05+00:00",
+ "generated_at": "2026-11-22T17:35:43+00:00",
  "records": 519,
  "records_with_local_document": 378,
  "documents": 368,
@@ -18,6 +18,7 @@
  "nara_pages": 2239,
  "nara_bytes": 803206369,
  "nara_references": 105,
+ "agency_reports": 3,
  "by_tranche": {
   "1": 157,
   "2": 64,

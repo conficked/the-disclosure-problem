@@ -16,8 +16,9 @@ A compiled, source-linked database of official U.S. government UAP/UFO releases.
 | NARA RG 615 items | 665 | UAP Records Collection, each with a digital object |
 | NARA RG 615 documents | 665 PDFs | 2,239 pages, 803 MB |
 | NARA catalog references | 105 | Topic pages and related collections |
+| Standalone agency reports | 3 | ODNI FY2024 annual report, NASA independent study, CIA UFO study |
 
-Roughly 1,069 document files and 17,100 pages are indexed, and about 15.75 GB of video is referenced by direct link.
+Roughly 1,072 document files and 18,300 pages are indexed, and about 15.75 GB of video is referenced by direct link.
 
 ## Sources
 
