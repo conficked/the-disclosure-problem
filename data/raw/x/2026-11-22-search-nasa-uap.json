@@ -1,0 +1,230 @@
+{
+  "data": [
+    {
+      "author_id": "11348282",
+      "created_at": "2026-05-08T17:25:01.000Z",
+      "edit_history_tweet_ids": [
+        "2052801961490080156"
+      ],
+      "id": "2052801961490080156",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 313,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 225
+      },
+      "referenced_tweets": [
+        {
+          "id": "2052801634384728572",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @NASASpox: Full steam ahead this week at @NASA  🚀\n\n🌌 UAP transparency\n🧑‍🔧 Rebuilding NASA’s core competencies\n✈️ Frequent X-59 flights\n🌕…",
+      "url": "https://x.com/NASA/status/2052801961490080156"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T21:42:42.000Z",
+      "edit_history_tweet_ids": [
+        "1702437743228334504"
+      ],
+      "id": "1702437743228334504",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 58,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 140
+      },
+      "referenced_tweets": [
+        {
+          "id": "1702437676295573753",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @NASAScienceAA: Given the interest, I’m sharing NASA selected Mark McInerney director of UAP research. As we continue to digest the stud…",
+      "url": "https://x.com/NASA/status/1702437743228334504"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T16:52:10.000Z",
+      "edit_history_tweet_ids": [
+        "1702364627961573736"
+      ],
+      "id": "1702364627961573736",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2812,
+        "like_count": 40,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "text": "@ex_meaSententia @hellphish89 Not \"aerial,\" but \"anomalous.\" The full term is unidentified anomalous phenomena and is in keeping with the National Defense Authorization Act, or the NDAA.",
+      "url": "https://x.com/NASA/status/1702364627961573736"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T15:04:19.000Z",
+      "edit_history_tweet_ids": [
+        "1702337486809076039"
+      ],
+      "id": "1702337486809076039",
+      "in_reply_to_user_id": "1302799198438543362",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 30656,
+        "like_count": 222,
+        "quote_count": 5,
+        "reply_count": 16,
+        "retweet_count": 16
+      },
+      "referenced_tweets": [
+        {
+          "id": "1702326646362238985",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hellphish89 The change is because \"UAP\" encompasses phenomena observed not just in the air and space, but also in the sea. Here are more frequently asked questions: https://t.co/9mrb77xq1H",
+      "url": "https://x.com/NASA/status/1702337486809076039"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T14:18:41.000Z",
+      "edit_history_tweet_ids": [
+        "1702319371941794266",
+        "1702326005178995012"
+      ],
+      "id": "1702326005178995012",
+      "public_metrics": {
+        "bookmark_count": 382,
+        "impression_count": 2769649,
+        "like_count": 5749,
+        "quote_count": 391,
+        "reply_count": 678,
+        "retweet_count": 1490
+      },
+      "text": "The full report by the unidentified anomalous phenomena report (UAP) independent study team can be found here:  https://t.co/RoY8p9ce5l\n \nBased on the team's recommendations, NASA will appoint a director of UAP research. At 10am ET (1400 UTC), we'll livestream a briefing from",
+      "url": "https://x.com/NASA/status/1702326005178995012"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T14:02:05.000Z",
+      "edit_history_tweet_ids": [
+        "1702321823692832843"
+      ],
+      "id": "1702321823692832843",
+      "public_metrics": {
+        "bookmark_count": 297,
+        "impression_count": 1901444,
+        "like_count": 4155,
+        "quote_count": 299,
+        "reply_count": 590,
+        "retweet_count": 1625
+      },
+      "text": "NOW: A discussion of the report by the unidentified anomalous phenomena report (UAP) independent study team.\n\nRead the full report (PDF): https://t.co/uYhsJ6stRR https://t.co/FuftbhwL4D",
+      "url": "https://x.com/NASA/status/1702321823692832843"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-14T13:52:20.000Z",
+      "edit_history_tweet_ids": [
+        "1702319371941794266",
+        "1702326005178995012"
+      ],
+      "id": "1702319371941794266",
+      "public_metrics": {
+        "bookmark_count": 52,
+        "impression_count": 466462,
+        "like_count": 841,
+        "quote_count": 70,
+        "reply_count": 95,
+        "retweet_count": 264
+      },
+      "text": "The full report by the unidentified anomalous phenomena report (UAP) independent study team can be found here:  https://t.co/RoY8p9ce5l\n \nBased on the team's recommendations, NASA will appoint a director of UAP research. At 10am ET (1400 UTC), we'll livestream a briefing from",
+      "url": "https://x.com/NASA/status/1702319371941794266"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-09-12T15:53:47.000Z",
+      "edit_history_tweet_ids": [
+        "1701625159570845793"
+      ],
+      "id": "1701625159570845793",
+      "public_metrics": {
+        "bookmark_count": 443,
+        "impression_count": 3145438,
+        "like_count": 8124,
+        "quote_count": 593,
+        "reply_count": 538,
+        "retweet_count": 1795
+      },
+      "text": "The full report by the unidentified anomalous phenomena (UAP) independent study team will publish Thursday, Sept. 14.\n\nA media briefing follows at 10am ET (1400 UTC) to discuss how we can better understand the origin and nature of future UAPs: https://t.co/w14LU0gdCJ https://t.co/F7qIknBMXV",
+      "url": "https://x.com/NASA/status/1701625159570845793"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-07-21T21:16:18.000Z",
+      "edit_history_tweet_ids": [
+        "1682499768361054208"
+      ],
+      "id": "1682499768361054208",
+      "in_reply_to_user_id": "802732874998968320",
+      "public_metrics": {
+        "bookmark_count": 35,
+        "impression_count": 306338,
+        "like_count": 287,
+        "quote_count": 50,
+        "reply_count": 200,
+        "retweet_count": 75
+      },
+      "referenced_tweets": [
+        {
+          "id": "1682121467570339840",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@HeyLukOverThere NASA was not requested to participate in the United States House Committee’s hearing on UAP. David Spergel, president of the Simons Foundation and chair of NASA’s UAP Independent Study, was invited but declined to attend, since the work of the independent study team is not due to",
+      "url": "https://x.com/NASA/status/1682499768361054208"
+    },
+    {
+      "author_id": "11348282",
+      "created_at": "2023-06-03T17:24:58.000Z",
+      "edit_history_tweet_ids": [
+        "1665046932698419202"
+      ],
+      "id": "1665046932698419202",
+      "public_metrics": {
+        "bookmark_count": 20,
+        "impression_count": 1310052,
+        "like_count": 3158,
+        "quote_count": 25,
+        "reply_count": 136,
+        "retweet_count": 448
+      },
+      "text": "A geyser on Saturn’s moon Enceladus, the #Ax2 all-private astronaut crew depart the @Space_Station, and an independent panel of experts discusses unidentified anomalous phenomena: all this &amp; more, this week at NASA.\n\nSubscribe for more space in your life: https://t.co/MyG37QzGhO https://t.co/t8Hd0RODyp",
+      "url": "https://x.com/NASA/status/1665046932698419202"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "11348282",
+        "name": "NASA",
+        "username": "NASA",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2052801961490080156",
+    "next_token": "b26v89c19zqg8o3fqkj0bj0w81ubx21k6tsq61q7p1k71",
+    "oldest_id": "1665046932698419202",
+    "result_count": 10
+  },
+  "_capture_query": "from:NASA (UAP OR UFO OR \"unidentified anomalous\") recency start=2020-01-01"
+}

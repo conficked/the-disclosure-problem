@@ -1,0 +1,33 @@
+{
+  "person_id": "joe-spielberger",
+  "prepared_at": "2026-11-22T18:42:39Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Sept 9 2025",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "joe-spielberger-2025-whistleblower-protections",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "Whistleblower-protection and overclassification policy testimony (minority witness, POGO).",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "retaliation",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Policy testimony; no discrete factual UAP claim extracted in this pass.",
+      "related_record_ids": "",
+      "person_id": "joe-spielberger",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    }
+  ],
+  "evidence": [],
+  "gaps": [
+    "Spielberger statement not mined in detail (lines ~857+ of transcript)."
+  ]
+}

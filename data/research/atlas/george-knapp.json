@@ -1,0 +1,574 @@
+{
+ "person_id": "george-knapp",
+ "prepared_at": "2026-11-22T18:50:00Z",
+ "conventions_note": "Built by Atlas from local fetched sources and repo DB text excerpts (PURSUE tranche 8, 2026-11-20). OCR typos in DOW excerpts preserved verbatim.",
+ "sources_consulted": [
+  {
+   "title": "Desert Companion 'Out There' (Knapp, 2014)",
+   "url": "https://knpr.org/desert-companion/2014-11/out-there"
+  },
+  {
+   "title": "KLAS Bob Lazar: The Man Behind Element 115",
+   "url": "http://www.lasvegasnow.com/news/bob-lazar-the-man-behind-element-115/80762696"
+  },
+  {
+   "title": "Skeptic: The Strange Case of Bob Lazar",
+   "url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/"
+  },
+  {
+   "title": "Skeptic reading room: Pentagon UFO program claims",
+   "url": "https://www.skeptic.com/reading_room/claims-about-pentagon-ufo-program-how-much-is-true/"
+  },
+  {
+   "title": "Nevada Current 2021",
+   "url": "https://nevadacurrent.com/2021/06/01/ufos-the-pentagon-and-the-enigma-of-bob-lazar/"
+  },
+  {
+   "title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "DOW-UAP-D110",
+   "url": "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf"
+  },
+  {
+   "title": "DOW-UAP-D182",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D182-AAWSAP_Statement_of_Work_August-2008.pdf"
+  },
+  {
+   "title": "DOW-UAP-D183",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf"
+  },
+  {
+   "title": "DOW-UAP-D184",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.pdf"
+  },
+  {
+   "title": "DOW-UAP-D185",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf"
+  },
+  {
+   "title": "DOW-UAP-D186",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf"
+  },
+  {
+   "title": "DOW-UAP-D188",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf"
+  },
+  {
+   "title": "DOW-UAP-D172",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
+  },
+  {
+   "title": "Hearing transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "Oversight hearing page",
+   "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/"
+  },
+  {
+   "title": "TWZ",
+   "url": "https://www.twz.com/news-features/revelation-that-mq-9-reapers-are-now-engaging-aerial-targets-comes-from-uap-hearing"
+  },
+  {
+   "title": "CBS",
+   "url": "https://www.cbsnews.com/news/video-house-ufo-hearing-us-missile-strikes-unidentified-object/"
+  },
+  {
+   "title": "NBC",
+   "url": "https://www.nbcnews.com/news/us-news/video-shown-house-uap-hearing-appears-show-missile-fired-object-yemen-rcna230199"
+  },
+  {
+   "title": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2025/sep/10/video-shows-us-hellfire-missile-bouncing-ufo-near-yemen-congressman/"
+  },
+  {
+   "title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
+   "url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence"
+  },
+  {
+   "title": "Los Alamos Monitor, June 27 1982 (transcription)",
+   "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "george-knapp-2014-los-alamos-newspaper",
+   "person_id": "george-knapp",
+   "claim_date": "2014-11",
+   "venue": "article",
+   "venue_detail": "Knapp essay 'Out There', Desert Companion (KNPR), Nov 2014",
+   "quote_text": "After I found a lab phone book listing his name, and a front-page Los Alamos newspaper article that named him as a lab physicist, Los Alamos still denied having any records.",
+   "quote_type": "exact",
+   "primary_source_url": "https://knpr.org/desert-companion/2014-11/out-there",
+   "primary_source_title": "Desert Companion: Out There",
+   "claim_type": "credential,first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "Corroborated for the newspaper article only: Skeptic (2026) independently says a 1982 Los Alamos Monitor article identified Lazar as a physicist at the Los Alamos Meson Physics Facility. This supports Lazar's presence at LANL (possibly via a contractor), not physicist credentials or S-4. The phonebook part is split into its own row.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2014-lanl-phonebook",
+   "person_id": "george-knapp",
+   "claim_date": null,
+   "venue": "article",
+   "venue_detail": "KLAS/lasvegasnow web article (Knapp's station)",
+   "quote_text": "The lab repeatedly denied it, even after we found Lazar's name in the lab phone book.",
+   "quote_type": "exact",
+   "primary_source_url": "http://www.lasvegasnow.com/news/bob-lazar-the-man-behind-element-115/80762696",
+   "primary_source_title": "KLAS: Bob Lazar: The Man Behind Element 115",
+   "claim_type": "credential,first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "Rests on Knapp/KLAS's own reporting; a phonebook image is widely circulated but no primary scan was fetched. LANL denied having records, per Knapp.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2014-headhunter-lanl",
+   "person_id": "george-knapp",
+   "claim_date": "2014-11",
+   "venue": "article",
+   "venue_detail": "Desert Companion (KNPR), Nov 2014",
+   "quote_text": "A headhunting company confirmed to me that it had hired Lazar to work at the lab and would send me copies of his records — but then clammed up",
+   "quote_type": "exact",
+   "primary_source_url": "https://knpr.org/desert-companion/2014-11/out-there",
+   "primary_source_title": "Desert Companion: Out There",
+   "claim_type": "employment,second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "Uncorroborated: rests on Knapp's account of an unnamed or unproduced company confirmation; no records produced.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2014-groom-workers",
+   "person_id": "george-knapp",
+   "claim_date": "2014-11",
+   "venue": "article",
+   "venue_detail": "Desert Companion (KNPR), Nov 2014",
+   "quote_text": "I’ve met scores of men who worked at Groom Lake on classified projects who have told me they never saw any saucers, and I believe them.",
+   "quote_type": "exact",
+   "primary_source_url": "https://knpr.org/desert-companion/2014-11/out-there",
+   "primary_source_title": "Desert Companion: Out There",
+   "claim_type": "first_hand_witness,classified_program_misID",
+   "verification_status": "unverified",
+   "verification_notes": "Anecdote: what workers told Knapp. It is consistent with Area 51's documented classified-aircraft role (U-2/OXCART, per CIA history cited by AARO), but the workers' statements themselves aren't independently recorded.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-1989-lazar-credible",
+   "person_id": "george-knapp",
+   "claim_date": "1989-11",
+   "venue": "interview",
+   "venue_detail": "KLAS-TV series with Bob Lazar, Nov 1989; restated in 2014 essay",
+   "quote_text": "Knapp presented Lazar's account of working on alien craft at S-4 as credible, citing Lazar's knowledge of Groom Lake procedures (EG&G hiring, unmarked flights).",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://knpr.org/desert-companion/2014-11/out-there",
+   "primary_source_title": "Desert Companion: Out There",
+   "claim_type": "nhi_craft,reverse_engineering,second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "Knapp relays Lazar; S-4 craft claims have no independent documentary support. Lazar's MIT/Caltech claims are not supported by school records per reporting; he pleaded guilty to pandering in 1990. Detailed Lazar rows belong to bob-lazar.json.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-existed-reid-bigelow",
+   "person_id": "george-knapp",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "Skinwalkers at the Pentagon (2021), with James Lacatski and Colm Kelleher",
+   "quote_text": "A DIA program, AAWSAP, was set up at Senator Harry Reid's urging and contracted to Robert Bigelow's BAASS to study UAP and anomalous phenomena, including at Skinwalker Ranch.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.history.co.uk/articles/the-complete-history-of-skinwalker-ranch",
+   "primary_source_title": "History UK summary of the book",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "Record: the DOW PURSUE releases contain the 2008 Statement of Objectives and solicitation, the sole-bid award to BAASS, Reid correspondence and DIA memos. AARO's report confirms the $22M appropriation. This corroborates the program's existence and funding, not anomalous findings.",
+   "related_record_ids": "DOW-UAP-D110,DOW-UAP-D182,DOW-UAP-D183,DOW-UAP-D184,DOW-UAP-D186",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-is-aatip",
+   "person_id": "george-knapp",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "Skinwalkers at the Pentagon (2021)",
+   "quote_text": "AATIP was not a separate program; it was the name used for the DIA's AAWSAP effort, run by James Lacatski.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.skeptic.com/reading_room/claims-about-pentagon-ufo-program-how-much-is-true/",
+   "primary_source_title": "Skeptic on the AATIP/AAWSAP naming dispute",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "DIA's December 2010 memo is titled 'Advanced Aerospace Threat and Identification Program' and describes the same Reid-sponsored BAASS contract; the PURSUE record itself is titled 'AATIP (AAWSAP)'. AARO's report treats them as one ('AAWSAP/AATIP'). This conflicts with Elizondo's account that he ran AATIP (see luis-elizondo.json).",
+   "related_record_ids": "DOW-UAP-D185,DOW-UAP-D186",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-sap-protection",
+   "person_id": "george-knapp",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "Skinwalkers at the Pentagon (2021)",
+   "quote_text": "Reid sought special-access (SAP) protection for the program, and the request was turned down.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.history.co.uk/articles/the-complete-history-of-skinwalker-ranch",
+   "primary_source_title": "History UK summary of the book",
+   "claim_type": "program_name,government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "Record: DIA (Nov 2009) found 'insufficient grounds' to classify the program or set up a restricted SAP. The documents cut against a classified cover-up narrative: the program's output was unclassified. GAP: exact book wording not fetched; paraphrase.",
+   "related_record_ids": "DOW-UAP-D183,DOW-UAP-D185",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "person_id": "george-knapp",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "Skinwalkers at the Pentagon (2021)",
+   "quote_text": "AAWSAP produced valuable work, including dozens of technical reports (DIRDs), before being cut off.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.history.co.uk/articles/the-complete-history-of-skinwalker-ranch",
+   "primary_source_title": "History UK summary of the book",
+   "claim_type": "program_name",
+   "verification_status": "unverified",
+   "verification_notes": "The reports exist (26 in FY2009, 12 more after the FY2010 add) per DIA. Their value is disputed in the record itself: DIA's Oct 2009 internal review was positive, but the DIA Director's Dec 2010 memo says the reports were of limited value to DIA, and AARO says the program ended for lack of merit.",
+   "related_record_ids": "DOW-UAP-D186,DOW-UAP-D188",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2021-kona-blue-context",
+   "person_id": "george-knapp",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "Skinwalkers at the Pentagon (2021) / Knapp reporting on Lacatski",
+   "quote_text": "Knapp and Lacatski suggested AAWSAP had grounds to seek access to retrieved craft and material, and later sought a home for the work at DHS.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "primary_source_title": "AARO HRR Vol I (KONA BLUE section)",
+   "claim_type": "crash_retrieval,program_name,second_hand",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO says KONA BLUE, the proposed DHS follow-on program, was never approved. It says the material it was meant to study was only assumed to exist by its advocates, and no data or material was transferred. GAP: exact Knapp wording not fetched; the claim is attributed as a paraphrase of the book's thesis.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "person_id": "george-knapp",
+   "claim_date": "2023",
+   "venue": "interview",
+   "venue_detail": "Weaponized podcast / NewsNation coverage with Corbell, 2023",
+   "quote_text": "Knapp has backed claims, including Grusch's, that the US runs a crash-retrieval and reverse-engineering program.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.washingtonpost.com/media/2023/08/18/newsnation-ufo-david-grusch-intercept-coulthart/",
+   "primary_source_title": "Washington Post: NewsNation, UFOs, Grusch (2023-08-18)",
+   "claim_type": "crash_retrieval,reverse_engineering,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Advocacy relaying unnamed insiders. GAP: no exact Knapp quote fetched. AARO's 2024 review and Kosloski's Nov 2024 statement are the official findings that address it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "george-knapp-awards",
+   "person_id": "george-knapp",
+   "claim_date": null,
+   "venue": "article",
+   "venue_detail": "Biographical (station bio)",
+   "quote_text": "Knapp has won a prestigious Peabody Award and *17* Emmy Awards.",
+   "quote_type": "exact",
+   "primary_source_url": "http://www.8newsnow.com/story/175403/george-knapp",
+   "primary_source_title": "8NewsNow bio",
+   "claim_type": "credential",
+   "verification_status": "corroborated",
+   "verification_notes": "Peabody award also reported independently by the Las Vegas Review-Journal. The Emmy count comes from his employer's bio.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-money-follow",
+   "person_id": "george-knapp",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "George Knapp answering Rep. Burchett, Sept 9 2025",
+   "quote_text": "I think you have got to unleash the dogs and go track down the money and where it goes because a lot of this stuff has been moved out of government",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "Hearing transcript, Sept 9 2025",
+   "claim_type": "government_coverup,legacy_program",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Names no program, contract, or appropriation that could be checked; framed around material moved to unnamed private contractors.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "george-knapp-2014-los-alamos-newspaper",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Skeptic: The Strange Case of Bob Lazar",
+   "source_url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/",
+   "source_date": "2026",
+   "excerpt": "A 1982 Los Alamos Monitor article identified him as a physicist at the Los Alamos Meson Physics Facility, years before the UFO story made him notorious.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2014-lanl-phonebook",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "KLAS/lasvegasnow: Bob Lazar: The Man Behind Element 115",
+   "source_url": "http://www.lasvegasnow.com/news/bob-lazar-the-man-behind-element-115/80762696",
+   "source_date": null,
+   "excerpt": "The lab repeatedly denied it, even after we found Lazar's name in the lab phone book.",
+   "notes": "Knapp's own station; interested party."
+  },
+  {
+   "claim_id": "george-knapp-2014-groom-workers",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "More than half of the UFO reports investigated in the 1950s and 1960s were assessed to be U.S. reconnaissance flights, according to a declassified CIA assessment on reconnaissance aircraft.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: U-2 (Project Aquatone) and other reconnaissance flights accounted for many 1950s-60s reports, per CIA's history as cited by AARO. Fits Groom Lake / Area 51 activity generally."
+  },
+  {
+   "claim_id": "george-knapp-2014-groom-workers",
+   "relationship": "contextual",
+   "source_kind": "academic",
+   "source_title": "CIA: CIA's Role in the Study of UFOs, 1947-90 (Haines, 1997)",
+   "source_url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+   "source_date": "1997",
+   "excerpt": null,
+   "notes": "CIA history of U-2/OXCART links to UFO reports; held in repo agency_reports."
+  },
+  {
+   "claim_id": "george-knapp-1989-lazar-credible",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Nevada Current (2021)",
+   "source_url": "https://nevadacurrent.com/2021/06/01/ufos-the-pentagon-and-the-enigma-of-bob-lazar/",
+   "source_date": "2021-06-01",
+   "excerpt": "Places where Lazar claimed to have gone to college — like CalTech and MIT — said they’d never heard of him.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-1989-lazar-credible",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptic: Claims About Pentagon UFO Program (quoting Stanton Friedman)",
+   "source_url": "https://www.skeptic.com/reading_room/claims-about-pentagon-ufo-program-how-much-is-true/",
+   "source_date": null,
+   "excerpt": "Pierce said he had taken electronics courses in the late 1970s. The other three schools never heard of him",
+   "notes": "Friedman was a pro-UFO researcher; his checks went against Lazar."
+  },
+  {
+   "claim_id": "george-knapp-1989-lazar-credible",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-existed-reid-bigelow",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12",
+   "excerpt": "DIA awarded a contract to the Bigelow Aerospace Advanced Space Studies LLC (BAASS), the only bid, headquartered in North Las Vegas, Nevada.",
+   "notes": "Released 2026-11-20 (tranche 8)."
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-existed-reid-bigelow",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.pdf",
+   "source_date": "2009-05-04",
+   "excerpt": "Senator Inouye (D-HI) and Senator Reid (D-Nev) sponsored language in the July 2008 Supplemental Appropriation bill for DIA to initiate an investigation of foreign advanced aerospace weapon threats from the present out to 40 years in the futw-e.",
+   "notes": "OCR typo 'futw-e' preserved from source text."
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-existed-reid-bigelow",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "At the direction of Senate Majority Leader Harry Reid (D-NV), the Defense Appropriations Acts of Fiscal Years 2008 and 2010 appropriated $22 million for the DIA to assess long-term and over-the-horizon foreign advanced aerospace threats to the United States.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-is-aatip",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP)",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12",
+   "excerpt": "The Advanced Aerospace Threat Identification Program was first sponsored in the Fiscal Year (FY) 2008 Defense Supplemental Appropriation Act by Senators Reid and Inouye with a $10 million add.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-is-aatip",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D185, Review of AAWSAP Special Access Program Request",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf",
+   "source_date": "2009-11-13",
+   "excerpt": "referred to in Senator Reid's letter as the Advanced Aerospace Threat and Identification Program (AAITP).",
+   "notes": "OCR 'AAITP' as in source."
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-sap-protection",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D185, Review of AAWSAP Special Access Program Request",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf",
+   "source_date": "2009-11-13",
+   "excerpt": "DIA cannot find adequate justification to establish a restricted SAP.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-sap-protection",
+   "relationship": "contextual",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D185, Review of AAWSAP Special Access Program Request",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf",
+   "source_date": "2009-11-13",
+   "excerpt": "All program documents delivered to DWO during FY 2009 (the first year of the program) were unclassified because the contractor had not established a secure facility",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D188, Review of AAWSAP Contract Deliverables, October 2009",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf",
+   "source_date": "2009-10-30",
+   "excerpt": "As t e excerpts indicate, all of the reviews were positive, some exceptionally so.",
+   "notes": "OCR 'As t e' preserved."
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "contradicts",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP)",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12",
+   "excerpt": "At that time, we determined the reports were of limited value to DIA.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "supports",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP)",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12",
+   "excerpt": "BAASS identified and worked with academics and scientists to produce 26 technical reports by June, 2009.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "program was disestablished due to its lack of merit",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-kona-blue-context",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "The SAP was never approved or stood up, and no data or material was transferred to DHS.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-kona-blue-context",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "this material was only assumed to exist by KONA BLUE advocates and its anticipated contract performers. This was the same assumption made by those same individuals involved with the AAWSAP/AATIP program.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "relationship": "official_finding",
+   "source_kind": "dod_statement",
+   "source_title": "DefenseScoop: AARO FY2024 report / Kosloski",
+   "source_url": "https://defensescoop.com/2024/11/14/aaro-ufo-uap-annual-report-2024/",
+   "source_date": "2024-11-14",
+   "excerpt": null,
+   "notes": "AARO director Jon Kosloski: no evidence of extraterrestrial technology found."
+  },
+  {
+   "claim_id": "george-knapp-awards",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Las Vegas Review-Journal",
+   "source_url": "https://www.reviewjournal.com/news/knapp-decides-to-stay-home-klas/",
+   "source_date": null,
+   "excerpt": "Landing Knapp, a Peabody Award-winning investigative reporter",
+   "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2014-lanl-phonebook",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
+   "notes": "LANL itself confirms the 1982 phone-book entry Knapp described. Confirms the document, not the physicist title."
+  },
+  {
+   "claim_id": "george-knapp-2014-los-alamos-newspaper",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Los Alamos Monitor, June 27 1982 (transcription)",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/",
+   "source_date": "1982-06-27",
+   "excerpt": "To Lazar, a physicist at the Los Alamos Meson Physics Facility, the important thing is the jet engine.",
+   "notes": ""
+  }
+ ],
+ "gaps": [
+  "No authentic Knapp X account (per brief).",
+  "Original 1989 KLAS broadcasts not transcribed. Exact wording of the claims in Skinwalkers at the Pentagon not fetched (rows paraphrased).",
+  "Primary LANL phonebook image and Los Alamos Monitor 1982 scan not fetched.",
+  "Knapp's 1990s Russian UFO file claims are not covered.",
+  "D172 BAASS ten-month report (investigations section, pp. 50-109) not reviewed in full: the DB holds only an 8,000-char excerpt."
+ ]
+}

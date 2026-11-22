@@ -1,0 +1,58 @@
+{
+  "data": [
+    {
+      "author_id": "31122582",
+      "created_at": "2023-07-26T15:24:51.000Z",
+      "edit_history_tweet_ids": [
+        "1684223262694182914"
+      ],
+      "id": "1684223262694182914",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6441,
+        "like_count": 63,
+        "quote_count": 1,
+        "reply_count": 13,
+        "retweet_count": 12
+      },
+      "text": "From the possibility of mid-air collisions to forced landings at airports, UAP have and will continue to present challenges to aviation safety, including commercial flights. \n\n@RepRobertGarcia wants to know how the government can identify risks in the air to increase safety: https://t.co/XqDOMtpesJ",
+      "url": "https://x.com/OversightDems/status/1684223262694182914"
+    },
+    {
+      "author_id": "31122582",
+      "created_at": "2023-07-26T14:34:20.000Z",
+      "edit_history_tweet_ids": [
+        "1684210549830164480"
+      ],
+      "id": "1684210549830164480",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4141,
+        "like_count": 33,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 10
+      },
+      "text": "WATCH Ranking Member @RepRobertGarcia open today’s hearing on unidentified anomalous phenomena (UAP) and their implications on national security, public safety, and government transparency: https://t.co/Lz4uaDd7Ny",
+      "url": "https://x.com/OversightDems/status/1684210549830164480"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "31122582",
+        "name": "Oversight Dems",
+        "username": "OversightDems",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1684223262694182914",
+    "next_token": "b26v89c19zqg8o3fqkozg9pw3opxc39l3n1b3u77pxtod",
+    "oldest_id": "1684210549830164480",
+    "result_count": 2
+  },
+  "_capture_query": "from:OversightDems (UAP OR UFO OR AARO) recency start=2022-01-01"
+}

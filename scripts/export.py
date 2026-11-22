@@ -39,7 +39,9 @@ def main():
 
     for t in ["records", "documents", "dvids_assets", "dvids_search", "aaro_documents",
               "aaro_media", "agency_reports", "fbi_documents", "nara_items", "nara_documents",
-              "nara_references", "record_documents", "sources"]:
+              "nara_references", "record_documents", "sources",
+              "people", "claims", "claim_evidence", "hearings", "hearing_appearances",
+              "official_findings", "x_sources"]:
         dump(con, t, os.path.join(OUT, t + ".csv"))
 
     # combined JSONL: one record with its documents and video asset
@@ -82,6 +84,12 @@ def main():
         "nara_bytes": con.execute("SELECT SUM(bytes) FROM nara_documents").fetchone()[0],
         "nara_references": con.execute("SELECT COUNT(*) FROM nara_references").fetchone()[0],
         "agency_reports": con.execute("SELECT COUNT(*) FROM agency_reports").fetchone()[0],
+        "people": con.execute("SELECT COUNT(*) FROM people").fetchone()[0],
+        "claims": con.execute("SELECT COUNT(*) FROM claims").fetchone()[0],
+        "hearings": con.execute("SELECT COUNT(*) FROM hearings").fetchone()[0],
+        "hearing_appearances": con.execute("SELECT COUNT(*) FROM hearing_appearances").fetchone()[0],
+        "official_findings": con.execute("SELECT COUNT(*) FROM official_findings").fetchone()[0],
+        "x_sources": con.execute("SELECT COUNT(*) FROM x_sources").fetchone()[0],
         "by_tranche": {str(k): v for k, v in con.execute(
             "SELECT release_tranche, COUNT(*) FROM records GROUP BY 1 ORDER BY 1")},
         "by_agency": {k: v for k, v in con.execute(

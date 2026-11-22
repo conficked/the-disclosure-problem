@@ -1,0 +1,205 @@
+{
+  "person_id": "michael-shellenberger",
+  "prepared_at": "2026-11-22T18:43:00Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Nov 13 2024",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+    },
+    {
+      "title": "ODNI FOIA IC memo",
+      "url": "https://www.odni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf"
+    },
+    {
+      "title": "NewsNation (DoD statement)",
+      "url": "https://www.newsnationnow.com/space/ufo/what-is-immaculate-constellation/"
+    },
+    {
+      "title": "AARO Historical Record Report, Volume I",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+    },
+    {
+      "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "michael-shellenberger-2024-ic-usap-exists",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Immaculate Constellation serves as a central or parent USAP that consolidates observations of UAPs by both tasked and untasked collection platforms.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "program_name,second_hand,government_coverup",
+      "verification_status": "contradicted",
+      "verification_notes": "Second-hand: attributed to an anonymous whistleblower report entered into the record. DoD spokesperson Sue Gough: DoD 'has no record, present or historical, of any type of SAP called IMMACULATE CONSTELLATION.' An ODNI FOIA-released memo records that denial. Status is 'contradicted' by an official denial, but official denial of a USAP is weak evidence on its own; no primary document or imagery establishing the program has been released.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-laws-broken",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "AARO and the Pentagon have broken the law by not revealing a significant body of information about UAPs",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "government_coverup,second_hand",
+      "verification_status": "unverified",
+      "verification_notes": "Attributed to unnamed current/former officials. No IG, GAO or court finding located.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-imagery-types",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "The new UAP whistleblower claims that the U.S. military and IC data base includes videos and images taken using infrared, forward-looking infrared, full motion video, and still photography.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "sensor_data,second_hand",
+      "verification_status": "unverified",
+      "verification_notes": "That DoD holds classified UAP imagery is consistent with AARO statements that it holds classified sensor data; the specific database/USAP framing is unverified.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-f22-orbs",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "One involved orbs surrounding and forcing an F-22 out of its patrol area.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "No date, location, unit given; untestable as stated without further detail. Listed unverified rather than unfalsifiable because a dated record could exist.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-carrier-orange-sphere",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "the crew of a Navy aircraft carrier watched a small orange/red sphere rapidly descend from a high altitude of 100 to 200 yards directly above the flight deck",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand",
+      "verification_status": "unverified",
+      "verification_notes": "Undated, unnamed carrier.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-kuwait-orb-video",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "they saw a roughly 13-minute long, high-definition, full-color video of a white orb UAP coming out of the ocean approximately 20 miles off the coast of Kuwait.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "Second-hand from an unnamed source; video not produced. Not found in PURSUE releases by title search (not exhaustive).",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-navy-sept-2022-denial",
+      "claim_date": "2022-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "in September 2022, the Navy admitted that the UAP-related videos and photographs existed but denied the request in full for their release",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "government_coverup,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "Likely RECORD (via FOIA): The Black Vault's Navy FOIA response (Sept 2022) withholding UAP videos as classified was widely reported. Would corroborate withholding, not anomalous content. [Navy letter itself not fetched in this pass.]",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-trump-obama-said",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "President-elect Donald Trump and former President Barrack Obama have both said that the government has information about UAPs that it has not released.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "second_hand",
+      "verification_status": "unverified",
+      "verification_notes": "Attribution of public remarks; primary interview links not fetched in this pass.",
+      "related_record_ids": "",
+      "person_id": "michael-shellenberger",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "michael-shellenberger-2024-ic-usap-exists",
+      "relationship": "contradicts",
+      "source_kind": "dod_statement",
+      "source_title": "DoD spokesperson Sue Gough statement (via NewsNation)",
+      "source_url": "https://www.newsnationnow.com/space/ufo/what-is-immaculate-constellation/",
+      "source_date": "2024-11-12",
+      "excerpt": "The Department of Defense has no record, present or historical, of any type of SAP called 'IMMACULATE CONSTELLATION'.",
+      "notes": ""
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-usap-exists",
+      "relationship": "official_finding",
+      "source_kind": "foia",
+      "source_title": "ODNI FOIA DF-2025-00021: Description of Alleged \"IMMACULATE CONSTELLATION\" Program",
+      "source_url": "https://www.odni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf",
+      "source_date": "2024-10-22",
+      "excerpt": "A DoD spokesperson (Sue Gough) denied that IMMACULATE CONSTELLATION exists or that any evidence for it exists",
+      "notes": "ODNI deliberative memo, released Nov 6 2024."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-laws-broken",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "AARO Historical Record Report, Volume I",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+      "source_date": "2024-03-08",
+      "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting",
+      "notes": ""
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-imagery-types",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "AARO's ability to resolve cases remains constrained by a lack of timely and actionable sensor data.",
+      "notes": ""
+    }
+  ],
+  "gaps": [
+    "Whistleblower report (hearing doc HHRG-118-GO06-20241113-SD003 per secondary sources) not fetched/parsed.",
+    "Black Vault Navy Sept 2022 FOIA letter not fetched directly.",
+    "Later FOIA trail (OSW/JS Jan 2026 \"subject matter does not exist\" reply; NSA Glomar) seen only in secondary summary; not cited.",
+    "Q&A not mined."
+  ]
+}

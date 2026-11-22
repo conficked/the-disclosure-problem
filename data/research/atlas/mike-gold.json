@@ -1,0 +1,106 @@
+{
+  "person_id": "mike-gold",
+  "prepared_at": "2026-11-22T18:43:00Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Nov 13 2024",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+    },
+    {
+      "title": "NASA UAP IST final report",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "mike-gold-2024-team-harassed",
+      "claim_date": "2023",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "members of the NASA UAP independent study team, particularly those in academia, were mocked and even threatened",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "first_hand_witness,retaliation",
+      "verification_status": "unverified",
+      "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.]",
+      "related_record_ids": "",
+      "person_id": "mike-gold",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-asrs-recommend",
+      "claim_date": "2023-09-14",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "the independent study team recommended the use of NASA's aviation safety reporting system, or ASRS.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "corroborated",
+      "verification_notes": "RECORD: NASA UAP IST final report discusses harnessing ASRS (which NASA administers for the FAA) for UAP reporting.",
+      "related_record_ids": "",
+      "person_id": "mike-gold",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-asrs-2m",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "Over 47 years, the ASRS has collected nearly 2 million reports.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "date_specific",
+      "verification_status": "corroborated",
+      "verification_notes": "RECORD: NASA IST report: 'With 47 years of confidential safety reporting, ASRS has received more than 1,940,000 reports'.",
+      "related_record_ids": "",
+      "person_id": "mike-gold",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-faa-guidance-unknown",
+      "claim_date": "2024-11-13",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
+      "quote_text": "I believe the current FAA guidance is largely unknown and poorly understood.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+      "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
+      "claim_type": "prosaic_explanation",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Opinion.",
+      "related_record_ids": "",
+      "person_id": "mike-gold",
+      "ingested_at": "2026-11-22T18:43:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "mike-gold-2024-asrs-recommend",
+      "relationship": "supports",
+      "source_kind": "academic",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "Reporting System (ASRS), which NASA administers for the FAA ... Although not initially designed for UAP collection, better harnessing it for",
+      "notes": ""
+    },
+    {
+      "claim_id": "mike-gold-2024-asrs-2m",
+      "relationship": "supports",
+      "source_kind": "academic",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "With 47 years of confidential safety reporting, ASRS has received more than 1,940,000 reports",
+      "notes": ""
+    }
+  ],
+  "gaps": [
+    "Gold claims are mostly policy; NASA harassment acknowledgement link not fetched."
+  ]
+}

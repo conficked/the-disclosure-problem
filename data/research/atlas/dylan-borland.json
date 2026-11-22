@@ -1,0 +1,142 @@
+{
+  "person_id": "dylan-borland",
+  "prepared_at": "2026-11-22T18:42:39Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Sept 9 2025",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    },
+    {
+      "title": "AARO Historical Record Report, Volume I",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+    },
+    {
+      "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "dylan-borland-2025-langley-triangle",
+      "claim_date": "2012",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "I saw an approximately 100-foot equilateral triangle take off from near the NASA hangar on the base.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness,location",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE, single witness, ~0130, summer 2012, Langley AFB. CLASSIFIED-PROGRAM (speculative, undocumented): an object departing a hangar on a US base is, on its face, consistent with a US platform; no record identifies one.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "dylan-borland-2025-instant-ascent",
+      "claim_date": "2012",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "it rapidly ascended to commercial jet level in seconds, displaying zero kinetic disturbance, sound, or wind displacement.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "Altitude/speed estimates by a naked-eye observer at night are not testable.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "dylan-borland-2025-legacy-crash-retrieval",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "I was further exposed to classified information from the UAP legacy crash retrieval program through a sensitive position I held within a special access program.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "crash_retrieval,legacy_program",
+      "verification_status": "contradicted",
+      "verification_notes": "AARO HRR Vol. I found no empirical evidence of USG reverse-engineering/crash-retrieval programs; his claim is not independently documented. Note AARO's review is official but the claim concerns access he says is classified, so it also borders on unfalsifiable.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "dylan-borland-2025-not-ours",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "direct firsthand knowledge of and experience with craft and technologies that are not ours",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "nhi_craft",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "No checkable detail offered.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "dylan-borland-2025-icig-aaro-testified",
+      "claim_date": "2023",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "having testified to both the Inspector General of the Intelligence Community (IC IG) and AARO",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness",
+      "verification_status": "unverified",
+      "verification_notes": "AARO HRR Vol. I says it interviewed people making such claims but does not name them.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "dylan-borland-2025-retaliation",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "can confirm I am still blacklisted from certain agencies within the intelligence community.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "retaliation",
+      "verification_status": "unverified",
+      "verification_notes": "No IG or MSPB record located.",
+      "related_record_ids": "",
+      "person_id": "dylan-borland",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "dylan-borland-2025-legacy-crash-retrieval",
+      "relationship": "contradicts",
+      "source_kind": "aaro_report",
+      "source_title": "AARO Historical Record Report, Volume I",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+      "source_date": "2024-03-08",
+      "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+      "notes": ""
+    },
+    {
+      "claim_id": "dylan-borland-2025-legacy-crash-retrieval",
+      "relationship": "official_finding",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "AARO Possesses No Data to Indicate the Capture or Exploitation of UAP (section IV.G heading)",
+      "notes": ""
+    }
+  ],
+  "gaps": [
+    "No public IC IG disposition of his complaint located."
+  ]
+}

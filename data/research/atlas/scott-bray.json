@@ -1,0 +1,73 @@
+{
+ "person_id": "scott-bray",
+ "prepared_at": "2026-11-22T20:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "House Intelligence subcommittee hearing transcript, May 17 2022",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "scott-bray-2022-triangles-were-uas",
+   "person_id": "scott-bray",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Permanent Select Committee on Intelligence, May 17 2022, oral testimony",
+   "quote_text": "But this time other U.S. Navy assets also observed unmanned aerial systems nearby, and we are now reasonably confident that these triangles correlate to unmanned aerial systems in the area.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "Hearing transcript, May 17 2022",
+   "claim_type": "prosaic_explanation,sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "PROSAIC_EXPLANATION: the Deputy Director of Naval Intelligence described on the record how a multi-year 'triangle' video was resolved to UAS, with the triangular shape produced by night-vision goggles and an SLR camera. This is an official resolution of a specific UAP case, not a general claim about all cases.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "scott-bray-2022-four-hundred-reports",
+   "person_id": "scott-bray",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence subcommittee, May 17 2022",
+   "quote_text": "Since the release of that preliminary report, UAP database has now grown to contain approximately 400 reports.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "Hearing transcript, May 17 2022",
+   "claim_type": "sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: an official statement of the database size at that date; consistent with ODNI's 2021 preliminary assessment (144 reports) and later AARO counts (FY2023 291 new reports, FY2024 757, FY2025 319 new).",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "scott-bray-2022-five-explanation-bins",
+   "person_id": "scott-bray",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence subcommittee, May 17 2022",
+   "quote_text": "if and when individual UAP incidents are resolved, they likely fall into one of five potential explanatory categories: airborne clutter, natural atmospheric phenomena, U.S. Government or U.S. industry developmental programs, foreign adversary systems, or an other bin",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "Hearing transcript, May 17 2022",
+   "claim_type": "prosaic_explanation,classified_program_misID",
+   "verification_status": "corroborated",
+   "verification_notes": "Matches the taxonomy in ODNI's June 2021 preliminary assessment. CLASSIFIED_PROGRAM_EXPLANATION is an explicit bin in the official taxonomy, as is prosaic clutter.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "scott-bray-2022-triangles-were-uas",
+   "relationship": "official_finding",
+   "source_kind": "testimony",
+   "source_title": "Testimony of Scott W. Bray, May 17 2022",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "The triangular appearance is a result of light passing through the night vision goggles and then being recorded by an SLR camera.",
+   "notes": "The mechanism he gave for the triangular shape."
+  }
+ ],
+ "gaps": []
+}

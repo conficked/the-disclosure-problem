@@ -1,0 +1,479 @@
+{
+ "person_id": "age-of-disclosure-2025",
+ "prepared_at": "2026-11-22T18:50:00Z",
+ "conventions_note": "File-level person_id is age-of-disclosure-2025. Each claim's person_id is the on-screen speaker's seeded slug. Film-level, narration and marketing claims use dan-farah, per brief rule. No transcript of the film was available: exact quotes come from fetched reviews and articles quoting the film, and their URLs are the primary_source_url. The NYT article was read only via an archive.ph excerpt captured in a search result.",
+ "sources_consulted": [
+  {
+   "title": "NYT 2025-11-20 (archive.ph/2cWDy excerpt)",
+   "url": "https://www.nytimes.com/2025/11/20/movies/the-age-of-disclosure-congress.html"
+  },
+  {
+   "title": "Variety SXSW review",
+   "url": "https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637/"
+  },
+  {
+   "title": "Guardian 2025-03-12",
+   "url": "https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary"
+  },
+  {
+   "title": "Hollywood Reporter review",
+   "url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-age-of-disclosure-review-ufos-aliens-dan-farah-1236158783/"
+  },
+  {
+   "title": "Skeptic review",
+   "url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/"
+  },
+  {
+   "title": "MPA SXSW piece",
+   "url": "https://www.motionpictures.org/2025/03/sxsw-2025-dan-farahs-the-age-of-disclosure-stuns-crowd-with-shocking-alien-doc"
+  },
+  {
+   "title": "State Dept Rubio-Hannity transcript",
+   "url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/12/secretary-of-state-marco-rubio-with-sean-hannity-of-fox-news-hannity"
+  },
+  {
+   "title": "People 2025-03-08",
+   "url": "https://people.com/director-groundbreaking-ufo-doc-says-what-he-learned-left-him-rattled-11692704"
+  },
+  {
+   "title": "Jason Colavito review",
+   "url": "https://www.jasoncolavito.com/blog/review-of-age-of-disclosure-an-ancient-aliens-episode-with-better-lighting"
+  },
+  {
+   "title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "DefenseScoop 2024-11-14",
+   "url": "https://defensescoop.com/2024/11/14/aaro-ufo-uap-annual-report-2024/"
+  },
+  {
+   "title": "Guardian: sceptics push back on The Age of Disclosure (Dec 15 2025)",
+   "url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "person_id": "dan-farah",
+   "claim_date": "2025-03",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah), SXSW premiere March 2025; Prime Video/theatrical 2025-11-21",
+   "quote_text": "Farah’s doc features 34 senior U.S. Government insiders, including figures in the intelligence and military communities, who claim there’s been an 80-year cover-up of the existence of non-human intelligent life",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.motionpictures.org/2025/03/sxsw-2025-dan-farahs-the-age-of-disclosure-stuns-crowd-with-shocking-alien-doc",
+   "primary_source_title": "Motion Picture Association: SXSW 2025 release piece",
+   "claim_type": "government_coverup,legacy_program",
+   "verification_status": "unverified",
+   "verification_notes": "Film-level thesis, attributed to dan-farah. The 34-person count is a marketing claim (brief: the full list is not published). The cover-up thesis lacks documentary support in the public record; AARO's official finding contradicts the reverse-engineering part (separate row).",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-reverse-engineering",
+   "person_id": "dan-farah",
+   "claim_date": "2025-03",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "Disclosure details what is being called an 80-year cover-up of the existence of non-human intelligence and secret efforts to reverse engineer technology of non-human origin",
+   "quote_type": "exact",
+   "primary_source_url": "https://people.com/director-groundbreaking-ufo-doc-says-what-he-learned-left-him-rattled-11692704",
+   "primary_source_title": "People (2025-03-08)",
+   "claim_type": "reverse_engineering,legacy_program,government_coverup",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's 2024 review directly addresses this claim and found no empirical evidence for it. It attributes the claim to misidentified real programs and circular reporting. AARO is an interested party, but its finding rests on a document and interview review, not a bare denial.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
+   "person_id": "jay-stratton",
+   "claim_date": "2025-03",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah); Stratton, former director of the UAP Task Force",
+   "quote_text": "I have seen with my own eyes non-human craft and non-human beings",
+   "quote_type": "exact",
+   "primary_source_url": "https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637/",
+   "primary_source_title": "Variety review (SXSW 2025)",
+   "claim_type": "nhi_craft,non_human_biologics,first_hand_witness",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "A first-hand claim with no date, place or program given, and no evidence presented. NYT (2025-11-20) reports Stratton declined to elaborate. Not sworn. AARO's official findings conflict with the existence of such holdings.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-best-evidence-nhi",
+   "person_id": "jay-stratton",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "The things that I’ve seen, the clearest videos, the best evidence we have that these are non-human intel",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "primary_source_title": "Skeptic review (quote truncated in source)",
+   "claim_type": "sensor_data,nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Quote is truncated in the fetched review, so it's marked paraphrase. The videos referenced are not shown or identified.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2025-biggest-discovery",
+   "person_id": "christopher-mellon",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "This is the biggest discovery in human history,",
+   "quote_type": "exact",
+   "primary_source_url": "https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637/",
+   "primary_source_title": "Variety review",
+   "claim_type": "nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Interpretive claim with no specific checkable content. Mellon's hearing claims are in christopher-mellon.json (other worker).",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "person_id": "marco-rubio",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah); Rubio was then Secretary of State and formerly SSCI vice chair",
+   "quote_text": "repeated instances of something operating in the airspace over restricted nuclear facilities, and it’s not ours. And we don’t know whose it is.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.nytimes.com/2025/11/20/movies/the-age-of-disclosure-congress.html",
+   "primary_source_title": "The New York Times (2025-11-20)",
+   "claim_type": "sensor_data,location",
+   "verification_status": "unverified",
+   "verification_notes": "Real incursions over US military and nuclear sites are documented in general terms (ODNI/AARO reports note UAP near sensitive sites). But Rubio gives no specific incident, and identity is unknown by his own framing. Unknown does not mean non-human. Drones, balloons or other parties remain possible; no specific attribution is in the record.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "person_id": "dan-farah",
+   "claim_date": "2025-11",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah) (as framed in NYT coverage)",
+   "quote_text": "The film's participants contend that sightings are not explained by US classified programs.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.nytimes.com/2025/11/20/movies/the-age-of-disclosure-congress.html",
+   "primary_source_title": "NYT (2025-11-20)",
+   "claim_type": "classified_program_misID",
+   "verification_status": "unverified",
+   "verification_notes": "NYT notes ODNI's 2021 report said it lacked data explaining sightings as US classified programs, adversary tech or ET. But AARO 2024 found that some sightings were misidentified US experimental and stealth systems, and that witnesses misassociated real classified programs. Historically, CIA attributed many 1950s-60s reports to U-2 flights. A US-program explanation is documented for some cases, not shown for the film's cases.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-paradigm-shift",
+   "person_id": "luis-elizondo",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "the greatest paradigm shift in human history",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary",
+   "primary_source_title": "The Guardian (2025-03-12)",
+   "claim_type": "nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Rhetorical claim. Elizondo's program and hearing claims are in luis-elizondo.json (Nova/other worker).",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "eric-davis-2025-80-years-data",
+   "person_id": "eric-davis",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "There is 80 years of data that the public isn’t even aware of.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "primary_source_title": "Skeptic review",
+   "claim_type": "government_coverup,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The data is not identified or produced. The PURSUE releases (8 tranches, May-Nov 2026) and NARA RG 615 now publish government UAP records. The repo holds them, and none in the local index show NHI evidence (Atlas FTS check: 0 hits for 'crash retrieval').",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "hal-puthoff-2025-operating-long-time",
+   "person_id": "hal-puthoff",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah)",
+   "quote_text": "“Whoever it is and wherever they are,” Puthoff concludes, “they’ve been operating here for a very long time.”",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "primary_source_title": "Skeptic review",
+   "claim_type": "nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "As quoted by the reviewer; marked paraphrase because the reviewer's framing is included. No timeframe or evidence given.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-most-historic-documentary",
+   "person_id": "jay-stratton",
+   "claim_date": "2025-03",
+   "venue": "speech",
+   "venue_detail": "SXSW 2025 screening; Stratton post-screening Q&A",
+   "quote_text": "The Age of Disclosure is “the most historic documentary ever made on this topic”",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary",
+   "primary_source_title": "The Guardian (2025-03-12)",
+   "claim_type": "other",
+   "verification_status": "unverified",
+   "verification_notes": "Promotional claim by Stratton. Critics note that no hard evidence is shown: IndieWire, quoted by the Guardian, called it 'the most convincing argument you can make without showing any actual evidence'.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "person_id": "dan-farah",
+   "claim_date": "2025",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah) ('Legacy Program' segment, Elizondo et al.)",
+   "quote_text": "the so-called “Legacy Program” that is a “crash retrieval program” to “back-engineer” alien spaceships",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "primary_source_title": "Skeptic review describing the segment",
+   "claim_type": "legacy_program,crash_retrieval,reverse_engineering",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's 2024 review found no empirical evidence of a reverse-engineering program, and says the claim stems largely from circular reporting. The Skeptic reviewer notes that real programs to exploit crashed foreign or adversary aircraft do exist. That is a documented prosaic analogue, not proof of non-human craft.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no evidence that any USG investigation, academic-sponsored research, or official review panel has confirmed that any sighting of a UAP represented extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Hollywood Reporter review",
+   "source_url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-age-of-disclosure-review-ufos-aliens-dan-farah-1236158783/",
+   "source_date": "2025",
+   "excerpt": "Nothing is proven, and thus nothing can be refuted.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-reverse-engineering",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-reverse-engineering",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "In many cases, the interviewees named authentic USG classified programs well-known and understood to those appropriately accessed to them in the Executive Branch and Legislative Branch; however, the interviewees mistakenly associated these authentic USG programs with alien and extraterrestrial activity.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: real classified programs misassociated with ET activity; specific programs are not named publicly, so the fit can't be tested."
+  },
+  {
+   "claim_id": "dan-farah-2025-reverse-engineering",
+   "relationship": "official_finding",
+   "source_kind": "dod_statement",
+   "source_title": "DefenseScoop: Kosloski on AARO FY2024 report",
+   "source_url": "https://defensescoop.com/2024/11/14/aaro-ufo-uap-annual-report-2024/",
+   "source_date": "2024-11-14",
+   "excerpt": null,
+   "notes": "AARO director: no evidence of ET technology."
+  },
+  {
+   "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "The New York Times (Blumenthal & Kean), 2025-11-20",
+   "source_url": "https://www.nytimes.com/2025/11/20/movies/the-age-of-disclosure-congress.html",
+   "source_date": "2025-11-20",
+   "excerpt": "In the film, Stratton says \"I have seen with my own eyes nonhuman craft and nonhuman beings,\" but declined to elaborate before the screening.",
+   "notes": "Confirms that the statement was made, not its truth. The authors are UAP-disclosure reporters; full article read only via an archive.ph excerpt."
+  },
+  {
+   "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "State Dept transcript: Rubio with Sean Hannity (Dec 2025)",
+   "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/12/secretary-of-state-marco-rubio-with-sean-hannity-of-fox-news-hannity",
+   "source_date": "2025-12",
+   "excerpt": "We had repeated instances of something operating in the airspace over restricted nuclear facilities. It’s not ours. And presidents operate on a need-to-know basis.",
+   "notes": "Hannity quotes the film; Rubio replies 'So a couple points on it. First of all, I’m not disavowing' and continues. Read the full transcript for his qualification."
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "official_finding",
+   "source_kind": "odni_report",
+   "source_title": "ODNI/AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": null,
+   "notes": "Context on reports near sensitive sites; excerpt not captured locally."
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NYT 2025-11-20",
+   "source_url": "https://www.nytimes.com/2025/11/20/movies/the-age-of-disclosure-congress.html",
+   "source_date": "2025-11-20",
+   "excerpt": "In a 2021 report on more than 100 U.A.P. sightings, the Office of the Director of National Intelligence said it lacked any data explaining the sightings as the work of American classified programs, technology from adversaries or extraterrestrial visitations.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that some portion of sightings since the 1940s have represented misidentification of never-before-seen experimental and operational space, rocket, and air systems, including stealth technologies",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: stealth/experimental systems. Documented as a partial explanation."
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "More than half of the UFO reports investigated in the 1950s and 1960s were assessed to be U.S. reconnaissance flights, according to a declassified CIA assessment on reconnaissance aircraft.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: U-2/OXCART per CIA history (Haines 1997); historical fit only."
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Rather, the materials recovered near Roswell were consistent with a balloon of the type used in the then-classified Project Mogul. No records showed any evidence that the USG recovered aliens or extraterrestrial material.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: Project Mogul for Roswell 1947; tight fit per USAF 1994/1997 reports."
+  },
+  {
+   "claim_id": "eric-davis-2025-80-years-data",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no evidence that any USG investigation, academic-sponsored research, or official review panel has confirmed that any sighting of a UAP represented extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jay-stratton-2025-most-historic-documentary",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Guardian 2025-03-12",
+   "source_url": "https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary",
+   "source_date": "2025-03-12",
+   "excerpt": "the most convincing argument you can make without showing any actual evidence",
+   "notes": ""
+  },
+  {
+   "claim_id": "jay-stratton-2025-most-historic-documentary",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Jason Colavito review",
+   "source_url": "https://www.jasoncolavito.com/blog/review-of-age-of-disclosure-an-ancient-aliens-episode-with-better-lighting",
+   "source_date": "2025",
+   "excerpt": "the same amount of evidence, and, indeed, in most cases, the same supposed evidence that already appeared on Ancient Aliens.",
+   "notes": "Colavito is an independent skeptic author, not a mainstream outlet."
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
+   "notes": ""
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic review",
+   "source_url": "https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/",
+   "source_date": "2025",
+   "excerpt": "Now, to be sure, the U.S. government (along with other governments) have such programs to study downed and crashed ai",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: foreign materiel exploitation of crashed adversary aircraft, per the reviewer. Plausible analogue; no official document ties it to the 'Legacy' claims."
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Guardian, Dec 15 2025",
+   "source_url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+   "source_date": "2025-12-15",
+   "excerpt": "It was an interview that was done almost, like, maybe three or four years ago when I was in the senate.",
+   "notes": "Rubio's own clarification that the interview was older and that he was relaying allegations, not firsthand knowledge."
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Guardian, Dec 15 2025",
+   "source_url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+   "source_date": "2025-12-15",
+   "excerpt": "It features interviews with 34 individuals from US government, military and intelligence backgrounds.",
+   "notes": "First independent count of the 34 figure; still not a named roster."
+  }
+ ],
+ "gaps": [
+  "No film transcript or timestamps; all quotes are second-hand via reviews. Get Prime Video captions for exact wording and timestamps.",
+  "Full speaker list beyond those named in reviews is unknown (34 claimed).",
+  "Claims by Karl Nell, Gillibrand, Rounds, Clapper, Gallaudet and others in the film were not captured: the local reviews lacked quotable lines.",
+  "Bush/1964 New Mexico landing claim was seen only in low-reliability outlets (Times of India, Jagran); not ingested.",
+  "Rubio's full Hannity reply (state.gov) needs reading for any qualification.",
+  "No Pentagon response to the film found (NYT: no initial response)."
+ ]
+}

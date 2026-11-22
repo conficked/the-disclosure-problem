@@ -1,0 +1,221 @@
+{
+  "person_id": "hearing-2024-11-19-sasc-aaro",
+  "prepared_at": "2026-11-22T18:45:02Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "SASC hearing page",
+      "url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office"
+    },
+    {
+      "title": "AARO slides",
+      "url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf"
+    },
+    {
+      "title": "GoFast",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf"
+    },
+    {
+      "title": "Puerto Rico",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Puerto_Rico_UAP_Case_Resolution.pdf"
+    },
+    {
+      "title": "Mt Etna",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Mt-Etna-Object.pdf"
+    },
+    {
+      "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-1600-reports",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "To date, AARO has over 1,600 UAP reports in its holdings from across the U.S. government.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
+      "primary_source_title": "Kosloski Statement for the Record (via SASC hearing page)",
+      "claim_type": "sensor_data",
+      "verification_status": "corroborated",
+      "verification_notes": "Official-side claim (AARO director). Statement text from a local copy of the SASC statement for the record; hearing page is cited because the direct PDF URL was not resolved. Consistent with AARO FY2024 annual report counts (757 new in period plus prior holdings).",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-no-verifiable-et",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "It is important to underscore that, to date, AARO has discovered no verifiable evidence of extraterrestrial beings, activity, or technology.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
+      "primary_source_title": "Kosloski Statement for the Record (via SASC hearing page)",
+      "claim_type": "prosaic_explanation",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Official-side claim (AARO director). Statement text from a local copy of the SASC statement for the record; hearing page is cited because the direct PDF URL was not resolved. A statement about AARO's own holdings; matches FY2024 report language. It's an absence-of-evidence claim that critics say depends on AARO's access; cannot be independently audited from public records.",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-most-resolve-prosaic",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "many reports resolve to commonplace objects like birds, balloons, and unmanned systems, while others lack sufficient data for comprehensive analysis.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
+      "primary_source_title": "Kosloski Statement for the Record (via SASC hearing page)",
+      "claim_type": "prosaic_explanation",
+      "verification_status": "corroborated",
+      "verification_notes": "Official-side claim (AARO director). Statement text from a local copy of the SASC statement for the record; hearing page is cited because the direct PDF URL was not resolved. AARO slides: closed-case outcomes ~75% balloons, 16% UAS, 6% birds, 1% satellites, 1% aircraft (Jan 1996-Oct 10 2024).",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-gofast-resolved",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "GoFast: high confidence the object did not demonstrate anomalous speeds or flight characteristics.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+      "primary_source_title": "AARO open-hearing slides",
+      "claim_type": "prosaic_explanation,sensor_data",
+      "verification_status": "corroborated",
+      "verification_notes": "AARO's own case resolution document supports the slide. Note AARO could not identify the object itself.",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-puerto-rico-resolved",
+      "claim_date": "2013-04-26",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "Puerto Rico object (CBP IR video, Apr 26 2013): high confidence no anomalous speeds or flight characteristics.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+      "primary_source_title": "AARO open-hearing slides",
+      "claim_type": "prosaic_explanation,sensor_data",
+      "verification_status": "corroborated",
+      "verification_notes": "Supported by AARO Puerto Rico case resolution.",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-etna-balloon",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "Mt. Etna object: moderate confidence a balloon drifting with the wind approximately 170 km from the volcano.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+      "primary_source_title": "AARO open-hearing slides",
+      "claim_type": "prosaic_explanation,sensor_data",
+      "verification_status": "corroborated",
+      "verification_notes": "Supported by AARO Mt. Etna case resolution. Moderate confidence only.",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-classified-because-method",
+      "claim_date": "2024-11-19",
+      "venue": "congressional_testimony",
+      "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
+      "quote_text": "It is often the case that an object or phenomenon itself is not a security concern, but the location, source, or method used to capture it is still sensitive.",
+      "quote_type": "paraphrase",
+      "primary_source_url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
+      "primary_source_title": "Kosloski Statement for the Record (via SASC hearing page)",
+      "claim_type": "classified_program_misID",
+      "verification_status": "unverified",
+      "verification_notes": "Official-side claim (AARO director). Statement text from a local copy of the SASC statement for the record; hearing page is cited because the direct PDF URL was not resolved. Explains classification of benign imagery by sensor/source sensitivity; relevant to Graves' 'all UAP videos classified' complaint. Policy statement; not independently auditable.",
+      "related_record_ids": "",
+      "person_id": "jon-kosloski",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-gofast-resolved",
+      "relationship": "supports",
+      "source_kind": "case_resolution",
+      "source_title": "AARO Go Fast Case Resolution",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "source_date": "2025-02-06",
+      "excerpt": "Summary of Findings: High confidence the object did not demonstrate anomalous performance characteristics",
+      "notes": ""
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-puerto-rico-resolved",
+      "relationship": "supports",
+      "source_kind": "case_resolution",
+      "source_title": "AARO Puerto Rico Case Resolution",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Puerto_Rico_UAP_Case_Resolution.pdf",
+      "source_date": "2024",
+      "excerpt": "AARO, in coordination with Intelligence Community (IC) and Science and Technology (S&T) partners assess with high confidence that the UAP did not demonstrate any anomalous speeds or flight characteristics.",
+      "notes": "Excerpt from SASC slide; case PDF in repo aaro_documents."
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-etna-balloon",
+      "relationship": "supports",
+      "source_kind": "case_resolution",
+      "source_title": "AARO Mt. Etna Object Case Resolution",
+      "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Mt-Etna-Object.pdf",
+      "source_date": "2024",
+      "excerpt": "assesses with moderate confidence that the object was a balloon drifting with the wind approximately 170 kilometers from the volcano.",
+      "notes": "Excerpt from SASC slide."
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-most-resolve-prosaic",
+      "relationship": "supports",
+      "source_kind": "aaro_report",
+      "source_title": "AARO open-hearing slides: closed case resolution outcomes",
+      "source_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+      "source_date": "2024-11-19",
+      "excerpt": "Balloon(s), 75% ... UAS(s), 16% ... Bird(s), 6% ... Satellite(s), 1% ... Aircraft, 1%",
+      "notes": ""
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-1600-reports",
+      "relationship": "supports",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "The All-domain Anomaly Resolution Office (AARO) received 757 UAP reports during this period",
+      "notes": ""
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-no-verifiable-et",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+      "notes": ""
+    }
+  ],
+  "gaps": [
+    "quote_type set to paraphrase for statement quotes because the local statement copy is outside the verifier corpus (text appears verbatim in scratch/dl Kosloski statement); slide items are summaries.",
+    "Q&A (Immaculate Constellation, Grusch) not located in the partial local stenographic transcript.",
+    "Earlier official hearings: May 17 2022 HPSCI (Moultrie, Bray) and Apr 19 2023 SASC (Kirkpatrick) not built as files."
+  ],
+  "hearing_metadata": {
+    "date": "2024-11-19",
+    "title": "To receive testimony on the activities of the All-domain Anomaly Resolution Office",
+    "committee": "Senate Armed Services, Subcommittee on Emerging Threats and Capabilities (chair Kirsten Gillibrand)",
+    "witness": "jon-kosloski",
+    "hearing_page": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
+    "slides": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+    "sworn": null
+  }
+}

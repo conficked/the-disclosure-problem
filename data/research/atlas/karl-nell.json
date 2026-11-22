@@ -1,0 +1,150 @@
+{
+ "person_id": "karl-nell",
+ "prepared_at": "2026-11-22T18:43:53Z",
+ "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+ "sources_consulted": [
+  {
+   "title": "The Debrief Jun 5 2023",
+   "url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/"
+  },
+  {
+   "title": "NYMag Intelligencer",
+   "url": "https://nymag.com/intelligencer/2023/06/ex-intel-official-government-hiding-alien-tech.html"
+  },
+  {
+   "title": "AARO Historical Record Report, Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  },
+  {
+   "title": "AARO FY2025 Consolidated Annual Report on UAP",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "claim_date": "2023-06-05",
+   "venue": "interview",
+   "venue_detail": "Quoted in The Debrief (Kean & Blumenthal), June 5, 2023; flag: UAP-advocacy-adjacent outlet",
+   "quote_text": "His assertion concerning the existence of a terrestrial arms race occurring sub-rosa over the past eighty years focused on reverse engineering technologies of unknown origin is fundamentally correct",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/",
+   "primary_source_title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+   "claim_type": "reverse_engineering,crash_retrieval,legacy_program",
+   "verification_status": "contradicted",
+   "verification_notes": "Quote verified as reproduced by New York Magazine (Intelligencer) citing The Debrief. AARO HRR Vol. I found no empirical evidence of USG/private reverse-engineering of extraterrestrial technology and attributed the narrative largely to circular reporting. DoD also said there was no verifiable information to substantiate Grusch's claims (per NYMag). Official finding vs. unverified insider assertion.",
+   "related_record_ids": "",
+   "person_id": "karl-nell",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "karl-nell-2023-nhi-indisputable",
+   "claim_date": "2023-06-05",
+   "venue": "interview",
+   "venue_detail": "Quoted in The Debrief (Kean & Blumenthal), June 5, 2023; flag: UAP-advocacy-adjacent outlet",
+   "quote_text": "as is the indisputable realization that at least some of these technologies of unknown origin derive from non-human intelligence.",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/",
+   "primary_source_title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+   "claim_type": "nhi_craft,non_human_biologics",
+   "verification_status": "contradicted",
+   "verification_notes": "No evidence offered publicly. AARO FY2024 report: 'no evidence of extraterrestrial beings, activity, or technology'. Could be labeled unfalsifiable as framed (classified, no details); set to contradicted because official findings address the same claim directly.",
+   "related_record_ids": "",
+   "person_id": "karl-nell",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "karl-nell-2023-grusch-beyond-reproach",
+   "claim_date": "2023-06-05",
+   "venue": "interview",
+   "venue_detail": "Quoted in The Debrief (Kean & Blumenthal), June 5, 2023; flag: UAP-advocacy-adjacent outlet",
+   "quote_text": "beyond reproach",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/",
+   "primary_source_title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+   "claim_type": "second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Character assessment of Grusch; opinion.",
+   "related_record_ids": "",
+   "person_id": "karl-nell",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "karl-nell-2023-uaptf-liaison",
+   "claim_date": "2023-06-05",
+   "venue": "article",
+   "venue_detail": "Quoted in The Debrief (Kean & Blumenthal), June 5, 2023; flag: UAP-advocacy-adjacent outlet",
+   "quote_text": "Army's liaison for the UAP Task Force from 2021 to 2022",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/",
+   "primary_source_title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+   "claim_type": "program_name",
+   "verification_status": "unverified",
+   "verification_notes": "Biographical description by The Debrief, not an Army record. No Army/DoD confirmation located.",
+   "related_record_ids": "",
+   "person_id": "karl-nell",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "New York Magazine Intelligencer (Jun 2023)",
+   "source_url": "https://nymag.com/intelligencer/2023/06/ex-intel-official-government-hiding-alien-tech.html",
+   "source_date": "2023-06-07",
+   "excerpt": "Soon after Grusch's claims were made public, a Department of Defense spokesperson told Fox News that there is no verifiable information \"to substantiate the claims.\"",
+   "notes": ""
+  },
+  {
+   "claim_id": "karl-nell-2023-nhi-indisputable",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (KONA BLUE section)",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "This was the same assumption made by those same individuals involved with the AAWSAP/AATIP program. The SAP was never approved or stood up, and no data or material was transferred to DHS.",
+   "notes": "CLASSIFIED-PROGRAM (documented): a proposed, unapproved program is the documented kernel behind some crash-retrieval narratives."
+  },
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2025 Consolidated Annual Report on UAP",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+   "source_date": "2025-11-01",
+   "excerpt": "None of the cases AARO resolved indicate advanced foreign adversarial capabilities or breakthrough technologies in any domain.",
+   "notes": "Addresses the class of claim he makes about a recovered-technology arms race; AARO does not name Nell or say no unreported program could exist."
+  }
+ ],
+ "gaps": [
+  "SOL Foundation 2024 talk not transcribed (a PDF was downloaded by an earlier job at scratch/sol_pdf but not parsed).",
+  "Nell role in drafting UAP Disclosure Act language not sourced to a primary record.",
+  "Age of Disclosure appearances left to the film file (other worker)."
+ ]
+}

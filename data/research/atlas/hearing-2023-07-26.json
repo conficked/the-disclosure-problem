@@ -1,0 +1,126 @@
+{
+  "person_id": "hearing-2023-07-26",
+  "prepared_at": "2026-11-22T18:45:02Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Transcript (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm"
+    },
+    {
+      "title": "Transcript PDF (docs.house.gov)",
+      "url": "https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-Transcript-20230726.pdf"
+    },
+    {
+      "title": "DOW-UAP-D186",
+      "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf"
+    },
+    {
+      "title": "NYMag (DoD response to Grusch)",
+      "url": "https://nymag.com/intelligencer/2023/06/ex-intel-official-government-hiding-alien-tech.html"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "hearing-2023-07-26-burchett-coverup",
+      "claim_date": "2023-07-26",
+      "venue": "hearing_qa",
+      "venue_detail": "House Oversight Jul 26 2023, Rep. Burchett opening remarks",
+      "quote_text": "I think the cover up goes a lot deeper than that.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+      "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
+      "claim_type": "government_coverup",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Opinion by member; no specifics.",
+      "related_record_ids": "",
+      "person_id": "tim-burchett",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2023-07-26-burchett-dird-entered",
+      "claim_date": "2023-07-26",
+      "venue": "hearing_qa",
+      "venue_detail": "House Oversight Jul 26 2023, Rep. Burchett",
+      "quote_text": "\"Advanced Space Propulsion Based on Vacuum (spacetime metric) Engineering,\"",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+      "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
+      "claim_type": "legacy_program,program_name",
+      "verification_status": "corroborated",
+      "verification_notes": "RECORD: The DIRD entered into the record is one of the AAWSAP contract reports; DIA's Dec 2010 memo (Nov 2026 DOW release D186) lists it as enclosure 2 and says DIA found the reports 'of limited value'. CLASSIFIED-PROGRAM (documented): AAWSAP was a real DIA-managed contract with BAASS, not a crash-retrieval program.",
+      "related_record_ids": "DOW-UAP-D186",
+      "person_id": "tim-burchett",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    },
+    {
+      "claim_id": "hearing-2023-07-26-burchett-members-sightings",
+      "claim_date": "2023-07-26",
+      "venue": "hearing_qa",
+      "venue_detail": "House Oversight Jul 26 2023, Rep. Burchett",
+      "quote_text": "Some have even confided in me that they have had UFO sightings of their own.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+      "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
+      "claim_type": "second_hand",
+      "verification_status": "unfalsifiable",
+      "verification_notes": "Anonymous members.",
+      "related_record_ids": "",
+      "person_id": "tim-burchett",
+      "ingested_at": "2026-11-22T18:45:02Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "hearing-2023-07-26-burchett-dird-entered",
+      "relationship": "supports",
+      "source_kind": "dow_release",
+      "source_title": "DOW-UAP-D186 DIA Information Memorandum on AATIP (AAWSAP), Dec 2010",
+      "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+      "source_date": "2010-12",
+      "excerpt": "One of the 26 reports, titled Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering was published in March, 2010. It is included as enclosure 2",
+      "notes": ""
+    },
+    {
+      "claim_id": "hearing-2023-07-26-burchett-dird-entered",
+      "relationship": "contextual",
+      "source_kind": "dow_release",
+      "source_title": "DOW-UAP-D186",
+      "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+      "source_date": "2010-12",
+      "excerpt": "we determined the reports were of limited value to DIA.",
+      "notes": ""
+    }
+  ],
+  "gaps": [
+    "Member Q&A (Luna, Mace, Moskowitz, Garcia, Grothman, Burlison) not mined; Luna referenced Vandenberg red square (transcript ~line 1423), see jeffrey-nuccetelli.json.",
+    "Post-hearing DoD response to Grusch (Sue Gough: no verifiable information to substantiate) seen only via NYMag/Fox; primary DoD statement not fetched. Grusch claims live in david-grusch.json (Nova/other worker)."
+  ],
+  "hearing_metadata": {
+    "date": "2023-07-26",
+    "title": "Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency",
+    "committee": "House Oversight and Accountability, Subcommittee on National Security, the Border, and Foreign Affairs (chair Glenn Grothman)",
+    "serial": "118-53",
+    "transcript_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+    "transcript_pdf": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/pdf/CHRG-118hhrg53022.pdf",
+    "committee_repository": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116282",
+    "sworn": true
+  },
+  "witness_index": [
+    {
+      "person_id": "ryan-graves",
+      "file": "ryan-graves.json",
+      "summary": "W-72 cube-in-sphere, routine sightings, ASA witnesses"
+    },
+    {
+      "person_id": "david-grusch",
+      "file": "david-grusch.json (Nova)",
+      "summary": "Crash retrieval, NHI biologics, retaliation"
+    },
+    {
+      "person_id": "david-fravor",
+      "file": "david-fravor.json (Nova)",
+      "summary": "Nimitz Tic Tac 2004"
+    }
+  ]
+}

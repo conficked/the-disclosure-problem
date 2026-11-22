@@ -1,0 +1,294 @@
+{
+ "person_id": "christopher-mellon",
+ "prepared_at": "2026-11-22T18:43:53Z",
+ "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+ "sources_consulted": [
+  {
+   "title": "WaPo op-ed (paywalled)",
+   "url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html"
+  },
+  {
+   "title": "Author mirror",
+   "url": "https://www.christophermellon.net/post/the-military-keeps-encountering-ufos-why-doesn-t-the-pentagon-care"
+  },
+  {
+   "title": "DoD 2020 statement",
+   "url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
+  },
+  {
+   "title": "Navy CHINFO card",
+   "url": "https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/PAO%20Briefing%20Card%202020-012022%20and%202022-006563.pdf"
+  },
+  {
+   "title": "Black Vault Pentagon statement",
+   "url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing/"
+  },
+  {
+   "title": "DOW-UAP-D186",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf"
+  },
+  {
+   "title": "The Hill: Key senators believe the Pentagon's UFO office is lying (Mellon, congress blog)",
+   "url": "https://thehill.com/opinion/congress-blog/4712445-key-senators-believe-the-pentagons-ufo-office-is-lying/"
+  },
+  {
+   "title": "DefenseScoop: Former defense officials raise concerns about unexplained drone and UAP threats (May 2 2025)",
+   "url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "christopher-mellon-2018-videos-declassified",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "In December, the Defense Department declassified two videos documenting encounters between U.S. Navy F-18 fighters and unidentified aircraft.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "sensor_data",
+   "verification_status": "contradicted",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). RECORD: DoD (Apr 27 2020) says the videos were unclassified and had circulated 'after unauthorized releases in 2007 and 2017'; the Navy CHINFO briefing card says the NYT published them 'via an unauthorized release'. No DoD declassification action in Dec 2017 is on record. The videos themselves are authentic Navy footage.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-ttsa-video-2015",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "A third declassified video, released by To the Stars Academy of Arts and Science ... reveals a previously undisclosed Navy encounter that occurred off the East Coast in 2015.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "sensor_data,date_specific",
+   "verification_status": "corroborated",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). Narrow: DoD confirmed two of the three videos are Jan 2015 Navy footage. 'Declassified' framing is contradicted as above. Ellipsis marks omitted words.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-dozen-east-coast",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "Defense Department officials who analyze the relevant intelligence confirm more than a dozen such incidents off the East Coast alone since 2015.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "second_hand,location",
+   "verification_status": "unverified",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). Second-hand. Navy hazard reports from 2013-2019 (FOIA; see ryan-graves.json) document multiple East Coast encounters, which is consistent context, but no official count matching 'more than a dozen since 2015' located.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-princeton-60k",
+   "claim_date": "2004-11",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "these vehicles descended from altitudes higher than 60,000 feet at supersonic speeds, only to suddenly stop and hover as low as 50 feet above the ocean.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "second_hand,sensor_data,nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). Attributed to 'incident reports and interviews'. The Princeton radar data has not been released; AARO has not published a Nimitz resolution in the sources pulled here. Cross-ref david-fravor.json (Nova).",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-us-possesses-nothing",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "The United States possesses nothing capable of such feats.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "classified_program_misID",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). CLASSIFIED-PROGRAM (speculative, undocumented): a negative claim about all US capabilities, including classified ones, cannot be tested from public records.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "Luis Elizondo, used to run a Pentagon intelligence program that examined evidence of \"anomalous\" aircraft",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "program_name",
+   "verification_status": "contradicted",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). Pentagon spokesperson Sue Gough (2019): 'Mr. Elizondo had no assigned responsibilities for AATIP'; DIA administered it. DOW-UAP-D186 (DIA memo, Dec 2010) describes AATIP/AAWSAP as a DIA-run BAASS contract. Elizondo disputes this; see luis-elizondo.json (Nova).",
+   "related_record_ids": "DOW-UAP-D186",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-f15-pnw",
+   "claim_date": "2017-10",
+   "venue": "article",
+   "venue_detail": "Washington Post op-ed, Mar 9, 2018 (text verified via author-hosted mirror)",
+   "quote_text": "the Air Force launched F-15 fighters last October in a failed attempt to intercept an unidentified high-speed aircraft looping over the Pacific Northwest.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.washingtonpost.com/outlook/the-military-keeps-encountering-ufos-why-doesnt-the-pentagon-care/2018/03/09/242c125c-22ee-11e8-94da-ebf9d112159c_story.html",
+   "primary_source_title": "The military keeps encountering UFOs. Why doesn't the Pentagon care?",
+   "claim_type": "date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "Quote text taken from the author's own site mirror of the WaPo op-ed (WaPo paywalled). No USAF/NORAD record pulled in this pass.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2024-satellite-imagery",
+   "claim_date": "2024-11",
+   "venue": "congressional_testimony",
+   "venue_detail": "Relayed by Tim Gallaudet, House Oversight Nov 13 2024",
+   "quote_text": "I learned from former DoD official Chris Mellon that satellite imagery of UAP from a few years ago still has not been shared with Congress.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "primary_source_title": "Hearing transcript Nov 13 2024",
+   "claim_type": "second_hand,sensor_data,government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Mellon claim as relayed second-hand by Gallaudet under oath; Mellon's own wording not located.",
+   "related_record_ids": "",
+   "person_id": "christopher-mellon",
+   "ingested_at": "2026-11-22T18:43:53Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2025-airspace-vulnerabilities",
+   "person_id": "christopher-mellon",
+   "claim_date": "2025-05-02",
+   "venue": "speech",
+   "venue_detail": "Remarks reported by DefenseScoop, May 2 2025",
+   "quote_text": "I don't think the public is aware of the extent of our airspace vulnerabilities and failures, and the degree to which they've already been exploited and are being exploited today",
+   "quote_type": "exact",
+   "primary_source_url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/",
+   "primary_source_title": "DefenseScoop: Former defense officials raise concerns about unexplained drone and UAP threats",
+   "claim_type": "classified_program_misID,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "A general assertion about airspace security with no released supporting data. AARO and DHS/FBI statements on drone incursions acknowledge the incursions but not the described extent of exploitation.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2025-classification-guide",
+   "person_id": "christopher-mellon",
+   "claim_date": "2025-05-02",
+   "venue": "speech",
+   "venue_detail": "Remarks reported by DefenseScoop, May 2 2025",
+   "quote_text": "somebody created the classification guide",
+   "quote_type": "exact",
+   "primary_source_url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/",
+   "primary_source_title": "DefenseScoop: Former defense officials raise concerns...",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "He asserts that after he gave three videos to the New York Times in 2017, a classification guide was created inside government. No guide has been released or cited by name; the claim is checkable in principle but unsupported in public records here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
+   "person_id": "christopher-mellon",
+   "claim_date": "2024-07-15",
+   "venue": "article",
+   "venue_detail": "The Hill congress blog, 2024",
+   "quote_text": "the UAP Disclosure Act alleges that elements of the U.S. government have secretly operated decades-long 'legacy programs' that seek to retrieve and reverse engineer UFOs of 'non-human' origin",
+   "quote_type": "exact",
+   "primary_source_url": "https://thehill.com/opinion/congress-blog/4712445-key-senators-believe-the-pentagons-ufo-office-is-lying/",
+   "primary_source_title": "The Hill: Key senators believe the Pentagon's UFO office is lying",
+   "claim_type": "legacy_program,reverse_engineering",
+   "verification_status": "unverified",
+   "verification_notes": "Accurately describes what the UAP Disclosure Act language asserts (the statute is public). It does not establish that such programs exist; AARO's 2024 historical report found no evidence of them.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "christopher-mellon-2018-videos-declassified",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement on release of historical Navy videos",
+   "source_url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "three unclassified Navy videos ... which have been circulating in the public domain after unauthorized releases in 2007 and 2017.",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2018-videos-declassified",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Navy CHINFO UAP briefing card (Jul 24 2020), Navy FOIA reading room",
+   "source_url": "https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/PAO%20Briefing%20Card%202020-012022%20and%202022-006563.pdf",
+   "source_date": "2020-07-24",
+   "excerpt": "These same videos were published online by the New York Times in December 2017, via an unauthorized release.",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2018-ttsa-video-2015",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement on release of historical Navy videos",
+   "source_url": "https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "one taken in November 2004 and the other two in January 2015",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "Pentagon statement to The Black Vault (Sue Gough, 2019)",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing/",
+   "source_date": "2019-06-14",
+   "excerpt": "Mr. Elizondo had no assigned responsibilities for AATIP while he was in OUSD(I). DIA administered AATIP, and Elizondo was never assigned to DIA.",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "relationship": "contextual",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D186 DIA Information Memorandum on AATIP (AAWSAP), Dec 2010",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12",
+   "excerpt": "DIA awarded a contract to the Bigelow Aerospace Advanced Space Studies LLC (BAASS), the only bid",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2018-dozen-east-coast",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Navy hazard reports via FOIA (see ryan-graves.json evidence)",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-ny-times-and-the-unreported-uap-encounters/",
+   "source_date": "2020",
+   "excerpt": "See ryan-graves.json for detail.",
+   "notes": ""
+  },
+  {
+   "claim_id": "christopher-mellon-2025-airspace-vulnerabilities",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DHS/FBI/FAA/DoD joint statement, Dec 16 2024",
+   "source_url": "https://www.fbi.gov/news/press-releases/dhs-fbi-faa-and-dod-joint-statement-on-ongoing-response-to-reported-drone-sightings",
+   "source_date": "2024-12-16",
+   "excerpt": "We have not identified anything anomalous and do not assess the activity to date to present a national security or public safety risk over the civilian airspace in New Jersey or other states in the northeast.",
+   "notes": "The official assessment of the largest recent drone-sighting wave, which cuts against the scale he describes."
+  }
+ ],
+ "gaps": [
+  "Mellon 2023-2025 op-eds (Politico, The Hill, The Debrief) and testimony-adjacent submissions not covered.",
+  "Mellon's own role in passing videos to NYT/TTSA not sourced to a primary statement in this pass.",
+  "No AARO Nimitz/Princeton resolution located."
+ ]
+}

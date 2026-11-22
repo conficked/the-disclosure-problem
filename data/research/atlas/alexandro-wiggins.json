@@ -1,0 +1,113 @@
+{
+  "person_id": "alexandro-wiggins",
+  "prepared_at": "2026-11-22T18:42:39Z",
+  "prepared_by": "Atlas batch 2 (manual, no Claude), quotes verified against local govinfo transcript copies",
+  "sources_consulted": [
+    {
+      "title": "Hearing transcript Sept 9 2025",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    },
+    {
+      "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "alexandro-wiggins-2025-jackson-tictac",
+      "claim_date": "2023-02-15",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "A self-luminous tic-tac-shaped object emerged from the ocean before linking up with three other similar objects.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness,sensor_data,date_specific,location",
+      "verification_status": "unverified",
+      "verification_notes": "ANECDOTE from an active-duty Senior Chief; dated and located (W-291, USS Jackson). No Navy or AARO statement on this event located. Footage he references was published by journalists (cross-ref jeremy-corbell.json), not released officially.",
+      "related_record_ids": "",
+      "person_id": "alexandro-wiggins",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-synchronized-departure",
+      "claim_date": "2023-02-15",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "The four then disappeared simultaneously with a high-synchronized, near-instantaneous acceleration.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "Performance claim; no released sensor data with range/scale to test it.",
+      "related_record_ids": "",
+      "person_id": "alexandro-wiggins",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-no-propulsion",
+      "claim_date": "2023-02-15",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "I observed no sonic boom and no conventional propulsion signatures, no exhaust plume, no control surface articulation on the SAFIRE image system.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "first_hand_witness,sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "Absence-of-signature claims depend on range and sensor resolution, which were not given.",
+      "related_record_ids": "",
+      "person_id": "alexandro-wiggins",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-recorded-multisensor",
+      "claim_date": "2023-02-15",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "These observations were multi-sensor and recorded inside of ICC-1 with time location overlay visible in our source frames that have been made public by journalists.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "sensor_data",
+      "verification_status": "unverified",
+      "verification_notes": "That footage circulated publicly is true per press; Navy has not authenticated it in any located statement.",
+      "related_record_ids": "",
+      "person_id": "alexandro-wiggins",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-recurring-socal",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets, Sept 9, 2025, oral testimony (sworn)",
+      "quote_text": "unidentified objects reoccur in United States operation areas off southern California.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "location",
+      "verification_status": "unverified",
+      "verification_notes": "Plausible and consistent with ODNI 2021's note that reports cluster around US training and testing grounds (collection bias), but no record specific to SOCAL OPAREAs was pulled in this pass. Does not bear on anomalous nature.",
+      "related_record_ids": "",
+      "person_id": "alexandro-wiggins",
+      "ingested_at": "2026-11-22T18:42:39Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "alexandro-wiggins-2025-recurring-socal",
+      "relationship": "contextual",
+      "source_kind": "odni_report",
+      "source_title": "ODNI Preliminary Assessment: UAP (June 25, 2021)",
+      "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "source_date": "2021-06-25",
+      "excerpt": "UAP sightings also tended to cluster around U.S. training and testing grounds",
+      "notes": "Excerpt verified against local copy of the ODNI PDF; sentence continues: may result from a collection bias."
+    }
+  ],
+  "gaps": [
+    "No official Navy/AARO response on USS Jackson Feb 15 2023 located.",
+    "Corbell-published footage provenance handled in jeremy-corbell.json (other worker)."
+  ]
+}

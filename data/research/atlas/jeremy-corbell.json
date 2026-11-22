@@ -1,0 +1,336 @@
+{
+ "person_id": "jeremy-corbell",
+ "prepared_at": "2026-11-22T18:50:00Z",
+ "conventions_note": "Rows built by Atlas from locally fetched pages under research/uap-batch1/src; exact quotes checked against fetched text.",
+ "sources_consulted": [
+  {
+   "title": "Business Insider 2021",
+   "url": "https://www.businessinsider.com/pentagon-confirms-ufo-video-real-taken-by-us-navy-cnn-2021-4"
+  },
+  {
+   "title": "The Debrief 2021-05-14",
+   "url": "https://thedebrief.org/pentagon-confirms-leaked-video-showing-transmedium-ufo-is-authentic/"
+  },
+  {
+   "title": "Global News 2021",
+   "url": "https://globalnews.ca/news/7871671/ufo-video-water-san-diego-california-2019-omaha/"
+  },
+  {
+   "title": "NBC News 2021",
+   "url": "https://www.nbcnews.com/news/us-news/leaked-navy-video-appears-show-u-f-o-california-coast-n1267688"
+  },
+  {
+   "title": "San Diego Union-Tribune 2021-05-29",
+   "url": "https://www.sandiegouniontribune.com/news/military/story/2021-05-29/navy-ufo-videos-skeptics"
+  },
+  {
+   "title": "AviationPros syndication",
+   "url": "https://www.aviationpros.com/aircraft/defense/news/21225042/those-amazing-navy-ufo-videos-may-have-down-to-earth-explanations-skeptics-contend"
+  },
+  {
+   "title": "Vice/Motherboard",
+   "url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/"
+  },
+  {
+   "title": "Rolling Stone",
+   "url": "https://www.rollingstone.com/culture/culture-features/aliens-real-ufo-area-51-nevada-pentagon-history-1046067/"
+  },
+  {
+   "title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "WEAPONIZED with Jeremy Corbell & George Knapp (podcast feed, episode list)",
+   "url": "https://feeds.megaphone.fm/weaponized"
+  },
+  {
+   "title": "NewsNation: Pentagon issues statement in response to 'jellyfish' UAP questions (Jan 2024)",
+   "url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "jeremy-corbell-2021-navy-imagery-authentic",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2021-04",
+   "venue": "article",
+   "venue_detail": "Published leaked Navy UAP imagery ('pyramids', 'Sphere' and others) via his site and Mystery Wire; April 2021",
+   "quote_text": "Corbell published leaked photos and video he said were Navy-recorded UAP imagery from 2019 incidents off California.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.businessinsider.com/pentagon-confirms-ufo-video-real-taken-by-us-navy-cnn-2021-4",
+   "primary_source_title": "Business Insider: The Pentagon confirmed that a video showing a triangular UFO is real and taken by the US Navy",
+   "claim_type": "sensor_data,date_specific",
+   "verification_status": "corroborated",
+   "verification_notes": "Record: DoD spokesperson Sue Gough confirmed the imagery was taken by Navy personnel. This corroborates provenance only, not that the objects were anomalous.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2021-04",
+   "venue": "article",
+   "venue_detail": "'Pyramid' video recorded aboard USS Russell, July 2019, published by Corbell",
+   "quote_text": "Corbell presented the green triangular 'pyramid' objects filmed through night-vision from USS Russell as unexplained UAP.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.businessinsider.com/pentagon-confirms-ufo-video-real-taken-by-us-navy-cnn-2021-4",
+   "primary_source_title": "Business Insider (Pentagon confirms video)",
+   "claim_type": "sensor_data,prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "Provenance confirmed; anomalous nature not established. A documented optical explanation exists (bokeh through a triangular aperture of night-vision optics, with flashing consistent with aircraft navigation lights), from analyst Mick West as reported by the San Diego Union-Tribune. No AARO case resolution for this event in the local corpus.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2021-05",
+   "venue": "article",
+   "venue_detail": "USS Omaha 'sphere' video (July 15, 2019) released by Corbell, May 2021",
+   "quote_text": "No wreckage found. None of the unknown craft were recovered.",
+   "quote_type": "exact",
+   "primary_source_url": "https://globalnews.ca/news/7871671/ufo-video-water-san-diego-california-2019-omaha/",
+   "primary_source_title": "Global News: Leaked video appears to show UFO plunging underwater off California",
+   "claim_type": "sensor_data,date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "Record: DoD confirmed Navy personnel took the video and the UAPTF examined it. The 'transmedium' and submarine-search claims rest on Corbell's account and unnamed sources; no released Navy record confirms water entry or a sub search. The video itself shows an IR blob descending to the waterline; no official resolution is in the local corpus.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-onibriefing",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2021-05",
+   "venue": "article",
+   "venue_detail": "Provenance claim for USS Omaha still",
+   "quote_text": "Corbell says a still image from the video was originally shared at an Office of Naval Intelligence briefing on May 1, 2020, and later leaked to him.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://globalnews.ca/news/7871671/ufo-video-water-san-diego-california-2019-omaha/",
+   "primary_source_title": "Global News (2021)",
+   "claim_type": "date_specific,second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "Second-hand provenance claim; no ONI record released in local corpus. DoD confirmed Navy origin of imagery generally.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-lazar-film",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2018-12",
+   "venue": "documentary",
+   "venue_detail": "Bob Lazar: Area 51 & Flying Saucers (2018, dir. Jeremy Corbell)",
+   "quote_text": "The film presents Bob Lazar's account of reverse-engineering alien craft powered by element 115 at S-4 near Area 51 as credible.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "primary_source_title": "Vice/Motherboard on the Lazar raid and Corbell film",
+   "claim_type": "nhi_craft,reverse_engineering,second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "Corbell relays Lazar's claims; underlying claims are covered in bob-lazar.json (Nova). Lazar's MIT/Caltech claims are unsupported by those schools' records per reporting.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-raid-element115",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2018-12",
+   "venue": "documentary",
+   "venue_detail": "Bob Lazar: Area 51 & Flying Saucers (2018) and related publicity",
+   "quote_text": "The film and publicity linked a federal/state raid on Lazar's company United Nuclear to element 115 and his Area 51 work.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "primary_source_title": "Vice/Motherboard: Bob Lazar Says the FBI Raided Him to Seize Area 51's Alien Fuel. The Truth Is Weirder",
+   "claim_type": "date_specific",
+   "verification_status": "contradicted",
+   "verification_notes": "Record: police incident reports obtained by Motherboard tie the search to a thallium-poisoning murder investigation and make no mention of element 115. Lazar was not listed as a suspect.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2023-supports-grusch-program",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2023",
+   "venue": "interview",
+   "venue_detail": "Corbell / Weaponized podcast with George Knapp, various 2023 statements",
+   "quote_text": "Corbell has publicly backed Grusch's claim of a US crash-retrieval and reverse-engineering program.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.thestar.com/entertainment/new-research-and-startling-footage-shows-why-it-s-time-for-academics-to-",
+   "primary_source_title": "Toronto Star column mentioning Weaponized podcast",
+   "claim_type": "crash_retrieval,reverse_engineering,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Second-hand advocacy with no checkable details in the public record. GAP: no exact Corbell quote fetched; primary Weaponized episode not transcribed. AARO's March 2024 review addresses the underlying claim.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-funding-independence",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2021",
+   "venue": "interview",
+   "venue_detail": "Rolling Stone profile",
+   "quote_text": "I don’t take money from anyone",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.rollingstone.com/culture/culture-features/aliens-real-ufo-area-51-nevada-pentagon-history-1046067/",
+   "primary_source_title": "Rolling Stone profile of Corbell",
+   "claim_type": "other",
+   "verification_status": "unverified",
+   "verification_notes": "Self-description; no financial records checked. Corbell sells films and runs a podcast; treat as anecdote.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T18:50:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2024-jellyfish-uap",
+   "person_id": "jeremy-corbell",
+   "claim_date": "2024-01-10",
+   "venue": "x_post",
+   "venue_detail": "Video released by Corbell and discussed on NewsNation, January 2024",
+   "quote_text": "a 'jellyfish' UAP was allegedly recorded by the U.S. military over a U.S. joint operations base in Iraq around 2018 and released by investigative journalist Jeremy Corbell",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+   "primary_source_title": "NewsNation: Pentagon issues statement in response to 'jellyfish' UAP questions",
+   "claim_type": "nhi_craft,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "NewsNation's description of his claim. DoD declined to comment on authenticity; AARO has not published a case resolution for it. No sensor metadata, chain-of-custody, or origin record has been released.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-22T20:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "jeremy-corbell-2021-navy-imagery-authentic",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "Business Insider (relaying DoD statement)",
+   "source_url": "https://www.businessinsider.com/pentagon-confirms-ufo-video-real-taken-by-us-navy-cnn-2021-4",
+   "source_date": "2021-04",
+   "excerpt": "The Department of Defense has confirmed that images and video of triangle-shaped unidentified aerial phenomena (UAP) are real and were taken by Navy personnel.",
+   "notes": "DoD statement via spokesperson Sue Gough; first reported by CNN."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-navy-imagery-authentic",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Global News: Leaked video appears to show UFO plunging underwater off California",
+   "source_url": "https://globalnews.ca/news/7871671/ufo-video-water-san-diego-california-2019-omaha/",
+   "source_date": "2021-05",
+   "excerpt": "The Pentagon has confirmed that all of Corbell’s leaked footage to date is authentic.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "San Diego Union-Tribune (syndicated by AviationPros): Those amazing Navy UFO videos may have down-to-earth explanations, skeptics contend",
+   "source_url": "https://www.aviationpros.com/aircraft/defense/news/21225042/those-amazing-navy-ufo-videos-may-have-down-to-earth-explanations-skeptics-contend",
+   "source_date": "2021-05-29",
+   "excerpt": "West says any night-vision camera with a triangular-shaped aperture would show a green pyramid. The flashing of the object, West said, is identical to the navigation lights found on aircraft.",
+   "notes": "Prosaic explanation (optics + aircraft), not an official finding. Same article: https://www.sandiegouniontribune.com/news/military/story/2021-05-29/navy-ufo-videos-skeptics"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "The Debrief: Pentagon Confirms Leaked Video Showing 'Transmedium' UFO is Authentic",
+   "source_url": "https://thedebrief.org/pentagon-confirms-leaked-video-showing-transmedium-ufo-is-authentic/",
+   "source_date": "2021-05-14",
+   "excerpt": "“I can confirm that the video was taken by Navy personnel, and that the UAPTF included it in their ongoing examinations,” said Pentagon spokesperson Susan Gough in an email response.",
+   "notes": "Confirms provenance and UAPTF review only. The Debrief's headline adopts Corbell's 'transmedium' label; treat cautiously."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NBC News: Leaked Navy video appears to show UFO off California coast",
+   "source_url": "https://www.nbcnews.com/news/us-news/leaked-navy-video-appears-show-u-f-o-california-coast-n1267688",
+   "source_date": "2021-05",
+   "excerpt": "said it will be reviewed by the Pentagon's Unidentified Aerial Phenomena Task Force",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-lazar-film",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Rolling Stone",
+   "source_url": "https://www.rollingstone.com/culture/culture-features/aliens-real-ufo-area-51-nevada-pentagon-history-1046067/",
+   "source_date": null,
+   "excerpt": "Lazar said he went to MIT and Cal Tech and the two schools have no record of him. Oh, and there was that pandering conviction.",
+   "notes": "Bears on Lazar's credibility, not directly on S-4."
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-lazar-film",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-raid-element115",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Vice/Motherboard (Michigan State Police incident reports)",
+   "source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "source_date": null,
+   "excerpt": "the 2016 raid on United Nuclear was part of an ongoing and extensive murder investigation that includes state, local, and federal authorities. The documents make no mention of element 115.",
+   "notes": "Article says 2016 in one place; check raid date against the reports."
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-raid-element115",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Vice/Motherboard",
+   "source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "source_date": null,
+   "excerpt": "Lazar’s company sells thallium, and the police search was intended to learn more about who he’d sold the material to.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2023-supports-grusch-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2023-supports-grusch-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
+   "notes": ""
+  },
+  {
+   "claim_id": "jeremy-corbell-2023-supports-grusch-program",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "In many cases, the interviewees named authentic USG classified programs well-known and understood to those appropriately accessed to them in the Executive Branch and Legislative Branch; however, the interviewees mistakenly associated these authentic USG programs with alien and extraterrestrial activity.",
+   "notes": "CLASSIFIED_PROGRAM_EXPLANATION: AARO says named programs were real classified USG programs that interviewees misassociated with ET activity. Fits generally; specific programs not named publicly."
+  },
+  {
+   "claim_id": "jeremy-corbell-2024-jellyfish-uap",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement to NewsNation (Sue Gough)",
+   "source_url": "https://www.newsnationnow.com/space/ufo/pentagon-jellyfish-uap-video/",
+   "source_date": "2024-01-10",
+   "excerpt": "do not comment on the authenticity of alleged DOD material that may have been leaked",
+   "notes": "Refusal to confirm or deny, not corroboration. The same statement says AARO will publish case resolutions and methods as cases close."
+  }
+ ],
+ "gaps": [
+  "No primary Corbell X posts captured (x_sources). Need posts from @JeremyCorbell for the April-May 2021 releases with dates.",
+  "Weaponized podcast episodes untranscribed; no exact quotes on Grusch or Jellyfish UAP.",
+  "Jellyfish UAP (Iraq, 2018 per Corbell) and 2024 New Jersey drone claims not covered: no reliable local sources fetched.",
+  "No AARO case resolution for the USS Russell pyramids or USS Omaha sphere in the local corpus; check aaro.mil case library.",
+  "Hunt for the Skinwalker (2018) claims not covered."
+ ]
+}
