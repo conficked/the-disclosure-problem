@@ -1,0 +1,51 @@
+{
+ "generated_at": "2026-11-23T16:30:00Z",
+ "applied": false,
+ "note": "Proposed video_url values for hearings rows. Not applied: data/uap.db is read-only this round; Claude loads after review. Durations and channel verified from the video metadata on 2026-11-23 unless noted.",
+ "rows": [
+  {
+   "hearing_id": "house-oversight-2023-07-26",
+   "field": "video_url",
+   "value": "https://www.youtube.com/watch?v=KQ7Dw-739VY",
+   "duration_s": 9275,
+   "channel": "GOP Oversight (House Committee on Oversight and Accountability, majority)",
+   "publish_date": "2023-07-26",
+   "verified": "YouTube metadata read directly from the watch page. Listed title is 'Subcommittee on National Security, the Border, and Foreign Affairs Hearing'.",
+   "timestamp_note": ""
+  },
+  {
+   "hearing_id": "house-oversight-2024-11-13",
+   "field": "video_url",
+   "value": "https://www.youtube.com/watch?v=kT2iWKZr0qA",
+   "duration_s": 8780,
+   "channel": "GOP Oversight (House Committee on Oversight and Accountability, majority)",
+   "publish_date": "2024-11-13",
+   "verified": "YouTube metadata read directly from the watch page.",
+   "timestamp_note": ""
+  },
+  {
+   "hearing_id": "house-oversight-2025-09-09",
+   "field": "video_url",
+   "value": "https://www.youtube.com/watch?v=LBKRr5OvF6E",
+   "duration_s": 10330,
+   "channel": "GOP Oversight (House Committee on Oversight and Accountability, majority)",
+   "publish_date": "2025-09-10",
+   "verified": "YouTube metadata read directly from the watch page. Uploaded the day after the hearing.",
+   "timestamp_note": ""
+  },
+  {
+   "hearing_id": "sasc-etc-2024-11-19",
+   "field": "video_url",
+   "value": "https://www.senate.gov/isvp/?auto_play=false&comm=armed&poster=https://www.armed-services.senate.gov/assets/images/video-poster.png&filename=armedA111924",
+   "duration_s": null,
+   "channel": "U.S. Senate Committee on Armed Services (senate.gov in-house player)",
+   "publish_date": "2024-11-19",
+   "verified": "Player URL taken from the committee's own hearing page (armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office). The player is JavaScript-driven and exposed no HLS manifest to the page, so duration was not measurable. No official committee YouTube upload found; the only YouTube copies are third-party (Inside The Black Vault, 2093 s, appears trimmed; Congressional Dish, 3188 s).",
+   "timestamp_note": ""
+  }
+ ],
+ "notes": [
+  "No timestamps proposed: none of the four hearings has a claim saying footage was shown that was verified on these videos.",
+  "SASC transcript PDF is already in data/raw/congress/."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "person_id": "christopher-mellon",
+ "prepared_at": "2026-11-23T16:05:00Z",
+ "conventions_note": "Round 4. Evidence rows only; claims array empty; no existing row modified.",
+ "sources_consulted": [
+  {
+   "title": "AARO Historical Record Report Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "National Defense Authorization Act for Fiscal Year 2024, Public Law 118-31",
+   "url": "https://www.congress.gov/118/bills/hr2670/BILLS-118hr2670enr.pdf"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "The claim is about what the UAP Disclosure Act alleges, not about whether the programs exist, so this row supplies the official counter-finding rather than a rebuttal of the statute's text."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": [
+  "2018-princeton-60k: the Princeton radar data and any Navy incident report are unreleased; no primary meets the altitude/speed figures.",
+  "2018-f15-pnw: no USAF or NORAD record of the October 2017 intercept attempt located.",
+  "2018-us-possesses-nothing: negative claim across classified programs, untestable from public records.",
+  "2025-classification-guide: no guide has been released or named publicly.",
+  "2025-biggest-discovery: interpretive, nothing to cite."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "person_id": "jeremy-corbell",
+ "prepared_at": "2026-11-23T16:05:00Z",
+ "conventions_note": "Round 4. Evidence rows only. One proposed change to an existing claim's primary_source_url; nothing applied.",
+ "sources_consulted": [
+  {
+   "title": "Corbell, 'USS OMAHA + TRANSMEDIUM UFOs IN OUR OCEANS', 14 May 2021",
+   "url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos"
+  },
+  {
+   "title": "Corbell, original Omaha footage upload, 14 May 2021",
+   "url": "https://www.youtube.com/watch?v=bTGRK9a-oHQ"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-onibriefing",
+   "relationship": "contextual",
+   "source_kind": "principal_page",
+   "source_title": "Corbell, 'USS OMAHA + TRANSMEDIUM UFOs IN OUR OCEANS'",
+   "source_url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos",
+   "source_date": "2021-05-14",
+   "excerpt": "",
+   "notes": "The principal's own account of how the still reached him, which is the claim's only source in any case. Contextual rather than supporting: a claimant restating his own provenance adds no independent weight. Raw capture in data/raw/news/corbell-transmedium-story-2021-05-14.html."
+  }
+ ],
+ "proposed_changes": [
+  {
+   "target_table": "claims",
+   "claim_id": "jeremy-corbell-2021-omaha-onibriefing",
+   "field": "primary_source_url",
+   "current": "https://globalnews.ca/news/7871671/ufo-video-water-san-diego-california-2019-omaha/",
+   "proposed": "https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos",
+   "rationale": "The claim is about Corbell's own account of the provenance. Under the primary-over-recap rule the principal's page is the primary, and Global News is a recap of it. Does not change status.",
+   "applied": false
+  }
+ ],
+ "gaps": [
+  "jeremy-corbell-2021-funding-independence: a self-description about funding; no financial disclosure or filing exists to test it."
+ ]
+}

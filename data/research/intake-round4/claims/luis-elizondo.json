@@ -1,0 +1,97 @@
+{
+ "person_id": "luis-elizondo",
+ "prepared_at": "2026-11-23T16:05:00Z",
+ "conventions_note": "Round 4. Evidence rows only; claims array empty; no existing row modified.",
+ "sources_consulted": [
+  {
+   "title": "DoD FOIA release 21-FR-0964 (2017 AATIP handoff email), 29 March 2024",
+   "url": "https://documents2.theblackvault.com/documents/dod/21-FR-0964.pdf"
+  },
+  {
+   "title": "AARO Historical Record Report Volume I",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
+  },
+  {
+   "title": "DoD statement on the release of historical Navy videos, 27 April 2020",
+   "url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
+  },
+  {
+   "title": "AARO FY2024 Consolidated Annual Report on UAP",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  },
+  {
+   "title": "AARO Eglin UAP 2 case resolution",
+   "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 21-FR-0964, OUSD(I&S) records",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/21-FR-0964.pdf",
+   "source_date": "2024-03-29",
+   "excerpt": "Per SECDEF's Front Office guidance to you and me, I took the liberty of drafting a memo at the Unclassified level that helps you better assume the new responsibilities for AATIP.",
+   "notes": "The released email from Elizondo to Neill Tipton, dated Monday 25 September 2017 11:23 AM, matches the quoted text. Two pages released; portions withheld under (b)(6). The release letter makes no authenticity disclaimer, so the earlier note in the claims table about the department being unable to validate the material does not appear in this 2024 release."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I, AATIP section",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Unlike AAWSAP, AATIP was never an official DoD program.",
+   "notes": "AARO's account of the program's status conflicts with the claim that AATIP was chartered to collect and analyze UAP. AARO also records that the AATIP name was used after AAWSAP was cancelled. The program's charter documents remain unpublished."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-beyond-real",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Statement by the Department of Defense on the Release of Historical Navy Videos",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "The aerial phenomena observed in the videos remain characterized as \"unidentified.\"",
+   "notes": "The narrow official statement his 'beyond that already' remark rests on: DoD called the videos real and the objects unidentified. It does not say the phenomenon is non-human, which is the stronger reading in the claim."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-observables",
+   "relationship": "contextual",
+   "source_kind": "case_resolution",
+   "source_title": "AARO Eglin UAP 2 case resolution",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+   "source_date": "2024-01-01",
+   "excerpt": "Case Status: Resolved",
+   "notes": "Example of AARO attributing an apparently extraordinary sensor track to a prosaic cause after analysis, which is the mechanism the claim's performance figures would have to survive. AARO has published no case-by-case rebuttal of the composite 6-700 g description."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-simple-explanations-exist",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO resolved 118 cases during the reporting period, all of which resolved to prosaic objects such as various types of balloons, birds, and unmanned aerial systems (UAS).",
+   "notes": "Supports the concession that mundane explanations cover much of the data, which is the verifiable half of his sentence. The report also notes cases that remain unresolved, which is the other half."
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-legacy-program-secrecy",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "The report's finding that reverse-engineering claims are inaccurate, and that the interviewee-named programs were real but misidentified, meets the legacy-program assertion. Because the claim is framed as a program hidden from SECDEF, Congress and the President, no document set can settle it; AARO's finding is the closest official test."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": [
+  "IG complaint reprisal claim (2021-05-03): the complaint document itself was not located in a fetchable form; the two news accounts and the Black Vault archive page do not include the filing.",
+  "imminent-visitors-security-issue: AP's characterization of the book's conclusion has no accompanying data release to test.",
+  "luis-elizondo-2025-paradigm-shift: rhetorical, nothing to cite.",
+  "CBS 60 Minutes broadcast is the venue for four of these claims; no independent record of the AATIP mission figures exists."
+ ]
+}
