@@ -30,7 +30,7 @@ export type RecordFilters = {
 
 const hostedMedia = sql`EXISTS (SELECT 1 FROM record_media rm JOIN media m ON m.id = rm.media_id
   WHERE rm.record_id = ${records.id} AND m.status = 'hosted')`;
-// Embedded third-party videos are neither archived here nor missing, so "not yet archived" means missing only.
+// "Not yet archived" means no hosted copy and at least one missing file; embedded videos are neither.
 const missingMedia = sql`EXISTS (SELECT 1 FROM record_media rm JOIN media m ON m.id = rm.media_id
   WHERE rm.record_id = ${records.id} AND m.status = 'missing')`;
 
@@ -44,7 +44,7 @@ function where(f: RecordFilters): SQL | undefined {
   if (f.decade != null) parts.push(between(records.incidentYear, f.decade, f.decade + 9));
   if (f.redacted != null) parts.push(eq(records.redacted, f.redacted ? 1 : 0));
   if (f.featured != null) parts.push(eq(records.featured, f.featured ? 1 : 0));
-  if (f.hostedMedia != null) parts.push(f.hostedMedia ? hostedMedia : missingMedia);
+  if (f.hostedMedia != null) parts.push(f.hostedMedia ? hostedMedia : sql`NOT ${hostedMedia} AND ${missingMedia}`);
   return parts.length ? and(...parts) : undefined;
 }
 

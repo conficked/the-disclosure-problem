@@ -36,4 +36,5 @@ export const COLLECTIONS: Record<string, { label: string; short: string }> = {
   "navy-2020": { label: "2020 Navy videos (Department of Defense, April 27, 2020)", short: "navy 2020" },
   foia: { label: "FOIA releases (Defense Department records released to requesters)", short: "foia" },
   "outside-official": { label: "Footage published outside official channels (not a government release)", short: "unofficial" },
+  "nara-rg615": { label: "National Archives UAP Records Collection (Record Group 615)", short: "nara rg 615" },
 };

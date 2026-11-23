@@ -9,6 +9,7 @@ const SOURCE: Record<string, string> = {
   "war.gov-bundle": "extracted from the official war.gov release bundle",
   "navair-foia": "downloaded from the NAVAIR FOIA reading room, the Navy's official posting",
   "foia-blackvault": "a Defense Department FOIA release, copied from The Black Vault, the requester's published archive; no official reading-room copy could be reached",
+  "nara-catalog": "downloaded from the National Archives catalog, the official posting of Record Group 615",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 

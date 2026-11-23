@@ -21,6 +21,7 @@ DEFAULT_SRC = str(ROOT.parent / "data" / "uap.db")
 MIGRATION = ROOT / "src" / "db" / "migrations" / "0001_init.sql"
 OVERRIDES = ROOT / "data" / "site" / "overrides.csv"
 SUPPLEMENTAL = ROOT / "data" / "site" / "supplemental_records.json"
+NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
 CHUNK_BYTES = 4_000_000
 
 TITLE_ID = re.compile(r"^\s*([A-Z]{2,10}-UAP-[A-Z]{0,3}\d+[A-Za-z]?)")
@@ -120,6 +121,108 @@ def load_supplemental():
         if s["media"].get("status") == "external" and not s["media"].get("official_url"):
             raise SystemExit(f"supplemental record {s['slug']} is external but has no official_url to embed")
     return items
+
+
+NARA_FILE = {".pdf": ("pdf", "application/pdf"), ".mp4": ("video", "video/mp4"),
+             ".mp3": ("audio_video", "audio/mpeg"), ".wav": ("audio_video", "audio/wav")}
+SLASH_DATE = re.compile(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})\s*$")
+MONTH_DAY_YEAR = re.compile(r"\b([A-Z][a-z]+)\.? (\d{1,2}), (\d{4})")
+MONTH_YEAR_END = re.compile(r"\b([A-Z][a-z]+),? (\d{4})\s*$")
+TITLE_YEAR = re.compile(r"\b(1[89]\d\d|20[0-2]\d)\b")
+FAA_PLACE = re.compile(r"reported (?:in|near) the (.+?) area")
+
+
+def valid_date(y, m, d):
+    try:
+        return datetime(int(y), int(m), int(d)).strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+# NARA leaves the item date empty, so the date comes from the title: for FAA reports it is the event date,
+# for other items the document's own date, which is the closest the catalog gives.
+def nara_title_date(title):
+    if m := SLASH_DATE.search(title):
+        if d := valid_date(m[3], m[1], m[2]):
+            return d, "ok"
+    if found := MONTH_DAY_YEAR.findall(title):
+        mon, day, year = found[-1]
+        if mon.lower() in MONTHS and (d := valid_date(year, MONTHS[mon.lower()], day)):
+            return d, "ok"
+    if (m := MONTH_YEAR_END.search(title)) and m[1].lower() in MONTHS:
+        return f"{m[2]}-{MONTHS[m[1].lower()]:02d}", "partial"
+    if found := TITLE_YEAR.findall(title):
+        return found[-1], "partial"
+    return None, "none"
+
+
+def nara_agency(series):
+    m = re.match(r"Records from (?:the )?(.+?) Relating to", series or "")
+    name = m[1] if m else "National Archives"
+    return {"Federal Bureau of Investigation": "FBI"}.get(name, name)
+
+
+# NARA RG 615, the UAP Records Collection. Items come from nara_items; each hosted file must be listed
+# in nara_media.json with the hash of the copy uploaded to R2, or as "missing" when only NARA's copy is linked.
+def build_nara(src, template):
+    if not NARA_MEDIA.exists():
+        return [], [], [], []
+    hosted = {f["file"]: f for f in json.loads(NARA_MEDIA.read_text())}
+    text = {d["filename"]: d["text_excerpt"] for d in rows(src, "SELECT filename, text_excerpt FROM nara_documents")
+            if len((d["text_excerpt"] or "").strip()) >= 50 and not d["text_excerpt"].startswith("[extract_error")}
+    records, media, record_media, search = [], [], [], []
+    items = rows(src, "SELECT * FROM nara_items WHERE level = 'item' ORDER BY naid")
+    for i, it in enumerate(items):
+        rec = json.loads(it["raw_json"])["record"]
+        objs = json.loads(it["objects_json"])
+        missing = [o["filename"] for o in objs if f"{it['naid']}_{o['filename']}" not in hosted]
+        if missing:
+            raise SystemExit(f"NARA item {it['naid']} has files not in nara_media.json: {missing}")
+        exts = {Path(o["filename"]).suffix.lower() for o in objs}
+        rid, key = 200000 + i, it["uap_id"] or f"NAID-{it['naid']}"
+        date, status = nara_title_date(it["title"])
+        places = [s["heading"] for s in rec.get("subjects") or [] if s.get("authorityType") == "geographicPlaceName"]
+        if not places and (m := FAA_PLACE.search(it["scope"] or "")):
+            places = [m[1]]
+        posted = sorted(o["objectCreatedDate"][:10] for o in rec.get("digitalObjects") or [] if o.get("objectCreatedDate"))
+        records.append({
+            **{k: None for k in template},
+            "id": rid,
+            "slug": "nara-" + re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-"),
+            "record_key": key,
+            "record_id_raw": it["uap_id"],
+            "title": it["title"],
+            "type": "VID" if ".mp4" in exts else "AUD" if exts & {".mp3", ".wav"} else "PDF",
+            "agency": nara_agency(it["series_title"]),
+            "release_tranche": None,
+            "release_date": posted[0] if posted else None,
+            "incident_date_published": None,
+            "incident_date": date,
+            "incident_year": int(date[:4]) if date else None,
+            "incident_date_status": status,
+            "location": "; ".join(places) or None,
+            "redacted": 0,
+            "featured": 0,
+            "description": it["scope"] or None,
+            "official_url": f"https://catalog.archives.gov/id/{it['naid']}",
+            "collection": "nara-rg615",
+        })
+        for j, o in enumerate(objs):
+            f = hosted[f"{it['naid']}_{o['filename']}"]
+            kind, mime = NARA_FILE[Path(o["filename"]).suffix.lower()]
+            mid = 200000 + len(media)
+            media.append({
+                "id": mid, "media_key": key, "filename": o["filename"], "tranche": None, "kind": kind, "mime": mime,
+                "bytes": f.get("bytes"), "sha256": f.get("sha256"), "path": f.get("path"), "github_release_url": None,
+                "official_url": o["url"], "status": f.get("status", "hosted"),
+                "source_kind": "nara-catalog" if f.get("status", "hosted") == "hosted" else "missing",
+                "notes": f.get("notes"),
+                "duration_s": f.get("duration_s"),
+            })
+            record_media.append({"record_id": rid, "media_id": mid, "role": "primary" if j == 0 else "variant"})
+            if t := text.get(f"{it['naid']}_{o['filename']}"):
+                search.append({"kind": "document", "ref": records[-1]["slug"], "title": o["filename"], "body": t})
+    return records, media, record_media, search
 
 
 def rows(src, sql):
@@ -273,11 +376,17 @@ def build_records_and_media(src, dvids_ids):
         record_media.append({"record_id": s["id"], "media_id": m["id"], "role": "primary"})
         via["supplemental"] += 1
 
+    nara_records, nara_media, nara_links, nara_search = build_nara(src, records[0])
+    records += nara_records
+    media += nara_media
+    record_media += nara_links
+    via["nara"] = len(nara_media)
+
     slugs = Counter(r["slug"] for r in records)
     dupes = [s for s, n in slugs.items() if n > 1]
     if dupes:
         raise SystemExit(f"duplicate slugs: {dupes}")
-    return records, media, record_media, dict(via), incident_fixes
+    return records, media, record_media, dict(via), incident_fixes, nara_search
 
 
 def build_documents(src):
@@ -426,7 +535,7 @@ def main():
     dst.executescript(MIGRATION.read_text())
 
     dvids = build_dvids(src)
-    records, media, record_media, via, incident_fixes = build_records_and_media(src, {d["id"] for d in dvids})
+    records, media, record_media, via, incident_fixes, nara_search = build_records_and_media(src, {d["id"] for d in dvids})
     docs, doc_links = build_documents(src)
     people = rows(src, "SELECT * FROM people ORDER BY person_id")
     hearings = rows(src, "SELECT * FROM hearings ORDER BY hearing_date")
@@ -446,7 +555,7 @@ def main():
                           "FROM x_sources ORDER BY post_id")
     claim_stats, claim_records = build_claim_derived(claims, evidence, records)
     releases = build_releases(records, media)
-    search = build_search(records, docs, doc_links, claims, findings, people, hearings)
+    search = build_search(records, docs, doc_links, claims, findings, people, hearings) + nara_search
 
     tables = {
         "dvids": dvids, "records": records, "media": media, "record_media": record_media,
@@ -467,6 +576,7 @@ def main():
         "source_db_sha256": source_sha,
         "record_count": str(len(records)),
         "tranche_record_count": str(sum(1 for r in records if r["release_tranche"] is not None)),
+        "nara_record_count": str(sum(1 for r in records if r["collection"] == "nara-rg615")),
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],
         "incident_dates_corrected": str(incident_fixes),

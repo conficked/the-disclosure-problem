@@ -40,8 +40,9 @@ export default async function RecordPage({ params }: Params) {
     ...(r.recordIdRaw && r.recordIdRaw !== r.recordKey ? [["published id", r.recordIdRaw] as [string, React.ReactNode]] : []),
     ["agency", r.agency],
     ["type", r.type?.toLowerCase()],
-    ["released", <>{releaseLink} · {r.releaseDate}</>],
-    ["incident", formatIncidentDate(r)],
+    ["released", <>{releaseLink}{r.releaseDate ? <> · {r.releaseDate}</> : null}</>],
+    // NARA gives no event date; the date on these records is the one in the item's title.
+    [r.collection === "nara-rg615" ? "dated" : "incident", formatIncidentDate(r)],
     ["location", r.location],
     ["redactions", r.redacted ? <><Redacted width={4} label="redacted" /> marked as redacted</> : "none marked"],
     ["pdf pairing", r.pdfPairing],
@@ -68,7 +69,7 @@ export default async function RecordPage({ params }: Params) {
               {yt && m.officialUrl ? (
                 <YouTubeEmbed id={yt} title={label} url={m.officialUrl} />
               ) : !src ? (
-                <NotArchived officialUrl={m.officialUrl} />
+                <NotArchived officialUrl={m.officialUrl} note={m.notes} />
               ) : m.kind === "pdf" ? (
                 <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />
               ) : m.kind === "image" ? (
