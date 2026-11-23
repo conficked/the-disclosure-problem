@@ -1,23 +1,31 @@
 "use client";
-import Link, { useLinkStatus } from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 
-function Label({ children }: { children: React.ReactNode }) {
-  const { pending } = useLinkStatus();
-  return <span className={pending ? "pending" : undefined}>{children}</span>;
-}
-
-// Client-side navigation with a pending state, so a tap responds before the next page arrives.
-// Prefetching starts on press or hover only: viewport prefetch would render every nav page on
-// every page view.
+// A plain link (full page load) that marks itself pending on tap, so the tap registers visibly
+// while the next page loads. Client-side routing is avoided here: on some phones it swallowed taps.
 export function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
   const path = usePathname();
-  const router = useRouter();
+  const [pending, setPending] = useState(false);
   const current = path === href || path.startsWith(`${href}/`);
-  const warm = () => router.prefetch(href);
+
+  useEffect(() => {
+    // Pages restored from the back/forward cache keep their state; clear the pending mark.
+    const reset = () => setPending(false);
+    window.addEventListener("pageshow", reset);
+    return () => window.removeEventListener("pageshow", reset);
+  }, []);
+
   return (
-    <Link href={href} prefetch={false} onPointerDown={warm} onMouseEnter={warm} aria-current={current ? "page" : undefined}>
-      <Label>{children}</Label>
-    </Link>
+    <a
+      href={href}
+      aria-current={current ? "page" : undefined}
+      className={pending ? "pending" : undefined}
+      onClick={(e) => {
+        if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) setPending(true);
+      }}
+    >
+      {children}
+    </a>
   );
 }
