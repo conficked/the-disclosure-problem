@@ -5,7 +5,7 @@ import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
 import { VerdictBadge } from "@/components/VerdictBadge";
 import { getDb } from "@/db/client";
-import { formatBytes, formatCount, pad2 } from "@/lib/format";
+import { pad2 } from "@/lib/format";
 import { claimScoreboard, recentClaims } from "@/lib/queries/claims";
 import { recentFindings } from "@/lib/queries/findings";
 import { listHearings } from "@/lib/queries/hearings";
@@ -33,7 +33,6 @@ export default async function Home() {
 
   const byType = new Map<string, RecordListItem[]>();
   for (const r of records) byType.set(r.type ?? "other", [...(byType.get(r.type ?? "other") ?? []), r]);
-  const total = releases.reduce((s, r) => s + r.recordCount, 0);
 
   const feed: FeedItem[] = [
     ...claims.map((c) => ({
@@ -48,27 +47,14 @@ export default async function Home() {
 
   return (
     <main>
+      <h1 className="sr-only">the disclosure problem</h1>
       <div className="hero">
         {feature ? <Featured record={feature} /> : null}
         <DecadeBars decades={perDecade.decades} undated={perDecade.undated} />
       </div>
 
-      <div className="log">
-        <span className="k">release log</span>
-        <h1 className="big">tranche {pad2(latest.tranche)} · {latest.releaseDate}</h1>
-        <table>
-          <tbody>
-            <tr><td>records added</td><td>{latest.recordCount}</td></tr>
-            <tr><td>on file</td><td>{formatCount(total)} across {releases.length} tranches</td></tr>
-            <tr><td>hosted</td><td>{formatBytes(latest.hostedMediaBytes)} this tranche</td></tr>
-            <tr><td>not yet archived</td><td>{latest.missingMediaCount ? `${latest.missingMediaCount} files, official copy linked` : "none"}</td></tr>
-            <tr><td>claims on the board</td><td>{score.total}</td></tr>
-          </tbody>
-        </table>
-        <a className="log-all" href="/releases">all {releases.length} releases →</a>
-      </div>
-
-      <Section n={1} title="latest release" id="latest" aside={<a href={`/releases/${latest.tranche}`}>tranche {pad2(latest.tranche)} ledger</a>}>
+      <Section n={1} title={`latest release · tranche ${pad2(latest.tranche)} · ${latest.releaseDate}`} id="latest"
+        aside={<><a href={`/releases/${latest.tranche}`}>tranche ledger</a> · <a href="/releases">all {releases.length} releases</a></>}>
         {[...byType].map(([type, rows]) => (
           <RecordLedger key={type} caption={`${type.toLowerCase()} · ${rows.length}`} rows={rows} />
         ))}

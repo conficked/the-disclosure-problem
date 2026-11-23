@@ -62,8 +62,9 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 
 .ascii { line-height: 1.2; margin: 0; }
 
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 48px; align-items: start; padding: 36px 0 28px; }
-.hero .k, .log .k { color: var(--dim); letter-spacing: .3em; font-size: 11px; display: block; margin-bottom: 12px; }
+.hero .k { color: var(--dim); letter-spacing: .3em; font-size: 11px; display: block; margin-bottom: 12px; }
 .feature { display: grid; grid-template-columns: minmax(120px, 220px) minmax(0, 1fr); gap: 0 24px; align-items: start; }
 .feature .k { grid-column: 1 / -1; }
 .feature-img { display: block; border: 1px solid var(--faint); background: #0b0b0a; aspect-ratio: 3 / 4; overflow: hidden; }
@@ -86,10 +87,6 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 .decades .bars a.row:hover, .decades .bars a.row:focus-visible { color: var(--scope); }
 .decades .bars .row.dim { color: var(--dim); }
 .decades-note { font-size: 11px; color: var(--dim); margin: 10px 0 0; max-width: 40ch; line-height: 1.5; }
-.log { font-size: 12px; color: var(--mid); letter-spacing: .04em; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 48px; align-items: start; border-top: 1px solid var(--faint); padding: 20px 0 8px; }
-.log .k { grid-column: 1 / -1; }
-.log .big { color: var(--ink); font-size: 22px; letter-spacing: .02em; line-height: 1.25; display: block; margin: 0 0 18px; font-weight: 400; }
-.log table { border-collapse: collapse; } .log td { padding: 2px 18px 2px 0; vertical-align: top; } .log td:first-child { color: var(--dim); white-space: nowrap; }
 
 .btn[aria-pressed="false"] { color: var(--dim); }
 .btn[aria-pressed="true"] { color: var(--ink); }
@@ -107,7 +104,6 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 .score-people .mix { font-size: 12px; color: var(--mid); }
 .score-people .mix a { border: 0; color: var(--mid); margin-right: 1.4ch; } .score-people .mix a:hover { color: var(--ink); }
 .score-note { font-size: 12px; color: var(--dim); margin: 22px 0 0; }
-.log-all { grid-column: 2; justify-self: start; margin-top: 12px; font-size: 12px; }
 
 .crumbs { padding-top: 24px; font-size: 12px; letter-spacing: .04em; }
 .crumbs a { color: var(--mid); border-bottom-color: var(--faint); }
@@ -257,8 +253,6 @@ details[open] summary h2::after { content: "-"; }
   .feature-img { aspect-ratio: auto; height: 240px; margin-bottom: 16px; }
   .feature h2 { font-size: 17px; }
   .decades .bars { line-height: 2.2; }
-  .log { grid-template-columns: minmax(0, 1fr); }
-  .log-all { grid-column: 1; }
   .score-people { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
   .score-people .sbar, .score-people .mix { grid-column: 1 / -1; }
   .score-people .mix { margin-bottom: 12px; }
