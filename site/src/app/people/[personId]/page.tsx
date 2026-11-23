@@ -32,7 +32,7 @@ export default async function PersonPage({ params }: Params) {
           <tr><th scope="row">roles</th><td>{p.roles.split(",").map((r) => r.trim().replace(/_/g, " ")).join(", ")}</td></tr>
           {p.affiliation ? <tr><th scope="row">affiliation</th><td>{p.affiliation}</td></tr> : null}
           {p.xHandle ? <tr><th scope="row">x</th><td><a href={`https://x.com/${p.xHandle}`} rel="noreferrer">@{p.xHandle}</a></td></tr> : null}
-          <tr><th scope="row">source</th><td><a href={p.primarySourceUrl} rel="noreferrer">primary source for this entry</a></td></tr>
+          <tr><th scope="row">source</th><td><a href={p.primarySourceUrl} rel="noreferrer">source for this entry</a></td></tr>
         </tbody>
       </table>
       {p.notes ? <p className="notes">{p.notes}</p> : null}

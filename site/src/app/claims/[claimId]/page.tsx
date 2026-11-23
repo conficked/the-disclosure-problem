@@ -54,7 +54,7 @@ export default async function ClaimPage({ params }: Params) {
         </footer>
       </blockquote>
       <p className="source-line">
-        <span className="dim">primary source</span> <a href={c.primarySourceUrl} rel="noreferrer">{c.primarySourceTitle ?? host(c.primarySourceUrl)}</a>
+        <span className="dim">source</span> <a href={c.primarySourceUrl} rel="noreferrer">{c.primarySourceTitle ?? host(c.primarySourceUrl)}</a>
         {c.claimType ? <span className="dim"> · {c.claimType.split(",").map((t) => label(t.trim())).join(", ")}</span> : null}
       </p>
       {appearances.length ? (

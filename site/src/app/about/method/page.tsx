@@ -27,7 +27,7 @@ export default async function MethodPage() {
       <p className="lede">how {SITE_NAME} collects, checks, and labels what it shows, and where it falls short. open any section.</p>
 
       <Block n={1} title="sources and access" id="sources" open>
-        <p>records come from the U.S. government's PURSUE releases on war.gov/UFO: {meta.tranche_record_count} records across {meta.latest_tranche} tranches, the latest published {meta.latest_release_date}, plus the three Navy videos (FLIR1, GIMBAL, GOFAST) the Department of Defense released on April 27, 2020, kept as their own collection outside the tranches. claims, people, hearings, and official findings come from a separate research dataset (Atlas). every entry links to its primary source.</p>
+        <p>records come from the U.S. government's PURSUE releases on war.gov/UFO: {meta.tranche_record_count} records across {meta.latest_tranche} tranches, the latest published {meta.latest_release_date}, plus the three Navy videos (FLIR1, GIMBAL, GOFAST) the Department of Defense released on April 27, 2020, kept as their own collection outside the tranches. claims, people, hearings, and official findings are compiled by the project from hearing transcripts, official reports, FOIA releases, and on-the-record statements. every entry links to its source. where the original isn't reachable, the site links the best available copy (a news report, a FOIA mirror, or an archive capture) and names it.</p>
         <p>the site republishes government records and links to everything else. press articles, archive pages, and raw social-media captures are not republished; posts on X appear as their text plus a link.</p>
       </Block>
 
