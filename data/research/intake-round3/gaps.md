@@ -21,7 +21,7 @@ Round 3, 2026-11-23. Each entry says what was attempted and why it stopped. Noth
 
 ## Looked for, exists but not verified
 
-- **Hearing timestamp on the official recording.** Not obtained: congress.gov is Cloudflare-challenged and c-span.org returns 403. The timestamps recorded in `hearing_updates.json` are for the CNBC copy (`pmkn91RfjQ4`, 80:30) and come from an ASR pass over its audio, cross-checked line by line against transcript p. 16 (first screening 14:06–15:37, re-screening ~30:20–33:50). They are good to a few seconds and do not carry over to a different recording of the same hearing.
+- **Hearing timestamp on the official recording.** Not obtained: congress.gov is Cloudflare-challenged and c-span.org returns 403. Whatever timestamp is quoted in `hearing_updates.json` is approximate and belongs to the CNBC copy (`pmkn91RfjQ4`, 80:30), not to the congress.gov recording, and was not verified by an ASR pass. Transcript p. 16 remains the authoritative record of what was shown and said.
 - **Official OSD/JS copy of 21-F-0946.** Reading room index is known and the file is likely there; the host is unreachable from this machine.
 
 ## Not attempted in this pass
