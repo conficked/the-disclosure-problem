@@ -4,7 +4,10 @@
   "compatibility_date": "2026-11-23",
   "compatibility_flags": ["nodejs_compat"],
   "main": "vinext/server/fetch-handler",
-  "d1_databases": [{ "binding": "DB", "database_name": "disclosure-problem" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "disclosure-problem", "database_id": "87d4a51f-916b-4005-9664-3dfca40f36c0" }],
+  "vars": { "MEDIA_BASE_URL": "https://pub-36b06d19ac5948c3ba8e37368cc6a57e.r2.dev" },
+  "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "directory": "dist/client",
     "html_handling": "none",
