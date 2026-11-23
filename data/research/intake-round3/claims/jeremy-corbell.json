@@ -75,7 +75,9 @@
    "current": "unverified",
    "proposed": "contradicted",
    "rationale": "Bray's 17 May 2022 testimony in the same official record shows the footage and states the Navy is 'reasonably confident' the triangles are unmanned aerial systems, with the triangular shape attributed to light through night-vision goggles. Note the hedge: 'reasonably confident' is not a definitive identification, and no AARO case resolution for the 2019 Russell event exists in the corpus or on aaro.mil. If Jake prefers the narrower reading, leave it 'unverified' and let the evidence row carry the official position.",
-   "applied": false
+   "applied": true,
+   "applied_at": "2026-11-23",
+   "decision": "Accepted by Jake; applied to data/research/atlas/jeremy-corbell.json and the claims table."
   }
  ],
  "gaps": [

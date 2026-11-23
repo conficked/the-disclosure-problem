@@ -76,8 +76,8 @@
    "primary_source_url": "https://www.businessinsider.com/pentagon-confirms-ufo-video-real-taken-by-us-navy-cnn-2021-4",
    "primary_source_title": "Business Insider (Pentagon confirms video)",
    "claim_type": "sensor_data,prosaic_explanation",
-   "verification_status": "unverified",
-   "verification_notes": "Provenance confirmed; anomalous nature not established. A documented optical explanation exists (bokeh through a triangular aperture of night-vision optics, with flashing consistent with aircraft navigation lights), from analyst Mick West as reported by the San Diego Union-Tribune. No AARO case resolution for this event in the local corpus.",
+   "verification_status": "contradicted",
+   "verification_notes": "Contradicted by the official record: on 17 May 2022 Deputy Director of Naval Intelligence Scott Bray showed this footage to the House Intelligence subcommittee and said the Navy is 'reasonably confident' the triangles correlate to unmanned aerial systems, with the triangular shape caused by light passing through night-vision goggles (transcript p. 16). The identification is hedged ('reasonably confident'), and AARO has published no case resolution for the July 2019 USS Russell event. Provenance is separately confirmed (DoD said Navy personnel took the imagery). An independent analysis (Mick West, via the San Diego Union-Tribune) reached the same night-vision bokeh explanation.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
