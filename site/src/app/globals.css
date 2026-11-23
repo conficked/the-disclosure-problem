@@ -43,6 +43,9 @@ main, .top, .foot { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .top nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .top nav a { color: var(--mid); border-bottom-color: var(--faint); }
 .top nav a:hover, .top nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.top nav a:active { color: var(--ink); }
+.top nav .pending { color: var(--ink); animation: navpending 0.8s steps(2) infinite; }
+@keyframes navpending { 50% { opacity: 0.35; } }
 
 .block { padding: 28px 0; border-top: 1px solid var(--faint); }
 .block:first-of-type { border-top: 0; }
@@ -220,6 +223,9 @@ details[open] summary h2::after { content: "-"; }
 }
 
 @media (max-width: 760px) {
+  .top nav { gap: 0 18px; margin: 2px 0 6px; }
+  .top nav a { display: inline-block; padding: 10px 0; line-height: 1.2; border-bottom: 0; }
+  .top nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
   .hits li.hit-media { grid-template-columns: 112px minmax(0, 1fr); gap: 10px; }
   .vgrid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px 12px; }
   body { font-size: 13px; }
