@@ -47,7 +47,7 @@ documents/               Extracted PDFs and images (not committed)
 - `documents` — extracted PURSUE files: filename, path, bytes, SHA-256, page count, text excerpt.
 - `record_documents` — record to document join.
 - `dvids_assets` — DVIDS metadata for PURSUE-linked videos, including MP4 URL and size.
-- `media_assets` — public copies of official PURSUE media (bytes, SHA-256, R2 URL, GitHub Releases URL). Loaded from `data/media/manifest.csv` by `scripts/migrate_media_assets.py`. Additive; it does not change `records`, `documents`, `record_documents`, or `dvids_assets`. 39 official PDFs are listed but not yet hosted (no size-matched copy at archive time). `NASA-UAP-D024.mp4` is on R2 only, because it exceeds the GitHub Releases 2 GiB limit.
+- `media_assets` — public copies of official PURSUE media (bytes, SHA-256, R2 URL, GitHub Releases URL). Loaded from `data/media/manifest.csv` by `scripts/migrate_media_assets.py`. Additive; it does not change `records`, `documents`, `record_documents`, or `dvids_assets`. All 521 manifest rows are hosted on R2; 520 also have GitHub Releases copies (`NASA-UAP-D024.mp4` is R2-only because it exceeds the 2 GiB GitHub limit). `NASA-UAP-D024.mp4` is on R2 only, because it exceeds the GitHub Releases 2 GiB limit.
 - `dvids_search` — additional DVIDS items found by keyword search.
 - `aaro_documents`, `aaro_media` — AARO PDFs and referenced media.
 - `fbi_documents` — FBI Vault UFO parts, page counts, text.
