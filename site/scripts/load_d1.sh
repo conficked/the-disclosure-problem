@@ -26,8 +26,19 @@ python3 -I - "$MIGRATION" "$SUMMARIES" "$TMP" <<'PY'
 import json, re, sys
 from pathlib import Path
 migration, summaries, tmp = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
-tables = re.findall(r"CREATE (?:VIRTUAL )?TABLE (\w+)", migration.read_text())
-(tmp / "000_drop.sql").write_text("PRAGMA defer_foreign_keys = true;\n" + "".join(f"DROP TABLE IF EXISTS {t};\n" for t in reversed(tables)))
+schema = migration.read_text()
+tables = re.findall(r"CREATE (?:VIRTUAL )?TABLE (\w+)", schema)
+refs = {m.group(1): set(re.findall(r"REFERENCES (\w+)", m.group(2)))
+        for m in re.finditer(r"CREATE (?:VIRTUAL )?TABLE (\w+)(.*?)(?=CREATE (?:VIRTUAL )?TABLE |\Z)", schema, re.S)}
+# Remote D1 rejects dropping a table that rows elsewhere still reference, even with deferred keys,
+# so drop every referencing table before the table it points to (creation order alone is not enough).
+order = []
+def visit(t):
+    if t in order: return
+    for child in (c for c in tables if t in refs.get(c, ())): visit(child)
+    order.append(t)
+for t in reversed(tables): visit(t)
+(tmp / "000_drop.sql").write_text("PRAGMA defer_foreign_keys = true;\n" + "".join(f"DROP TABLE IF EXISTS {t};\n" for t in order))
 lit = lambda v: "NULL" if v is None else "'" + str(v).replace("'", "''") + "'"
 cols = ["subject_type", "subject_id", "summary", "model", "generated_at", "source_hash", "scope", "status"]
 out = []
