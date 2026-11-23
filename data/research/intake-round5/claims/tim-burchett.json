@@ -1,0 +1,26 @@
+{
+ "person_id": "tim-burchett",
+ "prepared_at": "2026-11-23T17:25:00Z",
+ "conventions_note": "Round 5. Evidence row for the hearing exchange; claims array empty.",
+ "sources_consulted": [
+  {
+   "title": "DIA DIRD: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
+   "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237647/"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "hearing-2023-07-26-burchett-dird-entered",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DIA Defense Intelligence Reference Document: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237647/",
+   "source_date": null,
+   "excerpt": "",
+   "notes": "DIA hosts this DIRD in its own reading room, so the document read into the hearing record is an agency product that exists independently of the hearing. Establishes the artifact, not the physics."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": []
+}

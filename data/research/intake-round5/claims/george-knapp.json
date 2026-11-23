@@ -1,0 +1,26 @@
+{
+ "person_id": "george-knapp",
+ "prepared_at": "2026-11-23T17:25:00Z",
+ "conventions_note": "Round 5. Evidence rows only; claims array empty; nothing applied.",
+ "sources_consulted": [
+  {
+   "title": "DIA FOIA reading room (AAWSAP DIRD set)",
+   "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "DIA FOIA reading room, AAWSAP Defense Intelligence Reference Documents (35 titles)",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/",
+   "source_date": null,
+   "excerpt": "Defense_Intelligence_Reference_Document_... (35 titles listed)",
+   "notes": "DIA publishes the DIRD set from its own reading room: 35 titles on propulsion, materials, cloaking, biology and related topics. That directly supports the 'dozens of technical reports' half of the claim. It says nothing about whether the work was valuable, which is the evaluative half."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": []
+}

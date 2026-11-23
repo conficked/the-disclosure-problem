@@ -1,0 +1,36 @@
+{
+ "person_id": "luis-elizondo",
+ "prepared_at": "2026-11-23T17:25:00Z",
+ "conventions_note": "Round 5. Evidence rows only; claims array empty; nothing applied.",
+ "sources_consulted": [
+  {
+   "title": "DIA FOIA reading room, AAWSAP/Advanced Aerospace section",
+   "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/"
+  },
+  {
+   "title": "DIA AAWSAP Statement of Work (FileId 237630)",
+   "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237630/"
+  },
+  {
+   "title": "DIA Aerospace Contract Status, Bigelow Aerospace Advanced Space Studies (FileId 237642)",
+   "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237642/"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
+   "relationship": "official_finding",
+   "source_kind": "foia",
+   "source_title": "DIA FOIA reading room: AAWSAP Statement of Work and Bigelow Aerospace Advanced Space Studies contract status",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237630/",
+   "source_date": null,
+   "excerpt": "",
+   "notes": "DIA's own reading room publishes the AAWSAP statement of work and the Bigelow Aerospace Advanced Space Studies contract status documents for the same programme. That establishes AAWSAP as a real DIA contract effort that a later office could be a successor to. It does not establish that Elizondo preceded it, worked in it, or that any material of unknown origin was collected."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": [
+  "luis-elizondo-2024-managed-white-house-sap: DIA's U-09-2660CE special-access-program review concerns the AAWSAP SAP request, not a White House-managed SAP, and does not name Elizondo. No row written."
+ ]
+}
