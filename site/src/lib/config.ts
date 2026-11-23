@@ -32,9 +32,20 @@ export const NAV = [
 ] as const;
 
 // Official releases archived alongside the PURSUE tranches. Records in a collection have no tranche.
-export const COLLECTIONS: Record<string, { label: string; short: string }> = {
+// `held`: catalogue-only collections, whose files stay with that archive. `dated`: the date is the document's, not an incident's.
+export const COLLECTIONS: Record<string, { label: string; short: string; held?: string; heldLink?: string; dated?: boolean }> = {
   "navy-2020": { label: "2020 Navy videos (Department of Defense, April 27, 2020)", short: "navy 2020" },
   foia: { label: "FOIA releases (Defense Department records released to requesters)", short: "foia" },
   "outside-official": { label: "Footage published outside official channels (not a government release)", short: "unofficial" },
-  "nara-rg615": { label: "National Archives UAP Records Collection (Record Group 615)", short: "nara rg 615" },
+  "nara-rg615": { label: "National Archives UAP Records Collection (Record Group 615)", short: "nara rg 615", dated: true },
+  "cia-ufo": { label: "CIA FOIA reading room: UFOs: Fact or Fiction?", short: "cia ufo", dated: true },
+  "uk-mod": {
+    label: "UK National Archives UFO files (Ministry of Defence and Air Ministry)", short: "uk mod", dated: true,
+    held: "this file is held at The National Archives (UK) and is not copied here.", heldLink: "catalogue entry",
+  },
+  "ca-lac": {
+    label: "Library and Archives Canada UFO files (from LAC's 2005 exhibit)", short: "canada lac",
+    held: "this document is held at Library and Archives Canada and is not copied here.",
+    heldLink: "archived copy of LAC's exhibit page",
+  },
 };

@@ -40,7 +40,7 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   return (
     <main>
       <h1 className="page-h">records</h1>
-      <p className="lede">every record in the PURSUE releases, plus the three Navy videos released in 2020, Defense Department FOIA releases, and footage published outside official channels, each labeled with where it came from. ids are derived and dates corrected where needed. filters stack; the url keeps them.</p>
+      <p className="lede">every record in the PURSUE releases, plus the three Navy videos released in 2020, the National Archives' UAP records collection, the CIA reading room's UFO collection, Defense Department FOIA releases, footage published outside official channels, and catalogue entries for UK and Canadian government UFO files, each labeled with where it came from. ids are derived and dates corrected where needed. filters stack; the url keeps them.</p>
       <div className="facets">
         <Facet name="tranche" label="tranche" sp={sp} path="/records"
           options={[...releases].reverse().map((r) => ({ value: r.tranche, label: pad2(r.tranche), n: r.recordCount }))} />

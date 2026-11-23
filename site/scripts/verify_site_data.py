@@ -10,11 +10,13 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 1245
+EXPECT_RECORDS = 2240
+# Catalogue-only collections: the files stay with the UK and Canadian archives, so these records have no media.
+HELD_ELSEWHERE = 752
 EXPECT_CLAIMS = 239
 EXPECT_EVIDENCE = 206
-EXPECT_MEDIA = 1250
-EXPECT_MEDIA_HOSTED = 1246
+EXPECT_MEDIA = 1493
+EXPECT_MEDIA_HOSTED = 1489
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")
@@ -34,11 +36,15 @@ def check(build):
     expect(one("SELECT count(*) FROM records") == EXPECT_RECORDS, "records count")
     expect(one("SELECT count(*) FROM records WHERE slug IS NULL") == 0, "null slugs")
     expect(one("SELECT count(DISTINCT slug) FROM records") == EXPECT_RECORDS, "slugs not unique")
-    expect(one("SELECT count(*) FROM records WHERE id NOT IN (SELECT record_id FROM record_media)") == 0,
-           "records without media link")
+    expect(one("SELECT count(*) FROM records WHERE id NOT IN (SELECT record_id FROM record_media) "
+               "AND collection NOT IN ('uk-mod', 'ca-lac')") == 0, "records without media link")
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac') AND official_url IS NULL") == 0,
+           "catalogue-only records need a link")
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac')") == HELD_ELSEWHERE,
+           "catalogue-only record count")
     expect(one("SELECT count(*) FROM media WHERE id NOT IN (SELECT media_id FROM record_media)") == 0,
            "media without record link")
-    expect(one("SELECT count(*) FROM record_media WHERE role = 'primary'") >= EXPECT_RECORDS,
+    expect(one("SELECT count(*) FROM record_media WHERE role = 'primary'") >= EXPECT_RECORDS - HELD_ELSEWHERE,
            "every record needs a primary media row")
 
     expect(one("SELECT count(*) FROM records WHERE incident_date_status = 'pivot_fixed'") == EXPECT_INCIDENT_FIXES,

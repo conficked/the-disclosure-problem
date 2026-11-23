@@ -10,6 +10,7 @@ const SOURCE: Record<string, string> = {
   "navair-foia": "downloaded from the NAVAIR FOIA reading room, the Navy's official posting",
   "foia-blackvault": "a Defense Department FOIA release, copied from The Black Vault, the requester's published archive; no official reading-room copy could be reached",
   "nara-catalog": "downloaded from the National Archives catalog, the official posting of Record Group 615",
+  "cia-wayback": "fetched from an Internet Archive capture of the CIA reading room's own file, matched to the CIA's listed size and page count and to the capture's checksum, because cia.gov blocks automated downloads",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 

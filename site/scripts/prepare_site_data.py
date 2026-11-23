@@ -22,6 +22,8 @@ MIGRATION = ROOT / "src" / "db" / "migrations" / "0001_init.sql"
 OVERRIDES = ROOT / "data" / "site" / "overrides.csv"
 SUPPLEMENTAL = ROOT / "data" / "site" / "supplemental_records.json"
 NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
+CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
+ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 CHUNK_BYTES = 4_000_000
 
 TITLE_ID = re.compile(r"^\s*([A-Z]{2,10}-UAP-[A-Z]{0,3}\d+[A-Za-z]?)")
@@ -225,6 +227,86 @@ def build_nara(src, template):
     return records, media, record_media, search
 
 
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def span_date(start, end):
+    if not start:
+        return None, "none"
+    if start == end or not end:
+        return start, "ok"
+    if start[:7] == end[:7]:
+        return start[:7], "partial"
+    return start[:4], "partial"
+
+
+# Round-5 catalogue rows. CIA files are hosted (Internet Archive copies matched to the CIA's listed size,
+# checksum and pages; see cia_media.json). UK and Canadian files stay with those governments: the records
+# carry the catalogue description and link, and no media rows.
+def build_foreign(template):
+    if not ROUND5.exists():
+        return [], [], []
+    rows5 = [json.loads(l) for l in ROUND5.read_text().splitlines() if l.strip()]
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+
+    hosted = {f["doc"]: f for f in json.loads(CIA_MEDIA.read_text())} if CIA_MEDIA.exists() else {}
+    for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "cia-ufo"):
+        doc = re.search(r"DOC_(\d+)\.pdf", r["file_url"])[1]
+        f = hosted.get(doc)
+        if not f:
+            raise SystemExit(f"CIA document {doc} is not in cia_media.json")
+        rid = 300000 + i
+        desc = f"CIA FOIA reading room document {doc}, {f['pages']} pages, from the collection 'UFOs: Fact or Fiction?'."
+        if dup := re.search(r"maybe records (\S+)", r.get("possible_duplicate_of") or ""):
+            desc += f" Possibly the same document as record {dup[1]}, from a different file."
+        records.append({**base, "id": rid, "slug": f"cia-{doc}", "record_key": f"CIA-{doc}", "title": r["title"],
+                        "type": "PDF", "agency": "CIA", "incident_date_status": "none", "description": desc,
+                        "official_url": r["url"], "collection": "cia-ufo"})
+        mid = 300000 + len(media)
+        media.append({"id": mid, "media_key": f"CIA-{doc}", "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": r["file_url"], "status": "hosted",
+                      "source_kind": "cia-wayback", "notes": f.get("notes"), "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": mid, "role": "primary"})
+
+    for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "uk-mod"):
+        date, status = span_date(r["date"], r.get("date_end"))
+        opened = re.match(r"(\d{2})/(\d{2})/(\d{4})", r.get("opening_date") or "")
+        # Closed files carry their scheduled opening date, which has not happened yet.
+        closed = r["closure_status"] == "D" or (opened and int(opened[3]) > datetime.now().year)
+        access = (f"Closed: The National Archives lists this file as not open to the public until {opened[3]}."
+                  if closed and opened else "Closed: The National Archives lists this file as not yet open." if closed
+                  else "Digitised by The National Archives." if r["digitised"]
+                  else "Not digitised; the paper file is at The National Archives, Kew.")
+        if closed:
+            opened = None
+        title = r["title"] if len(r["title"]) <= 160 else r["title"][:r["title"].rfind(" ", 0, 157)] + "…"
+        agency = None if re.match(r"^[A-Z]{2,4}/", r["agency"]) else r["agency"]
+        records.append({**base, "id": 310000 + i, "slug": "uk-" + slugify(r["catalog_ref"]),
+                        "record_key": r["catalog_ref"], "title": title, "type": "FILE", "agency": agency,
+                        "release_date": valid_date(opened[3], opened[2], opened[1]) if opened else None,
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": status,
+                        "description": f"{r['title'].rstrip('.')}. Covering dates: {r['covering_dates']}. {access}",
+                        "official_url": r["url"], "collection": "uk-mod"})
+
+    for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "ca-lac" and x["kind"] == "document"):
+        n = re.search(r"-(\d+)-e\.html", r["url"])[1]
+        date, status = nara_title_date(r["case"])
+        place = re.sub(r",\s*(?:[A-Z][a-z]+ (?:\d{1,2}, )?)?\d{4}$", "", r["case"])
+        records.append({**base, "id": 320000 + i, "slug": f"ca-lac-{n}", "record_key": f"LAC-{n}", "title": r["title"],
+                        "type": "FILE", "agency": r["agency"], "incident_date": date,
+                        "incident_year": int(date[:4]) if date else None, "incident_date_status": status,
+                        "location": place,
+                        "description": f"{r['title']}. LAC reference: {r['catalog_ref']}. Shown in Library and Archives "
+                                       f"Canada's exhibit 'Canada's UFOs: The Search for the Unknown' (2005, since retired) "
+                                       f"as {r['pages']} page image(s); the archival file itself is larger.",
+                        "official_url": r["archive_url"], "collection": "ca-lac"})
+    return records, media, record_media
+
+
 def rows(src, sql):
     cur = src.execute(sql)
     cols = [d[0] for d in cur.description]
@@ -381,6 +463,12 @@ def build_records_and_media(src, dvids_ids):
     media += nara_media
     record_media += nara_links
     via["nara"] = len(nara_media)
+
+    f_records, f_media, f_links = build_foreign(records[0])
+    records += f_records
+    media += f_media
+    record_media += f_links
+    via["cia"] = len(f_media)
 
     slugs = Counter(r["slug"] for r in records)
     dupes = [s for s, n in slugs.items() if n > 1]
@@ -577,6 +665,9 @@ def main():
         "record_count": str(len(records)),
         "tranche_record_count": str(sum(1 for r in records if r["release_tranche"] is not None)),
         "nara_record_count": str(sum(1 for r in records if r["collection"] == "nara-rg615")),
+        "cia_record_count": str(sum(1 for r in records if r["collection"] == "cia-ufo")),
+        "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
+        "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],
         "incident_dates_corrected": str(incident_fixes),

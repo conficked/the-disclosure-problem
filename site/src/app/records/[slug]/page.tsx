@@ -41,8 +41,8 @@ export default async function RecordPage({ params }: Params) {
     ["agency", r.agency],
     ["type", r.type?.toLowerCase()],
     ["released", <>{releaseLink}{r.releaseDate ? <> · {r.releaseDate}</> : null}</>],
-    // NARA gives no event date; the date on these records is the one in the item's title.
-    [r.collection === "nara-rg615" ? "dated" : "incident", formatIncidentDate(r)],
+    // NARA, CIA and UK catalogues give the document's or file's date, not an event date.
+    [COLLECTIONS[r.collection ?? ""]?.dated ? "dated" : "incident", formatIncidentDate(r)],
     ["location", r.location],
     ["redactions", r.redacted ? <><Redacted width={4} label="redacted" /> marked as redacted</> : "none marked"],
     ["pdf pairing", r.pdfPairing],
@@ -59,6 +59,10 @@ export default async function RecordPage({ params }: Params) {
       {r.description ? <p className="lede">{r.description}</p> : null}
 
       <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
+        {!media.length ? (
+          <NotArchived officialUrl={r.officialUrl} note={COLLECTIONS[r.collection ?? ""]?.held}
+            linkLabel={COLLECTIONS[r.collection ?? ""]?.heldLink} />
+        ) : null}
         {media.map((m) => {
           const label = `${r.title}${m.role === "variant" ? ` (${m.filename})` : ""}`;
           const src = m.path ? mediaUrl(base, m.path) : null;
@@ -92,7 +96,7 @@ export default async function RecordPage({ params }: Params) {
             {facts.filter(([, v]) => v != null && v !== "").map(([k, v]) => (
               <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>
             ))}
-            {r.officialUrl ? <tr><th scope="row">official page</th><td><a href={r.officialUrl} rel="noreferrer">{new URL(r.officialUrl).host}</a></td></tr> : null}
+            {r.officialUrl ? <tr><th scope="row">{COLLECTIONS[r.collection ?? ""]?.heldLink ?? "official page"}</th><td><a href={r.officialUrl} rel="noreferrer">{new URL(r.officialUrl).host}</a></td></tr> : null}
           </tbody>
         </table>
       </Section>

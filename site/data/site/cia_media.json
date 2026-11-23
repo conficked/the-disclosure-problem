@@ -1,0 +1,2190 @@
+[
+ {
+  "doc": "0000015337",
+  "file": "DOC_0000015337.pdf",
+  "path": "cia/DOC_0000015337.pdf",
+  "bytes": 112126,
+  "sha256": "6a63f548c5b728c504b14311b0684f779e29cbf8f12e1e0907c83ce59e8a6ecd",
+  "pages": 2,
+  "archive_capture": "20250322230351"
+ },
+ {
+  "doc": "0000015283",
+  "file": "DOC_0000015283.pdf",
+  "path": "cia/DOC_0000015283.pdf",
+  "bytes": 827094,
+  "sha256": "efbae921028b1838bfc4eebccfe16acea060dcd8ca52fc4ff99ad4b6f393be3c",
+  "pages": 8,
+  "archive_capture": "20250328210629"
+ },
+ {
+  "doc": "0000015282",
+  "file": "DOC_0000015282.pdf",
+  "path": "cia/DOC_0000015282.pdf",
+  "bytes": 395504,
+  "sha256": "2d5fe192c0700a5533ce2f56f955885af36ca98b8868cfbf7f72376efe0050ae",
+  "pages": 4,
+  "archive_capture": "20250325164424"
+ },
+ {
+  "doc": "0000015338",
+  "file": "DOC_0000015338.pdf",
+  "path": "cia/DOC_0000015338.pdf",
+  "bytes": 1337195,
+  "sha256": "0029a4101676971717247eb53163b3bd7d1f313b3313802282ee36a52d76c53b",
+  "pages": 26,
+  "archive_capture": "20250325004152"
+ },
+ {
+  "doc": "0000015340",
+  "file": "DOC_0000015340.pdf",
+  "path": "cia/DOC_0000015340.pdf",
+  "bytes": 262785,
+  "sha256": "ccc387f00a4905c8f74ce14fca6286ed893bab0c8f1d6f65bcff03cb398d2ce3",
+  "pages": 6,
+  "archive_capture": "20251129210343"
+ },
+ {
+  "doc": "0000015441",
+  "file": "DOC_0000015441.pdf",
+  "path": "cia/DOC_0000015441.pdf",
+  "bytes": 166282,
+  "sha256": "c336b35943cf2827e03964aee4823e9c43e4420ba9a00cf0870969e702fa47eb",
+  "pages": 3,
+  "archive_capture": "20250322231819"
+ },
+ {
+  "doc": "0000015465",
+  "file": "DOC_0000015465.pdf",
+  "path": "cia/DOC_0000015465.pdf",
+  "bytes": 272179,
+  "sha256": "37dd2ab19841afd6e22f372528fba8b4bc408c46b2b3efd78d5f301ad2bd931e",
+  "pages": 4,
+  "archive_capture": "20250322231537"
+ },
+ {
+  "doc": "0000015341",
+  "file": "DOC_0000015341.pdf",
+  "path": "cia/DOC_0000015341.pdf",
+  "bytes": 179083,
+  "sha256": "9f848c894b34812db70a364d516ae680ca19e83054bf7dccad02bd4db9b3a115",
+  "pages": 3,
+  "archive_capture": "20250319233310"
+ },
+ {
+  "doc": "0000015443",
+  "file": "DOC_0000015443.pdf",
+  "path": "cia/DOC_0000015443.pdf",
+  "bytes": 310544,
+  "sha256": "4e0227929e45e50db45a460b5f3935f593f18380edaf8e0bd0257dbc56799efb",
+  "pages": 2,
+  "archive_capture": "20250321142609"
+ },
+ {
+  "doc": "0000015342",
+  "file": "DOC_0000015342.pdf",
+  "path": "cia/DOC_0000015342.pdf",
+  "bytes": 125153,
+  "sha256": "3059e828f0b49b1afe091af951f9b92a73f2659bcfe24c5de61525a4f99c17db",
+  "pages": 1,
+  "archive_capture": "20250321142614"
+ },
+ {
+  "doc": "0000015464",
+  "file": "DOC_0000015464.pdf",
+  "path": "cia/DOC_0000015464.pdf",
+  "bytes": 332246,
+  "sha256": "d66cfd5a2c6f9d664e65c87a17a4d66d5790827291a1f73ea0ffa4cf44e9f512",
+  "pages": 4,
+  "archive_capture": "20260120075938"
+ },
+ {
+  "doc": "0000015463",
+  "file": "DOC_0000015463.pdf",
+  "path": "cia/DOC_0000015463.pdf",
+  "bytes": 268617,
+  "sha256": "8ab836816eff9bded76a9d2b47d0096e9916a14c13b346be111f2c16a259f5d0",
+  "pages": 4,
+  "archive_capture": "20250713194452"
+ },
+ {
+  "doc": "0000015343",
+  "file": "DOC_0000015343.pdf",
+  "path": "cia/DOC_0000015343.pdf",
+  "bytes": 398253,
+  "sha256": "5c5ab6ebc9e090cd531115b0611854940b3959f5ae2af749651f3f0d90e8e68a",
+  "pages": 6,
+  "archive_capture": "20250324113659"
+ },
+ {
+  "doc": "0000015276",
+  "file": "DOC_0000015276.pdf",
+  "path": "cia/DOC_0000015276.pdf",
+  "bytes": 138458,
+  "sha256": "3b75784f820e2e1b4fc38b7b30d454080a2fcbf3c8133eae316edf3932a593d2",
+  "pages": 2,
+  "archive_capture": "20250321142616"
+ },
+ {
+  "doc": "0000015466",
+  "file": "DOC_0000015466.pdf",
+  "path": "cia/DOC_0000015466.pdf",
+  "bytes": 261044,
+  "sha256": "d9155fcf5e55fdac06af9897173784dae65421743ea74b1f3d96c59b5ffafa4c",
+  "pages": 4,
+  "archive_capture": "20250325164426"
+ },
+ {
+  "doc": "0000015467",
+  "file": "DOC_0000015467.pdf",
+  "path": "cia/DOC_0000015467.pdf",
+  "bytes": 660306,
+  "sha256": "95d383321a81693c20f51b78b1dbf874b11ee83057b20993222cc4e1ab99fb38",
+  "pages": 8,
+  "archive_capture": "20250325004217"
+ },
+ {
+  "doc": "0000015344",
+  "file": "DOC_0000015344.pdf",
+  "path": "cia/DOC_0000015344.pdf",
+  "bytes": 114986,
+  "sha256": "b30331111b11a4c0a98e9ad529bb2040c5e4d50a53eb49499c164d5f1f3616ed",
+  "pages": 2,
+  "archive_capture": "20250324003839"
+ },
+ {
+  "doc": "0000015339",
+  "file": "DOC_0000015339.pdf",
+  "path": "cia/DOC_0000015339.pdf",
+  "bytes": 453307,
+  "sha256": "2475474bf4bf15807abca7b71c3848e5abaf180c95a307f2090f3bc74ec8f52c",
+  "pages": 7,
+  "archive_capture": "20250729171542"
+ },
+ {
+  "doc": "0000015469",
+  "file": "DOC_0000015469.pdf",
+  "path": "cia/DOC_0000015469.pdf",
+  "bytes": 647573,
+  "sha256": "a955a4a4903d9ab96437bd3865741aed33edfee86fd1a5426e7dc30326e26e54",
+  "pages": 8,
+  "archive_capture": "20250714011620"
+ },
+ {
+  "doc": "0000015468",
+  "file": "DOC_0000015468.pdf",
+  "path": "cia/DOC_0000015468.pdf",
+  "bytes": 118536,
+  "sha256": "9e455a24df4b81e15882dc740ca7af0b9c9d747235cd4ff3374f2a903195b873",
+  "pages": 2,
+  "archive_capture": "20250324080838"
+ },
+ {
+  "doc": "0000015346",
+  "file": "DOC_0000015346.pdf",
+  "path": "cia/DOC_0000015346.pdf",
+  "bytes": 158777,
+  "sha256": "739792160a5ccfe01bed8da14b3e170dfebb353b6d94839cc8b0c8d9dba42e9b",
+  "pages": 2,
+  "archive_capture": "20250401205837"
+ },
+ {
+  "doc": "0000015345",
+  "file": "DOC_0000015345.pdf",
+  "path": "cia/DOC_0000015345.pdf",
+  "bytes": 183364,
+  "sha256": "f7f1850c7e291838367662e02b1e817971c7bc91441a0bb9fbff942fe9f3a81e",
+  "pages": 2,
+  "archive_capture": "20250401205838"
+ },
+ {
+  "doc": "0000015347",
+  "file": "DOC_0000015347.pdf",
+  "path": "cia/DOC_0000015347.pdf",
+  "bytes": 140207,
+  "sha256": "d426ddf69f48da934adae9c074f14f5c1be0cf1a3832b0e6844aff96ed1b0cbd",
+  "pages": 2,
+  "archive_capture": "20250401151518"
+ },
+ {
+  "doc": "0000015355",
+  "file": "DOC_0000015355.pdf",
+  "path": "cia/DOC_0000015355.pdf",
+  "bytes": 253600,
+  "sha256": "9d410b852acb89495e32865df9b1c498204dc9a098d7f5a5472c40ef366626ec",
+  "pages": 3,
+  "archive_capture": "20250331021035"
+ },
+ {
+  "doc": "0000015459",
+  "file": "DOC_0000015459.pdf",
+  "path": "cia/DOC_0000015459.pdf",
+  "bytes": 1459341,
+  "sha256": "b1b8c38a5359b84a53768e4659fddcb80c6b54b970224ca0c50a1ad64c218bb5",
+  "pages": 32,
+  "archive_capture": "20250331052351"
+ },
+ {
+  "doc": "0000015470",
+  "file": "DOC_0000015470.pdf",
+  "path": "cia/DOC_0000015470.pdf",
+  "bytes": 374584,
+  "sha256": "569ce360bbebeadf7ea21ee282cb914ab417fb05a01cff1a4544126ac59c83b1",
+  "pages": 6,
+  "archive_capture": "20250328201259"
+ },
+ {
+  "doc": "0000015350",
+  "file": "DOC_0000015350.pdf",
+  "path": "cia/DOC_0000015350.pdf",
+  "bytes": 130673,
+  "sha256": "5e7249bbbbeacf73500f56d6ff6065abd94af58e946cf90c70d970c7e8f76237",
+  "pages": 2,
+  "archive_capture": "20250329013226"
+ },
+ {
+  "doc": "0000015287",
+  "file": "DOC_0000015287.pdf",
+  "path": "cia/DOC_0000015287.pdf",
+  "bytes": 497349,
+  "sha256": "3916e576cf81a1476e24c8b106ddc5e44ab43571720231c936c148279a7f9fdd",
+  "pages": 8,
+  "archive_capture": "20250329013234"
+ },
+ {
+  "doc": "0000015458",
+  "file": "DOC_0000015458.pdf",
+  "path": "cia/DOC_0000015458.pdf",
+  "bytes": 929198,
+  "sha256": "95266cb575819c4447285c80fed5247786f0af5a8dd2e5ceea863ff78fe5e282",
+  "pages": 22,
+  "archive_capture": "20250401131250"
+ },
+ {
+  "doc": "0000015454",
+  "file": "DOC_0000015454.pdf",
+  "path": "cia/DOC_0000015454.pdf",
+  "bytes": 407117,
+  "sha256": "526e12964744bfffed8a6afc1542169c7d0cacb73919bdcdc85a0ba16494f475",
+  "pages": 7,
+  "archive_capture": "20250330225407"
+ },
+ {
+  "doc": "0000015352",
+  "file": "DOC_0000015352.pdf",
+  "path": "cia/DOC_0000015352.pdf",
+  "bytes": 198649,
+  "sha256": "6d97dd57ea902b78a532092e84096044da9cb2fdd958d2ae3b50400baee187f1",
+  "pages": 3,
+  "archive_capture": "20250529005923"
+ },
+ {
+  "doc": "0000015455",
+  "file": "DOC_0000015455.pdf",
+  "path": "cia/DOC_0000015455.pdf",
+  "bytes": 224229,
+  "sha256": "a221add1861866c88d46d2dca2a62fae7d3af8be4a8cd95a6f1fa70f5930af6e",
+  "pages": 3,
+  "archive_capture": "20250329013315"
+ },
+ {
+  "doc": "0000015285",
+  "file": "DOC_0000015285.pdf",
+  "path": "cia/DOC_0000015285.pdf",
+  "bytes": 150655,
+  "sha256": "bdaf20488862c150ad3e85daaf1815dbd0d54d4bc1d8695020fb75bec02b2fbf",
+  "pages": 3,
+  "archive_capture": "20250329013330"
+ },
+ {
+  "doc": "0000015353",
+  "file": "DOC_0000015353.pdf",
+  "path": "cia/DOC_0000015353.pdf",
+  "bytes": 107374,
+  "sha256": "57b16e4b6801785cc5815dbd1f7180238c331ffe436c8c678f5e0535823e534c",
+  "pages": 2,
+  "archive_capture": "20250329013338"
+ },
+ {
+  "doc": "0000015351",
+  "file": "DOC_0000015351.pdf",
+  "path": "cia/DOC_0000015351.pdf",
+  "bytes": 297664,
+  "sha256": "9869d13b066b8e81708abead4aea09ed1758f74eeef338247abf6756719e1531",
+  "pages": 7,
+  "archive_capture": "20250328201302"
+ },
+ {
+  "doc": "0000015354",
+  "file": "DOC_0000015354.pdf",
+  "path": "cia/DOC_0000015354.pdf",
+  "bytes": 77295,
+  "sha256": "30965699237519e3fa878f8892b6ec7ce9f042a3f62a38d6735e2630baaaa717",
+  "pages": 2,
+  "archive_capture": "20250401131253"
+ },
+ {
+  "doc": "0000015286",
+  "file": "DOC_0000015286.pdf",
+  "path": "cia/DOC_0000015286.pdf",
+  "bytes": 145877,
+  "sha256": "6d39d2522ce36a9edb49244a327d8f06aeabb8536e92bfae6403633b6dbb87cd",
+  "pages": 3,
+  "archive_capture": "20250331052359"
+ },
+ {
+  "doc": "0000015357",
+  "file": "DOC_0000015357.pdf",
+  "path": "cia/DOC_0000015357.pdf",
+  "bytes": 165650,
+  "sha256": "026b1b219c717f08df1ed7cc6c59df45a69bdf5b30a3bda7acdfdc6396a0fb65",
+  "pages": 3,
+  "archive_capture": "20250330225409"
+ },
+ {
+  "doc": "0000015358",
+  "file": "DOC_0000015358.pdf",
+  "path": "cia/DOC_0000015358.pdf",
+  "bytes": 78625,
+  "sha256": "247ee3c81bb50c754c4069c35811a1c69ce7667a0d331875c27f3b768ec97b91",
+  "pages": 2,
+  "archive_capture": "20250331052430"
+ },
+ {
+  "doc": "0000015359",
+  "file": "DOC_0000015359.pdf",
+  "path": "cia/DOC_0000015359.pdf",
+  "bytes": 82761,
+  "sha256": "f57ebb728bc8f0dd140bbd8a8f67a187cc99a774f66ca0184407de472173405e",
+  "pages": 2,
+  "archive_capture": "20250331052434"
+ },
+ {
+  "doc": "0000015360",
+  "file": "DOC_0000015360.pdf",
+  "path": "cia/DOC_0000015360.pdf",
+  "bytes": 86313,
+  "sha256": "60784ba2a9d807d34aa8cc33703b92e2d7ee8b7d96ee96ed02adad9c832f7923",
+  "pages": 2,
+  "archive_capture": "20250328095156"
+ },
+ {
+  "doc": "0000015361",
+  "file": "DOC_0000015361.pdf",
+  "path": "cia/DOC_0000015361.pdf",
+  "bytes": 121840,
+  "sha256": "7067f74131220ea9eb3117f9585c63ffad4bdf9c181376e559a00302cf5d5186",
+  "pages": 2,
+  "archive_capture": "20250324212359"
+ },
+ {
+  "doc": "0000015362",
+  "file": "DOC_0000015362.pdf",
+  "path": "cia/DOC_0000015362.pdf",
+  "bytes": 153677,
+  "sha256": "01f4b013a85bac7828dd6f137377e05dd9bb50c78300cc45f73d1729c78c5a3a",
+  "pages": 2,
+  "archive_capture": "20250328214041"
+ },
+ {
+  "doc": "0000015290",
+  "file": "DOC_0000015290.pdf",
+  "path": "cia/DOC_0000015290.pdf",
+  "bytes": 89656,
+  "sha256": "fe8fd66e5d50d756dbfb4cdb7c30a56d4c1ed7a6fd5f0c05e0e33cdbb6cbc272",
+  "pages": 2,
+  "archive_capture": "20250323233937"
+ },
+ {
+  "doc": "0000015471",
+  "file": "DOC_0000015471.pdf",
+  "path": "cia/DOC_0000015471.pdf",
+  "bytes": 557760,
+  "sha256": "fa776f6c814b7563e337e31a046188a333a9edaa3758595e1ce1627b236d7710",
+  "pages": 6,
+  "archive_capture": "20250324212359"
+ },
+ {
+  "doc": "0000015472",
+  "file": "DOC_0000015472.pdf",
+  "path": "cia/DOC_0000015472.pdf",
+  "bytes": 239595,
+  "sha256": "c1ae662c78073ec064c8b2c743ddd23bc700cce31aaebd30f9e13bef3ab6c336",
+  "pages": 4,
+  "archive_capture": "20250325125157"
+ },
+ {
+  "doc": "0000015363",
+  "file": "DOC_0000015363.pdf",
+  "path": "cia/DOC_0000015363.pdf",
+  "bytes": 171782,
+  "sha256": "2ebf2f2d3e5bc9dd1f9825b62de23a4cfac9335d9364101add10195f3207f5bd",
+  "pages": 3,
+  "archive_capture": "20250323145451"
+ },
+ {
+  "doc": "0000015364",
+  "file": "DOC_0000015364.pdf",
+  "path": "cia/DOC_0000015364.pdf",
+  "bytes": 65150,
+  "sha256": "7006fd00916ebd7cc32d93d070057e190cb51474e862693013c57d3243e9930a",
+  "pages": 2,
+  "archive_capture": "20250322201643"
+ },
+ {
+  "doc": "0000015365",
+  "file": "DOC_0000015365.pdf",
+  "path": "cia/DOC_0000015365.pdf",
+  "bytes": 291933,
+  "sha256": "1f772f07c2fe7818f71c6c22d3b3036fc3efe46840aa842178677e03d423139e",
+  "pages": 4,
+  "archive_capture": "20250207200011"
+ },
+ {
+  "doc": "0000015473",
+  "file": "DOC_0000015473.pdf",
+  "path": "cia/DOC_0000015473.pdf",
+  "bytes": 197437,
+  "sha256": "5ed55ccf66869d7d4a358f9008d339f17b378331f7ea046ebd40eec8307596cc",
+  "pages": 2,
+  "archive_capture": "20250207200001"
+ },
+ {
+  "doc": "0000015475",
+  "file": "DOC_0000015475.pdf",
+  "path": "cia/DOC_0000015475.pdf",
+  "bytes": 648477,
+  "sha256": "067a19b2f609010b6c7c87cf4dc2de6771b22f849e04cefe53a3a254ac338828",
+  "pages": 8,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015474",
+  "file": "DOC_0000015474.pdf",
+  "path": "cia/DOC_0000015474.pdf",
+  "bytes": 741119,
+  "sha256": "b8f36a59b2025c4650f8ba468230ec8194d5d28cacdd48ebe6dc29837c91f6dd",
+  "pages": 8,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015476",
+  "file": "DOC_0000015476.pdf",
+  "path": "cia/DOC_0000015476.pdf",
+  "bytes": 355140,
+  "sha256": "01428f676f88047e987f8c6b8ae4f0a950adc4f0cc8b6f0db1e5ad439a4abfdf",
+  "pages": 6,
+  "archive_capture": "20250324212359"
+ },
+ {
+  "doc": "0000015477",
+  "file": "DOC_0000015477.pdf",
+  "path": "cia/DOC_0000015477.pdf",
+  "bytes": 377260,
+  "sha256": "3d8e35d28b48d30a7b162eaecf06ae66fac2a1c68779121c098e748e46856691",
+  "pages": 4,
+  "archive_capture": "20250325125155"
+ },
+ {
+  "doc": "0000015368",
+  "file": "DOC_0000015368.pdf",
+  "path": "cia/DOC_0000015368.pdf",
+  "bytes": 124520,
+  "sha256": "d812038f1981ccac02164ba2bd0a0ce2c8acfa0fef2528e77f037039a12c339f",
+  "pages": 2,
+  "archive_capture": "20250323212531"
+ },
+ {
+  "doc": "0000015367",
+  "file": "DOC_0000015367.pdf",
+  "path": "cia/DOC_0000015367.pdf",
+  "bytes": 156580,
+  "sha256": "211179c72ab0ea74a0bf05bc7dc4d94646b7dcf6d87461656bf140b1e75b7d1a",
+  "pages": 3,
+  "archive_capture": "20251223190954"
+ },
+ {
+  "doc": "0000015366",
+  "file": "DOC_0000015366.pdf",
+  "path": "cia/DOC_0000015366.pdf",
+  "bytes": 108275,
+  "sha256": "5b02d95b7ae232fe0b896178afcd6d33125032a13decca3fc1b7e0b71e8b295b",
+  "pages": 2,
+  "archive_capture": "20250325125159"
+ },
+ {
+  "doc": "0000015478",
+  "file": "DOC_0000015478.pdf",
+  "path": "cia/DOC_0000015478.pdf",
+  "bytes": 411096,
+  "sha256": "06c1f02cdf0724cba9b41b3eb8e2c246c91486c29496d6a1e3a483b3383b53a6",
+  "pages": 6,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015479",
+  "file": "DOC_0000015479.pdf",
+  "path": "cia/DOC_0000015479.pdf",
+  "bytes": 330909,
+  "sha256": "876cf7c9bb0a6b0005ebad4cadc21d4080667c98fb87e9ce4014cf0beca3121e",
+  "pages": 4,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015480",
+  "file": "DOC_0000015480.pdf",
+  "path": "cia/DOC_0000015480.pdf",
+  "bytes": 273252,
+  "sha256": "a55aa7d0c0358d9ac6cf5f8a67e6362a87bbab3b7c54c334fb203a0193673e21",
+  "pages": 4,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015369",
+  "file": "DOC_0000015369.pdf",
+  "path": "cia/DOC_0000015369.pdf",
+  "bytes": 460190,
+  "sha256": "6f1128dadd490499d38838d824ee671527390fcae05c2840e60914b7bae2c3b1",
+  "pages": 6,
+  "archive_capture": "20250326044239"
+ },
+ {
+  "doc": "0000015481",
+  "file": "DOC_0000015481.pdf",
+  "path": "cia/DOC_0000015481.pdf",
+  "bytes": 453014,
+  "sha256": "999f60e6227194daaa934be0398e9313e749a6b5bc42f1ea6cc046bdb96d7d20",
+  "pages": 4,
+  "archive_capture": "20250326044241"
+ },
+ {
+  "doc": "0000015482",
+  "file": "DOC_0000015482.pdf",
+  "path": "cia/DOC_0000015482.pdf",
+  "bytes": 721417,
+  "sha256": "169fed27c14a1e711229fb2e1a9de6b88d603a1bab11f7dcf704b03a42142cac",
+  "pages": 6,
+  "archive_capture": "20250325172207"
+ },
+ {
+  "doc": "0000015370",
+  "file": "DOC_0000015370.pdf",
+  "path": "cia/DOC_0000015370.pdf",
+  "bytes": 121148,
+  "sha256": "06b0bc1361b965474143d5ec5762a324b796df297e10b7ef620f3dd79d86ebc2",
+  "pages": 2,
+  "archive_capture": "20250329132954"
+ },
+ {
+  "doc": "0000015372",
+  "file": "DOC_0000015372.pdf",
+  "path": "cia/DOC_0000015372.pdf",
+  "bytes": 194839,
+  "sha256": "107de1dd305693127403a94608b6daaa0c59b2d9ebe7573dec7dff44867a1e4e",
+  "pages": 2,
+  "archive_capture": "20250325172208"
+ },
+ {
+  "doc": "0000015371",
+  "file": "DOC_0000015371.pdf",
+  "path": "cia/DOC_0000015371.pdf",
+  "bytes": 136991,
+  "sha256": "1d098a101a9fa22b890ba3c4be724dae9cec2c8e49f67b2a74fc544312c6b897",
+  "pages": 1,
+  "archive_capture": "20250324124640"
+ },
+ {
+  "doc": "0000015373",
+  "file": "DOC_0000015373.pdf",
+  "path": "cia/DOC_0000015373.pdf",
+  "bytes": 100772,
+  "sha256": "fdbdac0b83ce4c0a9533e92e1fd46d19deb627ef071cfd1911a87b67e930db4e",
+  "pages": 2,
+  "archive_capture": "20250325172209"
+ },
+ {
+  "doc": "0000015374",
+  "file": "DOC_0000015374.pdf",
+  "path": "cia/DOC_0000015374.pdf",
+  "bytes": 102501,
+  "sha256": "c71250a75db8c5a126a649d66c1c6a4bfdf475834ae43f0b1cc4fbe55fac576e",
+  "pages": 2,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015375",
+  "file": "DOC_0000015375.pdf",
+  "path": "cia/DOC_0000015375.pdf",
+  "bytes": 143966,
+  "sha256": "d1875813e213cd17e03d72567b3b24d4362d6b00dff7805e37fc2af8c65302b6",
+  "pages": 3,
+  "archive_capture": "20250329230320"
+ },
+ {
+  "doc": "0000015264",
+  "file": "DOC_0000015264.pdf",
+  "path": "cia/DOC_0000015264.pdf",
+  "bytes": 692892,
+  "sha256": "08831d52b12a0b09c97f6aa0474ea616641c217b5873d4d7e0657057d75e80e4",
+  "pages": 5,
+  "archive_capture": "20250611065555"
+ },
+ {
+  "doc": "0000015382",
+  "file": "DOC_0000015382.pdf",
+  "path": "cia/DOC_0000015382.pdf",
+  "bytes": 246051,
+  "sha256": "70ea3151aa9612772e033c806a93b91808a4caaa55297e8fc5a01b7ce48d0564",
+  "pages": 3,
+  "archive_capture": "20250806192727"
+ },
+ {
+  "doc": "0000015293",
+  "file": "DOC_0000015293.pdf",
+  "path": "cia/DOC_0000015293.pdf",
+  "bytes": 92904,
+  "sha256": "5f3b733c96c088dd4ba0d78883ad12e32fb458d187d8f1557441e8a4d8182e3a",
+  "pages": 2,
+  "archive_capture": "20250326044243"
+ },
+ {
+  "doc": "0000015378",
+  "file": "DOC_0000015378.pdf",
+  "path": "cia/DOC_0000015378.pdf",
+  "bytes": 180288,
+  "sha256": "3e845311cf34c5c30db8ad796302217711b02fcca342987281dd92516ed8d601",
+  "pages": 3,
+  "archive_capture": "20250324124747"
+ },
+ {
+  "doc": "0000015377",
+  "file": "DOC_0000015377.pdf",
+  "path": "cia/DOC_0000015377.pdf",
+  "bytes": 208677,
+  "sha256": "12dc0610f2377dc52c2fa6202d7e50ef09f8132b65c6952ca061ccd22e381c17",
+  "pages": 3,
+  "archive_capture": "20250325172134"
+ },
+ {
+  "doc": "0000015381",
+  "file": "DOC_0000015381.pdf",
+  "path": "cia/DOC_0000015381.pdf",
+  "bytes": 117926,
+  "sha256": "d18dfa225a47f72994dee385c3b6dc845b15c5c3b46a5f833205f67a10ac9c3d",
+  "pages": 2,
+  "archive_capture": "20250616201825"
+ },
+ {
+  "doc": "0000015380",
+  "file": "DOC_0000015380.pdf",
+  "path": "cia/DOC_0000015380.pdf",
+  "bytes": 254528,
+  "sha256": "4b8bf5bfdc42c6682115a49271557db0730ab9c3e0b8b080643d4df98f5f4d7a",
+  "pages": 3,
+  "archive_capture": "20250329230304"
+ },
+ {
+  "doc": "0000015379",
+  "file": "DOC_0000015379.pdf",
+  "path": "cia/DOC_0000015379.pdf",
+  "bytes": 235177,
+  "sha256": "e2ab002ccbc4842479573478d719716a17132a5cfd9fd83e323597db10a21ef2",
+  "pages": 3,
+  "archive_capture": "20250329230305"
+ },
+ {
+  "doc": "0000015376",
+  "file": "DOC_0000015376.pdf",
+  "path": "cia/DOC_0000015376.pdf",
+  "bytes": 1493773,
+  "sha256": "efe9c8ecb14ac47238b058d95043a7e0c19c8108b1010529b7ef4255db6d1b24",
+  "pages": 19,
+  "archive_capture": "20250324124548"
+ },
+ {
+  "doc": "0000015263",
+  "file": "DOC_0000015263.pdf",
+  "path": "cia/DOC_0000015263.pdf",
+  "bytes": 601748,
+  "sha256": "40b0f2b6c68ab6acaea9aa71d543c71d54dea3445f12c2971f95f3817723beca",
+  "pages": 3,
+  "archive_capture": "20250324081102"
+ },
+ {
+  "doc": "0000015265",
+  "file": "DOC_0000015265.pdf",
+  "path": "cia/DOC_0000015265.pdf",
+  "bytes": 662440,
+  "sha256": "d58619adaeb76f6fb4384955fb405e14759504c291343378b3009f041d5db654",
+  "pages": 3,
+  "archive_capture": "20250806192212"
+ },
+ {
+  "doc": "0000015277",
+  "file": "DOC_0000015277.pdf",
+  "path": "cia/DOC_0000015277.pdf",
+  "bytes": 579916,
+  "sha256": "9a74d2cc1b0352952be3ffb5cd22fc38491a20579924865943aad26f330a2fb3",
+  "pages": 3,
+  "archive_capture": "20250325010943"
+ },
+ {
+  "doc": "0000015385",
+  "file": "DOC_0000015385.pdf",
+  "path": "cia/DOC_0000015385.pdf",
+  "bytes": 89426,
+  "sha256": "e24ed0743331af31aa9b8c46a474a61646411696ef35e07e9cb37a6e19a4b316",
+  "pages": 2,
+  "archive_capture": "20250325010945"
+ },
+ {
+  "doc": "0000015444",
+  "file": "DOC_0000015444.pdf",
+  "path": "cia/DOC_0000015444.pdf",
+  "bytes": 66850,
+  "sha256": "fe2b937d6b514cc9103260ec89334ed7218bef9a5d467833d08d8309ddf03e0a",
+  "pages": 2,
+  "archive_capture": "20250329031509"
+ },
+ {
+  "doc": "0000015460",
+  "file": "DOC_0000015460.pdf",
+  "path": "cia/DOC_0000015460.pdf",
+  "bytes": 1164657,
+  "sha256": "e52a41703e499bf47a6e49c9b481910b872a739a286deeb43fafa0d7fed06741",
+  "pages": 23,
+  "archive_capture": "20250806184707"
+ },
+ {
+  "doc": "0000015461",
+  "file": "DOC_0000015461.pdf",
+  "path": "cia/DOC_0000015461.pdf",
+  "bytes": 269168,
+  "sha256": "f0a8ea99e744596545f065848e54e5d25859302ec400d179b259325e8f6357ee",
+  "pages": 7,
+  "archive_capture": "20250324012549"
+ },
+ {
+  "doc": "0000015386",
+  "file": "DOC_0000015386.pdf",
+  "path": "cia/DOC_0000015386.pdf",
+  "bytes": 90154,
+  "sha256": "18093a91bf47b8d40162472137d7fea07b624b9562cd48b606460390334370b4",
+  "pages": 2,
+  "archive_capture": "20250329031511"
+ },
+ {
+  "doc": "0000015387",
+  "file": "DOC_0000015387.pdf",
+  "path": "cia/DOC_0000015387.pdf",
+  "bytes": 151542,
+  "sha256": "bfa07bd601c797b872b5f51b4b3344db1742231040493f3c483d1dad8a4cc9e8",
+  "pages": 3,
+  "archive_capture": "20250324012558"
+ },
+ {
+  "doc": "0000015266",
+  "file": "DOC_0000015266.pdf",
+  "path": "cia/DOC_0000015266.pdf",
+  "bytes": 379709,
+  "sha256": "65960b28cf3b76ae2d6e9a59143801efe9faad55f2c66126cb3683d25d9afb21",
+  "pages": 2,
+  "archive_capture": "20250328212422"
+ },
+ {
+  "doc": "0000015384",
+  "file": "DOC_0000015384.pdf",
+  "path": "cia/DOC_0000015384.pdf",
+  "bytes": 93804,
+  "sha256": "da1e685859113478ec19b174bd0b07a3dc8ff4f30c0ed98f58e210d96853dbb2",
+  "pages": 2,
+  "archive_capture": "20250325010946"
+ },
+ {
+  "doc": "0000015279",
+  "file": "DOC_0000015279.pdf",
+  "path": "cia/DOC_0000015279.pdf",
+  "bytes": 438466,
+  "sha256": "cb9a4619e7882075c06cf19b44d7dc40844462297357d71849387f846dd6b787",
+  "pages": 2,
+  "archive_capture": "20250324012559"
+ },
+ {
+  "doc": "0000015390",
+  "file": "DOC_0000015390.pdf",
+  "path": "cia/DOC_0000015390.pdf",
+  "bytes": 165052,
+  "sha256": "cf7b7a23a6333ec375ab6b2ceea1a369bc11fc4f752b4a22defea8994f570e46",
+  "pages": 3,
+  "archive_capture": "20250329031512"
+ },
+ {
+  "doc": "0000015280",
+  "file": "DOC_0000015280.pdf",
+  "path": "cia/DOC_0000015280.pdf",
+  "bytes": 385114,
+  "sha256": "d85c5e2fae811c067dc0a2a85848ea80ec6f7b4db6cd9c5f88e7257629276b8f",
+  "pages": 2,
+  "archive_capture": "20250709223048"
+ },
+ {
+  "doc": "0000015491",
+  "file": "DOC_0000015491.pdf",
+  "path": "cia/DOC_0000015491.pdf",
+  "bytes": 241670,
+  "sha256": "43128055e22d6b8e1e77fb798c06c454a180ff268f16eaaeb983a251f9746651",
+  "pages": 5,
+  "archive_capture": "20250324003919"
+ },
+ {
+  "doc": "0000015483",
+  "file": "DOC_0000015483.pdf",
+  "path": "cia/DOC_0000015483.pdf",
+  "bytes": 119340,
+  "sha256": "ee79a8d10e11b4d03f4da69a17d2ba59939cd8781b642b86c126105075894a76",
+  "pages": 3,
+  "archive_capture": "20250328212424"
+ },
+ {
+  "doc": "0000015294",
+  "file": "DOC_0000015294.pdf",
+  "path": "cia/DOC_0000015294.pdf",
+  "bytes": 37820,
+  "sha256": "aec29339a987730fb6550b36a953aaa9961adb501e44e4cce332ca90b8e47499",
+  "pages": 2,
+  "archive_capture": "20250328212425"
+ },
+ {
+  "doc": "0000015296",
+  "file": "DOC_0000015296.pdf",
+  "path": "cia/DOC_0000015296.pdf",
+  "bytes": 57929,
+  "sha256": "a9ba0f2606a94e1e33a51d9fb9a3e5724961a9805df10594f192bb8725264e42",
+  "pages": 2,
+  "archive_capture": "20250329031519"
+ },
+ {
+  "doc": "0000015281",
+  "file": "DOC_0000015281.pdf",
+  "path": "cia/DOC_0000015281.pdf",
+  "bytes": 599551,
+  "sha256": "aec75307bd2750cbecde999062314830b8cfd32fd7127c33f154f7144987902e",
+  "pages": 2,
+  "archive_capture": "20250328212427"
+ },
+ {
+  "doc": "0000015247",
+  "file": "DOC_0000015247.pdf",
+  "path": "cia/DOC_0000015247.pdf",
+  "bytes": 89874,
+  "sha256": "3a995531394cf4bb6f28d8f23e7f037e423a9237070c9f80a5c543182425714d",
+  "pages": 1,
+  "archive_capture": "20250324003923"
+ },
+ {
+  "doc": "0000015241",
+  "file": "DOC_0000015241.pdf",
+  "path": "cia/DOC_0000015241.pdf",
+  "bytes": 437447,
+  "sha256": "cd7f3b87394f29a9dfc649858cfdd810aa12d0db7a3bc7b8bba9977983a68328",
+  "pages": 2,
+  "archive_capture": "20250328212428"
+ },
+ {
+  "doc": "0000015240",
+  "file": "DOC_0000015240.pdf",
+  "path": "cia/DOC_0000015240.pdf",
+  "bytes": 55130,
+  "sha256": "3cdcea22079292278d44d0f13d686776c2635b996818eafa0783ebc5d772e73e",
+  "pages": 1,
+  "archive_capture": "20250324003927"
+ },
+ {
+  "doc": "0000015392",
+  "file": "DOC_0000015392.pdf",
+  "path": "cia/DOC_0000015392.pdf",
+  "bytes": 477758,
+  "sha256": "9debf366def69337172e1c3ac598ca7a1629d6b36909e09b57dd5d48cfdec7c8",
+  "pages": 2,
+  "archive_capture": "20250324021258"
+ },
+ {
+  "doc": "0000015393",
+  "file": "DOC_0000015393.pdf",
+  "path": "cia/DOC_0000015393.pdf",
+  "bytes": 249326,
+  "sha256": "0aa87b53b9846a69ddef2629392b17b23133ce595f6e0e59e7f1c4d587e3bea9",
+  "pages": 1,
+  "archive_capture": "20250329033025"
+ },
+ {
+  "doc": "0000015295",
+  "file": "DOC_0000015295.pdf",
+  "path": "cia/DOC_0000015295.pdf",
+  "bytes": 44164,
+  "sha256": "0723760ca7f346db744d7933f6e96942d98a1eb95409ffcb2b169f3e59a72583",
+  "pages": 1,
+  "archive_capture": "20250325021459"
+ },
+ {
+  "doc": "0000015391",
+  "file": "DOC_0000015391.pdf",
+  "path": "cia/DOC_0000015391.pdf",
+  "bytes": 313900,
+  "sha256": "045e9e082138418158ac4bb46c044854d36a7b457e07d74202578179509ffe0c",
+  "pages": 3,
+  "archive_capture": "20250528150038"
+ },
+ {
+  "doc": "0000015395",
+  "file": "DOC_0000015395.pdf",
+  "path": "cia/DOC_0000015395.pdf",
+  "bytes": 115671,
+  "sha256": "a563446e9ea438b2bc0b16a354beb692198f54f5bd30ff4a83ffcce6196029d6",
+  "pages": 2,
+  "archive_capture": "20250329033026"
+ },
+ {
+  "doc": "0000015394",
+  "file": "DOC_0000015394.pdf",
+  "path": "cia/DOC_0000015394.pdf",
+  "bytes": 235465,
+  "sha256": "7c7f82d5449e5d22f69a803a4ec66456ef592f79acbf93b1eafef8c79ab1cc4d",
+  "pages": 3,
+  "archive_capture": "20250328214115"
+ },
+ {
+  "doc": "0000015242",
+  "file": "DOC_0000015242.pdf",
+  "path": "cia/DOC_0000015242.pdf",
+  "bytes": 75219,
+  "sha256": "bc8ebc1c38aa3f56195289896eb87088ffc4ddd7faa3367b44eb23e7cda55ed6",
+  "pages": 2,
+  "archive_capture": "20250325173225"
+ },
+ {
+  "doc": "0000015251",
+  "file": "DOC_0000015251.pdf",
+  "path": "cia/DOC_0000015251.pdf",
+  "bytes": 499124,
+  "sha256": "5ba359d911ef7be513b4991ceee5e2d1bcc8eb282e83c0c8aa06a036860b0f5a",
+  "pages": 2,
+  "archive_capture": "20250328214141"
+ },
+ {
+  "doc": "0000015248",
+  "file": "DOC_0000015248.pdf",
+  "path": "cia/DOC_0000015248.pdf",
+  "bytes": 68656,
+  "sha256": "a0a82e00be6ffaac3d2a0e8a111b044b5cde8969784250740297b8eff23736a2",
+  "pages": 1,
+  "archive_capture": "20250328214142"
+ },
+ {
+  "doc": "0000015396",
+  "file": "DOC_0000015396.pdf",
+  "path": "cia/DOC_0000015396.pdf",
+  "bytes": 186832,
+  "sha256": "52025304af29125570158ab3114ffc1ed1057ec11bcbb0391c5345c536a458d0",
+  "pages": 3,
+  "archive_capture": "20250325173237"
+ },
+ {
+  "doc": "0000015397",
+  "file": "DOC_0000015397.pdf",
+  "path": "cia/DOC_0000015397.pdf",
+  "bytes": 49888,
+  "sha256": "f918b2edb65a118c8470b5ce4daeee1c3a907b7dcc4131f84fc79de33b465d76",
+  "pages": 2,
+  "archive_capture": "20250325173304"
+ },
+ {
+  "doc": "0000015297",
+  "file": "DOC_0000015297.pdf",
+  "path": "cia/DOC_0000015297.pdf",
+  "bytes": 142371,
+  "sha256": "c27c2a74662f88a4074168c99bdc6734266bf672415bb362ff3c50f5e89b1fa6",
+  "pages": 3,
+  "archive_capture": "20250329033029"
+ },
+ {
+  "doc": "0000015398",
+  "file": "DOC_0000015398.pdf",
+  "path": "cia/DOC_0000015398.pdf",
+  "bytes": 244865,
+  "sha256": "0c722b83cef0ca22112acd9ff706df4fbe9c738db8f26c9d968dc5da8af4789d",
+  "pages": 2,
+  "archive_capture": "20250324020019"
+ },
+ {
+  "doc": "0000015243",
+  "file": "DOC_0000015243.pdf",
+  "path": "cia/DOC_0000015243.pdf",
+  "bytes": 222203,
+  "sha256": "8a9c8bf3745020a6bd3da36ba8b9ac09167713ca701cf38bc50427d3d00f11eb",
+  "pages": 2,
+  "archive_capture": "20250628040210"
+ },
+ {
+  "doc": "0000015399",
+  "file": "DOC_0000015399.pdf",
+  "path": "cia/DOC_0000015399.pdf",
+  "bytes": 239722,
+  "sha256": "131481f0136603a957bf1e86c0a6ef48f8d8fefe0912ceb355aeef0cf33de249",
+  "pages": 2,
+  "archive_capture": "20250328214143"
+ },
+ {
+  "doc": "0000015249",
+  "file": "DOC_0000015249.pdf",
+  "path": "cia/DOC_0000015249.pdf",
+  "bytes": 81984,
+  "sha256": "48fbaf1c841eb8486ef85652a6107c8e00627a0129d40f8ff09a2f9995d8ca21",
+  "pages": 1,
+  "archive_capture": "20250325173326"
+ },
+ {
+  "doc": "0000015244",
+  "file": "DOC_0000015244.pdf",
+  "path": "cia/DOC_0000015244.pdf",
+  "bytes": 186781,
+  "sha256": "4df07d083c7f2e18ee23d3e782bcaecb004e2b659f301ecb7328ac9d4b35244a",
+  "pages": 2,
+  "archive_capture": "20250324020022"
+ },
+ {
+  "doc": "0000015298",
+  "file": "DOC_0000015298.pdf",
+  "path": "cia/DOC_0000015298.pdf",
+  "bytes": 57919,
+  "sha256": "6547be792fc108fef5584aa74a752a0f670602810656c681bb76961f54473374",
+  "pages": 2,
+  "archive_capture": "20250620234655"
+ },
+ {
+  "doc": "0000015300",
+  "file": "DOC_0000015300.pdf",
+  "path": "cia/DOC_0000015300.pdf",
+  "bytes": 202117,
+  "sha256": "d6fc66f451384ef4013bf210234c883924a4a3575ec8c836a44cb39a35f84541",
+  "pages": 5,
+  "archive_capture": "20250325021504"
+ },
+ {
+  "doc": "0000015302",
+  "file": "DOC_0000015302.pdf",
+  "path": "cia/DOC_0000015302.pdf",
+  "bytes": 61180,
+  "sha256": "ea4a0ca4e0f15d02ce639b99c876e4341ceed590de820cc52b973679d994e500",
+  "pages": 2,
+  "archive_capture": "20250325173329"
+ },
+ {
+  "doc": "0000015299",
+  "file": "DOC_0000015299.pdf",
+  "path": "cia/DOC_0000015299.pdf",
+  "bytes": 122344,
+  "sha256": "eb8b0c16a9f2feba33d0ddad486d2774171ebc82af0f40e68b351f58b427fedf",
+  "pages": 4,
+  "archive_capture": "20250329035529"
+ },
+ {
+  "doc": "0000015301",
+  "file": "DOC_0000015301.pdf",
+  "path": "cia/DOC_0000015301.pdf",
+  "bytes": 56146,
+  "sha256": "da4b66460b857a2a8344877b5ecddd4245994e14987d0abb03504cfcc93ec951",
+  "pages": 2,
+  "archive_capture": "20250331002752"
+ },
+ {
+  "doc": "0000015250",
+  "file": "DOC_0000015250.pdf",
+  "path": "cia/DOC_0000015250.pdf",
+  "bytes": 143351,
+  "sha256": "7d30a05ccfbebddd9c0da441aea0138e4a653c33e433ea57fa44a8a5d8d362bd",
+  "pages": 2,
+  "archive_capture": "20250328212404"
+ },
+ {
+  "doc": "0000015402",
+  "file": "DOC_0000015402.pdf",
+  "path": "cia/DOC_0000015402.pdf",
+  "bytes": 297582,
+  "sha256": "228f7512713450779c920ea465148e6937bf2d7df5e7daa01903182544a0ffa3",
+  "pages": 2,
+  "archive_capture": "20250328212404"
+ },
+ {
+  "doc": "0000015245",
+  "file": "DOC_0000015245.pdf",
+  "path": "cia/DOC_0000015245.pdf",
+  "bytes": 194264,
+  "sha256": "7f64108b01a64a8e9674898715f573ee8a6d30589c30b3efa67364ec631cc41a",
+  "pages": 2,
+  "archive_capture": "20250331070703"
+ },
+ {
+  "doc": "0000015304",
+  "file": "DOC_0000015304.pdf",
+  "path": "cia/DOC_0000015304.pdf",
+  "bytes": 64781,
+  "sha256": "8f582b6c0bed510bb16461ffe50c046ef97c7dbea52f277afd21ee4b5788ef36",
+  "pages": 2,
+  "archive_capture": "20250331052450"
+ },
+ {
+  "doc": "0000015404",
+  "file": "DOC_0000015404.pdf",
+  "path": "cia/DOC_0000015404.pdf",
+  "bytes": 83951,
+  "sha256": "f1a311d4ad7233d86033a67ba44db9d3bcd57372933f98944eacbfa92e5e5c06",
+  "pages": 2,
+  "archive_capture": "20250331052500"
+ },
+ {
+  "doc": "0000015403",
+  "file": "DOC_0000015403.pdf",
+  "path": "cia/DOC_0000015403.pdf",
+  "bytes": 202372,
+  "sha256": "64dc656ab3b46127a62a6eaefaa64a194560460ada5d0cbd20f759099d3bdcf7",
+  "pages": 2,
+  "archive_capture": "20250401131253"
+ },
+ {
+  "doc": "0000015305",
+  "file": "DOC_0000015305.pdf",
+  "path": "cia/DOC_0000015305.pdf",
+  "bytes": 69292,
+  "sha256": "c7c463cf148e52d217c7e669720468c2e29a4a290f7f8a8337149028ab285f84",
+  "pages": 2,
+  "archive_capture": "20250401131254"
+ },
+ {
+  "doc": "0000015303",
+  "file": "DOC_0000015303.pdf",
+  "path": "cia/DOC_0000015303.pdf",
+  "bytes": 77271,
+  "sha256": "9a679c6c03faf06ebeeb52c4f2e9d65fadee93a48f4cececcfb04b264748e244",
+  "pages": 2,
+  "archive_capture": "20250329013446"
+ },
+ {
+  "doc": "0000015409",
+  "file": "DOC_0000015409.pdf",
+  "path": "cia/DOC_0000015409.pdf",
+  "bytes": 114975,
+  "sha256": "f90c5f667fd4e0adfbe8335f7d7aedf7bfe33de72c55e580a0fa013eb3f70dc6",
+  "pages": 2,
+  "archive_capture": "20250329035530"
+ },
+ {
+  "doc": "0000015408",
+  "file": "DOC_0000015408.pdf",
+  "path": "cia/DOC_0000015408.pdf",
+  "bytes": 267557,
+  "sha256": "8e52f49a4c94ea603cf58e83c5497351dcb9d104552ba78bc8552bc9225f4656",
+  "pages": 5,
+  "archive_capture": "20250329035530"
+ },
+ {
+  "doc": "0000015407",
+  "file": "DOC_0000015407.pdf",
+  "path": "cia/DOC_0000015407.pdf",
+  "bytes": 116690,
+  "sha256": "3fc5146afea9e884eae6496b55c2b962cc40f914fbd7655a37532e38b930daf7",
+  "pages": 2,
+  "archive_capture": "20250401145906"
+ },
+ {
+  "doc": "0000015306",
+  "file": "DOC_0000015306.pdf",
+  "path": "cia/DOC_0000015306.pdf",
+  "bytes": 73310,
+  "sha256": "c60d852a457dac0ea620d3757cb8543765e7b8c4cb75ea498607d34e3a814130",
+  "pages": 2,
+  "archive_capture": "20250401145907"
+ },
+ {
+  "doc": "0000015308",
+  "file": "DOC_0000015308.pdf",
+  "path": "cia/DOC_0000015308.pdf",
+  "bytes": 87056,
+  "sha256": "f6223beb042d86b9ffa8c23a8cd4c15c1b5121f31f28df1a0b181e73b45a8d0c",
+  "pages": 2,
+  "archive_capture": "20250329035531"
+ },
+ {
+  "doc": "0000015307",
+  "file": "DOC_0000015307.pdf",
+  "path": "cia/DOC_0000015307.pdf",
+  "bytes": 70474,
+  "sha256": "5eaeb2ce8022e457e3bb30fec36a06104e0d9bccbfc2ebe877d49eb286e49101",
+  "pages": 2,
+  "archive_capture": "20250323053550"
+ },
+ {
+  "doc": "0000015311",
+  "file": "DOC_0000015311.pdf",
+  "path": "cia/DOC_0000015311.pdf",
+  "bytes": 66542,
+  "sha256": "8838fed221582b83ee1741a8545fe115144c3b366ea32b55778f5bbc0d8589d2",
+  "pages": 2,
+  "archive_capture": "20250207200244"
+ },
+ {
+  "doc": "0000015411",
+  "file": "DOC_0000015411.pdf",
+  "path": "cia/DOC_0000015411.pdf",
+  "bytes": 134912,
+  "sha256": "d69f9404638a432a8003949c85a5820971aab1bdec39179abbecd4958ba598d2",
+  "pages": 2,
+  "archive_capture": "20250207200250"
+ },
+ {
+  "doc": "0000015310",
+  "file": "DOC_0000015310.pdf",
+  "path": "cia/DOC_0000015310.pdf",
+  "bytes": 89024,
+  "sha256": "d0c7d848485e6674fee849df8d5ccf5f799b7804886d1d79e433b97a5410cd81",
+  "pages": 2,
+  "archive_capture": "20250315124224"
+ },
+ {
+  "doc": "0000015315",
+  "file": "DOC_0000015315.pdf",
+  "path": "cia/DOC_0000015315.pdf",
+  "bytes": 137963,
+  "sha256": "d2077caacbbc3b0d7687b13ada7aea2382062755cd41f04daec83b71a1cd24d8",
+  "pages": 2,
+  "archive_capture": "20250330225446"
+ },
+ {
+  "doc": "0000015314",
+  "file": "DOC_0000015314.pdf",
+  "path": "cia/DOC_0000015314.pdf",
+  "bytes": 105357,
+  "sha256": "95a324d4dd5e864e3897d8dcfbe4066de8580dd1949fea5a32b6e10c191eec2f",
+  "pages": 2,
+  "archive_capture": "20250207200156"
+ },
+ {
+  "doc": "0000015312",
+  "file": "DOC_0000015312.pdf",
+  "path": "cia/DOC_0000015312.pdf",
+  "bytes": 102811,
+  "sha256": "a7afdaf3f2a44d3773327b9f7e5653df94c497c117eed9159938c9df324ca09c",
+  "pages": 2,
+  "archive_capture": "20250207200158"
+ },
+ {
+  "doc": "0000015313",
+  "file": "DOC_0000015313.pdf",
+  "path": "cia/DOC_0000015313.pdf",
+  "bytes": 105115,
+  "sha256": "878345d1f721fd0e27a4fc71d43a49dfaa061846315b04e8ffc9255c8c7edc29",
+  "pages": 2,
+  "archive_capture": "20250328071301"
+ },
+ {
+  "doc": "0000015410",
+  "file": "DOC_0000015410.pdf",
+  "path": "cia/DOC_0000015410.pdf",
+  "bytes": 227634,
+  "sha256": "cd8d3dfcb36a141fba2f75438425fe5ea9c1c00418930dc77c85342f63caa7d7",
+  "pages": 3,
+  "archive_capture": "20250401114055"
+ },
+ {
+  "doc": "0000015316",
+  "file": "DOC_0000015316.pdf",
+  "path": "cia/DOC_0000015316.pdf",
+  "bytes": 75424,
+  "sha256": "e90547a385063019d6cd241b34f3901f93ab07657a6cd99f001a2679b42706b5",
+  "pages": 2,
+  "archive_capture": "20250328071302"
+ },
+ {
+  "doc": "0000015484",
+  "file": "DOC_0000015484.pdf",
+  "path": "cia/DOC_0000015484.pdf",
+  "bytes": 205558,
+  "sha256": "7e0d7cdaefa6abb1f731bf16400b735f224dc7f8695e9081e9913a321ba29ae9",
+  "pages": 3,
+  "archive_capture": "20250328071303"
+ },
+ {
+  "doc": "0000015317",
+  "file": "DOC_0000015317.pdf",
+  "path": "cia/DOC_0000015317.pdf",
+  "bytes": 73062,
+  "sha256": "ee7ed7c6d73b766c71c4c8f2f305c1a7ba2823ffbf239f9118b3754f3eae8893",
+  "pages": 2,
+  "archive_capture": "20250401103326"
+ },
+ {
+  "doc": "0000015318",
+  "file": "DOC_0000015318.pdf",
+  "path": "cia/DOC_0000015318.pdf",
+  "bytes": 71356,
+  "sha256": "c5ca50d95a4e6f0658d57446e9e1712163cf056149aa945b8fefecf0f52505db",
+  "pages": 2,
+  "archive_capture": "20250328225341"
+ },
+ {
+  "doc": "0000015413",
+  "file": "DOC_0000015413.pdf",
+  "path": "cia/DOC_0000015413.pdf",
+  "bytes": 52220,
+  "sha256": "16dcc76b8224ea59cf9c4783dfd8d59b6fe89032727dc5914aeee8a6eb9d8221",
+  "pages": 2,
+  "archive_capture": "20250401103326"
+ },
+ {
+  "doc": "0000015412",
+  "file": "DOC_0000015412.pdf",
+  "path": "cia/DOC_0000015412.pdf",
+  "bytes": 190910,
+  "sha256": "70282adb8864418f08a1e13e8a2b308a9c5efaacc591278a3895223721eba3f3",
+  "pages": 4,
+  "archive_capture": "20250328225341"
+ },
+ {
+  "doc": "0000015268",
+  "file": "DOC_0000015268.pdf",
+  "path": "cia/DOC_0000015268.pdf",
+  "bytes": 493845,
+  "sha256": "b7fa4755bc356241ebc44d71bc16e4a9888d96588c14065e585940204ac67cfe",
+  "pages": 2,
+  "archive_capture": "20250517200515"
+ },
+ {
+  "doc": "0000015414",
+  "file": "DOC_0000015414.pdf",
+  "path": "cia/DOC_0000015414.pdf",
+  "bytes": 255035,
+  "sha256": "048323f3558b4465aa9683d9c67b993bd7331ca446db39c79062ded1594ba060",
+  "pages": 3,
+  "archive_capture": "20250328052727"
+ },
+ {
+  "doc": "0000015415",
+  "file": "DOC_0000015415.pdf",
+  "path": "cia/DOC_0000015415.pdf",
+  "bytes": 139856,
+  "sha256": "63b951e0541a62516de86ae34fe74777a0c7a9a2972b9fe85705a9b36c5adaf7",
+  "pages": 2,
+  "archive_capture": "20250401103321"
+ },
+ {
+  "doc": "0000015267",
+  "file": "DOC_0000015267.pdf",
+  "path": "cia/DOC_0000015267.pdf",
+  "bytes": 607406,
+  "sha256": "97542ff7eb4a49f97c96c1e67f045a52bbb278077f45c07fbb4e62b9a0a11e36",
+  "pages": 3,
+  "archive_capture": "20250806182351"
+ },
+ {
+  "doc": "0000015319",
+  "file": "DOC_0000015319.pdf",
+  "path": "cia/DOC_0000015319.pdf",
+  "bytes": 63493,
+  "sha256": "42de661e728b0e6e5090153d45c5fa7020847ecdaa82a80fa7d70bf22ccb7950",
+  "pages": 2,
+  "archive_capture": "20250401114927"
+ },
+ {
+  "doc": "0000015320",
+  "file": "DOC_0000015320.pdf",
+  "path": "cia/DOC_0000015320.pdf",
+  "bytes": 67077,
+  "sha256": "7710d7f6a3bd658ac39a1d0cdb29d46fc14a0d74a6dd1f625a72b03edc928999",
+  "pages": 2,
+  "archive_capture": "20250328055944"
+ },
+ {
+  "doc": "0000015321",
+  "file": "DOC_0000015321.pdf",
+  "path": "cia/DOC_0000015321.pdf",
+  "bytes": 67426,
+  "sha256": "13e60f34074b77822074b5e5e0ee151efd46151887a51addb2e2dcec483e5730",
+  "pages": 2,
+  "archive_capture": "20250330212352"
+ },
+ {
+  "doc": "0000015495",
+  "file": "DOC_0000015495.pdf",
+  "path": "cia/DOC_0000015495.pdf",
+  "bytes": 1012403,
+  "sha256": "dab4c86ce6522122f9970edcfadead6d7f35016e50f227315bbb8a85e1bdae67",
+  "pages": 3,
+  "archive_capture": "20250401114928"
+ },
+ {
+  "doc": "0000015486",
+  "file": "DOC_0000015486.pdf",
+  "path": "cia/DOC_0000015486.pdf",
+  "bytes": 334820,
+  "sha256": "c13f999c1e006658c72bb8d8a39ae85aa1f7192769904a6c98a76fb544487d5e",
+  "pages": 1,
+  "archive_capture": "20250330210359"
+ },
+ {
+  "doc": "0000015322",
+  "file": "DOC_0000015322.pdf",
+  "path": "cia/DOC_0000015322.pdf",
+  "bytes": 55301,
+  "sha256": "e194f52d8915b32c576146807e8daed2967ee7a7192a37a749f12a151b25606b",
+  "pages": 1,
+  "archive_capture": "20250330210359"
+ },
+ {
+  "doc": "0000015416",
+  "file": "DOC_0000015416.pdf",
+  "path": "cia/DOC_0000015416.pdf",
+  "bytes": 546033,
+  "sha256": "e531d9d9c5d9efab934d80861adf65645ad6e2b88f828e087bb8f0b09a3064ca",
+  "pages": 5,
+  "archive_capture": "20250325062115"
+ },
+ {
+  "doc": "0000015487",
+  "file": "DOC_0000015487.pdf",
+  "path": "cia/DOC_0000015487.pdf",
+  "bytes": 62850,
+  "sha256": "226f63861c4c9b029f1eb172cbddfa7eddf31e685c7aa99f5a0251a08e40b946",
+  "pages": 1,
+  "archive_capture": "20250327060756"
+ },
+ {
+  "doc": "0000015323",
+  "file": "DOC_0000015323.pdf",
+  "path": "cia/DOC_0000015323.pdf",
+  "bytes": 133651,
+  "sha256": "e4efd951d5fe77abbc0b78128fdeb952910b9d010d3ded4670ea0556c94af198",
+  "pages": 2,
+  "archive_capture": "20250328020447"
+ },
+ {
+  "doc": "0000015445",
+  "file": "DOC_0000015445.pdf",
+  "path": "cia/DOC_0000015445.pdf",
+  "bytes": 91540,
+  "sha256": "336913f4311fe74338145b407f83eba8b1ffd6ae1797c78e97ba14b54b411c53",
+  "pages": 2,
+  "archive_capture": "20250325005056"
+ },
+ {
+  "doc": "0000015324",
+  "file": "DOC_0000015324.pdf",
+  "path": "cia/DOC_0000015324.pdf",
+  "bytes": 55359,
+  "sha256": "fed35b530ce2fb9c81ca3ba2608802376a4b506420b8b5a1700c68560e4bf362",
+  "pages": 1,
+  "archive_capture": "20250327060939"
+ },
+ {
+  "doc": "0000015325",
+  "file": "DOC_0000015325.pdf",
+  "path": "cia/DOC_0000015325.pdf",
+  "bytes": 95326,
+  "sha256": "db80fced51a2336339da5692ee0a79d606c05571e4777c153dbece01ed019443",
+  "pages": 2,
+  "archive_capture": "20250327061017"
+ },
+ {
+  "doc": "0000015446",
+  "file": "DOC_0000015446.pdf",
+  "path": "cia/DOC_0000015446.pdf",
+  "bytes": 71343,
+  "sha256": "8cd28119dc396f70399cc8e560dc813f3338f03d6aa49a18fa93e72b30ad2a4d",
+  "pages": 2,
+  "archive_capture": "20250325005107"
+ },
+ {
+  "doc": "0000015326",
+  "file": "DOC_0000015326.pdf",
+  "path": "cia/DOC_0000015326.pdf",
+  "bytes": 64211,
+  "sha256": "3a8a92648557999212a849a941f8abc09496e8c5a402a810c7751b1a952fc101",
+  "pages": 2,
+  "archive_capture": "20250331040907"
+ },
+ {
+  "doc": "0000015252",
+  "file": "DOC_0000015252.pdf",
+  "path": "cia/DOC_0000015252.pdf",
+  "bytes": 645707,
+  "sha256": "9657482dddd200cccb188d28f9c608d798e938fe6f3c3b3b9798c5bdc6769522",
+  "pages": 3,
+  "archive_capture": "20250328020447"
+ },
+ {
+  "doc": "0000015327",
+  "file": "DOC_0000015327.pdf",
+  "path": "cia/DOC_0000015327.pdf",
+  "bytes": 78506,
+  "sha256": "0edb8b30b97be7c16e45ad3d558eecfd6ace0311b9bcde8478154b07025040d6",
+  "pages": 2,
+  "archive_capture": "20250331040907"
+ },
+ {
+  "doc": "0000015328",
+  "file": "DOC_0000015328.pdf",
+  "path": "cia/DOC_0000015328.pdf",
+  "bytes": 56271,
+  "sha256": "9fa3e4e613d14e92e630c8f6bea33db6b3671711d037aaae020cb4b0e71f3dad",
+  "pages": 2,
+  "archive_capture": "20250325062116"
+ },
+ {
+  "doc": "0000015419",
+  "file": "DOC_0000015419.pdf",
+  "path": "cia/DOC_0000015419.pdf",
+  "bytes": 92031,
+  "sha256": "25dc9e8e85b334d38d39717a8cd7f965c179da32f859ee7001fc14a41461fda7",
+  "pages": 2,
+  "archive_capture": "20250328021059"
+ },
+ {
+  "doc": "0000015417",
+  "file": "DOC_0000015417.pdf",
+  "path": "cia/DOC_0000015417.pdf",
+  "bytes": 49139,
+  "sha256": "c8c29e5c599277be9755ecfb0a0e8f83c8a3a44d4c971b58600bf87597caeabb",
+  "pages": 1,
+  "archive_capture": "20250327062350"
+ },
+ {
+  "doc": "0000015418",
+  "file": "DOC_0000015418.pdf",
+  "path": "cia/DOC_0000015418.pdf",
+  "bytes": 28306,
+  "sha256": "8670f6d441097f8d7eb0fdf62ef51c97e155653bb1687ead3e53001b0b6da15a",
+  "pages": 1,
+  "archive_capture": "20250327062356"
+ },
+ {
+  "doc": "0000015329",
+  "file": "DOC_0000015329.pdf",
+  "path": "cia/DOC_0000015329.pdf",
+  "bytes": 115275,
+  "sha256": "085bbd02df11b6cad65a7b9cc9c1acf2decf2c723fa3f043487148612ffb684c",
+  "pages": 2,
+  "archive_capture": "20250325062118"
+ },
+ {
+  "doc": "0000015253",
+  "file": "DOC_0000015253.pdf",
+  "path": "cia/DOC_0000015253.pdf",
+  "bytes": 537914,
+  "sha256": "b9a13a696981e4dcee662d2ae48f4176e117f2ee70dd8b691bae689a7b84841d",
+  "pages": 2,
+  "archive_capture": "20250327062359"
+ },
+ {
+  "doc": "0000015447",
+  "file": "DOC_0000015447.pdf",
+  "path": "cia/DOC_0000015447.pdf",
+  "bytes": 185149,
+  "sha256": "6f5b9138b03d933ff1649b5d7884ae38c5e6365b82688d58f8cb306a07bc79dd",
+  "pages": 4,
+  "archive_capture": "20250331040940"
+ },
+ {
+  "doc": "0000015496",
+  "file": "DOC_0000015496.pdf",
+  "path": "cia/DOC_0000015496.pdf",
+  "bytes": 682653,
+  "sha256": "2a449db7ff5be66e14b57ddb65c154eaf9bfdebe3a119bb91ff78d49db79d9cf",
+  "pages": 2,
+  "archive_capture": "20250331040941"
+ },
+ {
+  "doc": "0000015330",
+  "file": "DOC_0000015330.pdf",
+  "path": "cia/DOC_0000015330.pdf",
+  "bytes": 62283,
+  "sha256": "39528462a188e2939c0ca435819f49e8f1ab82b32ff6d3423679df7546f1f696",
+  "pages": 2,
+  "archive_capture": "20250325062119"
+ },
+ {
+  "doc": "0000015422",
+  "file": "DOC_0000015422.pdf",
+  "path": "cia/DOC_0000015422.pdf",
+  "bytes": 130934,
+  "sha256": "0489719347c0982ca4192243707158d3bfd220fa75700a81a2c9c0fd8d8fdf16",
+  "pages": 1,
+  "archive_capture": "20250328021216"
+ },
+ {
+  "doc": "0000015331",
+  "file": "DOC_0000015331.pdf",
+  "path": "cia/DOC_0000015331.pdf",
+  "bytes": 83437,
+  "sha256": "49aae8e916c16e91e169fa7ce7bbf80b906f502f5299b5b2b96452451d273c99",
+  "pages": 2,
+  "archive_capture": "20250331182215"
+ },
+ {
+  "doc": "0000015332",
+  "file": "DOC_0000015332.pdf",
+  "path": "cia/DOC_0000015332.pdf",
+  "bytes": 66328,
+  "sha256": "5ea05fe62581a96ab7a71670502b55cb8584f84726ae8ef8e3339b28d3cb797c",
+  "pages": 2,
+  "archive_capture": "20250402013009"
+ },
+ {
+  "doc": "0000015333",
+  "file": "DOC_0000015333.pdf",
+  "path": "cia/DOC_0000015333.pdf",
+  "bytes": 213050,
+  "sha256": "5b00aa5a0cb767e34427107e477d80f46460d4499c404c801063561a05f0dbee",
+  "pages": 4,
+  "archive_capture": "20250331182217"
+ },
+ {
+  "doc": "0000015423",
+  "file": "DOC_0000015423.pdf",
+  "path": "cia/DOC_0000015423.pdf",
+  "bytes": 185697,
+  "sha256": "2d59834209fe250c92e3d711cd3be1580d5009dcda867a2a60a4eacbd3ed7782",
+  "pages": 4,
+  "archive_capture": "20250329212700"
+ },
+ {
+  "doc": "0000015488",
+  "file": "DOC_0000015488.pdf",
+  "path": "cia/DOC_0000015488.pdf",
+  "bytes": 61338,
+  "sha256": "a3da905952863419e741c4ee57461642d3053257d0e110c3ea2da5330c378ba3",
+  "pages": 2,
+  "archive_capture": "20250329213438"
+ },
+ {
+  "doc": "0000015492",
+  "file": "DOC_0000015492.pdf",
+  "path": "cia/DOC_0000015492.pdf",
+  "bytes": 98033,
+  "sha256": "dceccc4b08a3ce23c241c0f046889213c85750df19b04c830065534b87cc91b9",
+  "pages": 2,
+  "archive_capture": "20250329225140"
+ },
+ {
+  "doc": "0000015424",
+  "file": "DOC_0000015424.pdf",
+  "path": "cia/DOC_0000015424.pdf",
+  "bytes": 98241,
+  "sha256": "47654d717a2a4d2a5b354704b0d29dac02c84d6b6325a0aaa95b8bdf761a7697",
+  "pages": 3,
+  "archive_capture": "20250329185002"
+ },
+ {
+  "doc": "0000015426",
+  "file": "DOC_0000015426.pdf",
+  "path": "cia/DOC_0000015426.pdf",
+  "bytes": 171568,
+  "sha256": "999f7b2ea55db244046b05ab73002b65b755915301edffb7b56f591932242505",
+  "pages": 2,
+  "archive_capture": "20250329213756"
+ },
+ {
+  "doc": "0000015425",
+  "file": "DOC_0000015425.pdf",
+  "path": "cia/DOC_0000015425.pdf",
+  "bytes": 263495,
+  "sha256": "dbc41455ef36ade1d0d376418267d11e04fe09d47928389a6ed23ce6fa39c06e",
+  "pages": 4,
+  "archive_capture": "20250806193412"
+ },
+ {
+  "doc": "0000015449",
+  "file": "DOC_0000015449.pdf",
+  "path": "cia/DOC_0000015449.pdf",
+  "bytes": 51507,
+  "sha256": "b286846b60e781855ae5c3b5941fbbd647a779a8fe7188adb0ce2b5dfa1000ce",
+  "pages": 1,
+  "archive_capture": "20250402010938"
+ },
+ {
+  "doc": "0000015448",
+  "file": "DOC_0000015448.pdf",
+  "path": "cia/DOC_0000015448.pdf",
+  "bytes": 655345,
+  "sha256": "1588a1c556a7e55de18084c944c5022c462c62ba1211d635fd0dfb872fc3a3b5",
+  "pages": 7,
+  "archive_capture": "20250329213757"
+ },
+ {
+  "doc": "0000015427",
+  "file": "DOC_0000015427.pdf",
+  "path": "cia/DOC_0000015427.pdf",
+  "bytes": 187152,
+  "sha256": "16f5e793383af0edab8e37a28694f81cc9ac2e90af7edf46b33a008ad969fc7e",
+  "pages": 4,
+  "archive_capture": "20250331151043"
+ },
+ {
+  "doc": "0000015254",
+  "file": "DOC_0000015254.pdf",
+  "path": "cia/DOC_0000015254.pdf",
+  "bytes": 86633,
+  "sha256": "834e6f13c2d9dda36c47572eaec0dca2c91255fd652af3f9a3ee28b6c2aac2c2",
+  "pages": 1,
+  "archive_capture": "20250331170307"
+ },
+ {
+  "doc": "0000015255",
+  "file": "DOC_0000015255.pdf",
+  "path": "cia/DOC_0000015255.pdf",
+  "bytes": 80118,
+  "sha256": "c9a2f81953a57d478068b59962a6ab8a3d182365b8fce4e1e0313e8c4940fe64",
+  "pages": 1,
+  "archive_capture": "20250806192555"
+ },
+ {
+  "doc": "0000015428",
+  "file": "DOC_0000015428.pdf",
+  "path": "cia/DOC_0000015428.pdf",
+  "bytes": 176462,
+  "sha256": "310fad7d9a6433f86e8a2f974bdf861d6b37e006ff472b772773c0c25cc8a593",
+  "pages": 3,
+  "archive_capture": "20250402010936"
+ },
+ {
+  "doc": "0000015334",
+  "file": "DOC_0000015334.pdf",
+  "path": "cia/DOC_0000015334.pdf",
+  "bytes": 119875,
+  "sha256": "f6ed58dafd95dd39868e5a3792e92d08cf74f55ab8da2316065602263d1f76e1",
+  "pages": 2,
+  "archive_capture": "20250331151041"
+ },
+ {
+  "doc": "0000015430",
+  "file": "DOC_0000015430.pdf",
+  "path": "cia/DOC_0000015430.pdf",
+  "bytes": 112851,
+  "sha256": "437859be6467958f18b7097dc9cc0074f7496cb0ea9e8acd24754536d45adf2c",
+  "pages": 2,
+  "archive_capture": "20250331151042"
+ },
+ {
+  "doc": "0000015429",
+  "file": "DOC_0000015429.pdf",
+  "path": "cia/DOC_0000015429.pdf",
+  "bytes": 99970,
+  "sha256": "5dee82c2e9929bab028c0fa9200bd309bb8a3a8a42b315cfac05ebad3dd0e979",
+  "pages": 2,
+  "archive_capture": "20250331151042"
+ },
+ {
+  "doc": "0000015272",
+  "file": "DOC_0000015272.pdf",
+  "path": "cia/DOC_0000015272.pdf",
+  "bytes": 629640,
+  "sha256": "5ff30fff9e4450d9565a09d6df0c2c02acb5f18c0cdcc2f48183ac930d43ab59",
+  "pages": 3,
+  "archive_capture": "20250216125258"
+ },
+ {
+  "doc": "0000015431",
+  "file": "DOC_0000015431.pdf",
+  "path": "cia/DOC_0000015431.pdf",
+  "bytes": 151508,
+  "sha256": "d57f7f4265c17272df665ef8842418fa9117b42d5a0d25388a9c7bf2357b38c8",
+  "pages": 3,
+  "archive_capture": "20250208115125"
+ },
+ {
+  "doc": "0000015434",
+  "file": "DOC_0000015434.pdf",
+  "path": "cia/DOC_0000015434.pdf",
+  "bytes": 99503,
+  "sha256": "5569a574b33cf7b63a0022b1ce7e6d12caa38bcd83ad5e80fe0fff9c24a2e2a5",
+  "pages": 3,
+  "archive_capture": "20250402065139"
+ },
+ {
+  "doc": "0000015432",
+  "file": "DOC_0000015432.pdf",
+  "path": "cia/DOC_0000015432.pdf",
+  "bytes": 86101,
+  "sha256": "3e86fbda8a54529a82deb5ac9acd839b209c4016441e377c1b130ecb1a7db324",
+  "pages": 2,
+  "archive_capture": "20250331214537"
+ },
+ {
+  "doc": "0000015435",
+  "file": "DOC_0000015435.pdf",
+  "path": "cia/DOC_0000015435.pdf",
+  "bytes": 121780,
+  "sha256": "2d7d517d6bfbe07db05c6bc571548e28c0c216d33ed998225c9452ba7ea59155",
+  "pages": 3,
+  "archive_capture": "20250403144456"
+ },
+ {
+  "doc": "0000015433",
+  "file": "DOC_0000015433.pdf",
+  "path": "cia/DOC_0000015433.pdf",
+  "bytes": 284518,
+  "sha256": "ec553dda37bddda92cc318d2667f4ba0fc6f39e384c9d1ec3e40a66d98aea9c1",
+  "pages": 6,
+  "archive_capture": "20250402065150"
+ },
+ {
+  "doc": "0000015442",
+  "file": "DOC_0000015442.pdf",
+  "path": "cia/DOC_0000015442.pdf",
+  "bytes": 28660,
+  "sha256": "6d4242948ed64efc2b3a017d5fe9c200bbf09120596ae5dc146ce79aba8f364c",
+  "pages": 2,
+  "archive_capture": "20250401084322"
+ },
+ {
+  "doc": "0000015489",
+  "file": "DOC_0000015489.pdf",
+  "path": "cia/DOC_0000015489.pdf",
+  "bytes": 35211,
+  "sha256": "e09a5ee6a9dd243f964bed03808c3a8527ef047e67705deba9fa536ab3ab0242",
+  "pages": 1,
+  "archive_capture": "20250402151732"
+ },
+ {
+  "doc": "0000015246",
+  "file": "DOC_0000015246.pdf",
+  "path": "cia/DOC_0000015246.pdf",
+  "bytes": 100708,
+  "sha256": "c1ab02db6f96d478f3aebb5af96989e8de2533529e0d3724556d27a4ac7c033a",
+  "pages": 1,
+  "archive_capture": "20250331214539"
+ },
+ {
+  "doc": "0000015436",
+  "file": "DOC_0000015436.pdf",
+  "path": "cia/DOC_0000015436.pdf",
+  "bytes": 84192,
+  "sha256": "a208a68a53fdc56fa2e0912debde142b13b9ef3c5ca267527004bbe8c0733614",
+  "pages": 2,
+  "archive_capture": "20250403144550"
+ },
+ {
+  "doc": "0000015273",
+  "file": "DOC_0000015273.pdf",
+  "path": "cia/DOC_0000015273.pdf",
+  "bytes": 911602,
+  "sha256": "bd76c20d30c515361de04807a0a0204796e6bf7c0a3db5938e5f47b47f0cc83a",
+  "pages": 3,
+  "archive_capture": "20250402151753"
+ },
+ {
+  "doc": "0000015335",
+  "file": "DOC_0000015335.pdf",
+  "path": "cia/DOC_0000015335.pdf",
+  "bytes": 147077,
+  "sha256": "619ddcb8a1fd6f9cd35967ac969f25bdebb4d5cb0ae37bd16a9a7f188d82a71d",
+  "pages": 1,
+  "archive_capture": "20250403144601"
+ },
+ {
+  "doc": "0000015452",
+  "file": "DOC_0000015452.pdf",
+  "path": "cia/DOC_0000015452.pdf",
+  "bytes": 828094,
+  "sha256": "d06d2c6adce3f776815c73fa63bdda8e57dedcae54ee2c309b11c42a9f815256",
+  "pages": 11,
+  "archive_capture": "20251016203806"
+ },
+ {
+  "doc": "0000044116",
+  "file": "DOC_0000044116.pdf",
+  "path": "cia/DOC_0000044116.pdf",
+  "bytes": 142128,
+  "sha256": "4a3e7ad3ed3c91d420e0846c19fa00f6dee18b99c01124770e9f5d071c0ebf58",
+  "pages": 2,
+  "archive_capture": "20250401084322"
+ },
+ {
+  "doc": "0000015450",
+  "file": "DOC_0000015450.pdf",
+  "path": "cia/DOC_0000015450.pdf",
+  "bytes": 35799,
+  "sha256": "1e124cee865151a7a105c3f862ea28dbb0d242fdb992600dc8830bb42776f8b6",
+  "pages": 1,
+  "archive_capture": "20250331214539"
+ },
+ {
+  "doc": "0000015462",
+  "file": "DOC_0000015462.pdf",
+  "path": "cia/DOC_0000015462.pdf",
+  "bytes": 7347370,
+  "sha256": "b89b34f082c5bdcb4521191769b7e7c8b78929fc3f4177de23faa8ca32ba6aa6",
+  "pages": 106,
+  "archive_capture": "20250404072539"
+ },
+ {
+  "doc": "0000015270",
+  "file": "DOC_0000015270.pdf",
+  "path": "cia/DOC_0000015270.pdf",
+  "bytes": 257425,
+  "sha256": "55ddfe2fb5cdacb7011727310ace3091fbae63c7eae9d9f3194c707ff0a49916",
+  "pages": 4,
+  "archive_capture": "20250403144518"
+ },
+ {
+  "doc": "0000015336",
+  "file": "DOC_0000015336.pdf",
+  "path": "cia/DOC_0000015336.pdf",
+  "bytes": 45206,
+  "sha256": "1d462bb23f23f540f27c57eeaf671ab5d95092883e59f7da7fc42615273771e4",
+  "pages": 1,
+  "archive_capture": "20250402151710"
+ },
+ {
+  "doc": "0000028609",
+  "file": "DOC_0000028609.pdf",
+  "path": "cia/DOC_0000028609.pdf",
+  "bytes": 298277,
+  "sha256": "3eb13e403ed1a13bf04b4a44711264019deb3fb45ae870bdd42e898b1cd6ea2e",
+  "pages": 3,
+  "archive_capture": "20250208115036"
+ },
+ {
+  "doc": "0000015235",
+  "file": "DOC_0000015235.pdf",
+  "path": "cia/DOC_0000015235.pdf",
+  "bytes": 451494,
+  "sha256": "d0f7469f8aada20376b9c0467050e65d181d12478e472a0befdaccb816ec8308",
+  "pages": 4,
+  "archive_capture": "20250208115034"
+ },
+ {
+  "doc": "0000015237",
+  "file": "DOC_0000015237.pdf",
+  "path": "cia/DOC_0000015237.pdf",
+  "bytes": 249262,
+  "sha256": "84793c24a628fa147e0c491da0145620ab13873545a16e96e0c89ded2e0336d9",
+  "pages": 2,
+  "archive_capture": "20250208115031"
+ },
+ {
+  "doc": "0000015451",
+  "file": "DOC_0000015451.pdf",
+  "path": "cia/DOC_0000015451.pdf",
+  "bytes": 151301,
+  "sha256": "0709d0fbf09631cc78571d4404d29b1e4fd9b3caeb74a18cfd561745c3deeb50",
+  "pages": 2,
+  "archive_capture": "20250208115023"
+ },
+ {
+  "doc": "0000015236",
+  "file": "DOC_0000015236.pdf",
+  "path": "cia/DOC_0000015236.pdf",
+  "bytes": 302648,
+  "sha256": "eb2ec9c1c82c9287f40514d2bffb1c38beec087f1f7ee29896a63abf00460c4d",
+  "pages": 2,
+  "archive_capture": "20250420064420"
+ },
+ {
+  "doc": "0000015437",
+  "file": "DOC_0000015437.pdf",
+  "path": "cia/DOC_0000015437.pdf",
+  "bytes": 278450,
+  "sha256": "2eed6252c7549d0d7ea697d17ce4ff5f596ac57896fa46124971cf371fe1c179",
+  "pages": 2,
+  "archive_capture": "20250403002826"
+ },
+ {
+  "doc": "0000015490",
+  "file": "DOC_0000015490.pdf",
+  "path": "cia/DOC_0000015490.pdf",
+  "bytes": 233324,
+  "sha256": "c52849ef74b424430c719adf82e5547d15a6afd359ef78195cf27094b9d70507",
+  "pages": 2,
+  "archive_capture": "20250403002838"
+ },
+ {
+  "doc": "0000015238",
+  "file": "DOC_0000015238.pdf",
+  "path": "cia/DOC_0000015238.pdf",
+  "bytes": 438018,
+  "sha256": "a05d8121ce467375a2595681390c152e5f10a4d71318c0cd021a684f1d7542d6",
+  "pages": 2,
+  "archive_capture": "20250403002859"
+ },
+ {
+  "doc": "0000015274",
+  "file": "DOC_0000015274.pdf",
+  "path": "cia/DOC_0000015274.pdf",
+  "bytes": 138225,
+  "sha256": "70f7976d21a71371ac6e651c1b351acce99dc898cb9d0572472b798b87ed877b",
+  "pages": 3,
+  "archive_capture": "20250403002909"
+ },
+ {
+  "doc": "0000015275",
+  "file": "DOC_0000015275.pdf",
+  "path": "cia/DOC_0000015275.pdf",
+  "bytes": 294728,
+  "sha256": "7eda362d014ac66a5be0084cd443f90306f1158f90e0566143927182ed080152",
+  "pages": 2,
+  "archive_capture": "20250331014534"
+ },
+ {
+  "doc": "0000015256",
+  "file": "DOC_0000015256.pdf",
+  "path": "cia/DOC_0000015256.pdf",
+  "bytes": 131434,
+  "sha256": "c7c67b3cfd5f260e370272b5c6754cfa429ae87f13b8ea6a837bed8e1f30721d",
+  "pages": 2,
+  "archive_capture": "20250331014534"
+ },
+ {
+  "doc": "0000015262",
+  "file": "DOC_0000015262.pdf",
+  "path": "cia/DOC_0000015262.pdf",
+  "bytes": 176210,
+  "sha256": "37d00e7ae39f7baafbf67b2c24fb9042265ca0db4ae86902f93c3c3f92dd6331",
+  "pages": 4,
+  "archive_capture": "20250401225151"
+ },
+ {
+  "doc": "0000015438",
+  "file": "DOC_0000015438.pdf",
+  "path": "cia/DOC_0000015438.pdf",
+  "bytes": 182277,
+  "sha256": "2dd31ab5080024585c068ecb7a6afebcad379dac3c49e05e4ef17dc0978a1bf8",
+  "pages": 1,
+  "archive_capture": "20250401225152"
+ },
+ {
+  "doc": "0000015257",
+  "file": "DOC_0000015257.pdf",
+  "path": "cia/DOC_0000015257.pdf",
+  "bytes": 179362,
+  "sha256": "6c88d5922d00c6fd902238590cdb58a1680bf5951a74577451b41d17077a1eaa",
+  "pages": 2,
+  "archive_capture": "20250331014536"
+ },
+ {
+  "doc": "0000015258",
+  "file": "DOC_0000015258.pdf",
+  "path": "cia/DOC_0000015258.pdf",
+  "bytes": 84045,
+  "sha256": "d94ee1334734c61f69439e281289878936d00ff6988426f19aab2b7d59ccef4b",
+  "pages": 1,
+  "archive_capture": "20250401103750"
+ },
+ {
+  "doc": "0000042349",
+  "file": "DOC_0000042349.pdf",
+  "path": "cia/DOC_0000042349.pdf",
+  "bytes": 1239531,
+  "sha256": "9bc35ead4708fbef39d3a8ca769224c02bfb8c003d3c65b3484594bf405d30bc",
+  "pages": 10,
+  "archive_capture": "20250513144331"
+ },
+ {
+  "doc": "0000042350",
+  "file": "DOC_0000042350.pdf",
+  "path": "cia/DOC_0000042350.pdf",
+  "bytes": 322118,
+  "sha256": "5e20bdcc6bf15c1ffa70b92fcb8ff145e499b263829e1c9e9682ab5150690ce1",
+  "pages": 3,
+  "archive_capture": "20250403080104"
+ },
+ {
+  "doc": "0000042352",
+  "file": "DOC_0000042352.pdf",
+  "path": "cia/DOC_0000042352.pdf",
+  "bytes": 226032,
+  "sha256": "09ba913217fb32a374fbaeaa689f28cfdce03c5dc7ff7c7b975e8c2965096150",
+  "pages": 2,
+  "archive_capture": "20250401103753"
+ },
+ {
+  "doc": "0000042347",
+  "file": "DOC_0000042347.pdf",
+  "path": "cia/DOC_0000042347.pdf",
+  "bytes": 227641,
+  "sha256": "80ab3829c3022791f9bcae9e3f0f4b371070d3e6feaeb0b461e5a706321935e7",
+  "pages": 2,
+  "archive_capture": "20250403080115"
+ },
+ {
+  "doc": "0000042348",
+  "file": "DOC_0000042348.pdf",
+  "path": "cia/DOC_0000042348.pdf",
+  "bytes": 362139,
+  "sha256": "4be62faa4e257be7f0558248b883f03aaf9e8609152a38eccec4017fd93f1c06",
+  "pages": 3,
+  "archive_capture": "20250331014538"
+ },
+ {
+  "doc": "0000042346",
+  "file": "DOC_0000042346.pdf",
+  "path": "cia/DOC_0000042346.pdf",
+  "bytes": 387865,
+  "sha256": "2db0e44d109d281286fb1d5c3ec280fa0348603b0312da2662ae05e759ad09ec",
+  "pages": 5,
+  "archive_capture": "20260203014210"
+ },
+ {
+  "doc": "0000042351",
+  "file": "DOC_0000042351.pdf",
+  "path": "cia/DOC_0000042351.pdf",
+  "bytes": 467303,
+  "sha256": "0331901a72d599ad8a70a5e38b2f4c52c5fbd7c5ddd41c2f8a71075c010c25fb",
+  "pages": 4,
+  "archive_capture": "20250331014540"
+ },
+ {
+  "doc": "0000043370",
+  "file": "DOC_0000043370.pdf",
+  "path": "cia/DOC_0000043370.pdf",
+  "bytes": 58800,
+  "sha256": "64898d16342f0200d8b4869f310e251337c68ed2185080e355c6fc894eec6611",
+  "pages": 2,
+  "archive_capture": "20250626220244"
+ },
+ {
+  "doc": "0000190094",
+  "file": "DOC_0000190094.pdf",
+  "path": "cia/DOC_0000190094.pdf",
+  "bytes": 17366453,
+  "sha256": "745661c37f9389a6cec235121900bfbc9b377df31dd23569500b0c1180b6c08d",
+  "pages": 406,
+  "archive_capture": "20250401225154",
+  "notes": "CIA listing gives 0 bytes, so size could not be checked; chose the 16 MB capture seen 9 times 2021-2025 (other captures are 1 MB and 5 MB truncations); 406 pages matches the listing."
+ },
+ {
+  "doc": "0000098719",
+  "file": "DOC_0000098719.pdf",
+  "path": "cia/DOC_0000098719.pdf",
+  "bytes": 120802,
+  "sha256": "05efb01e718851a3d460806d7bb0483c93f28139fd1fe8e451556b36a75a3b3b",
+  "pages": 2,
+  "archive_capture": "20250322201406"
+ },
+ {
+  "doc": "0000098714",
+  "file": "DOC_0000098714.pdf",
+  "path": "cia/DOC_0000098714.pdf",
+  "bytes": 128982,
+  "sha256": "e491f783368c0237c00f0fd40d898df763e893e5a5a6734a8fe4ef2636c05ef5",
+  "pages": 3,
+  "archive_capture": "20261015061045"
+ },
+ {
+  "doc": "0000098713",
+  "file": "DOC_0000098713.pdf",
+  "path": "cia/DOC_0000098713.pdf",
+  "bytes": 99709,
+  "sha256": "639c9a697145a0f0e4984283994b20a87624f48223f60e324a8d3d7e3f6de595",
+  "pages": 2,
+  "archive_capture": "20250207200235"
+ }
+]
