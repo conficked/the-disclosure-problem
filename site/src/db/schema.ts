@@ -46,7 +46,7 @@ export const media = sqliteTable("media", {
   githubReleaseUrl: text("github_release_url"),
   officialUrl: text("official_url"),
   sourceKind: text("source_kind"),
-  status: text("status", { enum: ["hosted", "missing"] }).notNull(),
+  status: text("status", { enum: ["hosted", "missing", "external"] }).notNull(),
   notes: text("notes"),
   durationS: real("duration_s"),
 });

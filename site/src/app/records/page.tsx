@@ -3,6 +3,7 @@ import { Facet, Pager } from "@/components/Facets";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { AsciiArt } from "@/components/AsciiArt";
 import { getDb } from "@/db/client";
+import { COLLECTIONS } from "@/lib/config";
 import { pad2 } from "@/lib/format";
 import { bool, int, one, oneOf, type SearchParams } from "@/lib/params";
 import { listRecords, recordFacets } from "@/lib/queries/records";
@@ -17,6 +18,7 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   const db = getDb();
   const filters = {
     tranche: int(sp, "tranche"),
+    collection: oneOf(sp, "collection", Object.keys(COLLECTIONS)),
     agency: one(sp, "agency"),
     type: one(sp, "type"),
     year: int(sp, "year"),
@@ -38,10 +40,12 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   return (
     <main>
       <h1 className="page-h">records</h1>
-      <p className="lede">every record in the PURSUE releases, plus the three Navy videos released in 2020, with derived ids and corrected dates. filters stack; the url keeps them.</p>
+      <p className="lede">every record in the PURSUE releases, plus the three Navy videos released in 2020, Defense Department FOIA releases, and footage published outside official channels, each labeled with where it came from. ids are derived and dates corrected where needed. filters stack; the url keeps them.</p>
       <div className="facets">
         <Facet name="tranche" label="tranche" sp={sp} path="/records"
           options={[...releases].reverse().map((r) => ({ value: r.tranche, label: pad2(r.tranche), n: r.recordCount }))} />
+        <Facet name="collection" label="also" sp={sp} path="/records"
+          options={facets.collections.map((c) => ({ value: c.value!, label: COLLECTIONS[c.value!]?.short ?? c.value!, n: c.n }))} />
         <Facet name="type" label="type" sp={sp} path="/records"
           options={facets.types.map((t) => ({ value: t.value!, label: t.value!.toLowerCase(), n: t.n }))} />
         <Facet name="agency" label="agency" sp={sp} path="/records"

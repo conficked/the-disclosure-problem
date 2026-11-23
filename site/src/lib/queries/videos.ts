@@ -18,7 +18,7 @@ export type VideoFilters = {
 };
 
 const playable = sql`EXISTS (SELECT 1 FROM record_media rm JOIN media m ON m.id = rm.media_id
-  WHERE rm.record_id = ${records.id} AND m.kind IN ('video', 'audio_video') AND m.status = 'hosted')`;
+  WHERE rm.record_id = ${records.id} AND m.kind IN ('video', 'audio_video') AND m.status IN ('hosted', 'external'))`;
 
 function where(f: VideoFilters): SQL {
   const parts: SQL[] = [playable];
@@ -53,7 +53,7 @@ const columns = {
   incidentDateStatus: records.incidentDateStatus,
   location: records.location,
   redacted: records.redacted,
-  thumbnail: dvids.thumbnail,
+  thumbnail: sql<string | null>`COALESCE(${dvids.thumbnail}, ${records.thumbnailUrl})`,
   duration: sql<number | null>`COALESCE(${dvids.duration}, ${primaryMedia("duration_s")})`,
   mediaPath: sql<string | null>`${primaryMedia("path")}`,
 };

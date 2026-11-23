@@ -13,7 +13,7 @@ A compiled, source-linked database of official U.S. government UAP/UFO releases.
 | AARO documents | 20 | Case resolution reports, Kona Blue, materials analyses |
 | AARO media references | 39 | DVIDS imagery and case videos |
 | FBI Vault UFO | 16 PDFs | 1,616 pages, all text-extractable |
-| NARA RG 615 items | 665 | UAP Records Collection, each with a digital object |
+| NARA RG 615 items | 718 | UAP Records Collection, each with a digital object; the 53 added 2026-11-23 (12 CBP videos, 28 Air Force, 8 State, 4 OSD, 1 FAA) have no local file yet |
 | NARA RG 615 documents | 665 PDFs | 2,239 pages, 803 MB |
 | NARA catalog references | 105 | Topic pages and related collections |
 | Standalone agency reports | 3 | ODNI FY2024 annual report, NASA independent study, CIA UFO study |

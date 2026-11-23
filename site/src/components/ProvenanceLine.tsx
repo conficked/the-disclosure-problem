@@ -8,16 +8,21 @@ const SOURCE: Record<string, string> = {
   "war.gov": "downloaded from war.gov in a regular browser session",
   "war.gov-bundle": "extracted from the official war.gov release bundle",
   "navair-foia": "downloaded from the NAVAIR FOIA reading room, the Navy's official posting",
+  "foia-blackvault": "a Defense Department FOIA release, copied from The Black Vault, the requester's published archive; no official reading-room copy could be reached",
+  "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
+
+// What the outside link is: the government's own posting, or wherever a non-official copy came from.
+const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "youtube-publisher": "original" };
 
 export function ProvenanceLine({ media }: {
   media: { filename: string; sourceKind: string | null; officialUrl: string | null; bytes: number | null; sha256: string | null; githubReleaseUrl: string | null; status: string };
 }) {
   return (
     <div className="prov">
-      <div><span className="dim">file</span> {media.filename} · {formatBytes(media.bytes)}</div>
+      <div><span className="dim">file</span> {media.filename}{media.bytes != null ? <> · {formatBytes(media.bytes)}</> : null}</div>
       <div><span className="dim">source</span> {SOURCE[media.sourceKind ?? ""] ?? media.sourceKind ?? "unknown"}</div>
-      {media.officialUrl ? <div><span className="dim">official</span> <a href={media.officialUrl} rel="noreferrer">{new URL(media.officialUrl).host}</a></div> : null}
+      {media.officialUrl ? <div><span className="dim">{LINK_LABEL[media.sourceKind ?? ""] ?? "official"}</span> <a href={media.officialUrl} rel="noreferrer">{new URL(media.officialUrl).host}</a></div> : null}
       {media.sha256 ? <div className="hash"><span className="dim">sha256</span> {media.sha256}</div> : null}
       {media.githubReleaseUrl ? <div><span className="dim">backup</span> <a href={media.githubReleaseUrl} rel="noreferrer">github release copy</a></div> : null}
     </div>

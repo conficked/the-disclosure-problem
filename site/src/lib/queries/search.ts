@@ -80,7 +80,7 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
   const slugs = [...new Set(hits.filter((h) => h.kind === "record" || h.kind === "document").map((h) => h.ref))];
   if (slugs.length) {
     const meta = await db.select({
-      slug: records.slug, type: records.type, thumbnail: dvids.thumbnail,
+      slug: records.slug, type: records.type, thumbnail: sql<string | null>`COALESCE(${dvids.thumbnail}, ${records.thumbnailUrl})`,
       duration: sql<number | null>`COALESCE(${dvids.duration}, ${primaryMedia("duration_s")})`,
       mediaPath: sql<string | null>`${primaryMedia("path")}`,
     }).from(records).leftJoin(dvids, sql`${dvids.id} = ${records.dvidsId}`).where(inArray(records.slug, slugs));

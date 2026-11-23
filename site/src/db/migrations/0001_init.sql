@@ -44,7 +44,7 @@ CREATE TABLE media (
   github_release_url TEXT,
   official_url TEXT,
   source_kind TEXT,
-  status TEXT NOT NULL CHECK (status IN ('hosted', 'missing')),
+  status TEXT NOT NULL CHECK (status IN ('hosted', 'missing', 'external')),
   notes TEXT,
   duration_s REAL
 );

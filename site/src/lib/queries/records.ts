@@ -16,6 +16,7 @@ export const PAGE_SIZE = 50;
 
 export type RecordFilters = {
   tranche?: number;
+  collection?: string;
   agency?: string;
   type?: string;
   year?: number;
@@ -29,17 +30,21 @@ export type RecordFilters = {
 
 const hostedMedia = sql`EXISTS (SELECT 1 FROM record_media rm JOIN media m ON m.id = rm.media_id
   WHERE rm.record_id = ${records.id} AND m.status = 'hosted')`;
+// Embedded third-party videos are neither archived here nor missing, so "not yet archived" means missing only.
+const missingMedia = sql`EXISTS (SELECT 1 FROM record_media rm JOIN media m ON m.id = rm.media_id
+  WHERE rm.record_id = ${records.id} AND m.status = 'missing')`;
 
 function where(f: RecordFilters): SQL | undefined {
   const parts: SQL[] = [];
   if (f.tranche != null) parts.push(eq(records.releaseTranche, f.tranche));
+  if (f.collection) parts.push(eq(records.collection, f.collection));
   if (f.agency) parts.push(eq(records.agency, f.agency));
   if (f.type) parts.push(eq(records.type, f.type));
   if (f.year != null) parts.push(eq(records.incidentYear, f.year));
   if (f.decade != null) parts.push(between(records.incidentYear, f.decade, f.decade + 9));
   if (f.redacted != null) parts.push(eq(records.redacted, f.redacted ? 1 : 0));
   if (f.featured != null) parts.push(eq(records.featured, f.featured ? 1 : 0));
-  if (f.hostedMedia != null) parts.push(f.hostedMedia ? hostedMedia : sql`NOT ${hostedMedia}`);
+  if (f.hostedMedia != null) parts.push(f.hostedMedia ? hostedMedia : missingMedia);
   return parts.length ? and(...parts) : undefined;
 }
 
@@ -81,15 +86,17 @@ export async function listRecords(db: Db, f: RecordFilters = {}) {
 }
 
 export async function recordFacets(db: Db) {
-  const [agencies, types, years] = await Promise.all([
+  const [agencies, types, years, collections] = await Promise.all([
     db.select({ value: records.agency, n: count() }).from(records).where(isNotNull(records.agency))
       .groupBy(records.agency).orderBy(desc(count())),
     db.select({ value: records.type, n: count() }).from(records).where(isNotNull(records.type))
       .groupBy(records.type).orderBy(desc(count())),
     db.select({ value: records.incidentYear, n: count() }).from(records).where(isNotNull(records.incidentYear))
       .groupBy(records.incidentYear).orderBy(asc(records.incidentYear)),
+    db.select({ value: records.collection, n: count() }).from(records).where(isNotNull(records.collection))
+      .groupBy(records.collection).orderBy(asc(records.collection)),
   ]);
-  return { agencies, types, years };
+  return { agencies, types, years, collections };
 }
 
 export async function recordsByTranche(db: Db, tranche: number) {

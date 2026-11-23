@@ -25,7 +25,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(522);
+    expect(all.total).toBe(527);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
@@ -55,17 +55,17 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("videos list, filters and region buckets", async () => {
     const all = await listVideos(db);
-    expect(all.total).toBe(156);
+    expect(all.total).toBe(159);
     expect(all.rows).toHaveLength(48);
     expect(all.rows.every((v) => (v.thumbnail || v.mediaPath) && v.duration != null)).toBe(true);
     const navy = await listVideos(db, { collection: "navy-2020" });
     expect(navy.rows.map((v) => v.slug).sort()).toEqual(["flir1", "gimbal", "gofast"]);
     expect(navy.rows.every((v) => v.releaseTranche == null && v.mediaPath?.startsWith("navy-2020/") && v.duration! > 0)).toBe(true);
     const f = await videoFacets(db);
-    expect([...f.regions.values()].reduce((a, b) => a + b, 0)).toBe(156);
+    expect([...f.regions.values()].reduce((a, b) => a + b, 0)).toBe(159);
     let sum = 0;
     for (const region of REGION_KEYS) sum += (await listVideos(db, { region })).total;
-    expect(sum).toBe(156);
+    expect(sum).toBe(159);
     const audio = await listVideos(db, { kind: "AUD" });
     expect(audio.total).toBe(16);
     const longest = await listVideos(db, { sort: "longest" });

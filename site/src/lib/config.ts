@@ -34,4 +34,6 @@ export const NAV = [
 // Official releases archived alongside the PURSUE tranches. Records in a collection have no tranche.
 export const COLLECTIONS: Record<string, { label: string; short: string }> = {
   "navy-2020": { label: "2020 Navy videos (Department of Defense, April 27, 2020)", short: "navy 2020" },
+  foia: { label: "FOIA releases (Defense Department records released to requesters)", short: "foia" },
+  "outside-official": { label: "Footage published outside official channels (not a government release)", short: "unofficial" },
 };

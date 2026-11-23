@@ -8,6 +8,7 @@ import { Section } from "@/components/Section";
 import { SummaryBlock } from "@/components/SummaryBlock";
 import { VerdictBadge } from "@/components/VerdictBadge";
 import { VideoPlayer } from "@/components/VideoPlayer";
+import { YouTubeEmbed, youtubeId } from "@/components/YouTubeEmbed";
 import { getDb } from "@/db/client";
 import { COLLECTIONS } from "@/lib/config";
 import { mediaBaseUrl } from "@/lib/env";
@@ -33,7 +34,7 @@ export default async function RecordPage({ params }: Params) {
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
-    : <a href={`/videos?release=${r.collection}`}>{COLLECTIONS[r.collection ?? ""]?.short ?? "other release"}</a>;
+    : <a href={`/records?collection=${r.collection}`}>{COLLECTIONS[r.collection ?? ""]?.short ?? "other release"}</a>;
   const facts: [string, React.ReactNode][] = [
     ["id", r.recordKey ?? "none published"],
     ...(r.recordIdRaw && r.recordIdRaw !== r.recordKey ? [["published id", r.recordIdRaw] as [string, React.ReactNode]] : []),
@@ -60,10 +61,13 @@ export default async function RecordPage({ params }: Params) {
         {media.map((m) => {
           const label = `${r.title}${m.role === "variant" ? ` (${m.filename})` : ""}`;
           const src = m.path ? mediaUrl(base, m.path) : null;
+          const yt = m.status === "external" ? youtubeId(m.officialUrl) : null;
           return (
             <div key={m.id} className="media-item">
               {m.role === "variant" ? <p className="dim">also on file: {m.filename}</p> : null}
-              {!src ? (
+              {yt && m.officialUrl ? (
+                <YouTubeEmbed id={yt} title={label} url={m.officialUrl} />
+              ) : !src ? (
                 <NotArchived officialUrl={m.officialUrl} />
               ) : m.kind === "pdf" ? (
                 <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />

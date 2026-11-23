@@ -10,11 +10,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 522
+EXPECT_RECORDS = 527
 EXPECT_CLAIMS = 239
-EXPECT_EVIDENCE = 188
-EXPECT_MEDIA = 524
-EXPECT_MEDIA_HOSTED = 524
+EXPECT_EVIDENCE = 201
+EXPECT_MEDIA = 529
+EXPECT_MEDIA_HOSTED = 526
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")

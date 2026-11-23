@@ -115,8 +115,10 @@ def load_supplemental():
     for s in items:
         if not s.get("collection"):
             raise SystemExit(f"supplemental record {s.get('slug')} has no collection")
-        if not s["media"].get("sha256"):
+        if s["media"].get("status", "hosted") == "hosted" and not s["media"].get("sha256"):
             raise SystemExit(f"supplemental record {s['slug']} has no sha256; check the downloaded file first")
+        if s["media"].get("status") == "external" and not s["media"].get("official_url"):
+            raise SystemExit(f"supplemental record {s['slug']} is external but has no official_url to embed")
     return items
 
 
@@ -257,13 +259,16 @@ def build_records_and_media(src, dvids_ids):
             "redacted": 0,
             "featured": 0,
             "incident_date_published": s["incident_date"],
-            "incident_date_status": "partial" if len(s["incident_date"]) < 10 else "ok",
+            "incident_date_status": "none" if not s["incident_date"] else "partial" if len(s["incident_date"]) < 10 else "ok",
         })
+        # Defaults describe the 2020 Navy videos; other items state their own kind, source and hosting.
+        kind = m.get("kind", "video")
         media.append({
             "id": m["id"], "media_key": s["record_key"], "filename": m["filename"], "tranche": None,
-            "kind": "video", "mime": "video/mp4", "bytes": m["bytes"], "sha256": m["sha256"], "path": m["path"],
-            "github_release_url": None, "official_url": m["official_url"], "source_kind": "navair-foia",
-            "status": "hosted", "notes": None, "duration_s": m["duration_s"],
+            "kind": kind, "mime": m.get("mime", {"video": "video/mp4", "pdf": "application/pdf"}.get(kind)),
+            "bytes": m["bytes"], "sha256": m["sha256"], "path": m["path"],
+            "github_release_url": None, "official_url": m["official_url"], "source_kind": m.get("source_kind", "navair-foia"),
+            "status": m.get("status", "hosted"), "notes": None, "duration_s": m["duration_s"],
         })
         record_media.append({"record_id": s["id"], "media_id": m["id"], "role": "primary"})
         via["supplemental"] += 1
