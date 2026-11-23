@@ -23,7 +23,7 @@ export function Featured({ record: r }: { record: FeatureRecord }) {
   const wide = r.type === "VID" || r.type === "AUD";
   return (
     <article className={wide ? "feature wide" : "feature"}>
-      <span className="k">{r.featured ? "featured by war.gov" : "from the archive"} · new pick each visit</span>
+      <span className="k">{r.featured ? "featured by war.gov" : "from the archive"}</span>
       <a className="feature-img" href={href} tabIndex={-1} aria-hidden="true">
         <FeatureImage src={r.thumbnailUrl} alt={r.imageAlt ?? ""} />
       </a>
