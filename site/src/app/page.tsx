@@ -1,13 +1,12 @@
-import { AsciiBar } from "@/components/AsciiBar";
+import { ClaimScoreboard } from "@/components/ClaimScoreboard";
 import { DecadeBars } from "@/components/DecadeBars";
-import { EvidenceWall } from "@/components/EvidenceWall";
 import { Featured } from "@/components/Featured";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
 import { VerdictBadge } from "@/components/VerdictBadge";
 import { getDb } from "@/db/client";
 import { formatBytes, formatCount, pad2 } from "@/lib/format";
-import { recentClaims, wallClaims } from "@/lib/queries/claims";
+import { claimScoreboard, recentClaims } from "@/lib/queries/claims";
 import { recentFindings } from "@/lib/queries/findings";
 import { listHearings } from "@/lib/queries/hearings";
 import { randomFeature, recordsByTranche, recordsPerDecade, type RecordListItem } from "@/lib/queries/records";
@@ -22,11 +21,11 @@ export default async function Home() {
   const db = getDb();
   const releases = await listReleases(db);
   const latest = releases[0];
-  const [records, feature, perDecade, wall, claims, findings, hearings] = await Promise.all([
+  const [records, feature, perDecade, score, claims, findings, hearings] = await Promise.all([
     recordsByTranche(db, latest.tranche),
     randomFeature(db),
     recordsPerDecade(db),
-    wallClaims(db),
+    claimScoreboard(db),
     recentClaims(db, 8),
     recentFindings(db, 6),
     listHearings(db),
@@ -63,9 +62,10 @@ export default async function Home() {
             <tr><td>on file</td><td>{formatCount(total)} across {releases.length} tranches</td></tr>
             <tr><td>hosted</td><td>{formatBytes(latest.hostedMediaBytes)} this tranche</td></tr>
             <tr><td>not yet archived</td><td>{latest.missingMediaCount ? `${latest.missingMediaCount} files, official copy linked` : "none"}</td></tr>
-            <tr><td>claims on the board</td><td>{wall.length}</td></tr>
+            <tr><td>claims on the board</td><td>{score.total}</td></tr>
           </tbody>
         </table>
+        <a className="log-all" href="/releases">all {releases.length} releases →</a>
       </div>
 
       <Section n={1} title="latest release" id="latest" aside={<a href={`/releases/${latest.tranche}`}>tranche {pad2(latest.tranche)} ledger</a>}>
@@ -75,8 +75,8 @@ export default async function Home() {
         <LedgerNotes />
       </Section>
 
-      <Section n={2} title="evidence wall" id="wall" aside={<a href="/claims">claims board</a>}>
-        <EvidenceWall claims={wall} />
+      <Section n={2} title="claims scoreboard" id="claims" aside={<a href="/claims">claims board</a>}>
+        <ClaimScoreboard {...score} />
       </Section>
 
       <Section n={3} title="recent activity" id="recent">
@@ -89,13 +89,6 @@ export default async function Home() {
             </li>
           ))}
         </ul>
-      </Section>
-
-      <Section n={4} title="tranches" id="tranches" aside={<a href="/releases">all releases</a>}>
-        <AsciiBar
-          label="Records per tranche"
-          rows={[...releases].reverse().map((r) => ({ label: `${pad2(r.tranche)} ${r.releaseDate}`, value: r.recordCount }))}
-        />
       </Section>
     </main>
   );

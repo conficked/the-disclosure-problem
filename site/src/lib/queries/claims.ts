@@ -149,11 +149,31 @@ export async function randomClaimId(db: Db): Promise<string | null> {
 
 export type ClaimListItem = Awaited<ReturnType<typeof listClaims>>["rows"][number];
 
-export async function wallClaims(db: Db, quoteChars = 160) {
-  const rows = await db.select({
-    id: claims.claimId, status: claims.verificationStatus, evidence: claimStats.evidenceState,
-    person: people.name, quote: claims.quoteText, date: claims.claimDate,
-  }).from(claims).innerJoin(people, eq(people.personId, claims.personId))
-    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId)).orderBy(asc(claims.claimDate));
-  return rows.map((r) => ({ ...r, quote: r.quote.length > quoteChars ? `${r.quote.slice(0, quoteChars)}…` : r.quote }));
+export type VerdictCounts = Record<Verdict, number>;
+export type ScoreRow = { personId: string; name: string; total: number; counts: VerdictCounts };
+
+const emptyCounts = (): VerdictCounts => ({ corroborated: 0, contradicted: 0, unverified: 0, unfalsifiable: 0 });
+
+// Verdict counts for all claims, and per person for the `top` people with the most claims.
+export async function claimScoreboard(db: Db, top = 8) {
+  const rows = await db.select({ personId: claims.personId, name: people.name, status: claims.verificationStatus, n: count() })
+    .from(claims).innerJoin(people, eq(people.personId, claims.personId))
+    .groupBy(claims.personId, people.name, claims.verificationStatus);
+  const overall = emptyCounts();
+  const byPerson = new Map<string, ScoreRow>();
+  for (const r of rows) {
+    const status = r.status as Verdict;
+    overall[status] += r.n;
+    const p = byPerson.get(r.personId) ?? { personId: r.personId, name: r.name, total: 0, counts: emptyCounts() };
+    p.counts[status] += r.n;
+    p.total += r.n;
+    byPerson.set(r.personId, p);
+  }
+  const ranked = [...byPerson.values()].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+  return {
+    overall,
+    total: Object.values(overall).reduce((s, n) => s + n, 0),
+    top: ranked.slice(0, top),
+    peopleCount: ranked.length,
+  };
 }
