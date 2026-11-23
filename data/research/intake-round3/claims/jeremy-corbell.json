@@ -1,0 +1,87 @@
+{
+ "person_id": "jeremy-corbell",
+ "prepared_at": "2026-11-23T15:10:00Z",
+ "conventions_note": "Round 3 pass. Adds claim_evidence rows only; adds no new claims rows and changes no existing row. The proposed status change below is a recommendation for Jake to apply or reject.",
+ "sources_consulted": [
+  {
+   "title": "Corbell, 'The US Navy filmed PYRAMID shaped UFOs', 8 April 2021",
+   "url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-pyramid-ufos"
+  },
+  {
+   "title": "Corbell, original upload of the pyramid footage, 8 April 2021",
+   "url": "https://www.youtube.com/watch?v=qQsmTKYpnoI"
+  },
+  {
+   "title": "House Permanent Select Committee on Intelligence, Unidentified Aerial Phenomena, hearing transcript, 17 May 2022",
+   "url": "https://docs.house.gov/meetings/IG/IG05/20220517/114761/HHRG-117-IG05-Transcript-20220517.pdf"
+  },
+  {
+   "title": "OSD/JS FOIA release 21-F-0946, 24 November 2021",
+   "url": "https://documents2.theblackvault.com/documents/osd/21-F-0946.pdf"
+  },
+  {
+   "title": "Corbell, 'USS OMAHA + TRANSMEDIUM UFOs IN OUR OCEANS', 14 May 2021",
+   "url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "official_finding",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Permanent Select Committee on Intelligence, Subcommittee on Counterterrorism, Counterintelligence, and Counterproliferation, 'Unidentified Aerial Phenomena', 17 May 2022, transcript p. 16",
+   "source_url": "https://docs.house.gov/meetings/IG/IG05/20220517/114761/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "In this video, U.S. Navy personnel recorded what appears to be triangles, some flashing, recorded several years ago off the coast of the United States. This was the recorded while the U.S. Navy ship observed a number of small, unmanned aerial systems in the area. Importantly, the video was taken through night vision goggles with a single-lens reflex camera. ... [second image] ... we are now reasonably confident that these triangles correlate to unmanned aerial systems in the area. The triangular appearance is a result of light passing through the night vision goggles and then being recorded by an SLR camera.",
+   "notes": "Deputy Director of Naval Intelligence Scott Bray, on the record, showing the same footage to Congress and offering a prosaic identification plus an optical explanation for the triangular shape. This meets the same claim (that the pyramids are unexplained UAP) rather than merely being adjacent to it."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "contextual",
+   "source_kind": "primary_video",
+   "source_title": "The US Navy filmed \"PYRAMID\" shaped UFOs & advanced transmedium vehicles; here is that footage",
+   "source_url": "https://www.youtube.com/watch?v=qQsmTKYpnoI",
+   "source_date": "2021-04-08",
+   "excerpt": "EXCLUSIVE : Full story at https://www.ExtraordinaryBeliefs.com",
+   "notes": "The artifact itself, 42 s, uploaded 2021-04-08T19:02:46Z. Establishes what was published and when; says nothing about what the objects were."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-navy-imagery-authentic",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "OSD/JS FOIA release 21-F-0946",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/21-F-0946.pdf",
+   "source_date": "2021-11-24",
+   "excerpt": "Your recent statement was \"I can confirm that the referenced photos and videos were taken by Navy personnel. The UAPTF has included these incidents in their ongoing examinations.\" ... Were these photos and videos officially/publicly released by the Pentagon? Or were these photos and videos not officially/publicly released by the Pentagon?",
+   "notes": "p. 4: the NY Post's Steven Greenstreet emailing Gough on 2021-04-13 to quote her own statement back and ask whether the material was released or leaked. Documents that the confirmation was an emailed press response, not a defense.gov or navy.mil publication, and that the release contains no written reply from Gough."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contextual",
+   "source_kind": "primary_video",
+   "source_title": "2019 the US Navy filmed \"SPHERICAL\" shaped UFOs going into the water; here is that footage",
+   "source_url": "https://www.youtube.com/watch?v=bTGRK9a-oHQ",
+   "source_date": "2021-05-14",
+   "excerpt": "",
+   "notes": "Original 60 s upload of the USS Omaha footage, 2021-05-14T19:00:45Z. Replaces the Global News recap as the description of what was actually published; does not corroborate water entry."
+  }
+ ],
+ "proposed_changes": [
+  {
+   "target_table": "claims",
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "field": "verification_status",
+   "current": "unverified",
+   "proposed": "contradicted",
+   "rationale": "Bray's 17 May 2022 testimony in the same official record shows the footage and states the Navy is 'reasonably confident' the triangles are unmanned aerial systems, with the triangular shape attributed to light through night-vision goggles. Note the hedge: 'reasonably confident' is not a definitive identification, and no AARO case resolution for the 2019 Russell event exists in the corpus or on aaro.mil. If Jake prefers the narrower reading, leave it 'unverified' and let the evidence row carry the official position.",
+   "applied": false
+  }
+ ],
+ "gaps": [
+  "No defense.gov or navy.mil page carries the April 2021 Gough statement; it was an emailed press response. Only the FOIA'd reporter email (21-F-0946 p. 4) documents the channel.",
+  "No AARO case resolution, annual-report mention, or ODNI text addressing the 2019 USS Russell pyramids specifically.",
+  "Exact in-video timestamp for the May 2022 screening not verified: congress.gov is Cloudflare-blocked, c-span.org returns 403, and neither public stream carried usable captions.",
+  "No April 2021 @JeremyCorbell X posts in x_sources; the account's earliest captured post is 2023-03-07."
+ ]
+}

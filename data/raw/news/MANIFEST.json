@@ -268,5 +268,27 @@
   "fetched_at": "2026-11-22T19:19:15+00:00",
   "archive_url": null,
   "note": "Guardian: sceptics push back on The Age of Disclosure"
+ },
+ {
+  "url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-pyramid-ufos",
+  "local_path": "data/raw/news/corbell-pyramid-story-2021-04-08.html",
+  "http_status": "200",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 234541,
+  "sha256": "10f8e7cd2622de576524f47642ec196f48300e3808b6cf69284495623497c3a7",
+  "fetched_at": "2026-11-23T15:10:00+00:00",
+  "archive_url": "http://web.archive.org/web/20261024081519/https://www.extraordinarybeliefs.com/news4/navy-filmed-pyramid-ufos",
+  "note": "Corbell's own story page for the April 8 2021 pyramid/transmedium release; carries the Gough statement verbatim as a block quote"
+ },
+ {
+  "url": "https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos",
+  "local_path": "data/raw/news/corbell-transmedium-story-2021-05-14.html",
+  "http_status": "200",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 239704,
+  "sha256": "d346f1376d0987475f9ab0e50333827c6440051e207e899ce466332ad11dae28",
+  "fetched_at": "2026-11-23T15:10:00+00:00",
+  "archive_url": "http://web.archive.org/web/20251021143248/https://www.extraordinarybeliefs.com/news4/navy-filmed-transmedium-ufos",
+  "note": "Corbell's story page for the USS Omaha spherical/transmedium release, May 14 2021"
  }
 ]
