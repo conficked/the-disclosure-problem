@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-11-23T15:10:00Z",
- "note": "Proposed updates to existing hearings rows. Not applied: data/uap.db is read-only for this job. Jake applies after review.",
+ "note": "Proposed updates to existing hearings rows. Not applied: data/uap.db is read-only for this job. Jake applies after review. Timestamps below come from an ASR pass over the CNBC audio, checked against the transcript.",
  "rows": [
   {
    "hearing_id": "house-intel-2022-05-17",
@@ -8,7 +8,8 @@
    "proposed": "https://www.congress.gov/committees/video/house-intelligence-permanent-select/hlig00/aSDweUbGBow",
    "verification": "URL taken from a congress.gov search result for the 05/17/2022 recorded stream. The page itself returned a Cloudflare bot challenge from this host, so the stream was not played or confirmed. Not spoofed or bypassed.",
    "alternate": "https://www.youtube.com/watch?v=pmkn91RfjQ4 (CNBC Television, full hearing, 80:30)",
-   "segment_note": "Approximate, unverified. On the CNBC stream the committee's screen-share of the footage runs about 30:20-33:50, during Schiff's questioning when he asks Bray to 'rerun that first image'; Bray's opening statement, where the footage is first shown per transcript p. 16, ends near 18:02. Frame-by-frame timings were read from a 144p download and are good to roughly +/-5 s."
+   "segment_note": "VERIFIED on the CNBC stream (pmkn91RfjQ4), via ASR timings cross-checked against transcript p.16. First screening, in Bray's opening statement: 14:06 'let me show you a couple of another video and image taken years apart in different areas'; 14:14 'In this video, US Navy personnel recorded what appears to be triangle, some flashing'; second image at 14:56; 'we're now reasonably confident that these triangles correlate to unmanned aerial systems' at 15:22; optical explanation at 15:28-15:37. Re-screening during Schiff's questioning, when he asks Bray to 'rerun that first image', runs about 30:20-33:50. Bray's statement ends at 18:02. ASR timings are good to a few seconds; the transcript is authoritative for wording.",
+   "timestamp_verified": true
   }
  ]
 }

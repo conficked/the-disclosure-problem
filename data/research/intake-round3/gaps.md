@@ -21,7 +21,7 @@ Round 3, 2026-11-23. Each entry says what was attempted and why it stopped. Noth
 
 ## Looked for, exists but not verified
 
-- **Exact hearing timestamp.** The CNBC stream (`pmkn91RfjQ4`, 80:30) was downloaded at 144p and frame-sampled. Committee screen-share of the footage runs roughly 30:20–33:50; Bray's opening statement ends near 18:02. The ASR pass to pin the "triangles" line was started and then cancelled on instruction, so these are ±5 s visual estimates and are labelled approximate everywhere they appear.
+- **Hearing timestamp on the official recording.** Not obtained: congress.gov is Cloudflare-challenged and c-span.org returns 403. The timestamps recorded in `hearing_updates.json` are for the CNBC copy (`pmkn91RfjQ4`, 80:30) and come from an ASR pass over its audio, cross-checked line by line against transcript p. 16 (first screening 14:06–15:37, re-screening ~30:20–33:50). They are good to a few seconds and do not carry over to a different recording of the same hearing.
 - **Official OSD/JS copy of 21-F-0946.** Reading room index is known and the file is likely there; the host is unreachable from this machine.
 
 ## Not attempted in this pass
