@@ -22,11 +22,11 @@
    "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
    "relationship": "contextual",
    "source_kind": "statute",
-   "source_title": "S.2226 (ES) Title XC sec. 9001-9015 and P.L. 118-31 Subtitle C sec. 1841-1843",
-   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_title": "S.2226 (ES), division/title XC, sec. 9003(11) and 9002; compare P.L. 118-31 sec. 1841-1843",
+   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-118s2226es/html/BILLS-118s2226es.htm",
    "source_date": "2023-12-22",
-   "excerpt": "Subtitle C--Unidentified Anomalous Phenomena Sec. 1841. Unidentified anomalous phenomena records collection at the National Archives and Records Administration.",
-   "notes": "The enacted subtitle has three sections (1841-1843) establishing a records collection, a transmission and review process, and postponement grounds. The Senate-passed S.2226 carried fifteen (9001-9015), including a Records Review Board with powers (9007-9009) and disclosure of recovered technologies and biological evidence (9010). Reading the Act as alleging secret legacy programs goes beyond what the enacted text says; it is closer to the Senate version that was not enacted."
+   "excerpt": "The term ``legacy program'' means all Federal, State, and local government, commercial industry, academic, and private sector endeavors to collect, exploit, or reverse engineer technologies of unknown origin",
+   "notes": "The Senate-passed text defines 'legacy program' (sec. 9003(11)) and builds review and disclosure procedures around it, which presupposes such programs. Its findings (sec. 9002) do not themselves allege that they exist. The enacted version (P.L. 118-31, sec. 1841-1843) dropped these provisions. Context for how the bill was framed, not corroboration that the programs exist."
   },
   {
    "claim_id": "christopher-mellon-2025-classification-guide",

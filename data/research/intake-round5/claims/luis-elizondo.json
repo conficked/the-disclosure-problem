@@ -20,13 +20,13 @@
  "evidence": [
   {
    "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
-   "relationship": "official_finding",
+   "relationship": "contextual",
    "source_kind": "foia",
    "source_title": "DIA FOIA reading room: AAWSAP Statement of Work and Bigelow Aerospace Advanced Space Studies contract status",
    "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237630/",
    "source_date": null,
    "excerpt": "",
-   "notes": "DIA's own reading room publishes the AAWSAP statement of work and the Bigelow Aerospace Advanced Space Studies contract status documents for the same programme. That establishes AAWSAP as a real DIA contract effort that a later office could be a successor to. It does not establish that Elizondo preceded it, worked in it, or that any material of unknown origin was collected."
+   "notes": "DIA's own reading room publishes the AAWSAP statement of work and the Bigelow Aerospace Advanced Space Studies contract status documents for the same programme. That establishes AAWSAP as a real DIA contract effort that a later office could be a successor to. It does not establish that Elizondo preceded it, worked in it, or that any material of unknown origin was collected. Relationship set to contextual on review: a contract document in DIA's reading room is a primary record, not an official finding, and it does not speak to what AAWSAP was collecting."
   }
  ],
  "proposed_changes": [],
