@@ -1,0 +1,44 @@
+{
+  "name": "the-disclosure-problem",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "wrangler dev --config dist/server/wrangler.json --persist-to .wrangler/state",
+    "deploy": "vinext-cloudflare deploy --config dist/server/wrangler.json",
+    "cf-typegen": "wrangler types",
+    "typecheck": "wrangler types >/dev/null && tsc --noEmit",
+    "test": "vitest run",
+    "data:prepare": "python3 -I scripts/prepare_site_data.py",
+    "data:verify": "python3 -I scripts/verify_site_data.py",
+    "data:test": "python3 -I -m unittest discover -s tests/data",
+    "db:load": "scripts/load_d1.sh --local"
+  },
+  "dependencies": {
+    "@vinext/cloudflare": "1.4.0",
+    "ascii.rest": "0.4.0",
+    "drizzle-orm": "0.45.4",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-server-dom-webpack": "19.3.1",
+    "vinext": "1.4.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.70.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-rsc": "0.5.39",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.1",
+    "wrangler": "4.166.0"
+  }
+}

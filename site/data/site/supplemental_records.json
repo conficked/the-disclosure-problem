@@ -1,0 +1,77 @@
+[
+  {
+    "id": 100001,
+    "slug": "flir1",
+    "record_key": "FLIR1",
+    "title": "FLIR1, Navy infrared video, USS Nimitz encounter, November 2004",
+    "video_title": "FLIR1, USS Nimitz encounter, November 2004",
+    "type": "VID",
+    "agency": "Department of Defense",
+    "collection": "navy-2020",
+    "release_date": "2020-04-27",
+    "incident_date": "2004-11",
+    "incident_year": 2004,
+    "location": "Pacific Ocean, off Southern California",
+    "description": "Forward-looking infrared (FLIR) video from a Navy F/A-18, recorded during the November 2004 USS Nimitz carrier strike group encounter often called the \"Tic Tac\" incident. One of three Navy videos the Department of Defense formally released on April 27, 2020; the copy archived here is the one posted on the NAVAIR FOIA reading room.",
+    "official_url": "https://www.navair.navy.mil/foia/documents",
+    "media": {
+      "id": 100001,
+      "filename": "1 - FLIR.mp4",
+      "path": "navy-2020/FLIR1.mp4",
+      "official_url": "https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/1%20-%20FLIR.mp4",
+      "bytes": 5619302,
+      "sha256": "eff0ffa55bcafee5dd7b0c4668c5bb21a9617feae8f0d01912a8c73a859dc170",
+      "duration_s": 76.3
+    }
+  },
+  {
+    "id": 100002,
+    "slug": "gimbal",
+    "record_key": "GIMBAL",
+    "title": "GIMBAL, Navy infrared video, 2015",
+    "video_title": "GIMBAL, 2015",
+    "type": "VID",
+    "agency": "Department of Defense",
+    "collection": "navy-2020",
+    "release_date": "2020-04-27",
+    "incident_date": "2015",
+    "incident_year": 2015,
+    "location": "Atlantic Ocean, off the U.S. East Coast",
+    "description": "Infrared targeting-pod video from a Navy F/A-18 attached to the USS Theodore Roosevelt carrier strike group, recorded in 2015. One of three Navy videos the Department of Defense formally released on April 27, 2020; the copy archived here is the one posted on the NAVAIR FOIA reading room.",
+    "official_url": "https://www.navair.navy.mil/foia/documents",
+    "media": {
+      "id": 100002,
+      "filename": "2 - GIMBAL.mp4.mp4",
+      "path": "navy-2020/GIMBAL.mp4",
+      "official_url": "https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/document/%5Bfilename%5D/2%20-%20GIMBAL.mp4.mp4",
+      "bytes": 6542441,
+      "sha256": "8d260919fb0d31d4376aae522b17dd71292b25d916252a932912ebe6154f2477",
+      "duration_s": 34.4
+    }
+  },
+  {
+    "id": 100003,
+    "slug": "gofast",
+    "record_key": "GOFAST",
+    "title": "GOFAST, Navy infrared video, 2015",
+    "video_title": "GOFAST, 2015",
+    "type": "VID",
+    "agency": "Department of Defense",
+    "collection": "navy-2020",
+    "release_date": "2020-04-27",
+    "incident_date": "2015",
+    "incident_year": 2015,
+    "location": "Atlantic Ocean, off the U.S. East Coast",
+    "description": "Infrared targeting-pod video from a Navy F/A-18 attached to the USS Theodore Roosevelt carrier strike group, recorded in 2015. One of three Navy videos the Department of Defense formally released on April 27, 2020; the copy archived here is the one posted on the NAVAIR FOIA reading room. AARO later published a case resolution for this video.",
+    "official_url": "https://www.navair.navy.mil/foia/documents",
+    "media": {
+      "id": 100003,
+      "filename": "3 - GOFAST.mp4",
+      "path": "navy-2020/GOFAST.mp4",
+      "official_url": "https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/document/%5Bfilename%5D/3%20-%20GOFAST.mp4",
+      "bytes": 9669799,
+      "sha256": "02ec3458ad40d9db1d5385291c3fba53bfa7cf68113335a58e602967784cd559",
+      "duration_s": 34.4
+    }
+  }
+]

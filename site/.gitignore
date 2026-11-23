@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.open-next/
+dist/
+.cloudflare/
+build/
+spike/
+.dev.vars
+.wrangler/
+__pycache__/
+.vinext/
+next-env.d.ts
+worker-configuration.d.ts
+*.tsbuildinfo
+data/incoming/

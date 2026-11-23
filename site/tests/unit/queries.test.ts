@@ -1,0 +1,129 @@
+import { existsSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { getClaim, listClaims, verificationMix } from "@/lib/queries/claims";
+import { getFinding, listFindings } from "@/lib/queries/findings";
+import { getHearing, listHearings } from "@/lib/queries/hearings";
+import { getPerson, listPeople } from "@/lib/queries/people";
+import { getRecord, listRecords, recordFacets } from "@/lib/queries/records";
+import { listReleases } from "@/lib/queries/releases";
+import { search } from "@/lib/queries/search";
+import { listVideos, videoFacets } from "@/lib/queries/videos";
+import { REGION_KEYS } from "@/lib/regions";
+import { testDb } from "./d1-shim";
+
+const built = existsSync(new URL("../../build/site.db", import.meta.url));
+
+describe.skipIf(!built)("queries against build/site.db", () => {
+  const db = testDb();
+
+  it("releases", async () => {
+    const r = await listReleases(db);
+    expect(r).toHaveLength(8);
+    expect(r[0].tranche).toBe(8);
+    expect(r.reduce((s, x) => s + x.recordCount, 0)).toBe(519);
+  });
+
+  it("records ledger filters and pages", async () => {
+    const all = await listRecords(db);
+    expect(all.total).toBe(522);
+    expect(all.rows).toHaveLength(50);
+    const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
+    expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
+    const missing = await listRecords(db, { hostedMedia: false });
+    expect(missing.total).toBe(0);
+    const f = await recordFacets(db);
+    expect(f.agencies[0]).toEqual({ value: "Department of War", n: 319 });
+  });
+
+  it("search surfaces videos and joined spellings", async () => {
+    const tic = await search(db, "tic tac");
+    expect(tic.counts.video).toBe(3);
+    const vids = await search(db, "tic tac", "video");
+    expect(vids.hits.map((h) => h.ref).sort()).toEqual(["dow-uap-pr065", "dow-uap-pr066", "flir1"]);
+    expect(vids.hits.every((h) => h.recordType === "VID" && (h.thumbnail || h.mediaPath) && h.duration != null)).toBe(true);
+    for (const q of ["go-fast", "go fast", "gofast"]) {
+      const r = await search(db, q, "finding");
+      expect(r.hits.map((h) => h.ref)).toContain("aaro-gofast-resolution");
+    }
+    for (const q of ["gimbal", "go fast", "tic tac", "flir1"]) {
+      const v = await search(db, q, "video");
+      expect(v.hits.some((h) => ["gimbal", "gofast", "flir1"].includes(h.ref))).toBe(true);
+    }
+    const doc = await search(db, "gimbal", "document");
+    expect(doc.hits.every((h) => h.thumbnail === undefined)).toBe(true);
+  });
+
+  it("videos list, filters and region buckets", async () => {
+    const all = await listVideos(db);
+    expect(all.total).toBe(156);
+    expect(all.rows).toHaveLength(48);
+    expect(all.rows.every((v) => (v.thumbnail || v.mediaPath) && v.duration != null)).toBe(true);
+    const navy = await listVideos(db, { collection: "navy-2020" });
+    expect(navy.rows.map((v) => v.slug).sort()).toEqual(["flir1", "gimbal", "gofast"]);
+    expect(navy.rows.every((v) => v.releaseTranche == null && v.mediaPath?.startsWith("navy-2020/") && v.duration! > 0)).toBe(true);
+    const f = await videoFacets(db);
+    expect([...f.regions.values()].reduce((a, b) => a + b, 0)).toBe(156);
+    let sum = 0;
+    for (const region of REGION_KEYS) sum += (await listVideos(db, { region })).total;
+    expect(sum).toBe(156);
+    const audio = await listVideos(db, { kind: "AUD" });
+    expect(audio.total).toBe(16);
+    const longest = await listVideos(db, { sort: "longest" });
+    expect(longest.rows[0].duration).toBe(5792);
+    const space = await listVideos(db, { region: "space", decade: 2020 });
+    expect(space.rows.every((v) => ["Low Earth Orbit", "Cislunar Space"].includes(v.location!) && v.incidentYear! >= 2020)).toBe(true);
+  });
+
+  it("record detail resolves media, dvids and claims", async () => {
+    const r = await getRecord(db, "dow-uap-pr019");
+    expect(r?.media[0].kind).toBe("video");
+    expect(r?.dvids?.id).toMatch(/^video:/);
+    const d186 = await getRecord(db, "dow-uap-d186");
+    expect(d186?.claims.length).toBeGreaterThan(0);
+    expect(d186?.record.incidentDateStatus).toBe("corrected");
+    const gemini = await getRecord(db, "nasa-uap-d003a");
+    expect(gemini?.media.map((m) => m.role)).toEqual(["primary", "variant"]);
+    expect(await getRecord(db, "nope")).toBeNull();
+  });
+
+  it("claims board", async () => {
+    const all = await listClaims(db);
+    expect(all.total).toBe(239);
+    const none = await listClaims(db, { evidenceState: "none" });
+    expect(none.rows.every((c) => c.nTotal === 0)).toBe(true);
+    const mix = await verificationMix(db);
+    expect(mix.reduce((s, m) => s + m.n, 0)).toBe(239);
+    const witness = await listClaims(db, { claimType: "first_hand_witness" });
+    expect(witness.total).toBeGreaterThan(0);
+  });
+
+  it("claim detail groups evidence", async () => {
+    const c = await getClaim(db, "david-grusch-2023-us-possesses-uaps");
+    expect(c?.person.name).toMatch(/Grusch/);
+    expect(c?.records.map((r) => r.slug).sort()).toEqual(["dow-uap-d183", "dow-uap-d186"]);
+    expect(Object.keys(c!.evidence)).toEqual(expect.arrayContaining(["supports", "contradicts", "official_finding", "contextual"]));
+  });
+
+  it("people, hearings, findings", async () => {
+    expect(await listPeople(db)).toHaveLength(55);
+    const p = await getPerson(db, "david-fravor");
+    expect(p?.claims.total).toBeGreaterThan(0);
+    const h = await listHearings(db);
+    expect(h).toHaveLength(6);
+    const hd = await getHearing(db, "house-oversight-2023-07-26");
+    expect(hd?.appearances.length).toBeGreaterThan(0);
+    const f = await listFindings(db);
+    expect(f).toHaveLength(31);
+    const fd = await getFinding(db, "aaro-gofast-resolution");
+    expect(fd?.relatedDocument?.table).toBe("aaro_documents");
+  });
+
+  it("search", async () => {
+    for (const q of ["radar", "Fravor", "Nimitz", "AARO"]) {
+      expect((await search(db, q)).hits.length, q).toBeGreaterThan(0);
+    }
+    const id = await search(db, "DOW-UAP-PR019", "record");
+    expect(id.hits[0]?.ref).toBe("dow-uap-pr019");
+    expect((await search(db, 'x" OR')).hits).toBeDefined();
+  });
+});

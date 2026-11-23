@@ -1,0 +1,78 @@
+import type { Metadata } from "next";
+import { AsciiArt } from "@/components/AsciiArt";
+import { Facet } from "@/components/Facets";
+import { VideoThumb } from "@/components/VideoThumb";
+import { getDb } from "@/db/client";
+import { mediaBaseUrl } from "@/lib/env";
+import { formatDuration } from "@/lib/format";
+import { mediaUrl } from "@/lib/media";
+import { one, oneOf, type SearchParams } from "@/lib/params";
+import { hrefFor, search, SEARCH_KINDS, type SearchHit, type SearchKind } from "@/lib/queries/search";
+
+export const metadata: Metadata = { title: "search" };
+
+// snippet() marks hits with ‹ ›; split on them instead of trusting any HTML in the indexed text.
+function Snippet({ text }: { text: string }) {
+  const parts = text.split(/[‹›]/);
+  return <>{parts.map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : <span key={i}>{p}</span>))}</>;
+}
+
+const TYPE_LABELS: Record<string, string> = { VID: "video", AUD: "audio", IMG: "image", PDF: "record" };
+const KIND_LABELS: Partial<Record<SearchKind, string>> = { person: "people", video: "videos & audio" };
+
+function hitLabel(h: SearchHit): string {
+  if (h.kind === "record") return TYPE_LABELS[h.recordType ?? ""] ?? "record";
+  return h.kind;
+}
+
+export default async function SearchPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
+  const sp = await searchParams;
+  const q = one(sp, "q") ?? "";
+  const kind = oneOf(sp, "kind", SEARCH_KINDS);
+  const base = mediaBaseUrl();
+  const { hits, counts } = q ? await search(getDb(), q, kind) : { hits: [], counts: {} as Record<string, number> };
+  return (
+    <main>
+      <h1 className="page-h">search</h1>
+      <form className="search-form" action="/search" role="search">
+        <label htmlFor="q" className="dim">query</label>
+        <input id="q" name="q" defaultValue={q} placeholder="radar, Fravor, DOW-UAP-PR019, rad*" autoFocus={!q} />
+        {kind ? <input type="hidden" name="kind" value={kind} /> : null}
+        <button className="btn" type="submit">[ search ]</button>
+      </form>
+      {q ? (
+        <>
+          <div className="facets">
+            <Facet name="kind" label="in" sp={sp} path="/search" options={SEARCH_KINDS.map((k) => ({ value: k, label: KIND_LABELS[k] ?? `${k}s`, n: counts[k] ?? 0 }))} />
+          </div>
+
+          {hits.length ? (
+            <ol className="hits">
+              {hits.map((h) => (
+                <li key={`${h.kind}:${h.ref}:${h.title}`} className={h.thumbnail !== undefined ? "hit-media" : undefined}>
+                  {h.thumbnail !== undefined ? (
+                    <a className="vthumb" href={`${hrefFor(h.kind, h.ref)}#file`} tabIndex={-1} aria-hidden="true">
+                      <VideoThumb src={h.thumbnail ?? null} videoSrc={h.mediaPath ? mediaUrl(base, h.mediaPath) : null} label={hitLabel(h)} />
+                      {h.duration != null ? <span className="vdur">{formatDuration(h.duration)}</span> : null}
+                    </a>
+                  ) : null}
+                  <div>
+                    <span className="dim">{hitLabel(h)}</span> <a href={hrefFor(h.kind, h.ref)}>{h.title}</a>
+                    <p><Snippet text={h.snippet} /></p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div className="nosignal">
+              <AsciiArt piece="tv-static" label="no signal" />
+              <p>nothing on file matches “{q}”{kind ? ` in ${KIND_LABELS[kind] ?? `${kind}s`}` : ""}.</p>
+            </div>
+          )}
+        </>
+      ) : (
+        <p className="dim">searches record titles and descriptions (videos included), document text excerpts, claims, findings, people, and hearings. words match their stems; end a word with * for a prefix.</p>
+      )}
+    </main>
+  );
+}

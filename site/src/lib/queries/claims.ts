@@ -1,0 +1,159 @@
+import { and, asc, count, desc, eq, inArray, like, sql, type SQL } from "drizzle-orm";
+import type { Db } from "@/db/client";
+import { claimEvidence, claimRecords, claims, claimStats, hearingAppearances, hearings, officialFindings, people } from "@/db/schema";
+import type { Verdict } from "@/lib/config";
+import { recordsBySlugs } from "./records";
+
+export const CLAIMS_PAGE_SIZE = 50;
+
+export type ClaimFilters = {
+  status?: Verdict;
+  person?: string;
+  venue?: string;
+  claimType?: string;
+  year?: string;
+  evidenceState?: "none" | "contextual_only" | "has_evidence";
+  page?: number;
+};
+
+function where(f: ClaimFilters): SQL | undefined {
+  const parts: SQL[] = [];
+  if (f.status) parts.push(eq(claims.verificationStatus, f.status));
+  if (f.person) parts.push(eq(claims.personId, f.person));
+  if (f.venue) parts.push(eq(claims.venue, f.venue));
+  if (f.claimType) parts.push(sql`(',' || ${claims.claimType} || ',') LIKE ${`%,${f.claimType},%`}`);
+  if (f.year) parts.push(like(claims.claimDate, `${f.year}%`));
+  if (f.evidenceState) parts.push(eq(claimStats.evidenceState, f.evidenceState));
+  return parts.length ? and(...parts) : undefined;
+}
+
+const listColumns = {
+  claimId: claims.claimId,
+  personId: claims.personId,
+  personName: people.name,
+  claimDate: claims.claimDate,
+  venue: claims.venue,
+  quoteText: claims.quoteText,
+  quoteType: claims.quoteType,
+  claimType: claims.claimType,
+  verificationStatus: claims.verificationStatus,
+  evidenceState: claimStats.evidenceState,
+  nTotal: claimStats.nTotal,
+  statusBasisGap: claimStats.statusBasisGap,
+};
+
+export async function listClaims(db: Db, f: ClaimFilters = {}) {
+  const page = Math.max(1, f.page ?? 1);
+  const w = where(f);
+  const base = () => db.select(listColumns).from(claims)
+    .innerJoin(people, eq(people.personId, claims.personId))
+    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId));
+  const [rows, [{ total }]] = await Promise.all([
+    base().where(w).orderBy(sql`${claims.claimDate} IS NULL`, desc(claims.claimDate), asc(claims.claimId))
+      .limit(CLAIMS_PAGE_SIZE).offset((page - 1) * CLAIMS_PAGE_SIZE),
+    db.select({ total: count() }).from(claims).innerJoin(claimStats, eq(claimStats.claimId, claims.claimId)).where(w),
+  ]);
+  return { rows, total, page, pages: Math.max(1, Math.ceil(total / CLAIMS_PAGE_SIZE)) };
+}
+
+export async function verificationMix(db: Db, personId?: string) {
+  return db.select({ status: claims.verificationStatus, n: count() }).from(claims)
+    .where(personId ? eq(claims.personId, personId) : undefined)
+    .groupBy(claims.verificationStatus).orderBy(desc(count()));
+}
+
+export async function evidenceMix(db: Db) {
+  return db.select({ state: claimStats.evidenceState, n: count() }).from(claimStats)
+    .groupBy(claimStats.evidenceState).orderBy(desc(count()));
+}
+
+export async function claimFacets(db: Db) {
+  const [persons, venues, types, years] = await Promise.all([
+    db.select({ value: people.personId, label: people.name, n: count() }).from(claims)
+      .innerJoin(people, eq(people.personId, claims.personId)).groupBy(people.personId).orderBy(asc(people.name)),
+    db.select({ value: claims.venue, n: count() }).from(claims).groupBy(claims.venue).orderBy(desc(count())),
+    db.select({ claimType: claims.claimType }).from(claims),
+    db.select({ value: sql<string>`substr(${claims.claimDate}, 1, 4)`, n: count() }).from(claims)
+      .where(sql`${claims.claimDate} IS NOT NULL`).groupBy(sql`substr(${claims.claimDate}, 1, 4)`)
+      .orderBy(sql`substr(${claims.claimDate}, 1, 4)`),
+  ]);
+  const typeCounts = new Map<string, number>();
+  for (const { claimType } of types) {
+    for (const t of (claimType ?? "").split(",").map((s) => s.trim()).filter(Boolean)) {
+      typeCounts.set(t, (typeCounts.get(t) ?? 0) + 1);
+    }
+  }
+  const claimTypes = [...typeCounts].map(([value, n]) => ({ value, n })).sort((a, b) => b.n - a.n);
+  return { persons, venues, claimTypes, years };
+}
+
+export async function recentClaims(db: Db, limit = 10) {
+  return db.select(listColumns).from(claims)
+    .innerJoin(people, eq(people.personId, claims.personId))
+    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId))
+    .orderBy(sql`${claims.ingestedAt} IS NULL`, desc(claims.ingestedAt), desc(claims.claimDate)).limit(limit);
+}
+
+export const RELATIONSHIPS = ["supports", "contradicts", "official_finding", "contextual"] as const;
+
+export async function getClaim(db: Db, claimId: string) {
+  const [row] = await db.select({ claim: claims, person: people, stats: claimStats }).from(claims)
+    .innerJoin(people, eq(people.personId, claims.personId))
+    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId))
+    .where(eq(claims.claimId, claimId));
+  if (!row) return null;
+
+  const [evidence, recordLinks, findings, appearances] = await Promise.all([
+    db.select().from(claimEvidence).where(eq(claimEvidence.claimId, claimId))
+      .orderBy(asc(claimEvidence.relationship), asc(claimEvidence.sourceDate)),
+    db.select({ slug: claimRecords.recordSlug }).from(claimRecords).where(eq(claimRecords.claimId, claimId)),
+    db.select({ findingId: officialFindings.findingId, title: officialFindings.title, sourceUrl: officialFindings.sourceUrl })
+      .from(officialFindings)
+      .where(sql`${officialFindings.sourceUrl} IN (SELECT source_url FROM claim_evidence WHERE claim_id = ${claimId})`),
+    row.claim.venue === "congressional_testimony" || row.claim.venue === "hearing_qa"
+      ? db.select({ appearance: hearingAppearances, hearing: hearings }).from(hearingAppearances)
+        .innerJoin(hearings, eq(hearings.hearingId, hearingAppearances.hearingId))
+        .where(and(eq(hearingAppearances.personId, row.claim.personId),
+          row.claim.claimDate ? eq(hearings.hearingDate, row.claim.claimDate) : undefined))
+      : Promise.resolve([]),
+  ]);
+
+  const findingByUrl = new Map(findings.map((f) => [f.sourceUrl, f]));
+  const grouped = Object.fromEntries(RELATIONSHIPS.map((r) => [r, [] as (typeof evidence[number] & {
+    finding: (typeof findings)[number] | null;
+  })[]]));
+  for (const e of evidence) {
+    (grouped[e.relationship] ??= []).push({ ...e, finding: findingByUrl.get(e.sourceUrl) ?? null });
+  }
+
+  return {
+    ...row,
+    evidence: grouped,
+    records: await recordsBySlugs(db, recordLinks.map((r) => r.slug)),
+    appearances,
+  };
+}
+
+export async function claimsByIds(db: Db, ids: string[]) {
+  if (!ids.length) return [];
+  return db.select(listColumns).from(claims)
+    .innerJoin(people, eq(people.personId, claims.personId))
+    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId))
+    .where(inArray(claims.claimId, ids)).orderBy(asc(claims.claimDate));
+}
+
+export async function randomClaimId(db: Db): Promise<string | null> {
+  const [row] = await db.select({ id: claims.claimId }).from(claims).orderBy(sql`random()`).limit(1);
+  return row?.id ?? null;
+}
+
+export type ClaimListItem = Awaited<ReturnType<typeof listClaims>>["rows"][number];
+
+export async function wallClaims(db: Db, quoteChars = 160) {
+  const rows = await db.select({
+    id: claims.claimId, status: claims.verificationStatus, evidence: claimStats.evidenceState,
+    person: people.name, quote: claims.quoteText, date: claims.claimDate,
+  }).from(claims).innerJoin(people, eq(people.personId, claims.personId))
+    .innerJoin(claimStats, eq(claimStats.claimId, claims.claimId)).orderBy(asc(claims.claimDate));
+  return rows.map((r) => ({ ...r, quote: r.quote.length > quoteChars ? `${r.quote.slice(0, quoteChars)}…` : r.quote }));
+}

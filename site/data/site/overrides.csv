@@ -1,0 +1,10 @@
+kind,key,value,note
+record_key,474,NASA-UAP-D003A,stored record_id truncated to NASA-UAP-D003 by the original regex
+media_link,NASA-UAP-D003,474,PDF variant of the Gemini 7 audio record (D003A mp4 is primary once the key is fixed)
+media_link,FBI-UAP-D014-R04,429,correspondence variant alongside the D014 image
+incident_date,222,2010-12-10,DOW-UAP-D186 published as 2026-12-10 (after its 2026-11-20 release); title says December 2010
+incident_date,3,2023,DOW-UAP-D165 published as 2005-07-15; title says 2023
+incident_date,235,1957,DOW-UAP-D201 published as 2005-05-10; title says 1957 (run of 1957 Air Intelligence reports)
+incident_date,375,2020,DOW-UAP-PR166 published as 2005-07-12; title says 2020
+incident_date,376,2026,DOW-UAP-PR168 published as 2005-07-18; title says 2026
+incident_date,377,2023,DOW-UAP-PR169 published as 2005-07-15; title says 2023

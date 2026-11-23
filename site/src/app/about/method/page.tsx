@@ -1,0 +1,100 @@
+import type { Metadata } from "next";
+import { getDb } from "@/db/client";
+import { EVIDENCE_LABELS, REPORT_ERROR_URL, SITE_NAME, VERDICTS } from "@/lib/config";
+import { formatBytes, formatCount } from "@/lib/format";
+import { evidenceMix } from "@/lib/queries/claims";
+import { getSiteMeta, mediaProvenance } from "@/lib/queries/releases";
+
+export const metadata: Metadata = { title: "method and disclosures" };
+
+function Block({ n, title, id, open, children }: { n: number; title: string; id: string; open?: boolean; children: React.ReactNode }) {
+  return (
+    <details className="block method-block" id={id} open={open}>
+      <summary><h2 data-n={String(n).padStart(2, "0")}>{title}</h2></summary>
+      <div className="method">{children}</div>
+    </details>
+  );
+}
+
+export default async function MethodPage() {
+  const db = getDb();
+  const [meta, provenance, evidence] = await Promise.all([getSiteMeta(db), mediaProvenance(db), evidenceMix(db)]);
+  const prov = Object.fromEntries(provenance.map((p) => [p.sourceKind ?? "unknown", p]));
+  const ev = Object.fromEntries(evidence.map((e) => [e.state, e.n]));
+  return (
+    <main>
+      <h1 className="page-h">method and disclosures</h1>
+      <p className="lede">how {SITE_NAME} collects, checks, and labels what it shows, and where it falls short. open any section.</p>
+
+      <Block n={1} title="sources and access" id="sources" open>
+        <p>records come from the U.S. government's PURSUE releases on war.gov/UFO: {meta.tranche_record_count} records across {meta.latest_tranche} tranches, the latest published {meta.latest_release_date}, plus the three Navy videos (FLIR1, GIMBAL, GOFAST) the Department of Defense released on April 27, 2020, kept as their own collection outside the tranches. claims, people, hearings, and official findings come from a separate research dataset (Atlas). every entry links to its primary source.</p>
+        <p>the site republishes government records and links to everything else. press articles, archive pages, and raw social-media captures are not republished; posts on X appear as their text plus a link.</p>
+      </Block>
+
+      <Block n={2} title="statuses" id="statuses" open>
+        <table className="fates">
+          <tbody>
+            {Object.values(VERDICTS).map((v) => (
+              <tr key={v.label}><td>{v.glyph} {v.label}</td><td>{v.definition}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p>a sworn statement is still a claim. official silence is not corroboration. every claim shows whether its quote is exact or a paraphrase. AI summaries never assign or change a status.</p>
+        <p>evidence rows are tagged supports, contradicts, official finding, or context. a claim's evidence state is computed from those rows:</p>
+        <table className="fates">
+          <tbody>
+            {Object.entries(EVIDENCE_LABELS).map(([k, v]) => <tr key={k}><td>{v}</td><td>{formatCount(ev[k] ?? 0)} claims</td></tr>)}
+          </tbody>
+        </table>
+        <p>⚑ marks a claim whose status is corroborated or contradicted with no supporting, contradicting, or official-finding row on file yet. the status then rests on the written notes until evidence is added.</p>
+      </Block>
+
+      <Block n={3} title="ai summaries" id="ai">
+        <p>document summaries are drafted by a language model and published without manual review of each one. every summary carries an "ai summary" badge, the model name and date, and a line saying which part of the document it read. most are based on the first pages of a document, not the whole file.</p>
+        <p>summaries describe what a document is and says. they never judge whether anything in it is true and never grade a claim. image-only scans with no text layer get no summary.</p>
+        <p>{REPORT_ERROR_URL ? <a href={REPORT_ERROR_URL}>report an error in a summary</a> : "an error-report link will be added before the site is public."}</p>
+      </Block>
+
+      <Block n={4} title="data corrections" id="corrections">
+        <p>published values are kept and shown next to every correction.</p>
+        <table className="fates">
+          <tbody>
+            <tr><td>{meta.incident_dates_corrected} incident dates</td><td>published with a two-digit-year error (for example 2057 for 1957). corrected by subtracting 100 years; every correction lands in 1945–1967.</td></tr>
+            <tr><td>1 incident date</td><td>DOW-UAP-D186 was published as 2026-12-10, after its own release; its title says December 2010.</td></tr>
+            <tr><td>{meta.records_without_source_id} record ids</td><td>missing from the published data. derived from the record title or the archived file name.</td></tr>
+          </tbody>
+        </table>
+      </Block>
+
+      <Block n={5} title="provenance of files" id="provenance">
+        <table className="fates">
+          <tbody>
+            {prov.wayback ? <tr><td>{prov.wayback.n} files</td><td>fetched from Wayback Machine snapshots of the official URL, matched by size, because war.gov blocks automated downloads. {formatBytes(prov.wayback.bytes)}.</td></tr> : null}
+            {prov.dvids ? <tr><td>{prov.dvids.n} files</td><td>fetched from DVIDS, the Defense Department's media distribution service. {formatBytes(prov.dvids.bytes)}.</td></tr> : null}
+            {prov["already-local"] ? <tr><td>{prov["already-local"].n} files</td><td>the original official download.</td></tr> : null}
+            {prov["war.gov"] ? <tr><td>{prov["war.gov"].n} files</td><td>downloaded from war.gov in a regular browser session, since war.gov blocks automated downloads. {formatBytes(prov["war.gov"].bytes)}.</td></tr> : null}
+            {prov["war.gov-bundle"] ? <tr><td>{prov["war.gov-bundle"].n} files</td><td>extracted from the official war.gov release bundle and checked against the bundle's CRC. {formatBytes(prov["war.gov-bundle"].bytes)}.</td></tr> : null}
+            {prov["navair-foia"] ? <tr><td>{prov["navair-foia"].n} files</td><td>downloaded from the NAVAIR FOIA reading room, the Navy's official posting of the 2020 videos. {formatBytes(prov["navair-foia"].bytes)}.</td></tr> : null}
+            {prov.missing ? <tr><td>{prov.missing.n} files</td><td>not yet archived. their record pages link to the official copy.</td></tr> : null}
+          </tbody>
+        </table>
+        <p>every file page lists its SHA-256 hash so a copy can be checked against any other.</p>
+      </Block>
+
+      <Block n={6} title="known gaps" id="gaps">
+        <p>{formatCount(ev.none ?? 0)} claims have no evidence rows yet. they show "no evidence rows yet" rather than implying a check that has not happened.</p>
+        <p>{prov.missing?.n ?? 0} files are not yet archived. NARA's UAP record group, the FBI Vault parts, and other DoD media are not covered yet.</p>
+      </Block>
+
+      <Block n={7} title="update history" id="updates">
+        <table className="fates">
+          <tbody>
+            <tr><td>data built</td><td>{meta.built_at}</td></tr>
+            <tr><td>source database sha256</td><td style={{ overflowWrap: "anywhere" }}>{meta.source_db_sha256}</td></tr>
+            <tr><td>latest tranche</td><td>{meta.latest_tranche} · {meta.latest_release_date}</td></tr>
+          </tbody>
+        </table>
+      </Block>
+    </main>
+  );
+}

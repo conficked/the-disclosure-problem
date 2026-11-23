@@ -1,0 +1,144 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { DocViewer } from "@/components/DocViewer";
+import { Ledger } from "@/components/Ledger";
+import { ProvenanceLine } from "@/components/ProvenanceLine";
+import { NotArchived, Redacted } from "@/components/Redacted";
+import { Section } from "@/components/Section";
+import { SummaryBlock } from "@/components/SummaryBlock";
+import { VerdictBadge } from "@/components/VerdictBadge";
+import { VideoPlayer } from "@/components/VideoPlayer";
+import { getDb } from "@/db/client";
+import { COLLECTIONS } from "@/lib/config";
+import { mediaBaseUrl } from "@/lib/env";
+import { formatBytes, formatDuration, formatIncidentDate, pad2 } from "@/lib/format";
+import { mediaUrl } from "@/lib/media";
+import { getRecord } from "@/lib/queries/records";
+
+type Params = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { slug } = await params;
+  const data = await getRecord(getDb(), slug);
+  return { title: data ? (data.record.recordKey ?? data.record.title) : "not found" };
+}
+
+export default async function RecordPage({ params }: Params) {
+  const { slug } = await params;
+  const data = await getRecord(getDb(), slug);
+  if (!data) notFound();
+  const { record: r, media, documents, dvids, claims, summaries, prev, next } = data;
+  const base = mediaBaseUrl();
+  const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
+
+  const releaseLink = r.releaseTranche != null
+    ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
+    : <a href={`/videos?release=${r.collection}`}>{COLLECTIONS[r.collection ?? ""]?.short ?? "other release"}</a>;
+  const facts: [string, React.ReactNode][] = [
+    ["id", r.recordKey ?? "none published"],
+    ...(r.recordIdRaw && r.recordIdRaw !== r.recordKey ? [["published id", r.recordIdRaw] as [string, React.ReactNode]] : []),
+    ["agency", r.agency],
+    ["type", r.type?.toLowerCase()],
+    ["released", <>{releaseLink} · {r.releaseDate}</>],
+    ["incident", formatIncidentDate(r)],
+    ["location", r.location],
+    ["redactions", r.redacted ? <><Redacted width={4} label="redacted" /> marked as redacted</> : "none marked"],
+    ["pdf pairing", r.pdfPairing],
+    ["video pairing", r.videoPairing],
+    ["virin", r.virin],
+  ];
+
+  return (
+    <main>
+      <div className="crumbs dim">
+        <a href="/records">records</a> / {releaseLink} / {r.recordKey ?? r.slug}
+      </div>
+      <h1>{r.title}</h1>
+      {r.description ? <p className="lede">{r.description}</p> : null}
+
+      <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
+        {media.map((m) => {
+          const label = `${r.title}${m.role === "variant" ? ` (${m.filename})` : ""}`;
+          const src = m.path ? mediaUrl(base, m.path) : null;
+          return (
+            <div key={m.id} className="media-item">
+              {m.role === "variant" ? <p className="dim">also on file: {m.filename}</p> : null}
+              {!src ? (
+                <NotArchived officialUrl={m.officialUrl} />
+              ) : m.kind === "pdf" ? (
+                <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />
+              ) : m.kind === "image" ? (
+                <figure className="image">
+                  <img src={src} alt={r.imageAlt ?? r.title} loading="lazy" />
+                  <figcaption><a href={src} download>download</a> · {formatBytes(m.bytes)}</figcaption>
+                </figure>
+              ) : (
+                <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
+              )}
+              <ProvenanceLine media={m} />
+            </div>
+          );
+        })}
+      </Section>
+
+      <Section n={2} title="record" id="record">
+        <table className="facts">
+          <tbody>
+            {facts.filter(([, v]) => v != null && v !== "").map(([k, v]) => (
+              <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>
+            ))}
+            {r.officialUrl ? <tr><th scope="row">official page</th><td><a href={r.officialUrl} rel="noreferrer">{new URL(r.officialUrl).host}</a></td></tr> : null}
+          </tbody>
+        </table>
+      </Section>
+
+      {documents.length ? (
+        <Section n={3} title="documents" id="documents">
+          {documents.map((d) => {
+            const s = summaryByDoc.get(String(d.id));
+            return (
+              <div key={d.id} className="doc-entry">
+                <div>{d.filename} <span className="dim">· {d.pdfPages ?? "?"} pages · {formatBytes(d.bytes)}{d.hasText ? "" : " · image-only scan, no text layer"}</span></div>
+                {s ? <SummaryBlock summary={s} sourceLabel={d.filename} pages={d.pdfPages} />
+                  : !d.hasText ? <p className="dim">no summary: image-only scan.</p> : null}
+              </div>
+            );
+          })}
+        </Section>
+      ) : null}
+
+      {dvids ? (
+        <Section n={4} title="dvids entry" id="dvids">
+          <table className="facts">
+            <tbody>
+              <tr><th scope="row">title</th><td>{dvids.title}</td></tr>
+              <tr><th scope="row">published</th><td>{dvids.datePublished?.slice(0, 10) ?? dvids.date}</td></tr>
+              <tr><th scope="row">duration</th><td>{formatDuration(dvids.duration)}</td></tr>
+              {dvids.url ? <tr><th scope="row">page</th><td><a href={dvids.url} rel="noreferrer">dvidshub.net</a></td></tr> : null}
+            </tbody>
+          </table>
+          {dvids.description && dvids.description !== r.description ? <p className="mid">{dvids.description}</p> : null}
+        </Section>
+      ) : null}
+
+      <Section n={5} title="claims citing this record" id="claims">
+        {claims.length ? (
+          <Ledger
+            rows={claims}
+            rowKey={(c) => c.claimId}
+            columns={[
+              { key: "date", label: "date", className: "nowrap", render: (c) => c.claimDate ?? "undated" },
+              { key: "quote", label: "claim", className: "main", render: (c) => <a href={`/claims/${c.claimId}`}>{c.quoteText.length > 140 ? `${c.quoteText.slice(0, 140)}…` : c.quoteText}</a> },
+              { key: "status", label: "status", render: (c) => <VerdictBadge status={c.verificationStatus} /> },
+            ]}
+          />
+        ) : <p className="dim">no claim on the board cites this record.</p>}
+      </Section>
+
+      <nav className="pager" aria-label="Tranche neighbours">
+        {prev ? <a href={`/records/${prev.slug}`}>← {prev.title.slice(0, 48)}</a> : <span />}
+        {next ? <a href={`/records/${next.slug}`}>{next.title.slice(0, 48)} →</a> : <span />}
+      </nav>
+    </main>
+  );
+}
