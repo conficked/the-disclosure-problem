@@ -1,0 +1,15 @@
+{
+ "source": "GEIPAN (CNES), https://www.geipan.fr/fr/recherche/cas",
+ "export_url": null,
+ "format": null,
+ "row_count": null,
+ "licence": null,
+ "fields_expected": [
+  "case id",
+  "date",
+  "place",
+  "classification A/B/C/D"
+ ],
+ "sample": [],
+ "note": "No export located. Sample not taken rather than fabricated."
+}
