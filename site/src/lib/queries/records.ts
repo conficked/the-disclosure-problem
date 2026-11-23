@@ -150,9 +150,30 @@ export async function randomRecordSlug(db: Db): Promise<string | null> {
   return row?.slug ?? null;
 }
 
-export async function scopePoints(db: Db) {
-  const rows = await db.select({
-    tranche: records.releaseTranche, year: records.incidentYear, slug: records.slug, key: records.recordKey,
-  }).from(records).where(isNotNull(records.releaseTranche)).orderBy(asc(records.id));
-  return rows.map((r) => ({ tranche: r.tranche!, year: r.year, slug: r.slug, key: r.key ?? r.slug }));
+const featureColumns = {
+  ...listColumns,
+  description: records.description,
+  thumbnailUrl: records.thumbnailUrl,
+  imageAlt: records.imageAlt,
+};
+
+export type FeatureCandidate = RecordListItem & { description: string | null; thumbnailUrl: string | null; imageAlt: string | null };
+
+// Records flagged featured by war.gov; without any, the newest tranche's records that have a thumbnail.
+export async function featureCandidates(db: Db, latestTranche: number) {
+  const featured = await db.select(featureColumns).from(records)
+    .where(and(eq(records.featured, 1), isNotNull(records.thumbnailUrl))).orderBy(asc(records.id));
+  if (featured.length) return featured as FeatureCandidate[];
+  return (await db.select(featureColumns).from(records)
+    .where(and(eq(records.releaseTranche, latestTranche), isNotNull(records.thumbnailUrl)))
+    .orderBy(asc(records.id))) as FeatureCandidate[];
+}
+
+export async function recordsPerDecade(db: Db) {
+  const decade = sql<number | null>`(${records.incidentYear} / 10) * 10`;
+  const rows = await db.select({ decade, n: count() }).from(records).groupBy(decade).orderBy(asc(decade));
+  return {
+    decades: rows.filter((r) => r.decade != null).map((r) => ({ decade: r.decade!, n: r.n })),
+    undated: rows.find((r) => r.decade == null)?.n ?? 0,
+  };
 }

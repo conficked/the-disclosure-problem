@@ -62,20 +62,29 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 
 .ascii { line-height: 1.2; margin: 0; }
 
-.hero { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 40px; align-items: center; padding: 36px 0 28px; }
-.scope { font-size: clamp(7px, 1.1vw, 12px); line-height: 1.1; color: var(--faint); margin: 0; white-space: pre; cursor: crosshair; }
-.scope a { border: 0; color: inherit; }
-.scope .s-ring { color: #3a3a37; } .scope .s-axis { color: var(--faint); } .scope .s-lab { color: var(--dim); }
-.scope .c0 { color: var(--dim); } .scope .c1 { color: var(--mid); } .scope .cn { color: var(--scope); }
-.scope .sw { color: var(--scope-dim); } .scope .lit { color: var(--ink); } .scope .hot { color: var(--scope); }
-.readout { margin: 14px 0 0; color: var(--dim); font-size: 12px; white-space: pre-wrap; min-height: 3.4em; max-width: 64ch; }
-.readout b { color: var(--ink); font-weight: 400; }
-.scope-key { display: grid; grid-template-columns: 9ch minmax(0, 1fr); gap: 4px 12px; margin: 10px 0 0; font-size: 12px; color: var(--dim); max-width: 64ch; }
-.scope-key dt { color: var(--mid); }
-.scope-key dd { margin: 0; }
-.scope-key .g { color: var(--mid); margin-right: 2px; } .scope-key .g.new { color: var(--scope); }
-.log { font-size: 12px; color: var(--mid); letter-spacing: .04em; }
-.log .k { color: var(--dim); letter-spacing: .3em; font-size: 11px; display: block; margin-bottom: 10px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 48px; align-items: start; padding: 36px 0 28px; }
+.hero .k, .log .k { color: var(--dim); letter-spacing: .3em; font-size: 11px; display: block; margin-bottom: 12px; }
+.feature { display: grid; grid-template-columns: minmax(120px, 220px) minmax(0, 1fr); gap: 0 24px; align-items: start; }
+.feature .k { grid-column: 1 / -1; }
+.feature-img { display: block; border: 1px solid var(--faint); background: #0b0b0a; aspect-ratio: 3 / 4; overflow: hidden; }
+.feature-img:hover { border-color: var(--dim); }
+.feature-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.feature-img-empty { display: flex; align-items: center; justify-content: center; height: 100%; padding: 12px; color: var(--dim); font-size: 12px; text-align: center; }
+.feature h2 { display: block; font: 400 19px/1.35 var(--mono); letter-spacing: .01em; text-transform: none; color: var(--ink); margin: 0 0 10px; }
+.feature h2::before { content: none; }
+.feature h2 a { border-bottom: 0; }
+.feature h2 a:hover { border-bottom: 1px solid var(--ink); }
+.feature-meta { font-size: 12px; color: var(--dim); margin: 0 0 14px; }
+.feature-excerpt { font-size: 13px; color: var(--mid); line-height: 1.6; margin: 0 0 14px; max-width: 62ch; }
+.feature-go { font-size: 12px; letter-spacing: .1em; color: var(--scope); border-bottom-color: var(--scope-dim); }
+.feature-go:hover { border-bottom-color: var(--scope); }
+.decades .bars { margin: 0; font-size: 12px; overflow-x: visible; }
+.decades .bars a.row { border-bottom: 0; color: var(--mid); }
+.decades .bars a.row:hover, .decades .bars a.row:focus-visible { color: var(--scope); }
+.decades .bars .row.dim { color: var(--dim); }
+.decades-note { font-size: 11px; color: var(--dim); margin: 10px 0 0; max-width: 40ch; line-height: 1.5; }
+.log { font-size: 12px; color: var(--mid); letter-spacing: .04em; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 48px; align-items: start; border-top: 1px solid var(--faint); padding: 20px 0 8px; }
+.log .k { grid-column: 1 / -1; }
 .log .big { color: var(--ink); font-size: 22px; letter-spacing: .02em; line-height: 1.25; display: block; margin: 0 0 18px; font-weight: 400; }
 .log table { border-collapse: collapse; } .log td { padding: 2px 18px 2px 0; vertical-align: top; } .log td:first-child { color: var(--dim); white-space: nowrap; }
 
@@ -234,8 +243,12 @@ details[open] summary h2::after { content: "-"; }
   .feed li { grid-template-columns: 11ch 1fr; }
   .feed li .kind { display: none; }
   h2 .aside { flex-basis: 100%; margin-left: 0; }
-  .hero { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 24px; }
-  .scope { font-size: min(8px, 2vw); }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 24px; }
+  .feature { grid-template-columns: minmax(0, 1fr); }
+  .feature-img { aspect-ratio: auto; height: 240px; margin-bottom: 16px; }
+  .feature h2 { font-size: 17px; }
+  .decades .bars { line-height: 2.2; }
+  .log { grid-template-columns: minmax(0, 1fr); }
   .wall { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
