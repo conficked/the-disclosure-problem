@@ -1,0 +1,46 @@
+{
+ "person_id": "christopher-mellon",
+ "prepared_at": "2026-11-23T17:45:00Z",
+ "conventions_note": "Round 5. Evidence rows only; claims array empty; nothing applied.",
+ "sources_consulted": [
+  {
+   "title": "S.2226 (ES), Title XC",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-118s2226es/html/BILLS-118s2226es.htm"
+  },
+  {
+   "title": "P.L. 118-31, Subtitle C",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm"
+  },
+  {
+   "title": "P.L. 119-60, sec. 1671-1673",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm"
+  }
+ ],
+ "claims": [],
+ "evidence": [
+  {
+   "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "S.2226 (ES) Title XC sec. 9001-9015 and P.L. 118-31 Subtitle C sec. 1841-1843",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "Subtitle C--Unidentified Anomalous Phenomena Sec. 1841. Unidentified anomalous phenomena records collection at the National Archives and Records Administration.",
+   "notes": "The enacted subtitle has three sections (1841-1843) establishing a records collection, a transmission and review process, and postponement grounds. The Senate-passed S.2226 carried fifteen (9001-9015), including a Records Review Board with powers (9007-9009) and disclosure of recovered technologies and biological evidence (9010). Reading the Act as alleging secret legacy programs goes beyond what the enacted text says; it is closer to the Senate version that was not enacted."
+  },
+  {
+   "claim_id": "christopher-mellon-2025-classification-guide",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "P.L. 119-60, sec. 1673: accounting of security classification guides relating to unidentified anomalous phenomena",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+   "source_date": null,
+   "excerpt": "Sec. 1673. Accounting of security classification guides relating to unidentified anomalous phenomena.",
+   "notes": "Shows that by 2025 Congress was directing an accounting of UAP-related classification guides, i.e. that such guides are a recognised category of document. It does not corroborate the specific claim that a guide was created inside government after the 2017 videos were passed to the New York Times, and no guide is named or released."
+  }
+ ],
+ "proposed_changes": [],
+ "gaps": [
+  "No released classification guide; the FY2026 provision requires an accounting, not publication."
+ ]
+}
