@@ -1,6 +1,6 @@
 import { FeatureImage } from "./FeatureImage";
 import { formatIncidentDate, pad2 } from "@/lib/format";
-import type { FeatureCandidate } from "@/lib/queries/records";
+import type { FeatureRecord } from "@/lib/queries/records";
 
 // Whole sentences up to roughly `max` characters; one long sentence is cut at a word.
 function excerpt(text: string, max = 340): string {
@@ -15,11 +15,15 @@ function excerpt(text: string, max = 340): string {
   return `${out.slice(0, out.lastIndexOf(" ", max))}…`;
 }
 
-export function Featured({ record: r, position, of }: { record: FeatureCandidate; position: number; of: number }) {
+const ACTION: Record<string, string> = { VID: "watch the video", AUD: "listen to the recording", IMG: "view the image" };
+
+// A random record each page load; video and audio stills are wide, so they sit above the text.
+export function Featured({ record: r }: { record: FeatureRecord }) {
   const href = `/records/${r.slug}`;
+  const wide = r.type === "VID" || r.type === "AUD";
   return (
-    <article className="feature">
-      <span className="k">featured by war.gov · {position} of {of}</span>
+    <article className={wide ? "feature wide" : "feature"}>
+      <span className="k">{r.featured ? "featured by war.gov" : "from the archive"} · new pick each visit</span>
       <a className="feature-img" href={href} tabIndex={-1} aria-hidden="true">
         <FeatureImage src={r.thumbnailUrl} alt={r.imageAlt ?? ""} />
       </a>
@@ -30,7 +34,7 @@ export function Featured({ record: r, position, of }: { record: FeatureCandidate
           {r.releaseTranche != null ? <> · tranche {pad2(r.releaseTranche)}</> : null}
         </p>
         {r.description ? <p className="feature-excerpt">{excerpt(r.description)}</p> : null}
-        <a className="feature-go" href={href}>{r.type === "VID" ? "watch the video" : "read the document"} →</a>
+        <a className="feature-go" href={href}>{ACTION[r.type ?? ""] ?? "read the document"} →</a>
       </div>
     </article>
   );

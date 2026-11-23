@@ -10,8 +10,11 @@ import { formatBytes, formatCount, pad2 } from "@/lib/format";
 import { recentClaims, wallClaims } from "@/lib/queries/claims";
 import { recentFindings } from "@/lib/queries/findings";
 import { listHearings } from "@/lib/queries/hearings";
-import { featureCandidates, recordsByTranche, recordsPerDecade, type RecordListItem } from "@/lib/queries/records";
+import { randomFeature, recordsByTranche, recordsPerDecade, type RecordListItem } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
+
+// The featured record is a fresh random pick per visit, so this page must never come from the page cache.
+export const dynamic = "force-dynamic";
 
 type FeedItem = { date: string; kind: string; href: string; text: React.ReactNode };
 
@@ -19,9 +22,9 @@ export default async function Home() {
   const db = getDb();
   const releases = await listReleases(db);
   const latest = releases[0];
-  const [records, candidates, perDecade, wall, claims, findings, hearings] = await Promise.all([
+  const [records, feature, perDecade, wall, claims, findings, hearings] = await Promise.all([
     recordsByTranche(db, latest.tranche),
-    featureCandidates(db, latest.tranche),
+    randomFeature(db),
     recordsPerDecade(db),
     wallClaims(db),
     recentClaims(db, 8),
@@ -32,9 +35,6 @@ export default async function Home() {
   const byType = new Map<string, RecordListItem[]>();
   for (const r of records) byType.set(r.type ?? "other", [...(byType.get(r.type ?? "other") ?? []), r]);
   const total = releases.reduce((s, r) => s + r.recordCount, 0);
-  // One featured record per day, the same for every visitor that day.
-  const day = Math.floor(Date.now() / 86_400_000);
-  const featureIndex = candidates.length ? day % candidates.length : -1;
 
   const feed: FeedItem[] = [
     ...claims.map((c) => ({
@@ -50,9 +50,7 @@ export default async function Home() {
   return (
     <main>
       <div className="hero">
-        {featureIndex >= 0 ? (
-          <Featured record={candidates[featureIndex]} position={featureIndex + 1} of={candidates.length} />
-        ) : null}
+        {feature ? <Featured record={feature} /> : null}
         <DecadeBars decades={perDecade.decades} undated={perDecade.undated} />
       </div>
 

@@ -150,23 +150,17 @@ export async function randomRecordSlug(db: Db): Promise<string | null> {
   return row?.slug ?? null;
 }
 
-const featureColumns = {
-  ...listColumns,
-  description: records.description,
-  thumbnailUrl: records.thumbnailUrl,
-  imageAlt: records.imageAlt,
-};
+export type FeatureRecord = RecordListItem & { description: string | null; thumbnailUrl: string | null; imageAlt: string | null };
 
-export type FeatureCandidate = RecordListItem & { description: string | null; thumbnailUrl: string | null; imageAlt: string | null };
-
-// Records flagged featured by war.gov; without any, the newest tranche's records that have a thumbnail.
-export async function featureCandidates(db: Db, latestTranche: number) {
-  const featured = await db.select(featureColumns).from(records)
-    .where(and(eq(records.featured, 1), isNotNull(records.thumbnailUrl))).orderBy(asc(records.id));
-  if (featured.length) return featured as FeatureCandidate[];
-  return (await db.select(featureColumns).from(records)
-    .where(and(eq(records.releaseTranche, latestTranche), isNotNull(records.thumbnailUrl)))
-    .orderBy(asc(records.id))) as FeatureCandidate[];
+// One random record that has both a preview image (war.gov thumbnail, or the DVIDS still for
+// video and audio) and a description.
+export async function randomFeature(db: Db) {
+  const thumb = sql<string | null>`COALESCE(${records.thumbnailUrl}, ${dvids.thumbnail})`;
+  const [row] = await db.select({ ...listColumns, description: records.description, thumbnailUrl: thumb, imageAlt: records.imageAlt })
+    .from(records).leftJoin(dvids, eq(dvids.id, records.dvidsId))
+    .where(and(isNotNull(records.description), sql`${thumb} IS NOT NULL`))
+    .orderBy(sql`random()`).limit(1);
+  return (row as FeatureRecord | undefined) ?? null;
 }
 
 export async function recordsPerDecade(db: Db) {
