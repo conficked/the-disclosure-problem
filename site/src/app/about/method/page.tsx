@@ -26,12 +26,19 @@ export default async function MethodPage() {
       <h1 className="page-h">method and disclosures</h1>
       <p className="lede">how {SITE_NAME} collects, checks, and labels what it shows, and where it falls short. open any section.</p>
 
-      <Block n={1} title="sources and access" id="sources" open>
+      <Block n={1} title="why this exists" id="why" open>
+        <p>this is a personal research project. the aim is to understand the complexities of UAP and work through the problems that come with disclosure. i'm not a fanatic, and i tend to be more of a skeptic on this topic overall.</p>
+        <p>one problem i see with disclosure is that the information is spread out across a lot of different sources, and once something gets released, the commentators in this space put out their own talking points, which are usually what take hold online, especially on X and YouTube. recently the US government has started releasing documents and data in one place, war.gov.</p>
+        <p>even so, the data mostly gets dumped there and left for the public to interpret. most people aren't reading through the tranches, and from what i've seen, the ones who do usually have an angle.</p>
+        <p>so i started this project independently, for myself, to put everything in one bucket and make disclosure easier to explore in depth.</p>
+      </Block>
+
+      <Block n={2} title="sources and access" id="sources" open>
         <p>records come from the U.S. government's PURSUE releases on war.gov/UFO: {meta.tranche_record_count} records across {meta.latest_tranche} tranches, the latest published {meta.latest_release_date}, plus the three Navy videos (FLIR1, GIMBAL, GOFAST) the Department of Defense released on April 27, 2020, kept as their own collection outside the tranches. the National Archives' UAP Records Collection (Record Group 615), the records agencies have transferred to the Archives under section 1841 of the National Defense Authorization Act for Fiscal Year 2024, is its own collection: {meta.nara_record_count} items from nine agencies, each linked to its catalog entry. NARA publishes no event date for these items, and for most of them no release date, so the only date shown is the one in the item's title (for FAA reports, the date of the event; for other items, the document's date). three foreign and intelligence collections follow. {meta.cia_record_count} CIA documents from the CIA FOIA reading room's collection "UFOs: Fact or Fiction?" are archived here; the CIA gives no dates for them. {meta.uk_record_count} UFO files from the UK National Archives (mostly Ministry of Defence and Air Ministry) and {meta.ca_record_count} Canadian documents from Library and Archives Canada are catalogue entries only: their files stay with those archives (The National Archives' terms don't allow its scans to be republished), and each record links to its catalogue entry (for Canada, the archived page of LAC's retired 2005 exhibit). UK records show the file's covering dates; closed UK files say when they are due to open. French GEIPAN cases are not shown: CNES reserves all rights to them. two further collections sit outside the tranches: Defense Department records released to FOIA requesters, and footage published outside official channels (not a government release). each of those records names its source in its description and on its file line. claims, people, hearings, and official findings are compiled by the project from hearing transcripts, official reports, FOIA releases, and on-the-record statements. every entry links to its source. where the original isn't reachable, the site links the best available copy (a news report, a FOIA mirror, or an archive capture) and names it.</p>
         <p>the site republishes government records and links to everything else. footage published outside official channels is embedded from the publisher's own upload, not copied. press articles, archive pages, and raw social-media captures are not republished; posts on X appear as their text plus a link.</p>
       </Block>
 
-      <Block n={2} title="statuses" id="statuses" open>
+      <Block n={3} title="statuses" id="statuses" open>
         <table className="fates">
           <tbody>
             {Object.values(VERDICTS).map((v) => (
@@ -49,13 +56,13 @@ export default async function MethodPage() {
         <p>⚑ marks a claim whose status is corroborated or contradicted with no supporting, contradicting, or official-finding row on file yet. the status then rests on the written notes until evidence is added.</p>
       </Block>
 
-      <Block n={3} title="ai summaries" id="ai">
+      <Block n={4} title="ai summaries" id="ai">
         <p>document summaries are drafted by a language model and published without manual review of each one. every summary carries an "ai summary" badge, the model name and date, and a line saying which part of the document it read. most are based on the first pages of a document, not the whole file.</p>
         <p>summaries describe what a document is and says. they never judge whether anything in it is true and never grade a claim. image-only scans with no text layer get no summary.</p>
         <p>{REPORT_ERROR_URL ? <a href={REPORT_ERROR_URL}>report an error in a summary</a> : "an error-report link will be added before the site is public."}</p>
       </Block>
 
-      <Block n={4} title="data corrections" id="corrections">
+      <Block n={5} title="data corrections" id="corrections">
         <p>published values are kept and shown next to every correction.</p>
         <table className="fates">
           <tbody>
@@ -66,7 +73,7 @@ export default async function MethodPage() {
         </table>
       </Block>
 
-      <Block n={5} title="provenance of files" id="provenance">
+      <Block n={6} title="provenance of files" id="provenance">
         <table className="fates">
           <tbody>
             {prov.wayback ? <tr><td>{prov.wayback.n} files</td><td>fetched from Wayback Machine snapshots of the official URL, matched by size, because war.gov blocks automated downloads. {formatBytes(prov.wayback.bytes)}.</td></tr> : null}
@@ -85,12 +92,12 @@ export default async function MethodPage() {
         <p>every file page lists its SHA-256 hash so a copy can be checked against any other.</p>
       </Block>
 
-      <Block n={6} title="known gaps" id="gaps">
+      <Block n={7} title="known gaps" id="gaps">
         <p>{formatCount(ev.none ?? 0)} claims have no evidence rows yet. they show "no evidence rows yet" rather than implying a check that has not happened.</p>
         <p>{prov.missing?.n ?? 0} files are not yet archived. the FBI Vault parts and other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, UK and Canadian collections are covered as of 2026-11-23. image-only scans (all the CIA files, and some tranche and NARA files) are searched through text read by OCR (Tesseract). that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
       </Block>
 
-      <Block n={7} title="update history" id="updates">
+      <Block n={8} title="update history" id="updates">
         <table className="fates">
           <tbody>
             <tr><td>data built</td><td>{meta.built_at}</td></tr>
