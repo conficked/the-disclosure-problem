@@ -9,6 +9,7 @@ python3 -I scripts/prepare_site_data.py     # uap.db (read-only, override with U
 python3 -I scripts/verify_site_data.py      # invariants; fails on any miss
 python3 -I -m unittest discover -s tests/data
 scripts/load_d1.sh --local                  # drop + reload D1, re-import data/site/summaries.jsonl
+scripts/load_d1.sh --remote                 # fill the standby D1, check it, switch wrangler.jsonc to it and deploy
 ```
 
 Manual join fixes live in `data/site/overrides.csv` (`kind,key,value,note`).
