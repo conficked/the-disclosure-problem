@@ -23,6 +23,7 @@ OVERRIDES = ROOT / "data" / "site" / "overrides.csv"
 SUPPLEMENTAL = ROOT / "data" / "site" / "supplemental_records.json"
 NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
 CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
+DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -272,6 +273,30 @@ def build_foreign(template):
                       "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": r["file_url"], "status": "hosted",
                       "source_kind": "cia-wayback", "notes": f.get("notes"), "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": mid, "role": "primary"})
+
+    dia = {f["file_id"]: f for f in json.loads(DIA_MEDIA.read_text())} if DIA_MEDIA.exists() else {}
+    for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "dia-aawsap"):
+        fid = re.search(r"FileId (\d+)", r["catalog_ref"])[1]
+        f = dia.get(fid)
+        if not f:
+            raise SystemExit(f"DIA file {fid} is not in dia_media.json")
+        rid = 330000 + i
+        desc = f"DIA FOIA reading room file {fid}, {f['pages']} pages, released with the DIA's records on the Advanced Aerospace Weapon System Applications Program (AAWSAP)."
+        if r.get("possible_duplicate_of"):
+            desc += f" The same document is also in the war.gov releases as record {r['possible_duplicate_of']}, from a different file."
+        # DIA gives month-level dates, stored as the first of the month.
+        date = r["date"][:7] if r["date"] and r["date"].endswith("-01") else r["date"]
+        records.append({**base, "id": rid, "slug": f"dia-{fid}", "record_key": f"DIA-{fid}", "title": r["title"],
+                        "type": "PDF", "agency": "DIA", "incident_date": date,
+                        "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "partial" if len(date) < 10 else "ok",
+                        "description": desc, "official_url": r["url"], "collection": "dia-aawsap"})
+        mid = 330000 + i
+        media.append({"id": mid, "media_key": f"DIA-{fid}", "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": r["file_url"], "status": "hosted",
+                      "source_kind": "dia-wayback", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": mid, "role": "primary"})
 
     for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "uk-mod"):
@@ -632,7 +657,7 @@ def build_ocr_search(records, media, record_media):
                 body = "\n".join(b for b in buf if b)
                 if len(body) >= 50:
                     span = f"page {start}" if start == i else f"pages {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · machine-read (OCR)",
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -726,6 +751,7 @@ def main():
         "tranche_record_count": str(sum(1 for r in records if r["release_tranche"] is not None)),
         "nara_record_count": str(sum(1 for r in records if r["collection"] == "nara-rg615")),
         "cia_record_count": str(sum(1 for r in records if r["collection"] == "cia-ufo")),
+        "dia_record_count": str(sum(1 for r in records if r["collection"] == "dia-aawsap")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
         "latest_tranche": str(latest["tranche"]),

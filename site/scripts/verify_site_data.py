@@ -10,13 +10,13 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 2240
+EXPECT_RECORDS = 2295
 # Catalogue-only collections: the files stay with the UK and Canadian archives, so these records have no media.
 HELD_ELSEWHERE = 752
 EXPECT_CLAIMS = 239
 EXPECT_EVIDENCE = 206
-EXPECT_MEDIA = 1493
-EXPECT_MEDIA_HOSTED = 1489
+EXPECT_MEDIA = 1548
+EXPECT_MEDIA_HOSTED = 1544
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")
