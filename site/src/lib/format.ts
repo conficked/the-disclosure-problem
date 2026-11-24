@@ -56,3 +56,31 @@ export function formatIncidentDateShort(r: IncidentDateFields): string {
 export function pad2(n: number | null | undefined): string {
   return n == null ? "--" : String(n).padStart(2, "0");
 }
+
+// A full stop after an initialism (U.S., D.C.) or a short title (Dr., Lt.) does not end a sentence.
+const ABBREV = /(?:^|[\s("“])(?:(?:[A-Za-z]\.){2,}|[A-Z]\.|(?:Mr|Mrs|Ms|Dr|St|No|Jr|Sr|Lt|Col|Gen|Capt|Sgt|Cmdr|Adm|vs|etc)\.)$/;
+
+function sentences(text: string): string[] {
+  const out: string[] = [];
+  let start = 0;
+  for (const m of text.matchAll(/[.!?]+["'”’)\]]*(?=\s|$)/g)) {
+    const end = m.index + m[0].length;
+    if (m[0].startsWith(".") && ABBREV.test(text.slice(start, m.index + 1))) continue;
+    out.push(text.slice(start, end));
+    start = end;
+  }
+  if (start < text.length) out.push(text.slice(start));
+  return out;
+}
+
+// Whole sentences up to roughly `max` characters; one long sentence is cut at a word.
+export function excerpt(text: string, max = 340): string {
+  let out = "";
+  for (const s of sentences(text)) {
+    if (out && (out + s).length > max) break;
+    out += s;
+  }
+  out = out.trim();
+  if (out.length <= max) return out;
+  return `${out.slice(0, out.lastIndexOf(" ", max))}…`;
+}

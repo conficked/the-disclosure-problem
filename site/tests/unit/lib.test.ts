@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { bar, barChart, padEnd } from "@/lib/ascii";
-import { formatBytes, formatDuration, formatIncidentDate } from "@/lib/format";
+import { excerpt, formatBytes, formatDuration, formatIncidentDate } from "@/lib/format";
 import { mediaUrl, playerKind } from "@/lib/media";
 import { hrefFor, toFtsQuery } from "@/lib/queries/search";
 
@@ -70,5 +70,18 @@ describe("search query sanitizing", () => {
   it("links each kind", () => {
     expect(hrefFor("document", "dow-uap-d001")).toBe("/records/dow-uap-d001");
     expect(hrefFor("person", "david-fravor")).toBe("/people/david-fravor");
+  });
+});
+
+describe("excerpt", () => {
+  it("keeps the opening when a sentence contains an initialism", () => {
+    const text = "This is a report the U.S. Military uses. U.S. services often use them. A third sentence follows here.";
+    expect(excerpt(text, 80)).toBe("This is a report the U.S. Military uses. U.S. services often use them.");
+  });
+  it("does not split after a title", () => {
+    expect(excerpt("Dr. Nolan said so. Then more.", 20)).toBe("Dr. Nolan said so.");
+  });
+  it("cuts one long sentence at a word", () => {
+    expect(excerpt("one two three four five", 12)).toBe("one two…");
   });
 });

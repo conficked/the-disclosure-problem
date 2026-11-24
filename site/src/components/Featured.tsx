@@ -1,21 +1,8 @@
 import { FeatureImage } from "./FeatureImage";
 import { mediaBaseUrl } from "@/lib/env";
-import { formatIncidentDate, pad2 } from "@/lib/format";
+import { excerpt, formatIncidentDate, pad2 } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
 import type { FeatureRecord } from "@/lib/queries/records";
-
-// Whole sentences up to roughly `max` characters; one long sentence is cut at a word.
-function excerpt(text: string, max = 340): string {
-  const sentences = text.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) ?? [text];
-  let out = "";
-  for (const s of sentences) {
-    if (out && (out + s).length > max) break;
-    out += s;
-  }
-  out = out.trim();
-  if (out.length <= max) return out;
-  return `${out.slice(0, out.lastIndexOf(" ", max))}…`;
-}
 
 const ACTION: Record<string, string> = { VID: "watch the video", AUD: "listen to the recording", IMG: "view the image" };
 
