@@ -12,6 +12,8 @@ const SOURCE: Record<string, string> = {
   "nara-catalog": "downloaded from the National Archives catalog, the official posting of Record Group 615",
   "cia-wayback": "fetched from an Internet Archive capture of the CIA reading room's own file, matched to the CIA's listed size and page count and to the capture's checksum, because cia.gov blocks automated downloads",
   "dia-wayback": "fetched from an Internet Archive capture of the DIA reading room's own file, matched to the capture's checksum and checked against the DIA's title, because dia.mil blocks automated downloads",
+  "fbi-wayback": "fetched from an Internet Archive capture of the FBI Vault's own file, matched to the capture's checksum, because vault.fbi.gov blocks automated downloads",
+  govinfo: "the section's text, taken from the official copy of the law on govinfo.gov (U.S. Government Publishing Office)",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 

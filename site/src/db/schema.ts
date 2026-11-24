@@ -38,7 +38,7 @@ export const media = sqliteTable("media", {
   mediaKey: text("media_key").notNull(),
   filename: text("filename").notNull(),
   tranche: integer("tranche"),
-  kind: text("kind", { enum: ["video", "audio_video", "image", "pdf"] }).notNull(),
+  kind: text("kind", { enum: ["video", "audio_video", "image", "pdf", "text"] }).notNull(),
   mime: text("mime"),
   bytes: integer("bytes"),
   sha256: text("sha256"),

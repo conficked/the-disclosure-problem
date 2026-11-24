@@ -4,6 +4,7 @@ import { DocViewer } from "@/components/DocViewer";
 import { Ledger } from "@/components/Ledger";
 import { ProvenanceLine } from "@/components/ProvenanceLine";
 import { NotArchived, Redacted } from "@/components/Redacted";
+import { StatuteText } from "@/components/StatuteText";
 import { Section } from "@/components/Section";
 import { SummaryBlock } from "@/components/SummaryBlock";
 import { VerdictBadge } from "@/components/VerdictBadge";
@@ -76,6 +77,8 @@ export default async function RecordPage({ params }: Params) {
                 <NotArchived officialUrl={m.officialUrl} note={m.notes} />
               ) : m.kind === "pdf" ? (
                 <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />
+              ) : m.kind === "text" ? (
+                <StatuteText src={src} bytes={m.bytes} />
               ) : m.kind === "image" ? (
                 <figure className="image">
                   <img src={src} alt={r.imageAlt ?? r.title} loading="lazy" />

@@ -36,7 +36,7 @@ CREATE TABLE media (
   media_key TEXT NOT NULL,
   filename TEXT NOT NULL,
   tranche INTEGER,
-  kind TEXT NOT NULL CHECK (kind IN ('video', 'audio_video', 'image', 'pdf')),
+  kind TEXT NOT NULL CHECK (kind IN ('video', 'audio_video', 'image', 'pdf', 'text')),
   mime TEXT,
   bytes INTEGER,
   sha256 TEXT,

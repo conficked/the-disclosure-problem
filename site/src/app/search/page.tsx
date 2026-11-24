@@ -17,7 +17,7 @@ function Snippet({ text }: { text: string }) {
   return <>{parts.map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : <span key={i}>{p}</span>))}</>;
 }
 
-const TYPE_LABELS: Record<string, string> = { VID: "video", AUD: "audio", IMG: "image", PDF: "record", FILE: "archive file" };
+const TYPE_LABELS: Record<string, string> = { VID: "video", AUD: "audio", IMG: "image", PDF: "record", FILE: "archive file", LAW: "law" };
 const KIND_LABELS: Partial<Record<SearchKind, string>> = { person: "people", video: "videos & audio" };
 
 function hitLabel(h: SearchHit): string {

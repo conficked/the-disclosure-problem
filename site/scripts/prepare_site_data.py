@@ -24,6 +24,8 @@ SUPPLEMENTAL = ROOT / "data" / "site" / "supplemental_records.json"
 NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
 CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
 DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
+LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
+FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -298,6 +300,40 @@ def build_foreign(template):
                       "github_release_url": None, "official_url": r["file_url"], "status": "hosted",
                       "source_kind": "dia-wayback", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": mid, "role": "primary"})
+
+    laws = {f["catalog_ref"]: f for f in json.loads(LAWS_MEDIA.read_text())} if LAWS_MEDIA.exists() else {}
+    notes = {
+        "BILLS-118s2226es, Title XC": " This is the Senate-passed text and was not enacted as written; its enacted remnant is sections 1841-1843 of P.L. 118-31.",
+        "PL 117-263 sec. 6802": " It restates section 1683 of the FY2022 NDAA in full, the section that establishes AARO.",
+    }
+    # P.L. 117-263's "sec. 1683" is the text its sec. 6802 inserts, so that record carries both.
+    for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "us-law" and x["catalog_ref"] in laws):
+        f = laws[r["catalog_ref"]]
+        rid = 340000 + i
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": r["catalog_ref"], "title": r["title"],
+                        "type": "LAW", "agency": "Congress", "release_date": r["date"], "incident_date": r["date"],
+                        "incident_year": int(r["date"][:4]) if r["date"] else None,
+                        "incident_date_status": "ok" if r["date"] else "none",
+                        "description": f"{r['title']}. The section's text, from the official copy on govinfo.gov (U.S. Government Publishing Office).{notes.get(r['catalog_ref'], '')}",
+                        "official_url": r["url"], "collection": "us-law"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": r["url"], "status": "hosted",
+                      "source_kind": "govinfo", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+
+    for f in json.loads(FBI_MEDIA.read_text()) if FBI_MEDIA.exists() else []:
+        rid = 350000 + f["part"]
+        records.append({**base, "id": rid, "slug": f"fbi-ufo-part-{f['part']:02d}", "record_key": f"FBI-UFO-{f['part']:02d}",
+                        "title": f"FBI file: UFO, part {f['part']} of 16", "type": "PDF", "agency": "FBI",
+                        "incident_date_status": "none",
+                        "description": f"Part {f['part']} of 16 of the FBI's UFO file as posted in the FBI Vault, {f['pages']} pages.",
+                        "official_url": f["page_url"], "collection": "fbi-vault"})
+        media.append({"id": rid, "media_key": f"FBI-UFO-{f['part']:02d}", "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": "fbi-wayback", "notes": f.get("notes"), "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
 
     for i, r in enumerate(x for x in rows5 if x["proposed_collection"] == "uk-mod"):
         date, status = span_date(r["date"], r.get("date_end"))
@@ -656,8 +692,9 @@ def build_ocr_search(records, media, record_media):
             if sum(len(b) for b in buf) >= OCR_CHUNK or i == len(pages):
                 body = "\n".join(b for b in buf if b)
                 if len(body) >= 50:
-                    span = f"page {start}" if start == i else f"pages {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') else 'text from the PDF'}",
+                    unit = "part" if d["engine"].startswith("statute") else "page"
+                    span = f"{unit} {start}" if start == i else f"{unit}s {start}–{i}"
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') else 'statute text' if d['engine'].startswith('statute') else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -752,6 +789,8 @@ def main():
         "nara_record_count": str(sum(1 for r in records if r["collection"] == "nara-rg615")),
         "cia_record_count": str(sum(1 for r in records if r["collection"] == "cia-ufo")),
         "dia_record_count": str(sum(1 for r in records if r["collection"] == "dia-aawsap")),
+        "law_record_count": str(sum(1 for r in records if r["collection"] == "us-law")),
+        "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
         "latest_tranche": str(latest["tranche"]),

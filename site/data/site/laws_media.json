@@ -1,0 +1,114 @@
+[
+ {
+  "catalog_ref": "BILLS-118s2226es, Title XC",
+  "slug": "law-bills-118s2226es-title-xc",
+  "file": "law-bills-118s2226es-title-xc.txt",
+  "path": "laws/law-bills-118s2226es-title-xc.txt",
+  "bytes": 86645,
+  "sha256": "85b914e8f441933279bee5e445731462857f804a5c0aa824b9be03a07bd2a37b"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 1841",
+  "slug": "law-pl-118-31-sec-1841",
+  "file": "law-pl-118-31-sec-1841.txt",
+  "path": "laws/law-pl-118-31-sec-1841.txt",
+  "bytes": 6212,
+  "sha256": "4f952adf46d875438c06ef3867935dab54f28de8b7030fd82895ea1ff29048a3"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 1842",
+  "slug": "law-pl-118-31-sec-1842",
+  "file": "law-pl-118-31-sec-1842.txt",
+  "path": "laws/law-pl-118-31-sec-1842.txt",
+  "bytes": 15033,
+  "sha256": "36fc6e62d0302c649192780bc3d48283c7754d9a11960070dba5c7374ff5d6e8"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 1843",
+  "slug": "law-pl-118-31-sec-1843",
+  "file": "law-pl-118-31-sec-1843.txt",
+  "path": "laws/law-pl-118-31-sec-1843.txt",
+  "bytes": 3734,
+  "sha256": "f483af38d6c72854e30440c32fa45e4d095130f663a3adabbaceee85927a7ae1"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 7341",
+  "slug": "law-pl-118-31-sec-7341",
+  "file": "law-pl-118-31-sec-7341.txt",
+  "path": "laws/law-pl-118-31-sec-7341.txt",
+  "bytes": 771,
+  "sha256": "2d62fc11542d15b4df6822257cb81dedf5c72cac130989aad52022db041822f6"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 7343",
+  "slug": "law-pl-118-31-sec-7343",
+  "file": "law-pl-118-31-sec-7343.txt",
+  "path": "laws/law-pl-118-31-sec-7343.txt",
+  "bytes": 2280,
+  "sha256": "9fd8c8549920897deb15d298449c7cb19776a5331f1baec82448f0eadd190780"
+ },
+ {
+  "catalog_ref": "PL 117-81 sec. 1683",
+  "slug": "law-pl-117-81-sec-1683",
+  "file": "law-pl-117-81-sec-1683.txt",
+  "path": "laws/law-pl-117-81-sec-1683.txt",
+  "bytes": 17865,
+  "sha256": "6c31a23f479e87b2d4032b4040d831b2373b4e5119903e7cd5f555b1f784ce87"
+ },
+ {
+  "catalog_ref": "PL 117-263 sec. 6802",
+  "slug": "law-pl-117-263-sec-6802",
+  "file": "law-pl-117-263-sec-6802.txt",
+  "path": "laws/law-pl-117-263-sec-6802.txt",
+  "bytes": 27151,
+  "sha256": "e6e51f405a11cec679c01a070fbb535578a7369e3b1fd5494c71af37032478d8"
+ },
+ {
+  "catalog_ref": "PL 117-263 sec. 6803",
+  "slug": "law-pl-117-263-sec-6803",
+  "file": "law-pl-117-263-sec-6803.txt",
+  "path": "laws/law-pl-117-263-sec-6803.txt",
+  "bytes": 2208,
+  "sha256": "d6854d35ea50d6b74796ffce69fda5bfc4e08d4e490e01b383f7acd1721a34d0"
+ },
+ {
+  "catalog_ref": "PL 118-159 sec. 6801",
+  "slug": "law-pl-118-159-sec-6801",
+  "file": "law-pl-118-159-sec-6801.txt",
+  "path": "laws/law-pl-118-159-sec-6801.txt",
+  "bytes": 1926,
+  "sha256": "db4202629ae7a72ffda9e8adc82312fb5fae35aafee60d5fd1302e3d943632ef"
+ },
+ {
+  "catalog_ref": "PL 118-159 sec. 6802",
+  "slug": "law-pl-118-159-sec-6802",
+  "file": "law-pl-118-159-sec-6802.txt",
+  "path": "laws/law-pl-118-159-sec-6802.txt",
+  "bytes": 696,
+  "sha256": "378257bef7d3a342dbfb1ef40e3d36e206cd1f109c824491e00c4c9439d53aa5"
+ },
+ {
+  "catalog_ref": "PL 119-60 sec. 1671",
+  "slug": "law-pl-119-60-sec-1671",
+  "file": "law-pl-119-60-sec-1671.txt",
+  "path": "laws/law-pl-119-60-sec-1671.txt",
+  "bytes": 2442,
+  "sha256": "ae5cbb76475a8e970ad154ad6f2e2ab8dbbf29a76a02afd4e191d1ed6b5ed097"
+ },
+ {
+  "catalog_ref": "PL 119-60 sec. 1672",
+  "slug": "law-pl-119-60-sec-1672",
+  "file": "law-pl-119-60-sec-1672.txt",
+  "path": "laws/law-pl-119-60-sec-1672.txt",
+  "bytes": 1062,
+  "sha256": "971cdd246ff5bf74f0e36c8197b272d66d66f0886f52f4ae9f12956452e5ac93"
+ },
+ {
+  "catalog_ref": "PL 119-60 sec. 1673",
+  "slug": "law-pl-119-60-sec-1673",
+  "file": "law-pl-119-60-sec-1673.txt",
+  "path": "laws/law-pl-119-60-sec-1673.txt",
+  "bytes": 1202,
+  "sha256": "76b80dfb88e44ad6de8f2211a50952293807c10b2727d1ec648c35ae58ad2256"
+ }
+]
