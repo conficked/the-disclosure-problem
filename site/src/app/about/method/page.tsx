@@ -87,7 +87,7 @@ export default async function MethodPage() {
 
       <Block n={6} title="known gaps" id="gaps">
         <p>{formatCount(ev.none ?? 0)} claims have no evidence rows yet. they show "no evidence rows yet" rather than implying a check that has not happened.</p>
-        <p>{prov.missing?.n ?? 0} files are not yet archived. the FBI Vault parts and other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, UK and Canadian collections are covered as of 2026-11-23. the CIA files are image scans with no text layer, so search finds them by title only. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
+        <p>{prov.missing?.n ?? 0} files are not yet archived. the FBI Vault parts and other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, UK and Canadian collections are covered as of 2026-11-23. image-only scans (all the CIA files, and some tranche and NARA files) are searched through text read by OCR (Tesseract). that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
       </Block>
 
       <Block n={7} title="update history" id="updates">

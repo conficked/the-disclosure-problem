@@ -24,6 +24,8 @@ SUPPLEMENTAL = ROOT / "data" / "site" / "supplemental_records.json"
 NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
 CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
+OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
+OCR_CHUNK = 8000
 CHUNK_BYTES = 4_000_000
 
 TITLE_ID = re.compile(r"^\s*([A-Z]{2,10}-UAP-[A-Z]{0,3}\d+[A-Za-z]?)")
@@ -579,6 +581,53 @@ def build_search(records, docs, doc_links, claims, findings, people, hearings):
     return out
 
 
+OCR_WORD = re.compile(r"^[(\"'‘“]?((?=[A-Za-z]*[AEIOUYaeiouy])[A-Za-z]{3,}|\d{1,4})[)\"'’”.,;:!?-]*$")
+
+
+# Specks and stamps come out as runs of symbols; keep only lines where most tokens read as words or numbers.
+def ocr_clean(page):
+    kept = []
+    for line in page.splitlines():
+        toks = line.split()
+        words = [t for t in toks if OCR_WORD.match(t)]
+        if sum(1 for t in words if not t.strip("()\"'‘’“”.,;:!?-").isdigit()) >= 2 and len(words) / len(toks) >= 0.5:
+            kept.append(" ".join(toks))
+    return " ".join(kept)
+
+
+# Tesseract text for image-only scans, keyed by file hash. Each file's pages are grouped into chunks of
+# about OCR_CHUNK characters so every page is searchable without oversized statements.
+def build_ocr_search(records, media, record_media):
+    if not OCR_TEXT.exists():
+        return []
+    slug_by_pk = {r["id"]: r["slug"] for r in records}
+    record_by_media = {}
+    for l in sorted(record_media, key=lambda l: l["role"] != "primary"):
+        record_by_media.setdefault(l["media_id"], slug_by_pk[l["record_id"]])
+    slug_by_sha = {}
+    for m in media:
+        if m["sha256"] and m["id"] in record_by_media:
+            slug_by_sha.setdefault(m["sha256"], record_by_media[m["id"]])
+    out = []
+    for line in OCR_TEXT.read_text().splitlines():
+        d = json.loads(line)
+        ref = slug_by_sha.get(d["sha256"])
+        if not ref:
+            raise SystemExit(f"OCR text for {d['name']} matches no hosted file")
+        pages = [ocr_clean(p) for p in d["text"].split("\f")]
+        start, buf = 1, []
+        for i, p in enumerate(pages, 1):
+            buf.append(p)
+            if sum(len(b) for b in buf) >= OCR_CHUNK or i == len(pages):
+                body = "\n".join(b for b in buf if b)
+                if len(body) >= 50:
+                    span = f"page {start}" if start == i else f"pages {start}–{i}"
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · machine-read (OCR)",
+                                "body": body[:OCR_CHUNK * 2]})
+                start, buf = i + 1, []
+    return out
+
+
 def write_sql_chunks(dst, sql_dir):
     sql_dir.mkdir(parents=True)
     files, max_stmt = [], 0
@@ -643,7 +692,8 @@ def main():
                           "FROM x_sources ORDER BY post_id")
     claim_stats, claim_records = build_claim_derived(claims, evidence, records)
     releases = build_releases(records, media)
-    search = build_search(records, docs, doc_links, claims, findings, people, hearings) + nara_search
+    search = (build_search(records, docs, doc_links, claims, findings, people, hearings) + nara_search
+              + build_ocr_search(records, media, record_media))
 
     tables = {
         "dvids": dvids, "records": records, "media": media, "record_media": record_media,

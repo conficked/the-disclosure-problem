@@ -1,16 +1,22 @@
 #!/usr/bin/env bash
 # Rebuild the D1 database from build/sql. Summaries are re-imported from
 # data/site/summaries.jsonl, the committed source of truth for generated text.
-# Usage: scripts/load_d1.sh [--local|--remote]
+# Usage: scripts/load_d1.sh [--local|--remote] [--only table[,table...]]
+# --only replaces just those tables' rows, for changes that touch nothing else (a full load rewrites every
+# row, which counts against D1's daily write limit).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DB="${D1_NAME:-disclosure-problem}"
 TARGET="${1:---local}"
+ONLY=""
 case "$TARGET" in
   --local|--remote) ;;
-  *) echo "usage: $0 [--local|--remote]" >&2; exit 2 ;;
+  *) echo "usage: $0 [--local|--remote] [--only table[,table...]]" >&2; exit 2 ;;
 esac
+if [ "${2:-}" = "--only" ]; then
+  ONLY="${3:?--only needs a comma-separated table list}"
+fi
 
 MIGRATION="$ROOT/src/db/migrations/0001_init.sql"
 SQL_DIR="$ROOT/build/sql"
@@ -18,6 +24,23 @@ SUMMARIES="$ROOT/data/site/summaries.jsonl"
 [ -d "$SQL_DIR" ] || { echo "missing $SQL_DIR; run scripts/prepare_site_data.py" >&2; exit 1; }
 
 python3 -I "$ROOT/scripts/verify_site_data.py"
+
+run() { npx wrangler d1 execute "$DB" "$TARGET" --yes --file "$1" >/dev/null; echo "applied $(basename "$1")"; }
+
+if [ -n "$ONLY" ]; then
+  TMP="$(mktemp -d)"
+  trap 'rm -rf "$TMP"' EXIT
+  for t in ${ONLY//,/ }; do
+    files=("$SQL_DIR"/[0-9][0-9][0-9]_"$t".sql "$SQL_DIR"/[0-9][0-9][0-9]_"$t"_[0-9]*.sql)
+    files=($(ls "${files[@]}" 2>/dev/null || true))
+    [ ${#files[@]} -gt 0 ] || { echo "no SQL files for table $t" >&2; exit 1; }
+    echo "DELETE FROM $t;" > "$TMP/000_clear_$t.sql"
+    run "$TMP/000_clear_$t.sql"
+    for f in "${files[@]}"; do run "$f"; done
+  done
+  echo "loaded $ONLY into $DB ($TARGET)"
+  exit 0
+fi
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -49,8 +72,6 @@ if summaries.exists():
             out.append(f"INSERT INTO summaries ({', '.join(cols)}) VALUES ({', '.join(lit(s.get(c)) for c in cols)});\n")
 (tmp / "999_summaries.sql").write_text("".join(out))
 PY
-
-run() { npx wrangler d1 execute "$DB" "$TARGET" --yes --file "$1" >/dev/null; echo "applied $(basename "$1")"; }
 
 run "$TMP/000_drop.sql"
 run "$MIGRATION"
