@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Facet, Pager } from "@/components/Facets";
+import { FilterPanel, Pager } from "@/components/Facets";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { AsciiArt } from "@/components/AsciiArt";
 import { getDb } from "@/db/client";
@@ -40,27 +40,22 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   return (
     <main>
       <h1 className="page-h">records</h1>
-      <p className="lede">every record in the PURSUE releases, plus the three Navy videos released in 2020, the National Archives' UAP records collection, the CIA reading room's UFO collection, the DIA's AAWSAP records, the FBI's UFO file, the sections of U.S. law on UAP, Defense Department FOIA releases, footage published outside official channels, and catalogue entries for UK and Canadian government UFO files, each labeled with where it came from. ids are derived and dates corrected where needed. filters stack; the url keeps them.</p>
-      <div className="facets">
-        <Facet name="tranche" label="tranche" sp={sp} path="/records"
-          options={[...releases].reverse().map((r) => ({ value: r.tranche, label: pad2(r.tranche), n: r.recordCount }))} />
-        <Facet name="collection" label="also" sp={sp} path="/records"
-          options={facets.collections.map((c) => ({ value: c.value!, label: COLLECTIONS[c.value!]?.short ?? c.value!, n: c.n }))} />
-        <Facet name="type" label="type" sp={sp} path="/records"
-          options={facets.types.map((t) => ({ value: t.value!, label: t.value!.toLowerCase(), n: t.n }))} />
-        <Facet name="agency" label="agency" sp={sp} path="/records"
-          options={facets.agencies.map((a) => ({ value: a.value!, n: a.n }))} />
-        <Facet name="decade" label="incident" sp={sp} path="/records"
-          options={[...decades].sort((a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n }))} />
-        <Facet name="hosted" label="file" sp={sp} path="/records"
-          options={[{ value: 1, label: "archived" }, { value: 0, label: "not yet archived" }]} />
-        <Facet name="redacted" label="redactions" sp={sp} path="/records"
-          options={[{ value: 1, label: "marked" }, { value: 0, label: "none marked" }]} />
-        <Facet name="featured" label="featured" sp={sp} path="/records"
-          options={[{ value: 1, label: "featured by war.gov" }]} />
-        <Facet name="sort" label="sort" sp={sp} path="/records" allLabel="release"
-          options={[{ value: "incident", label: "incident year" }, { value: "title", label: "title" }]} />
-      </div>
+      <p className="lede">every record in the collection, from war.gov, the National Archives, the CIA, DIA and FBI, U.S. law, and UK and Canadian archives. each one says where it came from.</p>
+      <FilterPanel sp={sp} path="/records" total={result.total} noun="records"
+        sortDefault="release"
+        sort={[{ value: "incident", label: "incident" }, { value: "title", label: "title" }]}
+        main={[
+          { name: "collection", label: "collection", options: facets.collections.map((c) => ({ value: c.value!, label: COLLECTIONS[c.value!]?.short ?? c.value!, n: c.n })) },
+          { name: "type", label: "type", options: facets.types.map((t) => ({ value: t.value!, label: t.value!.toLowerCase(), n: t.n })) },
+          { name: "decade", label: "incident", cap: 99, options: [...decades].sort((a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n })) },
+        ]}
+        more={[
+          { name: "tranche", label: "tranche", cap: 99, options: [...releases].reverse().map((r) => ({ value: r.tranche, label: pad2(r.tranche), n: r.recordCount })) },
+          { name: "agency", label: "agency", options: facets.agencies.map((a) => ({ value: a.value!, n: a.n })) },
+          { name: "hosted", label: "file", options: [{ value: 1, label: "archived" }, { value: 0, label: "not yet archived" }] },
+          { name: "redacted", label: "redactions", options: [{ value: 1, label: "marked" }, { value: 0, label: "none marked" }] },
+          { name: "featured", label: "featured", options: [{ value: 1, label: "featured by war.gov" }] },
+        ]} />
       {result.rows.length ? (
         <>
           <RecordLedger rows={result.rows} showTranche showType />

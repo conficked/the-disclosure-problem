@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AsciiArt } from "@/components/AsciiArt";
-import { Facet, Pager } from "@/components/Facets";
+import { FilterPanel, Pager } from "@/components/Facets";
 import { Redacted } from "@/components/Redacted";
 import { shortTitle } from "@/components/RecordLedger";
 import { VideoThumb } from "@/components/VideoThumb";
@@ -67,27 +67,22 @@ export default async function VideosPage({ searchParams }: { searchParams: Promi
   return (
     <main>
       <h1 className="page-h">videos</h1>
-      <p className="lede">
-        every video and audio recording archived here: {f.total} in all, from the PURSUE releases plus the three Navy videos the Department of Defense released in 2020. each one opens on its
-        record page with the player, the official source, and any claims that cite it. filters stack; the url keeps them.
-      </p>
-      <div className="facets">
-        <Facet name="region" label="region" sp={sp} path="/videos"
-          options={[...REGIONS, OTHER_REGION].map((r) => ({ value: r.key, label: r.label, n: f.regions.get(r.key) ?? 0 }))} />
-        <Facet name="decade" label="incident" sp={sp} path="/videos"
-          options={sorted(f.decades, (a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n }))} />
-        <Facet name="release" label="release" sp={sp} path="/videos"
-          options={[
+      <p className="lede">{f.total} videos and audio recordings from the government releases. open one to watch it with its source and any claims that cite it.</p>
+      <FilterPanel sp={sp} path="/videos" total={result.total} noun="recordings"
+        sortDefault="newest"
+        sort={[{ value: "incident", label: "incident" }, { value: "longest", label: "longest" }, { value: "shortest", label: "shortest" }]}
+        main={[
+          { name: "region", label: "region", options: [...REGIONS, OTHER_REGION].map((r) => ({ value: r.key, label: r.label, n: f.regions.get(r.key) ?? 0 })) },
+          { name: "decade", label: "incident", cap: 99, options: sorted(f.decades, (a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n })) },
+          { name: "kind", label: "kind", options: [{ value: "VID", label: "video", n: f.kinds.get("VID") ?? 0 }, { value: "AUD", label: "audio", n: f.kinds.get("AUD") ?? 0 }] },
+        ]}
+        more={[
+          { name: "release", label: "release", options: [
             ...sorted(f.tranches, (a, b) => b[0] - a[0]).map(([t, n]) => ({ value: t, label: `T${pad2(t)}`, n })),
             ...[...f.collections].map(([c, n]) => ({ value: c, label: COLLECTIONS[c]?.short ?? c, n })),
-          ]} />
-        <Facet name="agency" label="source" sp={sp} path="/videos"
-          options={sorted(f.agencies, (a, b) => b[1] - a[1]).map(([a, n]) => ({ value: a, n }))} />
-        <Facet name="kind" label="kind" sp={sp} path="/videos"
-          options={[{ value: "VID", label: "video", n: f.kinds.get("VID") ?? 0 }, { value: "AUD", label: "audio", n: f.kinds.get("AUD") ?? 0 }]} />
-        <Facet name="sort" label="sort" sp={sp} path="/videos" allLabel="newest release"
-          options={[{ value: "incident", label: "incident date" }, { value: "longest", label: "longest" }, { value: "shortest", label: "shortest" }]} />
-      </div>
+          ] },
+          { name: "agency", label: "source", options: sorted(f.agencies, (a, b) => b[1] - a[1]).map(([a, n]) => ({ value: a, n })) },
+        ]} />
       {result.rows.length ? (
         <>
           <ul className="vgrid">

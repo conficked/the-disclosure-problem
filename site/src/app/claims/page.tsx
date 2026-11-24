@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AsciiArt } from "@/components/AsciiArt";
 import { AsciiBar } from "@/components/AsciiBar";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
-import { Facet, Pager } from "@/components/Facets";
+import { FilterPanel, Pager } from "@/components/Facets";
 import { Section } from "@/components/Section";
 import { getDb } from "@/db/client";
 import { EVIDENCE_LABELS, VERDICTS, type Verdict } from "@/lib/config";
@@ -44,14 +44,17 @@ export default async function ClaimsPage({ searchParams }: { searchParams: Promi
       </Section>
 
       <Section n={2} title="ledger" id="ledger">
-        <div className="facets">
-          <Facet name="status" label="status" sp={sp} path="/claims" options={mix.map((m) => ({ value: m.status, n: m.n }))} />
-          <Facet name="evidence" label="evidence" sp={sp} path="/claims" options={evidence.map((e) => ({ value: e.state, label: EVIDENCE_LABELS[e.state], n: e.n }))} />
-          <Facet name="venue" label="venue" sp={sp} path="/claims" options={facets.venues.map((v) => ({ value: v.value, label: label(v.value), n: v.n }))} />
-          <Facet name="type" label="claim type" sp={sp} path="/claims" options={facets.claimTypes.map((t) => ({ value: t.value, label: label(t.value), n: t.n }))} />
-          <Facet name="year" label="year" sp={sp} path="/claims" options={facets.years.map((y) => ({ value: y.value, n: y.n }))} />
-          <Facet name="person" label="who" sp={sp} path="/claims" options={facets.persons.map((p) => ({ value: p.value, label: p.label, n: p.n }))} />
-        </div>
+        <FilterPanel sp={sp} path="/claims" total={result.total} noun="claims"
+          main={[
+            { name: "status", label: "status", options: mix.map((m) => ({ value: m.status, n: m.n })) },
+            { name: "evidence", label: "evidence", options: evidence.map((e) => ({ value: e.state, label: EVIDENCE_LABELS[e.state], n: e.n })) },
+            { name: "person", label: "who", options: [...facets.persons].sort((a, b) => b.n - a.n).map((p) => ({ value: p.value, label: p.label, n: p.n })) },
+          ]}
+          more={[
+            { name: "venue", label: "venue", options: facets.venues.map((v) => ({ value: v.value, label: label(v.value), n: v.n })) },
+            { name: "type", label: "claim type", options: facets.claimTypes.map((t) => ({ value: t.value, label: label(t.value), n: t.n })) },
+            { name: "year", label: "year", cap: 99, options: facets.years.map((y) => ({ value: y.value, n: y.n })) },
+          ]} />
         {result.rows.length ? (
           <>
             <ClaimLedger rows={result.rows} />
