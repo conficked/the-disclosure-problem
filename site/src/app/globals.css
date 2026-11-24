@@ -281,7 +281,14 @@ details[open] summary h2::after { content: "-"; }
   .feature { grid-template-columns: minmax(0, 1fr); }
   .feature-img { aspect-ratio: auto; height: 240px; margin-bottom: 16px; }
   .feature h2 { font-size: 17px; }
-  .decades .bars { line-height: 2.2; }
+  .decades .bars { line-height: 2.2; font-size: 14px; }
+  .decades .bars .row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
+  .decades .bars .db {
+    font-size: 0; height: 11px;
+    background:
+      linear-gradient(currentColor, currentColor) 0 0 / var(--p) 100% no-repeat,
+      radial-gradient(color-mix(in srgb, currentColor 55%, transparent) 0.7px, transparent 0.9px) 0 0 / 3px 3px;
+  }
   .score-people { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
   .score-people .sbar, .score-people .mix { grid-column: 1 / -1; }
   .score-people .mix { margin-bottom: 12px; }
