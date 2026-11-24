@@ -3,7 +3,8 @@ export const SITE_DESCRIPTION =
   "A tracker for U.S. government UAP releases, with primary records and a claims board checked against evidence.";
 
 // Required before the launch gate: AI summaries auto-publish and must carry a working error-report link.
-export const REPORT_ERROR_URL: string | null = null;
+export const CONTACT_EMAIL = "contact@thedisclosureproblem.com";
+export const REPORT_ERROR_URL: string | null = `mailto:${CONTACT_EMAIL}`;
 
 export const VERDICTS = {
   corroborated: { glyph: "[✓]", label: "corroborated", definition: "Independent primary evidence supports the specific claim." },

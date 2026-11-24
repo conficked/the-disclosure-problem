@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDb } from "@/db/client";
-import { EVIDENCE_LABELS, REPORT_ERROR_URL, SITE_NAME, VERDICTS } from "@/lib/config";
+import { CONTACT_EMAIL, EVIDENCE_LABELS, REPORT_ERROR_URL, SITE_NAME, VERDICTS } from "@/lib/config";
 import { formatBytes, formatCount } from "@/lib/format";
 import { evidenceMix } from "@/lib/queries/claims";
 import { getSiteMeta, mediaProvenance } from "@/lib/queries/releases";
@@ -59,7 +59,7 @@ export default async function MethodPage() {
       <Block n={4} title="ai summaries" id="ai">
         <p>document summaries are drafted by a language model and published without manual review of each one. every summary carries an "ai summary" badge, the model name and date, and a line saying which part of the document it read. most are based on the first pages of a document, not the whole file.</p>
         <p>summaries describe what a document is and says. they never judge whether anything in it is true and never grade a claim. image-only scans with no text layer get no summary.</p>
-        <p>{REPORT_ERROR_URL ? <a href={REPORT_ERROR_URL}>report an error in a summary</a> : "an error-report link will be added before the site is public."}</p>
+        <p>{REPORT_ERROR_URL ? <>to report an error in a summary or anywhere else on the site, email <a href={REPORT_ERROR_URL}>{CONTACT_EMAIL}</a>.</> : "an error-report link will be added before the site is public."}</p>
       </Block>
 
       <Block n={5} title="data corrections" id="corrections">

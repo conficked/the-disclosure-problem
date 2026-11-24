@@ -12,7 +12,7 @@ export function SummaryBlock({ summary, sourceLabel, pages }: { summary: Summary
       <p className="dim scope-line">
         {summary.scope === "excerpt" ? <>based on the first pages of {sourceLabel}{pages ? ` (${pages} pages)` : ""}. </> : <>based on {sourceLabel}. </>}
         describes the document; it does not judge any claim.
-        {REPORT_ERROR_URL ? <> <a href={REPORT_ERROR_URL}>report an error</a></> : null}
+        {REPORT_ERROR_URL ? <> <a href={`${REPORT_ERROR_URL}?subject=${encodeURIComponent(`error in summary: ${sourceLabel}`)}`}>report an error</a></> : null}
       </p>
     </div>
   );
