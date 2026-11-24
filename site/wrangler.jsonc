@@ -5,7 +5,8 @@
   "compatibility_flags": ["nodejs_compat"],
   "main": "vinext/server/fetch-handler",
   "d1_databases": [{ "binding": "DB", "database_name": "disclosure-problem", "database_id": "87d4a51f-916b-4005-9664-3dfca40f36c0" }],
-  "vars": { "MEDIA_BASE_URL": "https://pub-36b06d19ac5948c3ba8e37368cc6a57e.r2.dev" },
+  "vars": { "MEDIA_BASE_URL": "https://media.thedisclosureproblem.com" },
+  "routes": [{ "pattern": "thedisclosureproblem.com", "custom_domain": true }],
   "workers_dev": true,
   "preview_urls": false,
   "assets": {
