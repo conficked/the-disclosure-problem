@@ -30,7 +30,8 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const q = one(sp, "q") ?? "";
   const kind = oneOf(sp, "kind", SEARCH_KINDS);
   const base = mediaBaseUrl();
-  const { hits, counts } = q ? await search(getDb(), q, kind) : { hits: [], counts: {} as Record<string, number> };
+  const { hits, textHits, counts } = q ? await search(getDb(), q, kind) : { hits: [], textHits: [], counts: {} as Record<string, number> };
+  const textShown = new Set(textHits.map((h) => `${h.ref}:${h.title}`));
   return (
     <main>
       <h1 className="page-h">search</h1>
@@ -46,9 +47,25 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
             <Facet name="kind" label="in" sp={sp} path="/search" options={SEARCH_KINDS.map((k) => ({ value: k, label: KIND_LABELS[k] ?? `${k}s`, n: counts[k] ?? 0 }))} />
           </div>
 
+          {textHits.length ? (
+            <section className="text-hits" aria-labelledby="text-hits-h">
+              <h2 id="text-hits-h" className="dim">in the documents' text · <a href={`/search?q=${encodeURIComponent(q)}&kind=document`}>all {counts.document} matches</a></h2>
+              <ol className="hits">
+                {textHits.map((h) => (
+                  <li key={`${h.ref}:${h.title}`}>
+                    <div>
+                      <a href={hrefFor(h.kind, h.ref)}>{h.recordTitle ?? h.ref}</a> <span className="dim">{h.title}</span>
+                      <p><Snippet text={h.snippet} /></p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ) : null}
+
           {hits.length ? (
             <ol className="hits">
-              {hits.map((h) => (
+              {hits.filter((h) => !textShown.has(`${h.ref}:${h.title}`)).map((h) => (
                 <li key={`${h.kind}:${h.ref}:${h.title}`} className={h.thumbnail !== undefined ? "hit-media" : undefined}>
                   {h.thumbnail !== undefined ? (
                     <a className="vthumb" href={`${hrefFor(h.kind, h.ref)}#file`} tabIndex={-1} aria-hidden="true">
@@ -71,7 +88,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
           )}
         </>
       ) : (
-        <p className="dim">searches record titles and descriptions (videos included), document text excerpts, claims, findings, people, and hearings. words match their stems; end a word with * for a prefix.</p>
+        <p className="dim">searches record titles and descriptions (videos included), the text of documents (scans included, through machine-read text), claims, findings, people, and hearings. words match their stems; end a word with * for a prefix.</p>
       )}
     </main>
   );

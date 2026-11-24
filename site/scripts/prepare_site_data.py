@@ -800,6 +800,22 @@ def main():
     }
     for name, items in tables.items():
         meta[f"count_{name}"] = str(len(items))
+    # Aggregates that only change with the data, so pages read one site_meta row instead of scanning records.
+    q = lambda sql: [dict(zip(("value", "n"), r)) for r in dst.execute(sql)]
+    meta["record_facets"] = json.dumps({
+        "agencies": q("SELECT agency, count(*) FROM records WHERE agency IS NOT NULL GROUP BY agency ORDER BY count(*) DESC, agency"),
+        "types": q("SELECT type, count(*) FROM records WHERE type IS NOT NULL GROUP BY type ORDER BY count(*) DESC, type"),
+        "years": q("SELECT incident_year, count(*) FROM records WHERE incident_year IS NOT NULL GROUP BY incident_year ORDER BY incident_year"),
+        "collections": q("SELECT collection, count(*) FROM records WHERE collection IS NOT NULL GROUP BY collection ORDER BY collection"),
+    })
+    decades = q("SELECT (incident_year / 10) * 10, count(*) FROM records GROUP BY 1 ORDER BY 1")
+    meta["records_per_decade"] = json.dumps({
+        "decades": [{"decade": d["value"], "n": d["n"]} for d in decades if d["value"] is not None],
+        "undated": next((d["n"] for d in decades if d["value"] is None), 0),
+    })
+    meta["feature_ids"] = json.dumps([r[0] for r in dst.execute(
+        "SELECT r.id FROM records r LEFT JOIN dvids d ON d.id = r.dvids_id "
+        "WHERE r.description IS NOT NULL AND COALESCE(r.thumbnail_url, d.thumbnail) IS NOT NULL ORDER BY r.id")])
     insert(dst, "site_meta", [{"key": k, "value": v} for k, v in meta.items()])
     dst.commit()
 

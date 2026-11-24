@@ -9,8 +9,16 @@ import {
   recordDocuments,
   recordMedia,
   records,
+  siteMeta,
   summaries,
 } from "@/db/schema";
+
+// Build-time aggregates stored in site_meta (see prepare_site_data.py), one indexed row per read.
+async function metaJson<T>(db: Db, key: string): Promise<T> {
+  const [row] = await db.select({ value: siteMeta.value }).from(siteMeta).where(eq(siteMeta.key, key));
+  if (!row?.value) throw new Error(`site_meta.${key} is missing; rebuild the data`);
+  return JSON.parse(row.value) as T;
+}
 
 export const PAGE_SIZE = 50;
 
@@ -85,18 +93,10 @@ export async function listRecords(db: Db, f: RecordFilters = {}) {
   return { rows: rows as RecordListItem[], total, page, pages: Math.max(1, Math.ceil(total / PAGE_SIZE)) };
 }
 
+type Facet<T> = { value: T | null; n: number }[];
+
 export async function recordFacets(db: Db) {
-  const [agencies, types, years, collections] = await Promise.all([
-    db.select({ value: records.agency, n: count() }).from(records).where(isNotNull(records.agency))
-      .groupBy(records.agency).orderBy(desc(count())),
-    db.select({ value: records.type, n: count() }).from(records).where(isNotNull(records.type))
-      .groupBy(records.type).orderBy(desc(count())),
-    db.select({ value: records.incidentYear, n: count() }).from(records).where(isNotNull(records.incidentYear))
-      .groupBy(records.incidentYear).orderBy(asc(records.incidentYear)),
-    db.select({ value: records.collection, n: count() }).from(records).where(isNotNull(records.collection))
-      .groupBy(records.collection).orderBy(asc(records.collection)),
-  ]);
-  return { agencies, types, years, collections };
+  return metaJson<{ agencies: Facet<string>; types: Facet<string>; years: Facet<number>; collections: Facet<string> }>(db, "record_facets");
 }
 
 export async function recordsByTranche(db: Db, tranche: number) {
@@ -159,22 +159,18 @@ export async function randomRecordSlug(db: Db): Promise<string | null> {
 
 export type FeatureRecord = RecordListItem & { description: string | null; thumbnailUrl: string | null; imageAlt: string | null };
 
-// One random record that has both a preview image (war.gov thumbnail, or the DVIDS still for
-// video and audio) and a description.
+// One random record with a preview image and a description, chosen from ids listed at build time
+// so a visit reads one record by id instead of shuffling the table.
 export async function randomFeature(db: Db) {
+  const ids = await metaJson<number[]>(db, "feature_ids");
+  if (!ids.length) return null;
+  const id = ids[Math.floor(Math.random() * ids.length)];
   const thumb = sql<string | null>`COALESCE(${records.thumbnailUrl}, ${dvids.thumbnail})`;
   const [row] = await db.select({ ...listColumns, description: records.description, thumbnailUrl: thumb, imageAlt: records.imageAlt })
-    .from(records).leftJoin(dvids, eq(dvids.id, records.dvidsId))
-    .where(and(isNotNull(records.description), sql`${thumb} IS NOT NULL`))
-    .orderBy(sql`random()`).limit(1);
+    .from(records).leftJoin(dvids, eq(dvids.id, records.dvidsId)).where(eq(records.id, id));
   return (row as FeatureRecord | undefined) ?? null;
 }
 
 export async function recordsPerDecade(db: Db) {
-  const decade = sql<number | null>`(${records.incidentYear} / 10) * 10`;
-  const rows = await db.select({ decade, n: count() }).from(records).groupBy(decade).orderBy(asc(decade));
-  return {
-    decades: rows.filter((r) => r.decade != null).map((r) => ({ decade: r.decade!, n: r.n })),
-    undated: rows.find((r) => r.decade == null)?.n ?? 0,
-  };
+  return metaJson<{ decades: { decade: number; n: number }[]; undated: number }>(db, "records_per_decade");
 }

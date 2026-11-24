@@ -16,6 +16,7 @@ export type SearchHit = {
   thumbnail?: string | null;
   duration?: number | null;
   mediaPath?: string | null;
+  recordTitle?: string | null;
 };
 
 const PLAYABLE = ["VID", "AUD"];
@@ -65,26 +66,35 @@ const playableRefs = sql`(SELECT slug FROM records WHERE type IN ('VID', 'AUD'))
 
 export async function search(db: Db, input: string, kind?: SearchKind, limit = 50) {
   const q = toFtsQuery(input);
-  if (!q) return { hits: [] as SearchHit[], counts: {} as Record<string, number> };
+  if (!q) return { hits: [] as SearchHit[], textHits: [] as SearchHit[], counts: {} as Record<string, number> };
   const kindFilter =
     kind === "video" ? sql`AND kind = 'record' AND ref IN ${playableRefs}`
     : kind ? sql`AND kind = ${kind}`
     : sql``;
-  const [hits, counts, [{ n: videos }]] = await Promise.all([
+  // Title matches outrank body matches, so on an unfiltered search the documents' own text gets its
+  // own short list: the best chunk from each of the top few records.
+  const textQuery = kind ? Promise.resolve([] as SearchHit[]) : db.all<SearchHit>(sql`SELECT kind, ref, title,
+      snippet(search_fts, 3, '‹', '›', '…', 16) AS snippet
+      FROM search_fts WHERE search_fts MATCH ${q} AND kind = 'document' ORDER BY bm25(search_fts, 0, 0, 0, 1) LIMIT 40`);
+  const [hits, counts, [{ n: videos }], textAll] = await Promise.all([
     db.all<SearchHit>(sql`SELECT kind, ref, title, snippet(search_fts, 3, '‹', '›', '…', 12) AS snippet
       FROM search_fts WHERE search_fts MATCH ${q} ${kindFilter} ORDER BY bm25(search_fts, 0, 0, 4, 1) LIMIT ${limit}`),
     db.all<{ kind: string; n: number }>(sql`SELECT kind, count(*) AS n FROM search_fts WHERE search_fts MATCH ${q} GROUP BY kind`),
     db.all<{ n: number }>(sql`SELECT count(*) AS n FROM search_fts WHERE search_fts MATCH ${q} AND kind = 'record' AND ref IN ${playableRefs}`),
+    textQuery,
   ]);
+  const seen = new Set<string>();
+  const textHits = textAll.filter((h) => !seen.has(h.ref) && seen.add(h.ref)).slice(0, 5);
 
-  const slugs = [...new Set(hits.filter((h) => h.kind === "record" || h.kind === "document").map((h) => h.ref))];
+  const slugs = [...new Set([...hits, ...textHits].filter((h) => h.kind === "record" || h.kind === "document").map((h) => h.ref))];
   if (slugs.length) {
     const meta = await db.select({
-      slug: records.slug, type: records.type, thumbnail: sql<string | null>`COALESCE(${dvids.thumbnail}, ${records.thumbnailUrl})`,
+      slug: records.slug, type: records.type, title: records.title, thumbnail: sql<string | null>`COALESCE(${dvids.thumbnail}, ${records.thumbnailUrl})`,
       duration: sql<number | null>`COALESCE(${dvids.duration}, ${primaryMedia("duration_s")})`,
       mediaPath: sql<string | null>`${primaryMedia("path")}`,
     }).from(records).leftJoin(dvids, sql`${dvids.id} = ${records.dvidsId}`).where(inArray(records.slug, slugs));
     const bySlug = new Map(meta.map((m) => [m.slug, m]));
+    for (const h of textHits) h.recordTitle = bySlug.get(h.ref)?.title ?? null;
     for (const h of hits) {
       const m = bySlug.get(h.ref);
       if (!m) continue;
@@ -96,5 +106,5 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
       }
     }
   }
-  return { hits, counts: { ...Object.fromEntries(counts.map((c) => [c.kind, c.n])), video: videos } };
+  return { hits, textHits, counts: { ...Object.fromEntries(counts.map((c) => [c.kind, c.n])), video: videos } };
 }
