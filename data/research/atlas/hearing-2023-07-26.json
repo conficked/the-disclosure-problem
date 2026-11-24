@@ -90,6 +90,17 @@
       "source_date": "2010-12",
       "excerpt": "we determined the reports were of limited value to DIA.",
       "notes": ""
+    },
+    {
+      "claim_id": "hearing-2023-07-26-burchett-dird-entered",
+      "relationship": "contextual",
+      "source_kind": "foia",
+      "source_title": "DIA Defense Intelligence Reference Document: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
+      "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237647/",
+      "source_date": null,
+      "excerpt": null,
+      "notes": "DIA hosts this DIRD in its own reading room, so the document read into the hearing record is an agency product that exists independently of the hearing. Establishes the artifact, not the physics.",
+      "added_at": "2026-11-23T17:41:16Z"
     }
   ],
   "gaps": [

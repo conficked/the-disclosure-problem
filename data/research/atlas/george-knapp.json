@@ -562,6 +562,17 @@
    "source_date": "1982-06-27",
    "excerpt": "To Lazar, a physicist at the Los Alamos Meson Physics Facility, the important thing is the jet engine.",
    "notes": ""
+  },
+  {
+   "claim_id": "george-knapp-2021-aawsap-value",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "DIA FOIA reading room, AAWSAP Defense Intelligence Reference Documents (35 titles)",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/",
+   "source_date": null,
+   "excerpt": null,
+   "notes": "DIA publishes the DIRD set from its own reading room: 35 titles on propulsion, materials, cloaking, biology and related topics. That directly supports the 'dozens of technical reports' half of the claim. It says nothing about whether the work was valuable, which is the evaluative half.",
+   "added_at": "2026-11-23T17:41:16Z"
   }
  ],
  "gaps": [

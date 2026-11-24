@@ -639,6 +639,72 @@
    "source_date": "2013-08-16",
    "excerpt": "U-2 and later OXCART flights accounted for more than one-half of all UFO reports during the late 1950s and most of the 1960s.",
    "notes": "CLASSIFIED_PROGRAM_EXPLANATION: the CIA history documents Groom Lake as a U-2/OXCART test site and ties a majority of contemporaneous UFO reports to those flights. It does not mention S-4."
+  },
+  {
+   "claim_id": "bob-lazar-1989-worked-at-s4",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Los Alamos National Laboratory reply to Lazar, 6 April 1990",
+   "source_url": "https://papooselake.org/media/pdfs/los-alamos-reply.pdf",
+   "source_date": "1990-04-06",
+   "excerpt": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you. Our search through Laboratory security records indicate you were issued a Z Number of 094729 on May 18, 1982, for Kirk-Mayer.",
+   "notes": "The lab's own answer to his records request: no personnel or medical records, and its security file shows him badged for Kirk-Mayer, a subcontractor, with the 1982 telephone directory listing him the same way. Bears on the credibility of the employment story he built S-4 on. Does not address S-4 or Papoose Lake at all.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-records-were-erased",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Lazar letter to Los Alamos National Laboratory, 14 March 1990",
+   "source_url": "https://papooselake.org/media/pdfs/los-alamos-letter.pdf",
+   "source_date": "1990-03-14",
+   "excerpt": "I was employed as a physicist at the Los Alamos National Lab, Meson facility in 1982. ... Despite this employment, however, there seems to be no personnel file with my name on it.",
+   "notes": "The primary text of the tampering narrative: he states no personnel file exists and asks for it. The reply (separate row) shows a security record did survive, which cuts against the broadest reading of 'records were erased' while leaving the missing personnel file unexplained either way.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-records-were-erased",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Los Alamos National Laboratory reply to Lazar, 6 April 1990",
+   "source_url": "https://papooselake.org/media/pdfs/los-alamos-reply.pdf",
+   "source_date": "1990-04-06",
+   "excerpt": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you. Our search through Laboratory security records indicate you were issued a Z Number of 094729 on May 18, 1982, for Kirk-Mayer.",
+   "notes": "Contrast row: the lab located a 1982 security record and directory entry but no personnel or medical file.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1989-nine-saucers",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "AARO does not name Lazar or S-4. It states a general finding that claims involving specific people and known locations did not hold up, and that no company or program it examined possessed off-world technology. Meets the claim at the level of the inventory assertion; not a case-specific rebuttal.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-recruited-to-reverse-engineer-propulsion",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "Same general finding, aimed at the recruitment/assignment assertion rather than the S-4 detail.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-element-115-stockpile",
+   "relationship": "contextual",
+   "source_kind": "academic",
+   "source_title": "Los Alamos National Laboratory, Periodic Table of Elements: Moscovium (Mc, Z=115)",
+   "source_url": "https://www.lanl.gov/science-engineering/periodic-table/element/moscovium",
+   "source_date": null,
+   "excerpt": "Appearance: unknown; only a few atoms have ever been produced.",
+   "notes": "The lab that would have made the material describes element 115 as an artificially produced species existing a few atoms at a time. That is the physical context a 500-pound stockpile claim has to survive; the page does not itself address Lazar.",
+   "added_at": "2026-11-23T16:05:00Z"
   }
  ],
  "gaps": [

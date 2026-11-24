@@ -284,6 +284,39 @@
    "source_date": "2024-12-16",
    "excerpt": "We have not identified anything anomalous and do not assess the activity to date to present a national security or public safety risk over the civilian airspace in New Jersey or other states in the northeast.",
    "notes": "The official assessment of the largest recent drone-sighting wave, which cuts against the scale he describes."
+  },
+  {
+   "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "The claim is about what the UAP Disclosure Act alleges, not about whether the programs exist, so this row supplies the official counter-finding rather than a rebuttal of the statute's text.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2024-senate-intel-legacy-programs",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "S.2226 (ES), division/title XC, sec. 9003(11) and 9002; compare P.L. 118-31 sec. 1841-1843",
+   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-118s2226es/html/BILLS-118s2226es.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "The term ``legacy program'' means all Federal, State, and local government, commercial industry, academic, and private sector endeavors to collect, exploit, or reverse engineer technologies of unknown origin",
+   "notes": "The Senate-passed text defines 'legacy program' (sec. 9003(11)) and builds review and disclosure procedures around it, which presupposes such programs. Its findings (sec. 9002) do not themselves allege that they exist. The enacted version (P.L. 118-31, sec. 1841-1843) dropped these provisions. Context for how the bill was framed, not corroboration that the programs exist.",
+   "added_at": "2026-11-23T17:41:16Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2025-classification-guide",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "P.L. 119-60, sec. 1673: accounting of security classification guides relating to unidentified anomalous phenomena",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+   "source_date": null,
+   "excerpt": "Sec. 1673. Accounting of security classification guides relating to unidentified anomalous phenomena.",
+   "notes": "Shows that by 2025 Congress was directing an accounting of UAP-related classification guides, i.e. that such guides are a recognised category of document. It does not corroborate the specific claim that a guide was created inside government after the 2017 videos were passed to the New York Times, and no guide is named or released.",
+   "added_at": "2026-11-23T17:41:16Z"
   }
  ],
  "gaps": [

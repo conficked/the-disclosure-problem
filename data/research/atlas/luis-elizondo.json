@@ -703,6 +703,72 @@
    "source_date": "2025-11-01",
    "excerpt": "AARO assesses that all resolved cases are attributable to prosaic objects such as balloons, satellites, birds, aircraft, and unmanned aerial systems (UAS).",
    "notes": "AARO's cumulative resolutions. Does not address his specific classified-program assertions, which are not testable from public data."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 21-FR-0964, OUSD(I&S) records",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/21-FR-0964.pdf",
+   "source_date": "2024-03-29",
+   "excerpt": "Per SECDEF's Front Office guidance to you and me, I took the liberty of drafting a memo at the Unclassified level that helps you better assume the new responsibilities for AATIP.",
+   "notes": "The released email from Elizondo to Neill Tipton, dated Monday 25 September 2017 11:23 AM, matches the quoted text. Two pages released; portions withheld under (b)(6). The release letter makes no authenticity disclaimer, so the earlier note in the claims table about the department being unable to validate the material does not appear in this 2024 release.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I, AATIP section",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Unlike AAWSAP, AATIP was never an official DoD program.",
+   "notes": "AARO's account of the program's status conflicts with the claim that AATIP was chartered to collect and analyze UAP. AARO also records that the AATIP name was used after AAWSAP was cancelled. The program's charter documents remain unpublished.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-beyond-real",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Statement by the Department of Defense on the Release of Historical Navy Videos",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "The aerial phenomena observed in the videos remain characterized as \"unidentified.\"",
+   "notes": "The narrow official statement his 'beyond that already' remark rests on: DoD called the videos real and the objects unidentified. It does not say the phenomenon is non-human, which is the stronger reading in the claim.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-simple-explanations-exist",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO resolved 118 cases during the reporting period, all of which resolved to prosaic objects such as various types of balloons, birds, and unmanned aerial systems (UAS).",
+   "notes": "Supports the concession that mundane explanations cover much of the data, which is the verifiable half of his sentence. The report also notes cases that remain unresolved, which is the other half.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-legacy-program-secrecy",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology. AARO determined ... that claims involving specific people, known locations, technological tests, and documents allegedly involved in or related to the reverse-engineering of extraterrestrial technology, are inaccurate.",
+   "notes": "The report's finding that reverse-engineering claims are inaccurate, and that the interviewee-named programs were real but misidentified, meets the legacy-program assertion. Because the claim is framed as a program hidden from SECDEF, Congress and the President, no document set can settle it; AARO's finding is the closest official test.",
+   "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DIA FOIA reading room: AAWSAP Statement of Work and Bigelow Aerospace Advanced Space Studies contract status",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237630/",
+   "source_date": null,
+   "excerpt": null,
+   "notes": "DIA's own reading room publishes the AAWSAP statement of work and the Bigelow Aerospace Advanced Space Studies contract status documents for the same programme. That establishes AAWSAP as a real DIA contract effort that a later office could be a successor to. It does not establish that Elizondo preceded it, worked in it, or that any material of unknown origin was collected. Relationship set to contextual on review: a contract document in DIA's reading room is a primary record, not an official finding, and it does not speak to what AAWSAP was collecting.",
+   "added_at": "2026-11-23T17:41:16Z"
   }
  ],
  "gaps": [
