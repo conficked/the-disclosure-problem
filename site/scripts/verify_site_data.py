@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 EXPECT_RECORDS = 2325
 # Catalogue-only collections: the files stay with the UK and Canadian archives, so these records have no media.
 HELD_ELSEWHERE = 752
-EXPECT_CLAIMS = 267
-EXPECT_EVIDENCE = 224
+EXPECT_CLAIMS = 271
+EXPECT_EVIDENCE = 225
 EXPECT_MEDIA = 1578
 EXPECT_MEDIA_HOSTED = 1574
 EXPECT_INCIDENT_FIXES = 78

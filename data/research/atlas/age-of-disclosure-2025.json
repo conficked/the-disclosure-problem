@@ -58,6 +58,14 @@
   {
    "title": "Google Docs transcript (partial speaker labels)",
    "url": "https://docs.google.com/document/d/e/2PACX-1vRm-7bhcw6hbsc96GaA-u5g0WL2A2dxe5Kjui0AamChQvLsb4k5_gMxZ2Jl7elsCFxYd6w187Tb3lBa/pub"
+  },
+  {
+   "title": "TV Guide cast list with on-screen credits",
+   "url": "https://www.tvguide.com/movies/the-age-of-disclosure/cast/2060188315/"
+  },
+  {
+   "title": "Washington Examiner 2023-07-26 (Burchett, 'war pimps')",
+   "url": "https://www.washingtonexaminer.com/news/2581430/tim-burchett-calls-the-pentagon-a-bunch-of-war-pimps-amid-house-ufo-hearing/"
   }
  ],
  "claims": [
@@ -700,6 +708,70 @@
    "verification_notes": "Speaker: unlabeled in both transcripts. The CIA-sponsored Robertson Panel (1953) did recommend using mass media to debunk UFO reports, but no evidence is given that the CIA funded films.",
    "related_record_ids": "CIA-UAP-002",
    "ingested_at": "2026-11-24T15:02:07Z"
+  },
+  {
+   "claim_id": "james-cobb-2025-norad-intercept-failed",
+   "person_id": "james-cobb",
+   "claim_date": "2025-03-09",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah), on-screen interview; SXSW premiere 2025-03-09, Prime Video 2025-11-21",
+   "quote_text": "And while I was at NORAD, I witnessed an event that I will remember forever. There was a unknown object we were tracking on radars. And the commander says, “I want that target.” That means intercept it. Fighters all the way down the eastern seaboard were scrambled, and none of the fighters were successful in intercepting or running it down.",
+   "quote_type": "exact",
+   "primary_source_url": "https://scrapsfromtheloft.com/movies/age-of-disclosure-transcript/",
+   "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
+   "claim_type": "first_hand_witness,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "Speaker: unlabeled in both transcripts; identified as James Cobb because he introduces himself as a U.S. Air Force A-10 pilot who served at NORAD, and Cobb is the film's only credited Air Force fighter pilot (\"U.S. Air Force Fighter Pilot (Ret.), NORAD, Vice Director of Operations\", TV Guide cast list). No date, location or unit is given for the event, and no NORAD record of it has been found.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-24T17:30:00Z"
+  },
+  {
+   "claim_id": "mike-flaherty-2025-biological-effects",
+   "person_id": "mike-flaherty",
+   "claim_date": "2025-03-09",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah), on-screen interview; SXSW premiere 2025-03-09, Prime Video 2025-11-21",
+   "quote_text": "I’m one of the intelligence officials that has experienced biological effects of encountering UAP. Since my first encounter, I’ve observed other craft, orbs, we’ll call it exotic energy fields.",
+   "quote_type": "exact",
+   "primary_source_url": "https://scrapsfromtheloft.com/movies/age-of-disclosure-transcript/",
+   "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
+   "claim_type": "first_hand_witness,non_human_biologics",
+   "verification_status": "unverified",
+   "verification_notes": "Speaker: unlabeled in both transcripts; identified as Mike Flaherty because he introduces himself as a Navy and Air Force intelligence officer who served on the UAP task force, matching his on-screen credit (\"U.S. Navy & Air Force Intelligence Officer (Ret.). UAP Task Force Member\", TV Guide cast list). No medical record, date or location for the encounters is public.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-24T17:30:00Z"
+  },
+  {
+   "claim_id": "mike-flaherty-2025-investigators-investigated",
+   "person_id": "mike-flaherty",
+   "claim_date": "2025-03-09",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah), on-screen interview; SXSW premiere 2025-03-09, Prime Video 2025-11-21",
+   "quote_text": "Unfortunately, um, those of us who have investigated it, we become part of the investigation or investigated by our colleagues.",
+   "quote_type": "exact",
+   "primary_source_url": "https://scrapsfromtheloft.com/movies/age-of-disclosure-transcript/",
+   "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
+   "claim_type": "retaliation",
+   "verification_status": "unverified",
+   "verification_notes": "Speaker: unlabeled in both transcripts; identified as Mike Flaherty because he introduces himself as a Navy and Air Force intelligence officer who served on the UAP task force, matching his on-screen credit (\"U.S. Navy & Air Force Intelligence Officer (Ret.). UAP Task Force Member\", TV Guide cast list). No specific investigation of him or others is named.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-24T17:30:00Z"
+  },
+  {
+   "claim_id": "tim-burchett-2025-contractors-war-pigs",
+   "person_id": "tim-burchett",
+   "claim_date": "2025-03-09",
+   "venue": "documentary",
+   "venue_detail": "The Age of Disclosure (2025, dir. Dan Farah), on-screen interview; SXSW premiere 2025-03-09, Prime Video 2025-11-21",
+   "quote_text": "The, um, defense contractors give money legally to a lot of my colleagues that provide a great deal of the pushback on this. … Something with the capabilities of traveling light years, not showing a heat signature and the energy capabilities of that, that would put the Pentagon out of business. We wouldn’t be fighting these worthless wars overseas over oil and American boys and girls wouldn’t be dying. It would put war pigs out of business.",
+   "quote_type": "exact",
+   "primary_source_url": "https://scrapsfromtheloft.com/movies/age-of-disclosure-transcript/",
+   "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
+   "claim_type": "government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Speaker: unlabeled in both transcripts; attributed to Rep. Tim Burchett because he is the member of Congress in the film who makes this argument elsewhere, calling the Pentagon \"a bunch of war pimps\" on the day of the July 2023 House UFO hearing (Washington Examiner). \"war pigs\" is the transcript's reading and may be \"war pimps\". Contractor campaign giving is public record, but the claim that it drives pushback on UAP disclosure and the counterfactual about the Pentagon can't be tested.",
+   "related_record_ids": "",
+   "ingested_at": "2026-11-24T17:30:00Z"
   }
  ],
  "evidence": [
@@ -1102,6 +1174,16 @@
    "source_date": "2024-03-08",
    "excerpt": "There was at least one USG proposal—by the CIA-sponsored Robertson Panel—to engage in an active “training” and “debunking” effort using various public media tools to steer the public away from reporting UFOs.",
    "notes": "Supports a media-debunking proposal, not CIA funding of films. The panel's report is record CIA-UAP-002."
+  },
+  {
+   "claim_id": "tim-burchett-2025-contractors-war-pigs",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Tim Burchett calls the Pentagon 'a bunch of war pimps' amid House UFO hearing",
+   "source_url": "https://www.washingtonexaminer.com/news/2581430/tim-burchett-calls-the-pentagon-a-bunch-of-war-pimps-amid-house-ufo-hearing/",
+   "source_date": "2023-07-26",
+   "excerpt": "Tim Burchett calls the Pentagon 'a bunch of war pimps' amid House UFO hearing",
+   "notes": "Headline only (article body is paywalled); supports the speaker attribution, not the claim."
   }
  ],
  "gaps": [
@@ -1111,8 +1193,7 @@
   "Rubio's full Hannity reply (state.gov) needs reading for any qualification.",
   "No Pentagon response to the film found (NYT: no initial response).",
   "Neither transcript is official. Scraps from the Loft has no speaker labels; the Google Docs transcript labels only some turns. Speakers were matched from labels, self-introductions and news coverage, and each claim's notes say how. No timestamps except where a source gives one.",
-  "Not added because the speaker could not be identified: the A-10 pilot's NORAD intercept, the intelligence officer who reports biological effects, the missile-site 'Super Walmart' object, the 32,000 mph Tic Tac speed, the 'contractor labels' account, the comment about whistleblowers shooting themselves in the back of the head, and 'I don't believe they're coming from foreign adversaries'.",
-  "The 'war pigs' passage on defense-industry money is probably Rep. Tim Burchett (he uses 'war pimps'), but neither transcript labels it, so it was not added.",
+  "Not added because the speaker could not be identified: the 32,000 mph Tic Tac speed (follows Fravor's account but no source ties the figure to him), the missile-site 'Super Walmart' object (closely matches retired Air Force security policeman Mario Woods' 1977 Ellsworth AFB account, but he is not in any cast list found), the 'contractor labels' account, the whistleblowers 'shooting themselves in the back of the head' comment, and 'I don't believe they're coming from foreign adversaries'. Checked 2026-11-24 against the TV Guide cast list, Wikipedia and news coverage.",
   "Hearing clips in the film (Grusch, Graves, Fravor in 2023; Elizondo, Gallaudet in 2024; Nuccetelli in 2025) are already in the database from the hearing transcripts and were not duplicated."
  ]
 }
