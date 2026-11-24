@@ -276,6 +276,8 @@ details[open] summary h2::after { content: "-"; }
   .ledger.stack td { display: block; padding: 0; }
   .ledger.stack td.main { flex-basis: 100%; min-width: 0; margin: 4px 0; overflow-wrap: anywhere; }
   .bars.wrap { white-space: pre-wrap; overflow-x: visible; }
+  .facts th { white-space: normal; padding-right: 14px; width: 38%; }
+  .facts td { overflow-wrap: anywhere; }
   .bars.wrap .row { padding-left: 11ch; text-indent: -11ch; }
   .ledger.stack td:empty { display: none; }
   .ledger.stack td[data-tag]::before { content: attr(data-tag) " "; color: var(--dim); }

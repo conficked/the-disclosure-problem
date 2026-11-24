@@ -52,4 +52,9 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
     held: "this document is held at Library and Archives Canada and is not copied here.",
     heldLink: "archived copy of LAC's exhibit page",
   },
+  "usaf-bluebook": {
+    label: "Project Blue Book (U.S. Air Force, 1947–1969; National Archives Record Group 341)", short: "blue book",
+    held: "this Project Blue Book file is listed here from the National Archives catalog; its page scans are on the National Archives site and are not copied here yet.",
+    heldLink: "National Archives catalog entry",
+  },
 };

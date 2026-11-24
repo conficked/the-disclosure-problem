@@ -42,7 +42,7 @@ export default async function MethodPage() {
 
       <Block n={next()} title="sources and access" id="sources" open>
         <p>records come from the U.S. government's PURSUE releases on war.gov/UFO, along with the three Navy videos the Defense Department released in 2020. the site also brings in the National Archives' UAP Records Collection, the U.S. laws that set up that collection and AARO, the FBI's UFO file, and UFO collections from the CIA and the DIA. all of these are archived here in full.</p>
-        <p>files from the UK National Archives and Library and Archives Canada stay with those archives, and each record links to the original. a few records come from FOIA requests or from footage published outside official channels, and each one says where it came from.</p>
+        <p>files from the UK National Archives and Library and Archives Canada, and the U.S. Air Force's Project Blue Book case files at the National Archives, stay with those archives for now, and each record links to the original. a few records come from FOIA requests or from footage published outside official channels, and each one says where it came from.</p>
         <p>claims, people, hearings and findings are compiled from hearing transcripts, official reports, FOIA releases and on-the-record statements, and every entry links to its source. news articles and social media posts are linked, never copied.</p>
       </Block>
 
@@ -105,7 +105,7 @@ export default async function MethodPage() {
 
       <Block n={next()} title="known gaps" id="gaps">
         <p>{formatCount(ev.none ?? 0)} claims have no evidence rows yet. they show "no evidence rows yet" rather than implying a check that has not happened.</p>
-        <p>{prov.missing?.n ?? 0} files are not yet archived. other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, DIA, FBI, UK and Canadian collections are covered as of 2026-11-23. image-only scans (all the CIA files, and some DIA, tranche and NARA files) are searched through text read by OCR (Tesseract); the other DIA files and the FBI file are searched through the text layer in the agency's own PDFs. that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
+        <p>{prov.missing?.n ?? 0} files are not yet archived. other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, DIA, FBI, UK and Canadian collections are covered as of 2026-11-23, and Project Blue Book as of the National Archives catalog on 2026-11-24; Blue Book's page scans are not copied here or searchable yet. image-only scans (all the CIA files, and some DIA, tranche and NARA files) are searched through text read by OCR (Tesseract); the other DIA files and the FBI file are searched through the text layer in the agency's own PDFs. that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
       </Block>
 
       <Block n={next()} title="update history" id="updates">

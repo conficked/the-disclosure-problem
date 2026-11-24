@@ -26,6 +26,7 @@ CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
 DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
+BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -371,6 +372,37 @@ def build_foreign(template):
     return records, media, record_media
 
 
+# Project Blue Book (NARA RG 341), catalogue only for now: each record links to NARA's scans.
+# Case-file titles are "Place, Month Year"; the admin and FTD series are dated by their own titles.
+BLUEBOOK_SERIES = {597821: "case file", 595175: "administrative file", 542184: "Foreign Technology Division file"}
+
+
+def build_bluebook(template):
+    if not BLUEBOOK.exists():
+        return []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records = []
+    for i, r in enumerate(json.loads(BLUEBOOK.read_text())):
+        case = r["series"] == 597821
+        # "Place, Month Year - Incident Number: N"; transcribers mark gaps as [BLANK] or [ILLEGIBLE].
+        head, _, when = re.split(r"\s+-\s+Incident Number:", r["title"])[0].rpartition(",")
+        date, status = nara_title_date(when or r["title"])
+        if date and int(date[:4]) < 1940:  # e.g. "October 1922": a catalog typo; Blue Book's files start in the 1940s
+            date, status = None, "none"
+        place = head.strip() if case and re.sub(r"\[(?:BLANK|ILLEGIBLE)\]|[,\s]", "", head) else None
+        scans = (f"{r['pages']} page scans at the National Archives" if r["pages"]
+                 else "not yet digitized by the National Archives")
+        roll = f" Microfilm T1206; {r['roll_note'][0].lower()}{r['roll_note'][1:]}" if r.get("roll_note") else ""
+        records.append({**base, "id": 400000 + i, "slug": f"bluebook-{r['naid']}", "record_key": f"NAID {r['naid']}",
+                        "title": r["title"], "type": "FILE", "agency": "U.S. Air Force",
+                        "incident_date": date if case else None,
+                        "incident_year": int(date[:4]) if case and date else None,
+                        "incident_date_status": status if case else "none", "location": place,
+                        "description": f"Project Blue Book {BLUEBOOK_SERIES[r['series']]}: {r['title']}. {scans}.{roll}",
+                        "official_url": f"https://catalog.archives.gov/id/{r['naid']}", "collection": "usaf-bluebook"})
+    return records
+
+
 def rows(src, sql):
     cur = src.execute(sql)
     cols = [d[0] for d in cur.description]
@@ -530,6 +562,7 @@ def build_records_and_media(src, dvids_ids):
 
     f_records, f_media, f_links = build_foreign(records[0])
     records += f_records
+    records += build_bluebook(records[0])
     media += f_media
     record_media += f_links
     via["cia"] = len(f_media)
@@ -793,6 +826,7 @@ def main():
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
+        "bluebook_record_count": str(sum(1 for r in records if r["collection"] == "usaf-bluebook")),
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],
         "incident_dates_corrected": str(incident_fixes),

@@ -10,9 +10,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 2325
-# Catalogue-only collections: the files stay with the UK and Canadian archives, so these records have no media.
-HELD_ELSEWHERE = 752
+EXPECT_RECORDS = 13074
+# Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives, so these records have no media.
+HELD_ELSEWHERE = 11501
 EXPECT_CLAIMS = 271
 EXPECT_EVIDENCE = 225
 EXPECT_MEDIA = 1578
@@ -37,10 +37,10 @@ def check(build):
     expect(one("SELECT count(*) FROM records WHERE slug IS NULL") == 0, "null slugs")
     expect(one("SELECT count(DISTINCT slug) FROM records") == EXPECT_RECORDS, "slugs not unique")
     expect(one("SELECT count(*) FROM records WHERE id NOT IN (SELECT record_id FROM record_media) "
-               "AND collection NOT IN ('uk-mod', 'ca-lac')") == 0, "records without media link")
-    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac') AND official_url IS NULL") == 0,
+               "AND collection NOT IN ('uk-mod', 'ca-lac', 'usaf-bluebook')") == 0, "records without media link")
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook') AND official_url IS NULL") == 0,
            "catalogue-only records need a link")
-    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac')") == HELD_ELSEWHERE,
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook')") == HELD_ELSEWHERE,
            "catalogue-only record count")
     expect(one("SELECT count(*) FROM media WHERE id NOT IN (SELECT media_id FROM record_media)") == 0,
            "media without record link")
