@@ -1,8 +1,7 @@
 import { bar, padEnd, padStart } from "@/lib/ascii";
 import { formatCount } from "@/lib/format";
 
-// Each row keeps the text bar for wide screens; on phones CSS hides the glyphs and draws the bar
-// across the full width from --p.
+// The text bar stays in the markup for plain-text readers; CSS hides it and draws the bar from --p.
 export function DecadeBars({ decades, undated, width = 16 }: {
   decades: { decade: number; n: number }[];
   undated: number;

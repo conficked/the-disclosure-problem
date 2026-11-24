@@ -3,28 +3,15 @@ import { formatCount } from "@/lib/format";
 import type { ScoreRow, VerdictCounts } from "@/lib/queries/claims";
 
 const ORDER: Verdict[] = ["corroborated", "contradicted", "unverified", "unfalsifiable"];
-// Distinct fill characters as well as colours, so the segments read without colour.
-const FILL: Record<Verdict, string> = { corroborated: "█", contradicted: "▓", unverified: "░", unfalsifiable: "▒" };
 const glyph = (v: Verdict) => VERDICTS[v].glyph.slice(1, 2);
 
-// Largest-remainder split of `cells` across the verdicts, so segments always add up to the bar width.
-function split(counts: VerdictCounts, total: number, cells: number): Record<Verdict, number> {
-  const exact = ORDER.map((v) => (total ? (counts[v] / total) * cells : 0));
-  const out = exact.map(Math.floor);
-  let left = cells - out.reduce((s, n) => s + n, 0);
-  for (const i of exact.map((x, i) => [x - Math.floor(x), i] as const).sort((a, b) => b[0] - a[0]).map(([, i]) => i)) {
-    if (left <= 0) break;
-    out[i]++;
-    left--;
-  }
-  return Object.fromEntries(ORDER.map((v, i) => [v, out[i]])) as Record<Verdict, number>;
-}
-
-function Bar({ counts, total, cells }: { counts: VerdictCounts; total: number; cells: number }) {
-  const parts = split(counts, total, cells);
+// Each verdict has its own fill pattern as well as colour (see .seg in globals.css), so the segments read without colour.
+function Bar({ counts, total, width = 100 }: { counts: VerdictCounts; total: number; width?: number }) {
   return (
     <span className="sbar" aria-hidden="true">
-      {ORDER.map((v) => (parts[v] ? <span key={v} className={`v-${v}`}>{FILL[v].repeat(parts[v])}</span> : null))}
+      <span className="sbar-fill" style={{ width: `${width}%` }}>
+        {ORDER.map((v) => (counts[v] ? <span key={v} className={`seg v-${v}`} style={{ flexGrow: counts[v] }} /> : null))}
+      </span>
     </span>
   );
 }
@@ -41,12 +28,12 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
       <div className="score-legend">
         {ORDER.map((v) => (
           <a key={v} href={`/claims?status=${v}`}>
-            <span className={`v-${v}`}>{FILL[v]}</span> {glyph(v)} {v} <b>{overall[v]}</b>
+            <span className={`seg swatch v-${v}`} /> {glyph(v)} {v} <b>{overall[v]}</b>
           </a>
         ))}
       </div>
       <p className="score-all">
-        <Bar counts={overall} total={total} cells={40} />
+        <Bar counts={overall} total={total} />
       </p>
 
       <div className="score-people" role="list">
@@ -54,7 +41,7 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
           <div className="score-row" role="listitem" key={p.personId}>
             <a className="who" href={`/people/${p.personId}`}>{p.name}</a>
             <span className="n">{p.total}</span>
-            <Bar counts={p.counts} total={p.total} cells={Math.max(1, Math.round((24 * p.total) / max))} />
+            <Bar counts={p.counts} total={p.total} width={(100 * p.total) / max} />
             <span className="mix">
               {ORDER.filter((v) => p.counts[v]).map((v) => (
                 <a key={v} href={`/claims?person=${p.personId}&status=${v}`} aria-label={`${p.counts[v]} ${v}`}>

@@ -86,18 +86,32 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 .decades .bars a.row { border-bottom: 0; color: var(--mid); }
 .decades .bars a.row:hover, .decades .bars a.row:focus-visible { color: var(--scope); }
 .decades .bars .row.dim { color: var(--dim); }
+.decades .bars .row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
+.decades .bars .db {
+  font-size: 0; height: 10px;
+  background:
+    linear-gradient(currentColor, currentColor) 0 0 / var(--p) 100% no-repeat,
+    radial-gradient(color-mix(in srgb, currentColor 55%, transparent) 0.7px, transparent 0.9px) 0 0 / 3px 3px;
+}
 .decades-note { font-size: 11px; color: var(--dim); margin: 10px 0 0; max-width: 40ch; line-height: 1.5; }
 
 .btn[aria-pressed="false"] { color: var(--dim); }
 .btn[aria-pressed="true"] { color: var(--ink); }
 .e-has_evidence { color: var(--ink); } .e-contextual_only { color: var(--mid); } .e-none { color: var(--dim); }
 .v-corroborated { color: var(--scope); } .v-contradicted { color: var(--ink); } .v-unverified { color: var(--dim); } .v-unfalsifiable { color: var(--mid); }
-.sbar { white-space: pre; font-size: 12px; line-height: 1; letter-spacing: 0; }
+.sbar { display: block; height: 12px; }
+.sbar-fill { display: flex; gap: 1px; height: 100%; }
+.seg { display: block; flex-basis: 0; min-width: 2px; height: 100%; }
+.seg.swatch { display: inline-block; width: 10px; height: 10px; vertical-align: -1px; }
+.seg.v-corroborated { background: currentColor; }
+.seg.v-contradicted { background: repeating-linear-gradient(45deg, currentColor 0 1.5px, transparent 1.5px 4px); }
+.seg.v-unverified { background: radial-gradient(currentColor .8px, transparent 1px) 0 0 / 3px 3px; }
+.seg.v-unfalsifiable { background: repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 3px); }
 .score-legend { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 12px; margin: 0 0 12px; }
 .score-legend a { border: 0; color: var(--mid); } .score-legend a:hover { color: var(--ink); }
 .score-legend b { color: var(--ink); font-weight: 400; margin-left: 4px; }
 .score-all { margin: 0 0 28px; }
-.score-people { display: grid; grid-template-columns: max-content 3ch max-content minmax(0, 1fr); gap: 10px 16px; align-items: baseline; font-size: 13px; }
+.score-people { display: grid; grid-template-columns: max-content 3ch minmax(0, 1fr) 22ch; align-items: center; gap: 10px 16px; font-size: 13px; }
 .score-row { display: contents; }
 .score-people .who { border-bottom-color: var(--faint); }
 .score-people .n { color: var(--dim); text-align: right; }
@@ -282,13 +296,6 @@ details[open] summary h2::after { content: "-"; }
   .feature-img { aspect-ratio: auto; height: 240px; margin-bottom: 16px; }
   .feature h2 { font-size: 17px; }
   .decades .bars { line-height: 2.2; font-size: 14px; }
-  .decades .bars .row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
-  .decades .bars .db {
-    font-size: 0; height: 11px;
-    background:
-      linear-gradient(currentColor, currentColor) 0 0 / var(--p) 100% no-repeat,
-      radial-gradient(color-mix(in srgb, currentColor 55%, transparent) 0.7px, transparent 0.9px) 0 0 / 3px 3px;
-  }
   .score-people { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
   .score-people .sbar, .score-people .mix { grid-column: 1 / -1; }
   .score-people .mix { margin-bottom: 12px; }
