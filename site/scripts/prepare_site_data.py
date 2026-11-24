@@ -25,6 +25,7 @@ NARA_MEDIA = ROOT / "data" / "site" / "nara_media.json"
 CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
+PREVIEWS = ROOT / "data" / "site" / "previews.json"
 OCR_CHUNK = 8000
 CHUNK_BYTES = 4_000_000
 
@@ -471,6 +472,15 @@ def build_records_and_media(src, dvids_ids):
     media += f_media
     record_media += f_links
     via["cia"] = len(f_media)
+
+    # war.gov refuses its thumbnails when embedded on another site, so previews are made from our own copy.
+    previews = json.loads(PREVIEWS.read_text()) if PREVIEWS.exists() else {}
+    sha_of = {m["id"]: m["sha256"] for m in media}
+    primary = {x["record_id"]: sha_of[x["media_id"]] for x in record_media if x["role"] == "primary"}
+    for r in records:
+        if (r["thumbnail_url"] or "").startswith("https://www.war.gov/"):
+            p = previews.get(primary.get(r["id"]))
+            r["thumbnail_url"] = p["path"] if p else None
 
     slugs = Counter(r["slug"] for r in records)
     dupes = [s for s, n in slugs.items() if n > 1]

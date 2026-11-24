@@ -1,5 +1,7 @@
 import { FeatureImage } from "./FeatureImage";
+import { mediaBaseUrl } from "@/lib/env";
 import { formatIncidentDate, pad2 } from "@/lib/format";
+import { mediaUrl } from "@/lib/media";
 import type { FeatureRecord } from "@/lib/queries/records";
 
 // Whole sentences up to roughly `max` characters; one long sentence is cut at a word.
@@ -21,11 +23,13 @@ const ACTION: Record<string, string> = { VID: "watch the video", AUD: "listen to
 export function Featured({ record: r }: { record: FeatureRecord }) {
   const href = `/records/${r.slug}`;
   const wide = r.type === "VID" || r.type === "AUD";
+  // Video stills are full URLs; document and image previews are paths in our media store.
+  const src = r.thumbnailUrl && !/^https?:/.test(r.thumbnailUrl) ? mediaUrl(mediaBaseUrl(), r.thumbnailUrl) : r.thumbnailUrl;
   return (
     <article className={wide ? "feature wide" : "feature"}>
       <span className="k">{r.featured ? "featured by war.gov" : "from the archive"}</span>
       <a className="feature-img" href={href} tabIndex={-1} aria-hidden="true">
-        <FeatureImage src={r.thumbnailUrl} alt={r.imageAlt ?? ""} />
+        <FeatureImage src={src} alt={r.imageAlt ?? ""} />
       </a>
       <div className="feature-text">
         <h2><a href={href}>{r.title}</a></h2>
