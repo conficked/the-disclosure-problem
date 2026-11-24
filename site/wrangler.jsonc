@@ -4,7 +4,7 @@
   "compatibility_date": "2026-11-23",
   "compatibility_flags": ["nodejs_compat"],
   "main": "vinext/server/fetch-handler",
-  "d1_databases": [{ "binding": "DB", "database_name": "disclosure-problem", "database_id": "87d4a51f-916b-4005-9664-3dfca40f36c0" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "disclosure-problem-b", "database_id": "3ca91b3b-ec1a-4136-9d53-1ae90c40ec24" }],
   "vars": { "MEDIA_BASE_URL": "https://media.thedisclosureproblem.com" },
   "routes": [{ "pattern": "thedisclosureproblem.com", "custom_domain": true }],
   "workers_dev": true,
