@@ -41,7 +41,7 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "cia-ufo": { label: "CIA FOIA reading room: UFOs: Fact or Fiction?", short: "cia ufo", dated: true },
   "uk-mod": {
     label: "UK National Archives UFO files (Ministry of Defence and Air Ministry)", short: "uk mod", dated: true,
-    held: "this file is held at The National Archives (UK) and is not copied here.", heldLink: "catalogue entry",
+    held: "this file is held at The National Archives (UK) and is not copied here, because TNA's terms don't allow its scans to be republished.", heldLink: "catalogue entry",
   },
   "ca-lac": {
     label: "Library and Archives Canada UFO files (from LAC's 2005 exhibit)", short: "canada lac",
