@@ -57,7 +57,7 @@ export default async function ClaimsPage({ searchParams }: { searchParams: Promi
           ]} />
         {result.rows.length ? (
           <>
-            <ClaimLedger rows={result.rows} />
+            <ClaimLedger rows={result.rows} stack />
             <Pager page={result.page} pages={result.pages} sp={sp} path="/claims" total={result.total} noun="claims" />
             <ClaimLedgerNotes />
           </>

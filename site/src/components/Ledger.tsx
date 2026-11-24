@@ -5,14 +5,16 @@ export type Column<T> = {
   className?: string;
 };
 
-export function Ledger<T>({ columns, rows, rowKey, caption }: {
+// stack: on phones each row becomes a short block instead of a row of columns.
+export function Ledger<T>({ columns, rows, rowKey, caption, stack }: {
   columns: Column<T>[];
   rows: T[];
   rowKey: (row: T) => string;
   caption?: string;
+  stack?: boolean;
 }) {
   return (
-    <div className="ledger">
+    <div className={stack ? "ledger stack" : "ledger"}>
       <table>
         {caption ? <caption>{caption}</caption> : null}
         <thead>
