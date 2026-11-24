@@ -152,8 +152,11 @@ export async function recordsBySlugs(db: Db, slugs: string[]) {
     .orderBy(asc(records.title))) as RecordListItem[];
 }
 
+// Only records with a file or embed here; ones held by another archive (UK, Canada) are just a link out.
 export async function randomRecordSlug(db: Db): Promise<string | null> {
-  const [row] = await db.select({ slug: records.slug }).from(records).orderBy(sql`random()`).limit(1);
+  const viewable = sql`EXISTS (SELECT 1 FROM ${recordMedia} JOIN ${media} ON ${media.id} = ${recordMedia.mediaId}
+    WHERE ${recordMedia.recordId} = ${records.id} AND ${media.status} IN ('hosted', 'external'))`;
+  const [row] = await db.select({ slug: records.slug }).from(records).where(viewable).orderBy(sql`random()`).limit(1);
   return row?.slug ?? null;
 }
 
