@@ -30,10 +30,10 @@ export function RecordLedger({ rows, caption, showTranche = false, showType = fa
         ...(showType ? [{ key: "type", label: "type", render: (r: RecordListItem) => r.type?.toLowerCase() }] : []),
         { key: "agency", label: "agency", render: (r) => r.agency },
         {
-          key: "incident", label: "incident", className: "nowrap",
+          key: "incident", label: "incident", className: "nowrap", tag: "incident",
           render: (r) => <span title={formatIncidentDate(r)}>{formatIncidentDateShort(r)}</span>,
         },
-        ...(showTranche ? [{ key: "tranche", label: "tr", className: "nowrap", render: (r: RecordListItem) => r.releaseTranche != null ? pad2(r.releaseTranche) : COLLECTIONS[r.collection ?? ""]?.short ?? "--" }] : []),
+        ...(showTranche ? [{ key: "tranche", label: "tr", className: "nowrap", tag: (r: RecordListItem) => (r.releaseTranche != null ? "tranche" : undefined), render: (r: RecordListItem) => r.releaseTranche != null ? pad2(r.releaseTranche) : COLLECTIONS[r.collection ?? ""]?.short ?? "--" }] : []),
       ]}
     />
   );

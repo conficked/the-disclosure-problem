@@ -3,10 +3,12 @@ export type Column<T> = {
   label: string;
   render: (row: T) => React.ReactNode;
   className?: string;
+  // Shown before the value when rows are stacked on phones, where the column headings are hidden.
+  tag?: string | ((row: T) => string | undefined);
 };
 
 // stack: on phones each row becomes a short block instead of a row of columns.
-export function Ledger<T>({ columns, rows, rowKey, caption, stack }: {
+export function Ledger<T>({ columns, rows, rowKey, caption, stack = true }: {
   columns: Column<T>[];
   rows: T[];
   rowKey: (row: T) => string;
@@ -23,7 +25,7 @@ export function Ledger<T>({ columns, rows, rowKey, caption, stack }: {
         <tbody>
           {rows.map((r) => (
             <tr key={rowKey(r)}>
-              {columns.map((c) => <td key={c.key} className={c.className}>{c.render(r)}</td>)}
+              {columns.map((c) => <td key={c.key} className={c.className} data-tag={typeof c.tag === "function" ? c.tag(r) : c.tag}>{c.render(r)}</td>)}
             </tr>
           ))}
         </tbody>

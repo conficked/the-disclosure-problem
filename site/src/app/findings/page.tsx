@@ -19,7 +19,7 @@ export default async function FindingsPage() {
           { key: "title", label: "title", className: "main", render: (f) => <a href={`/findings/${f.findingId}`}>{f.title}</a> },
           { key: "body", label: "issued by", render: (f) => f.issuingBody },
           { key: "type", label: "type", render: (f) => f.documentType?.replace(/_/g, " ") },
-          { key: "claims", label: "claims", render: (f) => f.nClaims || <span className="dim">0</span> },
+          { key: "claims", label: "claims", tag: "claims", render: (f) => f.nClaims || <span className="dim">0</span> },
         ]}
       />
     </main>

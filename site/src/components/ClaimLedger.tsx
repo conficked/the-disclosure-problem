@@ -3,12 +3,11 @@ import { Ledger } from "./Ledger";
 import { VerdictBadge } from "./VerdictBadge";
 import type { ClaimListItem } from "@/lib/queries/claims";
 
-export function ClaimLedger({ rows, showPerson = true, stack }: { rows: ClaimListItem[]; showPerson?: boolean; stack?: boolean }) {
+export function ClaimLedger({ rows, showPerson = true }: { rows: ClaimListItem[]; showPerson?: boolean }) {
   return (
     <Ledger
       rows={rows}
       rowKey={(c) => c.claimId}
-      stack={stack}
       columns={[
         { key: "date", label: "date", className: "nowrap", render: (c) => c.claimDate ?? "undated" },
         ...(showPerson ? [{ key: "person", label: "who", className: "nowrap", render: (c: ClaimListItem) => <a href={`/people/${c.personId}`}>{c.personName}</a> }] : []),

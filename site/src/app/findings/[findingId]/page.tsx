@@ -48,7 +48,7 @@ export default async function FindingPage({ params }: Params) {
             columns={[
               { key: "who", label: "who", className: "nowrap", render: (c) => <a href={`/people/${c.personId}`}>{c.personName}</a> },
               { key: "claim", label: "claim", className: "main", render: (c) => <a href={`/claims/${c.claimId}`}>{c.quoteText.length > 140 ? `${c.quoteText.slice(0, 140)}…` : c.quoteText}</a> },
-              { key: "rel", label: "cited as", render: (c) => c.relationship?.replace(/_/g, " ") },
+              { key: "rel", label: "cited as", tag: "cited as", render: (c) => c.relationship?.replace(/_/g, " ") },
               { key: "status", label: "status", render: (c) => <VerdictBadge status={c.verificationStatus} /> },
             ]}
           />

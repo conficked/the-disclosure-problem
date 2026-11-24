@@ -18,7 +18,7 @@ export default async function ReleasesPage() {
         const files = r.hostedMediaCount + r.missingMediaCount;
         return (
           <Section key={r.tranche} n={releases.length - i} title={`tranche ${pad2(r.tranche)}`} aside={<a href={`/releases/${r.tranche}`}>ledger</a>}>
-            <pre className="bars">
+            <pre className="bars wrap">
               <span className="row">{`released   ${r.releaseDate}`}</span>
               <span className="row">{`records    ${bar(r.recordCount, max, 24)}  ${r.recordCount}`}</span>
               <span className="row">{`archived   ${bar(r.hostedMediaCount, files, 24)}  ${r.hostedMediaCount}/${files} · ${formatBytes(r.hostedMediaBytes)}`}</span>

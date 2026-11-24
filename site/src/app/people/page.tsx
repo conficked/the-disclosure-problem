@@ -18,7 +18,7 @@ export default async function PeoplePage() {
           { key: "name", label: "name", className: "nowrap", render: (p) => <a href={`/people/${p.personId}`}>{p.name}</a> },
           { key: "affiliation", label: "affiliation", className: "main", render: (p) => p.affiliation },
           { key: "roles", label: "roles", render: (p) => p.roles.split(",").map((r) => r.trim().replace(/_/g, " ")).join(", ") },
-          { key: "claims", label: "claims", render: (p) => p.nClaims || <span className="dim">0</span> },
+          { key: "claims", label: "claims", tag: "claims", render: (p) => p.nClaims || <span className="dim">0</span> },
         ]}
       />
     </main>

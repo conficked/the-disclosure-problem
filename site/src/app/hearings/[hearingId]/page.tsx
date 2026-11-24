@@ -42,7 +42,7 @@ export default async function HearingPage({ params }: Params) {
           columns={[
             { key: "name", label: "name", className: "nowrap", render: (a) => <a href={`/people/${a.person.personId}`}>{a.person.name}</a> },
             { key: "role", label: "role", render: (a) => a.appearance.role?.replace(/_/g, " ") },
-            { key: "sworn", label: "sworn", render: (a) => (a.appearance.sworn === 1 ? "yes" : a.appearance.sworn === 0 ? "no" : "unknown") },
+            { key: "sworn", label: "sworn", tag: "sworn", render: (a) => (a.appearance.sworn === 1 ? "yes" : a.appearance.sworn === 0 ? "no" : "unknown") },
             {
               key: "docs", label: "documents", className: "main",
               render: (a) => (

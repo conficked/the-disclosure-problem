@@ -55,7 +55,7 @@ export default async function PersonPage({ params }: Params) {
               { key: "date", label: "date", className: "nowrap", render: (a) => a.hearing.hearingDate },
               { key: "hearing", label: "hearing", className: "main", render: (a) => <a href={`/hearings/${a.hearing.hearingId}`}>{a.hearing.body}: {a.hearing.title}</a> },
               { key: "role", label: "role", render: (a) => a.appearance.role?.replace(/_/g, " ") },
-              { key: "sworn", label: "sworn", render: (a) => (a.appearance.sworn === 1 ? "yes" : a.appearance.sworn === 0 ? "no" : "unknown") },
+              { key: "sworn", label: "sworn", tag: "sworn", render: (a) => (a.appearance.sworn === 1 ? "yes" : a.appearance.sworn === 0 ? "no" : "unknown") },
             ]}
           />
         </Section>
