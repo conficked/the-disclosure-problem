@@ -83,11 +83,11 @@ class PdfWriter:
             self.f.write(b"\nstream\n" + stream + b"\nendstream")
         self.f.write(b"\nendobj\n")
 
-    def add(self, jpeg, w, h, dpi=150):
+    def add(self, jpeg, w, h, dpi=150, colorspace="DeviceGray"):
         img, content, page = self.next, self.next + 1, self.next + 2
         self.next += 3
         pw, ph = w * 72 / dpi, h * 72 / dpi
-        self.obj(img, f"<< /Type /XObject /Subtype /Image /Width {w} /Height {h} /ColorSpace /DeviceGray "
+        self.obj(img, f"<< /Type /XObject /Subtype /Image /Width {w} /Height {h} /ColorSpace /{colorspace} "
                       f"/BitsPerComponent 8 /Filter /DCTDecode /Length {len(jpeg)} >>".encode(), jpeg)
         draw = f"q {pw:.2f} 0 0 {ph:.2f} 0 0 cm /I Do Q".encode()
         self.obj(content, f"<< /Length {len(draw)} >>".encode(), draw)

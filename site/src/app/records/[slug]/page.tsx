@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DocViewer } from "@/components/DocViewer";
 import { Ledger } from "@/components/Ledger";
+import { PageSources } from "@/components/PageSources";
 import { ProvenanceLine } from "@/components/ProvenanceLine";
 import { NotArchived, Redacted } from "@/components/Redacted";
 import { StatuteText } from "@/components/StatuteText";
@@ -29,7 +30,7 @@ export default async function RecordPage({ params }: Params) {
   const { slug } = await params;
   const data = await getRecord(getDb(), slug);
   if (!data) notFound();
-  const { record: r, media, documents, dvids, claims, summaries, prev, next } = data;
+  const { record: r, media, documents, dvids, claims, summaries, pages, related, prev, next } = data;
   const base = mediaBaseUrl();
   const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
 
@@ -88,6 +89,7 @@ export default async function RecordPage({ params }: Params) {
                 <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
               )}
               <ProvenanceLine media={m} />
+              <PageSources pages={pages.filter((p) => p.mediaId === m.id)} source={m.sourceKind === "archives-nz" ? "archives-nz" : "nara"} />
             </div>
           );
         })}
@@ -146,6 +148,21 @@ export default async function RecordPage({ params }: Params) {
           />
         ) : <p className="dim">no claim on the board cites this record.</p>}
       </Section>
+
+      {related.length ? (
+        <Section n={6} title="related records" id="related">
+          <table className="fates related">
+            <tbody>
+              {related.map((l) => (
+                <tr key={l.slug}>
+                  <td><a href={`/records/${l.slug}`}>{l.title}</a> <span className="dim">· {COLLECTIONS[l.collection ?? ""]?.short ?? "war.gov"}</span></td>
+                  <td className="dim">{l.relation}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Section>
+      ) : null}
 
       <nav className="pager" aria-label="Tranche neighbours">
         {prev ? <a href={`/records/${prev.slug}`}>← {prev.title.slice(0, 48)}</a> : <span />}

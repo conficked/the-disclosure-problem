@@ -57,6 +57,25 @@ CREATE TABLE record_media (
 );
 CREATE INDEX record_media_media ON record_media(media_id);
 
+-- Hand-checked and generated links between records that hold the same or closely related material; one row per direction.
+CREATE TABLE record_links (
+  from_slug TEXT NOT NULL REFERENCES records(slug),
+  to_slug TEXT NOT NULL REFERENCES records(slug),
+  relation TEXT NOT NULL,
+  PRIMARY KEY (from_slug, to_slug)
+);
+
+-- One row per page of a file made from an archive's separate page images (Blue Book): the official image it came from.
+CREATE TABLE media_pages (
+  media_id INTEGER NOT NULL REFERENCES media(id),
+  page INTEGER NOT NULL,
+  url TEXT NOT NULL, -- path on https://catalog.archives.gov/, or an Archives NZ file id (FL…)
+  bytes INTEGER,
+  sha256 TEXT,
+  note TEXT,
+  PRIMARY KEY (media_id, page)
+);
+
 CREATE TABLE documents (
   id INTEGER PRIMARY KEY,
   filename TEXT NOT NULL,

@@ -6,6 +6,8 @@ import {
   documents,
   dvids,
   media,
+  mediaPages,
+  recordLinks,
   recordDocuments,
   recordMedia,
   records,
@@ -128,10 +130,19 @@ export async function getRecord(db: Db, slug: string) {
         .where(eq(records.releaseTranche, record.releaseTranche)).orderBy(asc(records.type), asc(records.title)),
   ]);
 
-  const docSummaries = docRows.length
-    ? await db.select().from(summaries).where(and(eq(summaries.subjectType, "document"),
-      inArray(summaries.subjectId, docRows.map((d) => String(d.id))), eq(summaries.status, "published")))
-    : [];
+  const [docSummaries, pageRows, linkRows] = await Promise.all([
+    docRows.length
+      ? db.select().from(summaries).where(and(eq(summaries.subjectType, "document"),
+        inArray(summaries.subjectId, docRows.map((d) => String(d.id))), eq(summaries.status, "published")))
+      : Promise.resolve([]),
+    (record.collection === "usaf-bluebook" || record.collection === "archives-nz") && mediaRows.length
+      ? db.select().from(mediaPages).where(inArray(mediaPages.mediaId, mediaRows.map((m) => m.media.id)))
+        .orderBy(asc(mediaPages.mediaId), asc(mediaPages.page))
+      : Promise.resolve([]),
+    db.select({ slug: records.slug, title: records.title, collection: records.collection, relation: recordLinks.relation })
+      .from(recordLinks).innerJoin(records, eq(records.slug, recordLinks.toSlug))
+      .where(eq(recordLinks.fromSlug, record.slug)).orderBy(asc(records.title)),
+  ]);
 
   const i = siblings.findIndex((s) => s.slug === record.slug);
   return {
@@ -141,6 +152,8 @@ export async function getRecord(db: Db, slug: string) {
     dvids: dvidsRows[0] ?? null,
     claims: claimRows,
     summaries: docSummaries,
+    pages: pageRows,
+    related: linkRows,
     prev: i > 0 ? siblings[i - 1] : null,
     next: i >= 0 && i < siblings.length - 1 ? siblings[i + 1] : null,
   };

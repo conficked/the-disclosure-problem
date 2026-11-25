@@ -51,6 +51,29 @@ export const media = sqliteTable("media", {
   durationS: real("duration_s"),
 });
 
+export const recordLinks = sqliteTable(
+  "record_links",
+  {
+    fromSlug: text("from_slug").notNull(),
+    toSlug: text("to_slug").notNull(),
+    relation: text("relation").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.fromSlug, t.toSlug] })],
+);
+
+export const mediaPages = sqliteTable(
+  "media_pages",
+  {
+    mediaId: integer("media_id").notNull(),
+    page: integer("page").notNull(),
+    url: text("url").notNull(),
+    bytes: integer("bytes"),
+    sha256: text("sha256"),
+    note: text("note"),
+  },
+  (t) => [primaryKey({ columns: [t.mediaId, t.page] })],
+);
+
 export const recordMedia = sqliteTable(
   "record_media",
   {

@@ -28,8 +28,13 @@ LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
+NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
+BLUEBOOK_SOURCES = ROOT / "data" / "site" / "bluebook_sources.jsonl"
+ARCHIVES_NZ_MEDIA = ROOT / "data" / "site" / "archives_nz_media.json"
+ARCHIVES_NZ_SOURCES = ROOT / "data" / "site" / "archives_nz_sources.jsonl"
+RECORD_LINKS = ROOT / "data" / "site" / "record_links.csv"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -48,7 +53,7 @@ MONTHS = {m: i for i, m in enumerate(
 
 # Insert order matters for readable FK failures; summaries is never written by prepare.
 TABLE_ORDER = [
-    "dvids", "records", "media", "record_media", "documents", "record_documents",
+    "dvids", "records", "media", "record_media", "media_pages", "record_links", "documents", "record_documents",
     "people", "hearings", "hearing_appearances", "official_findings",
     "agency_reports", "aaro_documents", "claims", "claim_evidence",
     "claim_stats", "claim_records", "x_sources", "releases", "site_meta",
@@ -470,6 +475,121 @@ def build_official_reports(template):
     return records, media, record_media
 
 
+# NSA UFO files that the National Archives' RG 457 copy lacks (scripts/nsa_ufo.py).
+def build_nsa_ufo(template):
+    if not NSA_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 1, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(NSA_MEDIA.read_text())):
+        rid, key = 380000 + i, f["file"].removesuffix(".pdf")
+        date = "1980-09-30" if key.startswith("in_camera") else None
+        records.append({**base, "id": rid, "slug": f"nsa-{key.replace('_', '-')}", "record_key": key,
+                        "title": f["title"], "type": "PDF", "agency": "National Security Agency",
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "ok" if date else "none",
+                        "description": f"From the NSA's declassified UFO collection on nsa.gov; not in the National "
+                                       f"Archives' copy of the collection. Released with redactions. {f['pages']} pages.",
+                        "official_url": f["page_url"], "collection": "nsa-ufo"})
+        media.append({"id": rid, "media_key": key, "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": "nsa-wayback", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Archives New Zealand UFO files, saved by Hermes in a browser session (scripts/archives_nz.py).
+ARCHIVES_NZ_AGENCY = {
+    "R17729163": "New Zealand Ministry of Foreign Affairs (Permanent Mission to the United Nations, New York)",
+    "R1634567": "New Zealand Department of Scientific and Industrial Research (DSIR)",
+    "R2258259": "New Zealand Meteorological Service",
+}
+ARCHIVES_NZ_CREDIT = ("Archives New Zealand Te Rua Mahara o te Kāwanatanga, reference {item}. Published by Archives NZ "
+                      "under a Creative Commons Attribution 2.0 licence (CC BY 2.0); letters or clippings from others "
+                      "in the file may carry their own copyright.")
+
+
+def build_archives_nz(template):
+    if not ARCHIVES_NZ_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    repeats = {}
+    for line in ARCHIVES_NZ_SOURCES.read_text().splitlines():
+        d, first = json.loads(line), {}
+        for n, (_, _, sha) in enumerate(d["pages"], 1):
+            if sha in first:
+                repeats.setdefault(d["item"], []).append(f" Pages {first[sha]} and {n} are the same scan; Archives NZ serves it twice.")
+            first.setdefault(sha, n)
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(ARCHIVES_NZ_MEDIA.read_text())):
+        rid, item = 390000 + i, f["item"]
+        start, _, end = f["dates"].partition(" - ")
+        year = int(start) if start == end else None
+        years = start if start == end else f"{start}–{end}"
+        records.append({**base, "id": rid, "slug": f"archives-nz-{item.lower()}", "record_key": item,
+                        "title": f"{f['title']} [{years}]", "type": "PDF", "agency": ARCHIVES_NZ_AGENCY[item],
+                        "incident_date": str(year) if year else None, "incident_year": year,
+                        "incident_date_status": "partial" if year else "none",
+                        "description": f"A New Zealand government file, {years}, scanned by Archives New Zealand: "
+                                       f"{f['pages']} page scans, joined here into one PDF without re-compression."
+                                       + "".join(repeats.get(item, [])) + " " + ARCHIVES_NZ_CREDIT.format(item=item),
+                        "official_url": f["page_url"], "collection": "archives-nz"})
+        media.append({"id": rid, "media_key": item, "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["page_url"], "status": "hosted",
+                      "source_kind": "archives-nz", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# record_links.csv is hand-checked; the Blue Book administrative series also lists 52 files twice, once
+# without scans, so each unscanned listing points at the scanned one with the same title.
+def build_record_links(records, media, record_media):
+    slugs = {r["slug"] for r in records}
+    out = {}
+    for l in csv.DictReader(RECORD_LINKS.open()) if RECORD_LINKS.exists() else []:
+        if l["from_slug"] not in slugs or l["to_slug"] not in slugs:
+            raise SystemExit(f"record_links.csv names a record that does not exist: {l}")
+        out[(l["from_slug"], l["to_slug"])] = l["relation"]
+        out.setdefault((l["to_slug"], l["from_slug"]), l["relation"])
+    hosted = {x["record_id"] for x in record_media}
+    admin = defaultdict(list)
+    for r in records:
+        if r["collection"] == "usaf-bluebook" and r["description"].startswith("Project Blue Book administrative file"):
+            admin[r["title"]].append(r)
+    for title, group in admin.items():
+        scanned = [r for r in group if r["id"] in hosted]
+        for r in group:
+            if r["id"] not in hosted and len(scanned) == 1:
+                s = scanned[0]["slug"]
+                out[(r["slug"], s)] = "the same administrative file, listed twice by the National Archives; that listing has the page scans"
+                out[(s, r["slug"])] = "the same administrative file's other National Archives listing, without scans"
+    return [{"from_slug": a, "to_slug": b, "relation": rel} for (a, b), rel in sorted(out.items())]
+
+
+NARA_HOST = "https://catalog.archives.gov/"
+
+
+# Each Blue Book PDF page's official NARA image (url, bytes, sha256), from scripts/bluebook_scans.py.
+def build_media_pages(media):
+    out = []
+    if BLUEBOOK_SOURCES.exists():
+        mid = {m["media_key"]: m["id"] for m in media if m["source_kind"] == "nara-bluebook"}
+        for line in BLUEBOOK_SOURCES.read_text().splitlines():
+            d = json.loads(line)
+            for n, (url, size, sha, *note) in enumerate(d["pages"], 1):
+                out.append({"media_id": mid[f"NAID-{d['naid']}"], "page": n, "url": url.removeprefix(NARA_HOST),
+                            "bytes": size, "sha256": sha, "note": note[0] if note else None})
+    if ARCHIVES_NZ_SOURCES.exists():
+        mid = {m["media_key"]: m["id"] for m in media if m["source_kind"] == "archives-nz"}
+        for line in ARCHIVES_NZ_SOURCES.read_text().splitlines():
+            d = json.loads(line)
+            for n, (fl, size, sha) in enumerate(d["pages"], 1):
+                out.append({"media_id": mid[d["item"]], "page": n, "url": fl, "bytes": size, "sha256": sha, "note": None})
+    return out
+
+
 def rows(src, sql):
     cur = src.execute(sql)
     cols = [d[0] for d in cur.description]
@@ -789,7 +909,7 @@ def build_ocr_search(records, media, record_media):
         ref = slug_by_sha.get(d["sha256"])
         if not ref:
             raise SystemExit(f"OCR text for {d['name']} matches no hosted file")
-        pages = [ocr_clean(p) for p in d["text"].split("\f")]
+        pages = [ocr_clean(p) for p in d["text"].rstrip("\f").split("\f")]
         start, buf = 1, []
         for i, p in enumerate(pages, 1):
             buf.append(p)
@@ -854,9 +974,11 @@ def main():
     hearings = rows(src, "SELECT * FROM hearings ORDER BY hearing_date")
     h_records, h_media, h_links = build_hearing_transcripts(records[0], hearings)
     o_records, o_media, o_links = build_official_reports(records[0])
-    records += h_records + o_records
-    media += h_media + o_media
-    record_media += h_links + o_links
+    n_records, n_media, n_links = build_nsa_ufo(records[0])
+    z_records, z_media, z_links = build_archives_nz(records[0])
+    records += h_records + o_records + n_records + z_records
+    media += h_media + o_media + n_media + z_media
+    record_media += h_links + o_links + n_links + z_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -878,6 +1000,8 @@ def main():
 
     tables = {
         "dvids": dvids, "records": records, "media": media, "record_media": record_media,
+        "media_pages": build_media_pages(media),
+        "record_links": build_record_links(records, media, record_media),
         "documents": docs, "record_documents": doc_links, "people": people, "hearings": hearings,
         "hearing_appearances": appearances, "official_findings": findings,
         "agency_reports": agency_reports, "aaro_documents": aaro, "claims": claims,

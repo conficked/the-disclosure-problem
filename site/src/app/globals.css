@@ -303,3 +303,12 @@ details[open] summary h2::after { content: "-"; }
   .score-people .mix { margin-bottom: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.page-sources { margin-top: 10px; }
+.page-sources summary { cursor: pointer; }
+.page-sources table { font-size: 13px; }
+.page-sources td { padding-right: 12px; }
+@media (max-width: 760px) { .page-sources td:last-child { display: none; } }
+.fates.related td:first-child { white-space: normal; min-width: 40%; }
+@media (max-width: 760px) { .fates.related tr { display: block; margin-bottom: 10px; } .fates.related td { display: block; } }
+.page-sources td:nth-child(3) { white-space: nowrap; }

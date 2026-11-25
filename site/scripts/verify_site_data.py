@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 13084
+EXPECT_RECORDS = 13099
 # Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives, so these records have no media.
 HELD_ELSEWHERE = 11501
 EXPECT_CLAIMS = 271
@@ -19,8 +19,8 @@ EXPECT_EVIDENCE = 225
 # Blue Book scans are added as scripts/bluebook_scans.py copies them, so their count comes from its manifest.
 _BB = Path(__file__).resolve().parent.parent / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_HOSTED = len(json.loads(_BB.read_text())) if _BB.exists() else 0
-EXPECT_MEDIA = 1588 + BLUEBOOK_HOSTED
-EXPECT_MEDIA_HOSTED = 1584 + BLUEBOOK_HOSTED
+EXPECT_MEDIA = 1603 + BLUEBOOK_HOSTED
+EXPECT_MEDIA_HOSTED = 1599 + BLUEBOOK_HOSTED
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")
@@ -72,6 +72,10 @@ def check(build):
 
     expect(one("SELECT count(*) FROM media") == EXPECT_MEDIA, "media count")
     expect(one("SELECT count(*) FROM media WHERE status = 'hosted'") == EXPECT_MEDIA_HOSTED, "hosted media count")
+    expect(one("SELECT count(*) FROM media_pages") == one("SELECT sum(n) FROM (SELECT count(*) n FROM media_pages GROUP BY media_id)")
+           and one("SELECT count(DISTINCT media_id) FROM media_pages") == BLUEBOOK_HOSTED + 3,
+           "every Blue Book and Archives NZ file has its page sources")
+    expect(one("SELECT count(*) FROM media_pages WHERE url LIKE 'http%'") == 0, "page source urls are stored without the host")
     expect(one("SELECT count(*) FROM media WHERE status = 'hosted' AND path IS NULL") == 0, "hosted media without path")
     expect(one("SELECT count(*) FROM media WHERE path LIKE '%r2.dev%' OR path LIKE 'http%'") == 0,
            "media.path must be a bare key")
