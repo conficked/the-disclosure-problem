@@ -27,6 +27,7 @@ DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
+BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -372,16 +373,18 @@ def build_foreign(template):
     return records, media, record_media
 
 
-# Project Blue Book (NARA RG 341), catalogue only for now: each record links to NARA's scans.
+# Project Blue Book (NARA RG 341). Records in bluebook_media.json carry our PDF of NARA's scans
+# (scripts/bluebook_scans.py); the rest link to the catalog until they are copied.
 # Case-file titles are "Place, Month Year"; the admin and FTD series are dated by their own titles.
 BLUEBOOK_SERIES = {597821: "case file", 595175: "administrative file", 542184: "Foreign Technology Division file"}
 
 
 def build_bluebook(template):
     if not BLUEBOOK.exists():
-        return []
+        return [], [], []
     base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
-    records = []
+    hosted = {f["naid"]: f for f in json.loads(BLUEBOOK_MEDIA.read_text())} if BLUEBOOK_MEDIA.exists() else {}
+    records, media, record_media = [], [], []
     for i, r in enumerate(json.loads(BLUEBOOK.read_text())):
         case = r["series"] == 597821
         # "Place, Month Year - Incident Number: N"; transcribers mark gaps as [BLANK] or [ILLEGIBLE].
@@ -390,7 +393,12 @@ def build_bluebook(template):
         if date and int(date[:4]) < 1940:  # e.g. "October 1922": a catalog typo; Blue Book's files start in the 1940s
             date, status = None, "none"
         place = head.strip() if case and re.sub(r"\[(?:BLANK|ILLEGIBLE)\]|[,\s]", "", head) else None
-        scans = (f"{r['pages']} page scans at the National Archives" if r["pages"]
+        f = hosted.get(r["naid"])
+        bad = f and f.get("unreadable_pages")
+        scans = (f"{f['pages']} pages, copied here from the National Archives' scans as a grayscale PDF"
+                 + (f"; page {', '.join(map(str, bad))} is missing or damaged in the National Archives' copy and is "
+                    f"shown as a placeholder" if bad else "") if f
+                 else f"{r['pages']} page scans at the National Archives" if r["pages"]
                  else "not yet digitized by the National Archives")
         roll = f" Microfilm T1206; {r['roll_note'][0].lower()}{r['roll_note'][1:]}" if r.get("roll_note") else ""
         records.append({**base, "id": 400000 + i, "slug": f"bluebook-{r['naid']}", "record_key": f"NAID {r['naid']}",
@@ -400,7 +408,14 @@ def build_bluebook(template):
                         "incident_date_status": status if case else "none", "location": place,
                         "description": f"Project Blue Book {BLUEBOOK_SERIES[r['series']]}: {r['title']}. {scans}.{roll}",
                         "official_url": f"https://catalog.archives.gov/id/{r['naid']}", "collection": "usaf-bluebook"})
-    return records
+        if f:
+            media.append({"id": 400000 + i, "media_key": f"NAID-{r['naid']}", "filename": f["file"], "tranche": None,
+                          "kind": "pdf", "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"],
+                          "path": f["path"], "github_release_url": None,
+                          "official_url": f"https://catalog.archives.gov/id/{r['naid']}", "status": "hosted",
+                          "source_kind": "nara-bluebook", "notes": None, "duration_s": None})
+            record_media.append({"record_id": 400000 + i, "media_id": 400000 + i, "role": "primary"})
+    return records, media, record_media
 
 
 def rows(src, sql):
@@ -562,10 +577,14 @@ def build_records_and_media(src, dvids_ids):
 
     f_records, f_media, f_links = build_foreign(records[0])
     records += f_records
-    records += build_bluebook(records[0])
     media += f_media
     record_media += f_links
     via["cia"] = len(f_media)
+    b_records, b_media, b_links = build_bluebook(records[0])
+    records += b_records
+    media += b_media
+    record_media += b_links
+    via["bluebook"] = len(b_media)
 
     # war.gov refuses its thumbnails when embedded on another site, so previews are made from our own copy.
     previews = json.loads(PREVIEWS.read_text()) if PREVIEWS.exists() else {}

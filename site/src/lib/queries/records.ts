@@ -1,4 +1,4 @@
-import { and, asc, between, count, desc, eq, inArray, isNotNull, sql, type SQL } from "drizzle-orm";
+import { and, asc, between, count, desc, eq, inArray, isNotNull, isNull, sql, type SQL } from "drizzle-orm";
 import type { Db } from "@/db/client";
 import {
   claimRecords,
@@ -152,11 +152,27 @@ export async function recordsBySlugs(db: Db, slugs: string[]) {
     .orderBy(asc(records.title))) as RecordListItem[];
 }
 
-// Only records with a file or embed here; catalogue-only ones (UK, Canada, Blue Book) are just a link out.
+const RANDOM_VIDEO_SHARE = 0.4;
+
+// Only records with a file or embed here; catalogue-only ones (UK, Canada) are just a link out.
+// Some picks go straight to a video; the rest draw a collection first, each equally likely, so
+// Blue Book's 10k case files don't crowd out the rest.
 export async function randomRecordSlug(db: Db): Promise<string | null> {
   const viewable = sql`EXISTS (SELECT 1 FROM ${recordMedia} JOIN ${media} ON ${media.id} = ${recordMedia.mediaId}
     WHERE ${recordMedia.recordId} = ${records.id} AND ${media.status} IN ('hosted', 'external'))`;
-  const [row] = await db.select({ slug: records.slug }).from(records).where(viewable).orderBy(sql`random()`).limit(1);
+  if (Math.random() < RANDOM_VIDEO_SHARE) {
+    const video = sql`EXISTS (SELECT 1 FROM ${recordMedia} JOIN ${media} ON ${media.id} = ${recordMedia.mediaId}
+      WHERE ${recordMedia.recordId} = ${records.id} AND ${media.status} IN ('hosted', 'external')
+      AND ${media.kind} IN ('video', 'audio_video'))`;
+    const [row] = await db.select({ slug: records.slug }).from(records).where(video).orderBy(sql`random()`).limit(1);
+    if (row) return row.slug;
+  }
+  const groups = await db.selectDistinct({ collection: records.collection }).from(records).where(viewable);
+  if (!groups.length) return null;
+  const { collection } = groups[Math.floor(Math.random() * groups.length)];
+  const inGroup = collection == null ? isNull(records.collection) : eq(records.collection, collection);
+  const [row] = await db.select({ slug: records.slug }).from(records).where(and(viewable, inGroup))
+    .orderBy(sql`random()`).limit(1);
   return row?.slug ?? null;
 }
 
