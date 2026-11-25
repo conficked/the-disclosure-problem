@@ -27,6 +27,7 @@ DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
+REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
@@ -448,6 +449,27 @@ def build_hearing_transcripts(template, hearings):
     return records, media, record_media
 
 
+# The DoD IG's UAP evaluation summary and the Condon report (scripts/official_reports.py).
+def build_official_reports(template):
+    if not REPORTS_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(REPORTS_MEDIA.read_text())):
+        rid = 370000 + i
+        records.append({**base, "id": rid, "slug": f"report-{f['key'].lower()}", "record_key": f["key"],
+                        "title": f["title"], "type": "PDF", "agency": f["agency"], "release_date": f["date"],
+                        "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": f"{f['description']} {f['pages']} pages.",
+                        "official_url": f["page_url"], "collection": "official-reports"})
+        media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": f["source_kind"], "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
 def rows(src, sql):
     cur = src.execute(sql)
     cols = [d[0] for d in cur.description]
@@ -776,7 +798,7 @@ def build_ocr_search(records, media, record_media):
                 if len(body) >= 50:
                     unit = "part" if d["engine"].startswith("statute") else "page"
                     span = f"{unit} {start}" if start == i else f"{unit}s {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') else 'statute text' if d['engine'].startswith('statute') else 'text from the PDF'}",
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -831,9 +853,10 @@ def main():
     people = rows(src, "SELECT * FROM people ORDER BY person_id")
     hearings = rows(src, "SELECT * FROM hearings ORDER BY hearing_date")
     h_records, h_media, h_links = build_hearing_transcripts(records[0], hearings)
-    records += h_records
-    media += h_media
-    record_media += h_links
+    o_records, o_media, o_links = build_official_reports(records[0])
+    records += h_records + o_records
+    media += h_media + o_media
+    record_media += h_links + o_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:

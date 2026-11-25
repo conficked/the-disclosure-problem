@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 13080
+EXPECT_RECORDS = 13084
 # Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives, so these records have no media.
 HELD_ELSEWHERE = 11501
 EXPECT_CLAIMS = 271
@@ -19,8 +19,8 @@ EXPECT_EVIDENCE = 225
 # Blue Book scans are added as scripts/bluebook_scans.py copies them, so their count comes from its manifest.
 _BB = Path(__file__).resolve().parent.parent / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_HOSTED = len(json.loads(_BB.read_text())) if _BB.exists() else 0
-EXPECT_MEDIA = 1584 + BLUEBOOK_HOSTED
-EXPECT_MEDIA_HOSTED = 1580 + BLUEBOOK_HOSTED
+EXPECT_MEDIA = 1588 + BLUEBOOK_HOSTED
+EXPECT_MEDIA_HOSTED = 1584 + BLUEBOOK_HOSTED
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")
