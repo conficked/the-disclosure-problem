@@ -29,11 +29,14 @@ FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
+AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
+AARO_VIDEOS = ROOT / "data" / "site" / "aaro_videos.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_SOURCES = ROOT / "data" / "site" / "bluebook_sources.jsonl"
 ARCHIVES_NZ_MEDIA = ROOT / "data" / "site" / "archives_nz_media.json"
 ARCHIVES_NZ_SOURCES = ROOT / "data" / "site" / "archives_nz_sources.jsonl"
+ARCHIVES_NZ_HELD = ROOT / "data" / "site" / "archives_nz_held.json"
 RECORD_LINKS = ROOT / "data" / "site" / "record_links.csv"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
@@ -540,6 +543,76 @@ def build_archives_nz(template):
                       "github_release_url": None, "official_url": f["page_url"], "status": "hosted",
                       "source_kind": "archives-nz", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    access = {(True, "restricted"): "Archives NZ has digitised it, but access is restricted, so it can't be viewed online.",
+              (False, "restricted"): "It has not been digitised, and access is restricted.",
+              (False, "open"): "It is open to the public but has not been digitised; the paper file can be seen in an "
+                               "Archives NZ reading room."}
+    for i, f in enumerate(json.loads(ARCHIVES_NZ_HELD.read_text()) if ARCHIVES_NZ_HELD.exists() else []):
+        start, _, end = f["dates"].partition(" - ")
+        years = start if start == end else f"{start}–{end}"
+        records.append({**base, "id": 390100 + i, "slug": f"archives-nz-{f['item'].lower()}", "record_key": f["item"],
+                        "title": f"{f['title']} [{years}]", "type": "FILE", "agency": f["agency"],
+                        "incident_date": start if start == end else None, "incident_year": int(start) if start == end else None,
+                        "incident_date_status": "partial" if start == end else "none",
+                        "description": f"A New Zealand government file, {years}, held at Archives New Zealand Te Rua Mahara "
+                                       f"o te Kāwanatanga (reference {f['item']}). {access[(f['digitised'], f['access'])]}",
+                        "official_url": f["page_url"], "collection": "archives-nz"})
+    return records, media, record_media
+
+
+# AARO's published PDFs (scripts/aaro_files.py, from Internet Archive captures) and its DVIDS videos
+# (scripts/aaro_videos.py). Videos over wrangler's 300 MiB upload limit are listed but not yet copied.
+AARO_SECTIONS = {
+    "UAP-Case-Resolution-Reports": "case resolution reports", "Official-UAP-Imagery": "official UAP imagery",
+    "Congressional-Press-Products": "congressional and press products", "Resources": "resources",
+    "FAQ": "FAQ", "About-AARO": "about AARO", "Submit-A-Report": "reporting", "UAP-Records": "UAP records",
+    "EFOIA-Reading-Room": "FOIA reading room",
+}
+AARO = "All-domain Anomaly Resolution Office (AARO)"
+
+
+def aaro_slug(name):
+    return "aaro-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"^aaros?[_-]+", "", name.lower())).strip("-")
+
+
+def build_aaro(template):
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    section = lambda url: AARO_SECTIONS[url.rstrip("/").rsplit("/", 1)[-1]]
+    for i, f in enumerate(json.loads(AARO_MEDIA.read_text()) if AARO_MEDIA.exists() else []):
+        rid, stem = 395000 + i, f["file"].rsplit(".", 1)[0]
+        foia = re.fullmatch(r"FOIA release (.+)", f["title"])
+        date = None if foia else f.get("date")
+        title = f"AARO FOIA release {foia.group(1)}" if foia else f["title"]
+        desc = (f"Records AARO released under the Freedom of Information Act (request {foia.group(1)}), as posted in its "
+                f"FOIA reading room." if foia else f"Published by AARO on aaro.mil ({section(f['listed_on'])}).")
+        records.append({**base, "id": rid, "slug": aaro_slug(stem), "record_key": stem, "title": title, "type": "PDF",
+                        "agency": "Deputy Secretary of Defense" if title.startswith("Establishment") else AARO,
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "partial" if len(date) < 10 else "ok",
+                        "description": f"{desc} {f['pages']} pages.", "official_url": f["listed_on"], "collection": "aaro"})
+        media.append({"id": rid, "media_key": stem, "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["original"], "status": "hosted",
+                      "source_kind": "aaro-wayback", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    for i, v in enumerate(json.loads(AARO_VIDEOS.read_text()) if AARO_VIDEOS.exists() else []):
+        rid, hosted = 396000 + i, bool(v.get("sha256"))
+        date = v["date"] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v["date"] or "") else None
+        records.append({**base, "id": rid, "slug": f"aaro-video-{v['dvids_id']}", "record_key": f"DVIDS {v['dvids_id']}",
+                        "title": v["title"], "type": "VID", "agency": AARO,
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "ok" if date else "none",
+                        "description": f"{v['description']} Published by AARO on DVIDS and listed on aaro.mil "
+                                       f"({section(v['listed_on'])}).",
+                        "official_url": v["page_url"], "thumbnail_url": v["thumbnail"], "image_alt": v["title"],
+                        "collection": "aaro"})
+        media.append({"id": rid, "media_key": f"DVIDS-{v['dvids_id']}", "filename": f"{v['dvids_id']}.mp4", "tranche": None,
+                      "kind": "video", "mime": "video/mp4", "bytes": v["bytes"], "sha256": v.get("sha256"),
+                      "path": v.get("path"), "github_release_url": None, "official_url": v["mp4_url"],
+                      "status": "hosted" if hosted else "missing", "source_kind": "dvids" if hosted else "missing",
+                      "notes": None if hosted else "larger than the 300 MiB upload limit; not copied yet", "duration_s": v.get("duration_s")})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
 
@@ -976,9 +1049,10 @@ def main():
     o_records, o_media, o_links = build_official_reports(records[0])
     n_records, n_media, n_links = build_nsa_ufo(records[0])
     z_records, z_media, z_links = build_archives_nz(records[0])
-    records += h_records + o_records + n_records + z_records
-    media += h_media + o_media + n_media + z_media
-    record_media += h_links + o_links + n_links + z_links
+    a_records, a_media, a_links = build_aaro(records[0])
+    records += h_records + o_records + n_records + z_records + a_records
+    media += h_media + o_media + n_media + z_media + a_media
+    record_media += h_links + o_links + n_links + z_links + a_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
