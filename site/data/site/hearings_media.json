@@ -1,0 +1,78 @@
+[
+ {
+  "hearing_id": "house-intel-2022-05-17",
+  "source_kind": "committee-transcript",
+  "file": "hearing-transcript-2022-05-17.pdf",
+  "path": "congress/hearing-transcript-2022-05-17.pdf",
+  "bytes": 288073,
+  "sha256": "8a67f89eb11d33cd2e724ab12b53638b6602ecae396b5ca8f13c7bcdfc4fd2da",
+  "pages": 53,
+  "file_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+  "page_url": null,
+  "publisher": "House Permanent Select Committee on Intelligence, as posted on congress.gov"
+ },
+ {
+  "hearing_id": "sasc-etc-2023-04-19",
+  "source_kind": "govinfo-hearing",
+  "file": "CHRG-118shrg60390.pdf",
+  "path": "congress/CHRG-118shrg60390.pdf",
+  "bytes": 170562,
+  "sha256": "320558b7de90be07303f1ba6072d99b7f12f0214de907cf0a76dde531261f598",
+  "pages": 26,
+  "file_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg60390/pdf/CHRG-118shrg60390.pdf",
+  "page_url": "https://www.govinfo.gov/app/details/CHRG-118shrg60390",
+  "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+  "package": "CHRG-118shrg60390"
+ },
+ {
+  "hearing_id": "house-oversight-2023-07-26",
+  "source_kind": "govinfo-hearing",
+  "file": "CHRG-118hhrg53022.pdf",
+  "path": "congress/CHRG-118hhrg53022.pdf",
+  "bytes": 244869,
+  "sha256": "7746293a38a9c4ebbe8e70ee0737fbf840d954517098df7ddc634e13b0bbdbb1",
+  "pages": 54,
+  "file_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/pdf/CHRG-118hhrg53022.pdf",
+  "page_url": "https://www.govinfo.gov/app/details/CHRG-118hhrg53022",
+  "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+  "package": "CHRG-118hhrg53022"
+ },
+ {
+  "hearing_id": "house-oversight-2024-11-13",
+  "source_kind": "govinfo-hearing",
+  "file": "CHRG-118hhrg57440.pdf",
+  "path": "congress/CHRG-118hhrg57440.pdf",
+  "bytes": 240102,
+  "sha256": "cc39b05148e5c934b855fa9288ae54fc2cc513830f4cf718ee3e4e2c410e6092",
+  "pages": 52,
+  "file_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/pdf/CHRG-118hhrg57440.pdf",
+  "page_url": "https://www.govinfo.gov/app/details/CHRG-118hhrg57440",
+  "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+  "package": "CHRG-118hhrg57440"
+ },
+ {
+  "hearing_id": "sasc-etc-2024-11-19",
+  "source_kind": "committee-transcript",
+  "file": "sasc-aaro-hearing-transcript-2024-11-19.pdf",
+  "path": "congress/sasc-aaro-hearing-transcript-2024-11-19.pdf",
+  "bytes": 297577,
+  "sha256": "28cdd9290fc3680c9903bc25cfe701635d8fffde1e54110434f056ed69b69365",
+  "pages": 30,
+  "file_url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf",
+  "page_url": null,
+  "publisher": "Senate Armed Services Committee, as posted on armed-services.senate.gov"
+ },
+ {
+  "hearing_id": "house-oversight-2025-09-09",
+  "source_kind": "govinfo-hearing",
+  "file": "CHRG-119hhrg61718.pdf",
+  "path": "congress/CHRG-119hhrg61718.pdf",
+  "bytes": 238604,
+  "sha256": "080cb78ed17de9ceb5e6c0aec515cb3e5f2fba6c36c90c8eb10632bc2b038cf8",
+  "pages": 54,
+  "file_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+  "page_url": "https://www.govinfo.gov/app/details/CHRG-119hhrg61718",
+  "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+  "package": "CHRG-119hhrg61718"
+ }
+]

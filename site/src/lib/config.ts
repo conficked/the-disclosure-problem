@@ -42,6 +42,7 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "cia-ufo": { label: "CIA FOIA reading room: UFOs: Fact or Fiction?", short: "cia ufo", dated: true },
   "dia-aawsap": { label: "DIA FOIA reading room: AAWSAP and AATIP records", short: "dia aawsap", dated: true },
   "fbi-vault": { label: "FBI Vault: the FBI's UFO file (16 parts)", short: "fbi vault" },
+  "congress-hearings": { label: "U.S. congressional hearings on UAP: full transcripts", short: "hearings", dated: true },
   "us-law": { label: "U.S. law: UAP sections of the National Defense Authorization Acts", short: "us law", dated: true },
   "uk-mod": {
     label: "UK National Archives UFO files (Ministry of Defence and Air Ministry)", short: "uk mod", dated: true,

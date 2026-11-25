@@ -25,7 +25,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(13074);
+    expect(all.total).toBe(13080);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);

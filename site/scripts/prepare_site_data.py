@@ -26,6 +26,7 @@ CIA_MEDIA = ROOT / "data" / "site" / "cia_media.json"
 DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
+HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
@@ -418,6 +419,35 @@ def build_bluebook(template):
     return records, media, record_media
 
 
+# One record per hearing transcript (scripts/hearing_transcripts.py), slug transcript-<hearing_id>.
+def build_hearing_transcripts(template, hearings):
+    if not HEARINGS_MEDIA.exists():
+        return [], [], []
+    by_id = {h["hearing_id"]: h for h in hearings}
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(HEARINGS_MEDIA.read_text())):
+        h = by_id[f["hearing_id"]]
+        rid = 360000 + i
+        source = ("the official printed hearing from the U.S. Government Publishing Office"
+                  if f["source_kind"] == "govinfo-hearing"
+                  else f"the committee's posted transcript ({f['publisher']}); GPO has not printed this hearing")
+        records.append({**base, "id": rid, "slug": f"transcript-{f['hearing_id']}",
+                        "record_key": f.get("package") or f"transcript {h['hearing_date']}",
+                        "title": f"Hearing transcript: {h['title']}", "type": "PDF", "agency": "Congress",
+                        "release_date": h["hearing_date"], "incident_date": h["hearing_date"],
+                        "incident_year": int(h["hearing_date"][:4]), "incident_date_status": "ok",
+                        "description": f"Transcript of the {h['hearing_date']} hearing of the {h['body']}, "
+                                       f"{f['pages']} pages. This copy is {source}.",
+                        "official_url": f["page_url"] or f["file_url"], "collection": "congress-hearings"})
+        media.append({"id": rid, "media_key": f"transcript-{f['hearing_id']}", "filename": f["file"], "tranche": None,
+                      "kind": "pdf", "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"],
+                      "path": f["path"], "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": f["source_kind"], "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
 def rows(src, sql):
     cur = src.execute(sql)
     cols = [d[0] for d in cur.description]
@@ -800,6 +830,10 @@ def main():
     docs, doc_links = build_documents(src)
     people = rows(src, "SELECT * FROM people ORDER BY person_id")
     hearings = rows(src, "SELECT * FROM hearings ORDER BY hearing_date")
+    h_records, h_media, h_links = build_hearing_transcripts(records[0], hearings)
+    records += h_records
+    media += h_media
+    record_media += h_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:

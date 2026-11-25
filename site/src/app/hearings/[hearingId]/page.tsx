@@ -5,6 +5,7 @@ import { Ledger } from "@/components/Ledger";
 import { Section } from "@/components/Section";
 import { getDb } from "@/db/client";
 import { getHearing } from "@/lib/queries/hearings";
+import { recordsBySlugs } from "@/lib/queries/records";
 
 type Params = { params: Promise<{ hearingId: string }> };
 
@@ -19,6 +20,7 @@ export default async function HearingPage({ params }: Params) {
   const data = await getHearing(getDb(), hearingId);
   if (!data) notFound();
   const { hearing: h, appearances, claims } = data;
+  const [archived] = await recordsBySlugs(getDb(), [`transcript-${h.hearingId}`]);
   return (
     <main>
       <div className="crumbs dim"><a href="/hearings">hearings</a> / {h.hearingDate}</div>
@@ -29,7 +31,8 @@ export default async function HearingPage({ params }: Params) {
           {h.body ? <tr><th scope="row">body</th><td>{h.body}</td></tr> : null}
           {h.hearingType ? <tr><th scope="row">type</th><td>{h.hearingType.replace(/_/g, " ")}</td></tr> : null}
           {h.officialPageUrl ? <tr><th scope="row">official page</th><td><a href={h.officialPageUrl} rel="noreferrer">{new URL(h.officialPageUrl).host}</a></td></tr> : null}
-          {h.transcriptUrl ? <tr><th scope="row">transcript</th><td><a href={h.transcriptUrl} rel="noreferrer">{new URL(h.transcriptUrl).host}</a></td></tr> : null}
+          {archived ? <tr><th scope="row">transcript</th><td><a href={`/records/${archived.slug}`}>full transcript, archived here</a></td></tr> : null}
+          {h.transcriptUrl ? <tr><th scope="row">{archived ? "official transcript" : "transcript"}</th><td><a href={h.transcriptUrl} rel="noreferrer">{new URL(h.transcriptUrl).host}</a></td></tr> : null}
           {h.videoUrl ? <tr><th scope="row">video</th><td><a href={h.videoUrl} rel="noreferrer">{new URL(h.videoUrl).host}</a></td></tr> : null}
         </tbody>
       </table>
