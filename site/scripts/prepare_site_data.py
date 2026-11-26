@@ -660,8 +660,8 @@ def build_record_links(records, media, record_media):
     for l in csv.DictReader(RECORD_LINKS.open()) if RECORD_LINKS.exists() else []:
         if l["from_slug"] not in slugs or l["to_slug"] not in slugs:
             raise SystemExit(f"record_links.csv names a record that does not exist: {l}")
-        out[(l["from_slug"], l["to_slug"])] = l["relation"]
-        out.setdefault((l["to_slug"], l["from_slug"]), l["relation"])
+        out[(l["from_slug"], l["to_slug"])] = (l["relation"], l.get("assessment") or None)
+        out.setdefault((l["to_slug"], l["from_slug"]), (l["relation"], None))
     hosted = {x["record_id"] for x in record_media}
     admin = defaultdict(list)
     for r in records:
@@ -672,9 +672,9 @@ def build_record_links(records, media, record_media):
         for r in group:
             if r["id"] not in hosted and len(scanned) == 1:
                 s = scanned[0]["slug"]
-                out[(r["slug"], s)] = "the same administrative file, listed twice by the National Archives; that listing has the page scans"
-                out[(s, r["slug"])] = "the same administrative file's other National Archives listing, without scans"
-    return [{"from_slug": a, "to_slug": b, "relation": rel} for (a, b), rel in sorted(out.items())]
+                out[(r["slug"], s)] = ("the same administrative file, listed twice by the National Archives; that listing has the page scans", None)
+                out[(s, r["slug"])] = ("the same administrative file's other National Archives listing, without scans", None)
+    return [{"from_slug": a, "to_slug": b, "relation": rel, "assessment": why} for (a, b), (rel, why) in sorted(out.items())]
 
 
 NARA_HOST = "https://catalog.archives.gov/"

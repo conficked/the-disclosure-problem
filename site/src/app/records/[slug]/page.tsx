@@ -33,6 +33,8 @@ export default async function RecordPage({ params }: Params) {
   const { record: r, media, documents, dvids, claims, summaries, pages, related, prev, next } = data;
   const base = mediaBaseUrl();
   const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
+  const analyses = related.filter((l) => l.assessment);
+  const others = related.filter((l) => !l.assessment);
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
@@ -93,6 +95,18 @@ export default async function RecordPage({ params }: Params) {
             </div>
           );
         })}
+        {analyses.length ? (
+          <div className="analysis">
+            <h3>AARO&apos;s analysis</h3>
+            {analyses.map((l) => (
+              <div key={l.slug} className="analysis-item">
+                <p><a href={`/records/${l.slug}`}>{l.title}</a> <span className="dim">· {l.relation}</span></p>
+                <p>{l.assessment}</p>
+              </div>
+            ))}
+            <p className="dim">summarised from AARO&apos;s own wording; the report gives its data and method.</p>
+          </div>
+        ) : null}
       </Section>
 
       <Section n={2} title="record" id="record">
@@ -149,11 +163,11 @@ export default async function RecordPage({ params }: Params) {
         ) : <p className="dim">no claim on the board cites this record.</p>}
       </Section>
 
-      {related.length ? (
+      {others.length ? (
         <Section n={6} title="related records" id="related">
           <table className="fates related">
             <tbody>
-              {related.map((l) => (
+              {others.map((l) => (
                 <tr key={l.slug}>
                   <td><a href={`/records/${l.slug}`}>{l.title}</a> <span className="dim">· {COLLECTIONS[l.collection ?? ""]?.short ?? "war.gov"}</span></td>
                   <td className="dim">{l.relation}</td>

@@ -141,7 +141,7 @@ export async function getRecord(db: Db, slug: string) {
       ? db.select().from(mediaPages).where(inArray(mediaPages.mediaId, mediaRows.map((m) => m.media.id)))
         .orderBy(asc(mediaPages.mediaId), asc(mediaPages.page))
       : Promise.resolve([]),
-    db.select({ slug: records.slug, title: records.title, collection: records.collection, relation: recordLinks.relation })
+    db.select({ slug: records.slug, title: records.title, collection: records.collection, relation: recordLinks.relation, assessment: recordLinks.assessment })
       .from(recordLinks).innerJoin(records, eq(records.slug, recordLinks.toSlug))
       .where(eq(recordLinks.fromSlug, record.slug)).orderBy(asc(records.title)),
   ]);

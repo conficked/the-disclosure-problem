@@ -62,6 +62,7 @@ CREATE TABLE record_links (
   from_slug TEXT NOT NULL REFERENCES records(slug),
   to_slug TEXT NOT NULL REFERENCES records(slug),
   relation TEXT NOT NULL,
+  assessment TEXT,
   PRIMARY KEY (from_slug, to_slug)
 );
 

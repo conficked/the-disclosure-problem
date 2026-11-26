@@ -54,6 +54,7 @@ export default async function MethodPage() {
             ))}
           </tbody>
         </table>
+        <p>a status rates whether a claim is true, not whether it was said: the linked source already shows who said it. a claim is corroborated or contradicted only by a source other than the person making it, so an interview or a transcript cannot corroborate its own speaker. feelings, opinions, and statements of intent are unfalsifiable; a speaker's account of their own experience, with nothing independent on file, is unverified. the rule applies to every speaker alike, officials included.</p>
         <p>a sworn statement is still a claim. official silence is not corroboration. every claim shows whether its quote is exact or a paraphrase. AI summaries never assign or change a status.</p>
         <p>evidence rows are tagged supports, contradicts, official finding, or context. a claim's evidence state is computed from those rows:</p>
         <table className="fates">

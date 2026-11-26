@@ -57,6 +57,8 @@ export const recordLinks = sqliteTable(
     fromSlug: text("from_slug").notNull(),
     toSlug: text("to_slug").notNull(),
     relation: text("relation").notNull(),
+    // AARO's own conclusion, set on a link from a video to the AARO report that analyses it.
+    assessment: text("assessment"),
   },
   (t) => [primaryKey({ columns: [t.fromSlug, t.toSlug] })],
 );

@@ -103,7 +103,7 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
         {state === "error" ? (
           <p>this document could not be shown here. <a href={src} target="_blank" rel="noreferrer">open it directly</a>.</p>
         ) : state !== "ready" ? (
-          <p className="dim">loading document…</p>
+          <p className="dim">loading document… or <a href={src} target="_blank" rel="noreferrer">open the pdf</a> ({formatBytes(bytes)}) in a new tab.</p>
         ) : null}
         <canvas ref={canvas} role="img" aria-label={`${title}, page ${page}`} hidden={state !== "ready"} className={rendering ? "busy" : ""} />
       </div>

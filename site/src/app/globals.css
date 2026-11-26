@@ -14,7 +14,7 @@
   --bg: #000;
   --ink: #e4e4e0;
   --mid: #9a9a95;
-  --dim: #5c5c58;
+  --dim: #7a7a75;
   --faint: #262624;
   --scope: #7fb37f;
   --scope-dim: #3d5a3d;
@@ -197,6 +197,10 @@ figure { margin: 0; }
 .vtitle { font-size: 13px; line-height: 1.35; overflow-wrap: anywhere; }
 .vcard a:hover .vtitle { text-decoration: underline; text-underline-offset: 3px; }
 .vmeta { color: var(--dim); overflow-wrap: anywhere; }
+.analysis { border-left: 1px solid var(--ink); padding-left: 12px; margin-top: 16px; max-width: 80ch; }
+.analysis h3 { font-size: 13px; margin: 0 0 8px; }
+.analysis-item p { margin: 0 0 4px; }
+.analysis-item { margin-bottom: 12px; }
 .gap-notice { color: var(--ink); border-left: 1px solid var(--ink); padding-left: 12px; font-size: 12px; max-width: 80ch; }
 .ev-group h3 { font: 400 11px/1 var(--mono); color: var(--dim); letter-spacing: .2em; margin: 18px 0 10px; }
 .ev-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 13px; }
