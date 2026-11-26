@@ -161,6 +161,17 @@ def valid_date(y, m, d):
 
 # NARA leaves the item date empty, so the date comes from the title: for FAA reports it is the event date,
 # for other items the document's own date, which is the closest the catalog gives.
+def filename_title(title):
+    """war.gov named some files after the National Archives record group and file id, and published that as the title."""
+    if " " in title or "_" not in title and "-" not in title:
+        return title
+    rg = re.match(r"(\d+)_[^_]+_(.+)", title)
+    if rg:
+        return f"{rg[2].replace('_', ' ')} (Record Group {rg[1]})"
+    head, _, rest = title.partition("_")
+    return f"{head} {rest.replace('-', ' ').replace('_', ' ')}" if rest else title
+
+
 def nara_title_date(title):
     if m := SLASH_DATE.search(title):
         if d := valid_date(m[3], m[1], m[2]):
@@ -1075,6 +1086,9 @@ def main():
     n_records, n_media, n_links = build_nsa_ufo(records[0])
     z_records, z_media, z_links = build_archives_nz(records[0])
     a_records, a_media, a_links = build_aaro(records[0])
+    for r in records:
+        if r["collection"] is None:
+            r["title"] = filename_title(r["title"])
     records += h_records + o_records + n_records + z_records + a_records
     media += h_media + o_media + n_media + z_media + a_media
     record_media += h_links + o_links + n_links + z_links + a_links

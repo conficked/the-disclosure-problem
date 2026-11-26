@@ -15,6 +15,8 @@ import { listReleases } from "@/lib/queries/releases";
 // The featured record is a fresh random pick per visit, so this page must never come from the page cache.
 export const dynamic = "force-dynamic";
 
+const HOME_ROWS = 10;
+
 type FeedItem = { date: string; kind: string; href: string; text: React.ReactNode };
 
 export default async function Home() {
@@ -56,7 +58,12 @@ export default async function Home() {
       <Section n={1} title={`latest release · tranche ${pad2(latest.tranche)} · ${latest.releaseDate}`} id="latest"
         aside={<><a href={`/releases/${latest.tranche}`}>tranche ledger</a> · <a href="/releases">all {releases.length} releases</a></>}>
         {[...byType].map(([type, rows]) => (
-          <RecordLedger key={type} caption={`${type.toLowerCase()} · ${rows.length}`} rows={rows} />
+          <div key={type}>
+            <RecordLedger caption={`${type.toLowerCase()} · ${rows.length}`} rows={rows.slice(0, HOME_ROWS)} />
+            {rows.length > HOME_ROWS ? (
+              <p className="dim"><a href={`/records?tranche=${latest.tranche}&type=${type}`}>see all {rows.length} {type.toLowerCase()} records</a></p>
+            ) : null}
+          </div>
         ))}
         <LedgerNotes />
       </Section>

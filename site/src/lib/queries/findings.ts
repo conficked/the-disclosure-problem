@@ -7,7 +7,7 @@ export async function listFindings(db: Db) {
   return db.select({
     findingId: officialFindings.findingId, title: officialFindings.title, issuingBody: officialFindings.issuingBody,
     documentDate: officialFindings.documentDate, documentType: officialFindings.documentType,
-    nClaims: sql<number>`(SELECT count(DISTINCT claim_id) FROM claim_evidence WHERE source_url = ${officialFindings.sourceUrl})`,
+    nClaims: sql<number>`(SELECT count(DISTINCT ce.claim_id) FROM claim_evidence ce WHERE ce.source_url = official_findings.source_url)`,
   }).from(officialFindings).orderBy(desc(officialFindings.documentDate));
 }
 

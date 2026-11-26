@@ -31,8 +31,12 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   };
   const [result, facets, releases] = await Promise.all([listRecords(db, filters), recordFacets(db), listReleases(db)]);
   const decades = new Map<number, number>();
+  let undated = 0;
   for (const y of facets.years) {
-    if (y.value == null) continue;
+    if (y.value == null) {
+      undated += y.n;
+      continue;
+    }
     const d = Math.floor(y.value / 10) * 10;
     decades.set(d, (decades.get(d) ?? 0) + y.n);
   }
@@ -47,7 +51,7 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
         main={[
           { name: "collection", label: "collection", options: facets.collections.map((c) => ({ value: c.value!, label: COLLECTIONS[c.value!]?.short ?? c.value!, n: c.n })) },
           { name: "type", label: "type", options: facets.types.map((t) => ({ value: t.value!, label: t.value!.toLowerCase(), n: t.n })) },
-          { name: "decade", label: "incident", cap: 99, options: [...decades].sort((a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n })) },
+          { name: "decade", label: "incident", cap: 99, options: [...[...decades].sort((a, b) => a[0] - b[0]).map(([d, n]) => ({ value: d, label: `${d}s`, n })), ...(undated ? [{ value: 0, label: "undated", n: undated }] : [])] },
         ]}
         more={[
           { name: "tranche", label: "tranche", cap: 99, options: [...releases].reverse().map((r) => ({ value: r.tranche, label: pad2(r.tranche), n: r.recordCount })) },

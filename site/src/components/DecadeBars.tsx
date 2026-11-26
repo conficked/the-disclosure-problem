@@ -26,7 +26,7 @@ export function DecadeBars({ decades, undated, width = 16 }: {
         {decades.map((d, i) => (
           <a className="row" key={d.decade} href={`/records?decade=${d.decade}&sort=incident`}>{cells[i]}</a>
         ))}
-        <span className="row dim">{cells[decades.length]}</span>
+        <a className="row dim" href="/records?decade=0">{cells[decades.length]}</a>
       </pre>
       <p className="decades-note">
         {formatCount(total)} records, by when the incident happened, not when it was released. pick a decade to list it.

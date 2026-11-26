@@ -51,7 +51,9 @@ function where(f: RecordFilters): SQL | undefined {
   if (f.agency) parts.push(eq(records.agency, f.agency));
   if (f.type) parts.push(eq(records.type, f.type));
   if (f.year != null) parts.push(eq(records.incidentYear, f.year));
-  if (f.decade != null) parts.push(between(records.incidentYear, f.decade, f.decade + 9));
+  // decade 0 stands for "undated": no record's incident falls in the years 0–9.
+  if (f.decade === 0) parts.push(isNull(records.incidentYear));
+  else if (f.decade != null) parts.push(between(records.incidentYear, f.decade, f.decade + 9));
   if (f.redacted != null) parts.push(eq(records.redacted, f.redacted ? 1 : 0));
   if (f.featured != null) parts.push(eq(records.featured, f.featured ? 1 : 0));
   if (f.hostedMedia != null) parts.push(f.hostedMedia ? hostedMedia : sql`NOT ${hostedMedia} AND ${missingMedia}`);
