@@ -893,7 +893,11 @@ def build_documents(src):
     return docs, links
 
 
-def build_claim_derived(claims, evidence, records):
+def url_key(u):
+    return re.sub(r"^https?://(www\.)?", "", (u or "").strip()).rstrip("/").lower()
+
+
+def build_claim_derived(claims, evidence, records, media, record_media):
     counts = defaultdict(Counter)
     for e in evidence:
         counts[e["claim_id"]][e["relationship"]] += 1
@@ -926,6 +930,22 @@ def build_claim_derived(claims, evidence, records):
                 unresolved.append((c["claim_id"], key))
     if unresolved:
         raise SystemExit(f"unresolved related_record_ids: {unresolved}")
+    # A claim also cites every record whose official copy is one of its sources. URLs shared by more
+    # than two records are index pages (e.g. aaro.mil/Resources), not a document, so they link nothing.
+    slug_by_id = {r["id"]: r["slug"] for r in records}
+    media_url = {m["id"]: m["official_url"] for m in media}
+    by_url = defaultdict(set)
+    for r in records:
+        if r["official_url"]:
+            by_url[url_key(r["official_url"])].add(r["slug"])
+    for rm in record_media:
+        if media_url.get(rm["media_id"]):
+            by_url[url_key(media_url[rm["media_id"]])].add(slug_by_id[rm["record_id"]])
+    cited = [(c["claim_id"], c["primary_source_url"]) for c in claims] + [(e["claim_id"], e["source_url"]) for e in evidence]
+    for cid, u in cited:
+        slugs = by_url.get(url_key(u), ())
+        if u and len(slugs) <= 2:
+            claim_records += [{"claim_id": cid, "record_slug": sl} for sl in sorted(slugs)]
     seen, unique = set(), []
     for cr in claim_records:
         if (cr["claim_id"], cr["record_slug"]) not in seen:
@@ -1107,7 +1127,7 @@ def main():
                           "author_affiliation, created_at, text, lang, conversation_id, referenced_post_ids, "
                           "public_metrics_json, has_media, archive_url, captured_at, notes "
                           "FROM x_sources ORDER BY post_id")
-    claim_stats, claim_records = build_claim_derived(claims, evidence, records)
+    claim_stats, claim_records = build_claim_derived(claims, evidence, records, media, record_media)
     releases = build_releases(records, media)
     search = (build_search(records, docs, doc_links, claims, findings, people, hearings) + nara_search
               + build_ocr_search(records, media, record_media))
