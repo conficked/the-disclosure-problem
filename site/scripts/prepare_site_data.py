@@ -598,11 +598,14 @@ def build_aaro(template):
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     for i, v in enumerate(json.loads(AARO_VIDEOS.read_text()) if AARO_VIDEOS.exists() else []):
         rid, hosted = 396000 + i, bool(v.get("sha256"))
-        date = v["date"] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v["date"] or "") else None
+        # DVIDS fills unknown parts of "date taken" with 01, and repeats the posting date when it has none.
+        taken = v.get("date_taken") if v.get("date_taken") != v.get("date_posted") else None
+        date = taken and (taken[:4] if taken[5:] == "01-01" else taken[:7] if taken[8:] == "01" else taken)
         records.append({**base, "id": rid, "slug": f"aaro-video-{v['dvids_id']}", "record_key": f"DVIDS {v['dvids_id']}",
                         "title": v["title"], "type": "VID", "agency": AARO,
+                        "release_date": v.get("date_posted"),
                         "incident_date": date, "incident_year": int(date[:4]) if date else None,
-                        "incident_date_status": "ok" if date else "none",
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
                         "description": f"{v['description']} Published by AARO on DVIDS and listed on aaro.mil "
                                        f"({section(v['listed_on'])}).",
                         "official_url": v["page_url"], "thumbnail_url": v["thumbnail"], "image_alt": v["title"],
@@ -614,6 +617,28 @@ def build_aaro(template):
                       "notes": None if hosted else "larger than the 300 MiB upload limit; not copied yet", "duration_s": v.get("duration_s")})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
+
+
+# A finding whose source document is hosted here links to that record. Matched on the official file URL;
+# two need naming: the HRR is held as the National Archives' copy, and the Starlink row cites aaro.mil's home page.
+FINDING_RECORDS = {"aaro-hr2-vol1-2024": "nara-330uap000005-released",
+                   "aaro-starlink-flaring": "aaro-satellite-flaring-paper-508-final-04222025"}
+
+
+def link_findings(findings, records, media, record_media):
+    slug_by_id = {r["id"]: r["slug"] for r in records}
+    media_by_id = {m["id"]: m for m in media}
+    by_url = {}
+    for l in sorted(record_media, key=lambda l: l["role"] != "primary"):
+        m = media_by_id[l["media_id"]]
+        if m["official_url"] and m["status"] == "hosted":
+            by_url.setdefault(m["official_url"].lower(), slug_by_id[l["record_id"]])
+    slugs = set(slug_by_id.values())
+    for f in findings:
+        slug = FINDING_RECORDS.get(f["finding_id"]) or by_url.get((f["source_url"] or "").lower())
+        if slug and slug not in slugs:
+            raise SystemExit(f"finding {f['finding_id']} names a record that does not exist: {slug}")
+        f["record_slug"] = slug
 
 
 # record_links.csv is hand-checked; the Blue Book administrative series also lists 52 files twice, once
@@ -1057,6 +1082,7 @@ def main():
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
         f["notes"] = norm(LOCAL_SAVE_NOTE.sub("", f["notes"])) if f["notes"] else None
+    link_findings(findings, records, media, record_media)
     agency_reports = rows(src, "SELECT id, title, agency, url, bytes, sha256, pdf_pages, text_excerpt, "
                                "fetched_at FROM agency_reports ORDER BY id")
     aaro = rows(src, "SELECT id, title, url, area, bytes, sha256, pdf_pages, text_excerpt, fetched_at "

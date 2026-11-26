@@ -1,6 +1,6 @@
 import { asc, desc, eq, sql } from "drizzle-orm";
 import type { Db } from "@/db/client";
-import { aaroDocuments, agencyReports, claimEvidence, officialFindings } from "@/db/schema";
+import { aaroDocuments, agencyReports, claimEvidence, officialFindings, records } from "@/db/schema";
 import { claimsByIds } from "./claims";
 
 export async function listFindings(db: Db) {
@@ -21,7 +21,7 @@ export async function getFinding(db: Db, findingId: string) {
   const [finding] = await db.select().from(officialFindings).where(eq(officialFindings.findingId, findingId));
   if (!finding) return null;
   const pointer = parsePointer(finding.relatedExisting);
-  const [evidence, related] = await Promise.all([
+  const [evidence, related, hosted] = await Promise.all([
     db.select({ claimId: claimEvidence.claimId, relationship: claimEvidence.relationship, excerpt: claimEvidence.excerpt })
       .from(claimEvidence).where(eq(claimEvidence.sourceUrl, finding.sourceUrl)).orderBy(asc(claimEvidence.claimId)),
     pointer?.table === "agency_reports"
@@ -31,12 +31,16 @@ export async function getFinding(db: Db, findingId: string) {
         ? db.select({ id: aaroDocuments.id, title: aaroDocuments.title, url: aaroDocuments.url, pdfPages: aaroDocuments.pdfPages })
           .from(aaroDocuments).where(eq(aaroDocuments.id, pointer.id))
         : Promise.resolve([]),
+    finding.recordSlug
+      ? db.select({ slug: records.slug, title: records.title }).from(records).where(eq(records.slug, finding.recordSlug))
+      : Promise.resolve([]),
   ]);
   const claimList = await claimsByIds(db, [...new Set(evidence.map((e) => e.claimId))]);
   const relationshipByClaim = new Map(evidence.map((e) => [e.claimId, e.relationship]));
   return {
     finding,
     relatedDocument: related[0] ? { ...related[0], table: pointer!.table } : null,
+    hostedRecord: hosted[0] ?? null,
     claims: claimList.map((c) => ({ ...c, relationship: relationshipByClaim.get(c.claimId) ?? null })),
   };
 }

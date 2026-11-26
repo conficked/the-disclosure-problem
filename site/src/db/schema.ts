@@ -164,6 +164,7 @@ export const officialFindings = sqliteTable("official_findings", {
   documentType: text("document_type"),
   summary: text("summary"),
   relatedExisting: text("related_existing"),
+  recordSlug: text("record_slug"),
   notes: text("notes"),
   addedAt: text("added_at"),
 });

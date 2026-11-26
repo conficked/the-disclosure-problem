@@ -155,6 +155,7 @@ CREATE TABLE official_findings (
   document_type TEXT,
   summary TEXT,
   related_existing TEXT,
+  record_slug TEXT, -- the site's own copy of the source document, when it has one
   notes TEXT,
   added_at TEXT
 );

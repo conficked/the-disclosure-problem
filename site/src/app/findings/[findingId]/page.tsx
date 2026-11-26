@@ -18,7 +18,7 @@ export default async function FindingPage({ params }: Params) {
   const { findingId } = await params;
   const data = await getFinding(getDb(), findingId);
   if (!data) notFound();
-  const { finding: f, relatedDocument, claims } = data;
+  const { finding: f, relatedDocument, hostedRecord, claims } = data;
   return (
     <main>
       <div className="crumbs dim"><a href="/findings">findings</a> / {f.documentDate ?? "undated"}</div>
@@ -29,7 +29,9 @@ export default async function FindingPage({ params }: Params) {
           <tr><th scope="row">date</th><td>{f.documentDate ?? "undated"}</td></tr>
           {f.documentType ? <tr><th scope="row">type</th><td>{f.documentType.replace(/_/g, " ")}</td></tr> : null}
           <tr><th scope="row">source</th><td><a href={f.sourceUrl} rel="noreferrer">{new URL(f.sourceUrl).host}</a></td></tr>
-          {relatedDocument ? (
+          {hostedRecord ? (
+            <tr><th scope="row">copy here</th><td><a href={`/records/${hostedRecord.slug}`}>{hostedRecord.title}</a>{relatedDocument?.pdfPages ? <span className="dim"> · {relatedDocument.pdfPages} pages</span> : null}</td></tr>
+          ) : relatedDocument ? (
             <tr><th scope="row">document</th><td>{relatedDocument.url ? <a href={relatedDocument.url} rel="noreferrer">{relatedDocument.title}</a> : relatedDocument.title}{relatedDocument.pdfPages ? <span className="dim"> · {relatedDocument.pdfPages} pages</span> : null}</td></tr>
           ) : null}
         </tbody>

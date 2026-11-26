@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copy the AARO videos listed on aaro.mil from DVIDS (the Defense Department's media service) to R2.
 
---meta reads each DVIDS video page for its title, description, date, thumbnail and MP4 link, and the MP4's
+--meta reads each DVIDS video page for its title, description, dates taken and posted, thumbnail and MP4 link, and the MP4's
 size, into site/data/site/aaro_videos.json. --fetch downloads the MP4s in batches of at most 1 GB, uploads
 each to R2 under aaro/, checks the size, and deletes the local copy. usage: aaro_videos.py --meta | --fetch
 """
@@ -38,12 +38,14 @@ def meta():
             page, url = r.read().decode("utf-8", "ignore"), r.url
         og = {k: html.unescape(v).strip() for k, v in re.findall(r'<meta property="og:([a-z:]+)" content="([^"]*)"', page)}
         mp4s = sorted(set(re.findall(r'https://d34w7g4gy10iej\.cloudfront\.net/video/[^"\'\s]+\.mp4', page)))
-        date = re.search(r'"uploadDate"\s*:\s*"(\d{4}-\d{2}-\d{2})', page) or re.search(r'Date Taken:\s*</[^>]+>\s*<[^>]+>\s*([0-9.]+)', page)
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page))
+        dates = {k: re.search(rf"Date {k}: (\d\d)\.(\d\d)\.(\d{{4}})", text) for k in ("Taken", "Posted")}
+        dates = {k: m and f"{m.group(3)}-{m.group(1)}-{m.group(2)}" for k, m in dates.items()}
         with get(mp4s[0], "HEAD") as h:
             size = int(h.headers["Content-Length"])
         out.append({"dvids_id": m.group(1), "page_url": url, "title": og.get("title") or e["title"],
                     "description": og.get("description"), "thumbnail": og.get("image"), "mp4_url": mp4s[0],
-                    "mp4_candidates": mp4s, "bytes": size, "date": date.group(1) if date else None,
+                    "mp4_candidates": mp4s, "bytes": size, "date_taken": dates["Taken"], "date_posted": dates["Posted"],
                     "listed_on": e["listed_on"]})
         print(m.group(1), size, out[-1]["title"], flush=True)
         time.sleep(2)

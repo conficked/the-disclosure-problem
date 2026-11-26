@@ -10,11 +10,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2504/DOD_110956846/DOD_110956846.mp4"
   ],
   "bytes": 382335761,
-  "date": "10.01.2017",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "bcc1e5ec01547553037d3cced3348df48796aebcb37107a513da4d31ec4d60ab",
   "path": "aaro/960331.mp4",
-  "duration_s": 1048
+  "duration_s": 1048,
+  "date_taken": "2017-10-01",
+  "date_posted": "2025-04-29"
  },
  {
   "dvids_id": "944201",
@@ -27,11 +28,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2411/DOD_110692791/DOD_110692791.mp4"
   ],
   "bytes": 89597353,
-  "date": "12.01.2018",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "e5c9b1f48fa4422e806aee1708c7a8a9a7b2018ebb8f467f6de75b4bd12cb54d",
   "path": "aaro/944201.mp4",
-  "duration_s": 741
+  "duration_s": 741,
+  "date_taken": "2018-12-01",
+  "date_posted": "2024-11-19"
  },
  {
   "dvids_id": "944204",
@@ -44,11 +46,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2411/DOD_110692805/DOD_110692805-1920x1080-9000k.mp4"
   ],
   "bytes": 154997462,
-  "date": "04.26.2013",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "91d5622531990ae91095638c9acad6c21e210146514a66bd250fdafea1543d3a",
   "path": "aaro/944204.mp4",
-  "duration_s": 235
+  "duration_s": 235,
+  "date_taken": "2013-04-26",
+  "date_posted": "2024-11-19"
  },
  {
   "dvids_id": "955936",
@@ -61,11 +64,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110874616/DOD_110874616.mp4"
   ],
   "bytes": 67448523,
-  "date": "03.20.2025",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "e287924f71799037a811ab73b46fd08fa4ebfdb9e0da9728828d165075cbb9c6",
   "path": "aaro/955936.mp4",
-  "duration_s": 212
+  "duration_s": 212,
+  "date_taken": "2025-03-20",
+  "date_posted": "2025-03-20"
  },
  {
   "dvids_id": "956683",
@@ -78,11 +82,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110886776/DOD_110886776.mp4"
   ],
   "bytes": 43033179,
-  "date": "11.01.2016",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "33ca85e10aeb1b0afe3a5efd7d5ba476213d65d0fc433d108884f2090b4e0e0b",
   "path": "aaro/956683.mp4",
-  "duration_s": 34
+  "duration_s": 34,
+  "date_taken": "2016-11-01",
+  "date_posted": "2025-03-26"
  },
  {
   "dvids_id": "885193",
@@ -95,11 +100,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2305/DOD_109670991/DOD_109670991.mp4"
   ],
   "bytes": 65256285,
-  "date": "05.31.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "bea5b8c45a849daa2bce16acacee7314e0ce1dcc77ab24a391299da8f7d5cbe0",
   "path": "aaro/885193.mp4",
-  "duration_s": 232
+  "duration_s": 232,
+  "date_taken": "2023-05-31",
+  "date_posted": "2023-05-31"
  },
  {
   "dvids_id": "880270",
@@ -112,11 +118,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2304/DOD_109584436/DOD_109584436.mp4"
   ],
   "bytes": 1974967,
-  "date": "01.15.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "1726dbccc2d0f9102cf5183db3ea8baa7e46636ed9b4289eb1c2f8373a133ff7",
   "path": "aaro/880270.mp4",
-  "duration_s": 10
+  "duration_s": 10,
+  "date_taken": "2023-01-15",
+  "date_posted": "2023-04-19"
  },
  {
   "dvids_id": "880271",
@@ -129,11 +136,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2304/DOD_109584439/DOD_109584439.mp4"
   ],
   "bytes": 91775340,
-  "date": "01.15.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
   "sha256": "ce88c721034bf78d25cc00f0003e2bd1c1f84a58212c02c40f7a6b62cd9b3e0f",
   "path": "aaro/880271.mp4",
-  "duration_s": 130
+  "duration_s": 130,
+  "date_taken": "2023-01-15",
+  "date_posted": "2023-04-19"
  },
  {
   "dvids_id": "992262",
@@ -146,11 +154,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2601/DOD_111469070/DOD_111469070.mp4"
   ],
   "bytes": 24698515,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "31a997498086562fe3f43f97232ae2ae23e1c72a706e5b77c6a21964bb71833c",
   "path": "aaro/992262.mp4",
-  "duration_s": 21
+  "duration_s": 21,
+  "date_taken": "2022-01-01",
+  "date_posted": "2026-01-06"
  },
  {
   "dvids_id": "992261",
@@ -163,11 +172,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2601/DOD_111469069/DOD_111469069.mp4"
   ],
   "bytes": 97044542,
-  "date": "01.01.2021",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "6b686fc10bf648a3d9a84529c5152c157876ee9a1f00fc9b65d1589d9dc5e13c",
   "path": "aaro/992261.mp4",
-  "duration_s": 128
+  "duration_s": 128,
+  "date_taken": "2021-01-01",
+  "date_posted": "2026-01-06"
  },
  {
   "dvids_id": "989430",
@@ -180,11 +190,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111426410/DOD_111426410.mp4"
   ],
   "bytes": 5831141,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "319b5f2be562311808f0a61ff38680570e8bc4ed282da0308bb0586082d5ea51",
   "path": "aaro/989430.mp4",
-  "duration_s": 13
+  "duration_s": 13,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-12-09"
  },
  {
   "dvids_id": "989429",
@@ -197,11 +208,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111426407/DOD_111426407.mp4"
   ],
   "bytes": 52378751,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "9b671c5267c7e4035d87f34c6b57efe2cf7b20fdfcb14e14a91bc85d6a3467bd",
   "path": "aaro/989429.mp4",
-  "duration_s": 44
+  "duration_s": 44,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-12-09"
  },
  {
   "dvids_id": "989428",
@@ -214,11 +226,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111426396/DOD_111426396.mp4"
   ],
   "bytes": 69596265,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "9ad12b5f7fe91f7f50501999ebdcb274c7fe9cb27a5ee0747c6837dd79569b04",
   "path": "aaro/989428.mp4",
-  "duration_s": 56
+  "duration_s": 56,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-12-09"
  },
  {
   "dvids_id": "988676",
@@ -231,11 +244,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111415223/DOD_111415223.mp4"
   ],
   "bytes": 318422373,
-  "date": "01.01.2024",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "c0d1e47d6911270cb2e34b9c3b6c247130505e84b797c4a2a36cbec59cbf57ba",
   "path": "aaro/988676.mp4",
-  "duration_s": 631
+  "duration_s": 631,
+  "date_taken": "2024-01-01",
+  "date_posted": "2025-12-04"
  },
  {
   "dvids_id": "988675",
@@ -248,11 +262,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111415215/DOD_111415215.mp4"
   ],
   "bytes": 11458325,
-  "date": "01.01.2024",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "7228fbb1fa1477356c0a03892a124b8a135abc7b4fcca1d9a79305c350d1d230",
   "path": "aaro/988675.mp4",
-  "duration_s": 31
+  "duration_s": 31,
+  "date_taken": "2024-01-01",
+  "date_posted": "2025-12-04"
  },
  {
   "dvids_id": "988673",
@@ -265,11 +280,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111415209/DOD_111415209.mp4"
   ],
   "bytes": 27156067,
-  "date": "01.01.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "46feabb6b4474f56677384c3f49b99522c81f3d5777fc8140a1eb2a21cad611c",
   "path": "aaro/988673.mp4",
-  "duration_s": 25
+  "duration_s": 25,
+  "date_taken": "2023-01-01",
+  "date_posted": "2025-12-04"
  },
  {
   "dvids_id": "976937",
@@ -282,11 +298,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111294469/DOD_111294469.mp4"
   ],
   "bytes": 473428768,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "080c71477c0494b2433f77c5d9909a67a3556561ae4f9de3b0faf5ed0559459b",
   "path": "aaro/976937.mp4",
-  "duration_s": 477
+  "duration_s": 477,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-15"
  },
  {
   "dvids_id": "977840",
@@ -299,11 +316,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111311872/DOD_111311872.mp4"
   ],
   "bytes": 18247122,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "2dd3fbfe07dad868fe8b4200a8f18d16295a2828c61160aba84167109d5af3ec",
   "path": "aaro/977840.mp4",
-  "duration_s": 20
+  "duration_s": 20,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-22"
  },
  {
   "dvids_id": "977839",
@@ -316,11 +334,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111311867/DOD_111311867.mp4"
   ],
   "bytes": 27497621,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "0be357f3bee783e08e8f22baeb2d0a60ca1d18bf52ce32316c960b8f99ae0663",
   "path": "aaro/977839.mp4",
-  "duration_s": 82
+  "duration_s": 82,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-22"
  },
  {
   "dvids_id": "977838",
@@ -333,11 +352,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111311861/DOD_111311861.mp4"
   ],
   "bytes": 2153222,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "275e40c096123c5da61fe5ee50cea1b9a76c476630f6dbe8503ed9691af8680f",
   "path": "aaro/977838.mp4",
-  "duration_s": 6
+  "duration_s": 6,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-22"
  },
  {
   "dvids_id": "977837",
@@ -350,11 +370,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111311856/DOD_111311856.mp4"
   ],
   "bytes": 25954540,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "a4a7c7815bedeb4cc03771742c86cdd6b2ca336bcfc4bb4a4bd8cdfe7eda77bc",
   "path": "aaro/977837.mp4",
-  "duration_s": 21
+  "duration_s": 21,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-22"
  },
  {
   "dvids_id": "977834",
@@ -367,11 +388,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111311850/DOD_111311850.mp4"
   ],
   "bytes": 39105338,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "a2c0b426e16c61d3e301d282c31196bd00b2e41929486097a02a246430e28487",
   "path": "aaro/977834.mp4",
-  "duration_s": 33
+  "duration_s": 33,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-22"
  },
  {
   "dvids_id": "977221",
@@ -384,11 +406,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111300649/DOD_111300649.mp4"
   ],
   "bytes": 40390487,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "ce26576240139e57088b4b68dd6f127fb8288b2a0047b0e01dc68fc0c85f0867",
   "path": "aaro/977221.mp4",
-  "duration_s": 32
+  "duration_s": 32,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-09-17"
  },
  {
   "dvids_id": "973055",
@@ -401,11 +424,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111217027/DOD_111217027.mp4"
   ],
   "bytes": 306851465,
-  "date": "01.01.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "de4b2f16ca4153e4e977c7295b30368bc5aae2ecf83f21ffabc3356700e6d722",
   "path": "aaro/973055.mp4",
-  "duration_s": 298
+  "duration_s": 298,
+  "date_taken": "2023-01-01",
+  "date_posted": "2025-08-07"
  },
  {
   "dvids_id": "973048",
@@ -418,11 +442,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111216951/DOD_111216951.mp4"
   ],
   "bytes": 7985309,
-  "date": "01.01.2024",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "50c2885fb4b30cb77b5ed92f0f7d04334b1fc8c41ab76afad36aee694e36352c",
   "path": "aaro/973048.mp4",
-  "duration_s": 79
+  "duration_s": 79,
+  "date_taken": "2024-01-01",
+  "date_posted": "2025-08-07"
  },
  {
   "dvids_id": "973045",
@@ -435,11 +460,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111216897/DOD_111216897.mp4"
   ],
   "bytes": 40105014,
-  "date": "01.01.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "3d59e75cde0d70c8e0772ab68e35f81d86d28b12aaf0d20b7537528c4776bb98",
   "path": "aaro/973045.mp4",
-  "duration_s": 32
+  "duration_s": 32,
+  "date_taken": "2022-01-01",
+  "date_posted": "2025-08-07"
  },
  {
   "dvids_id": "964843",
@@ -452,11 +478,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2506/DOD_111038535/DOD_111038535.mp4"
   ],
   "bytes": 118420428,
-  "date": "10.31.2024",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "79e5abf8587da136d6cc4acf7bcafb32dd5d58ff648067748cada4e35896dd6e",
   "path": "aaro/964843.mp4",
-  "duration_s": 96
+  "duration_s": 96,
+  "date_taken": "2024-10-31",
+  "date_posted": "2025-06-02"
  },
  {
   "dvids_id": "962722",
@@ -469,11 +496,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2505/DOD_110999231/DOD_110999231.mp4"
   ],
   "bytes": 47189528,
-  "date": "05.16.2024",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "e9cf67e2cb055e900253a6072d540303d231ba451413408b56e8288f0ebaa3bc",
   "path": "aaro/962722.mp4",
-  "duration_s": 402
+  "duration_s": 402,
+  "date_taken": "2024-05-16",
+  "date_posted": "2025-05-16"
  },
  {
   "dvids_id": "961723",
@@ -486,11 +514,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2505/DOD_110982722/DOD_110982722.mp4"
   ],
   "bytes": 152828771,
-  "date": "05.09.2023",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "52b0eac541fb69bb5a7f77651cb1a1cc1631c31de93f6421f87d1cd664fa2846",
   "path": "aaro/961723.mp4",
-  "duration_s": 495
+  "duration_s": 495,
+  "date_taken": "2023-05-09",
+  "date_posted": "2025-05-09"
  },
  {
   "dvids_id": "880273",
@@ -503,11 +532,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2304/DOD_109584445/DOD_109584445.mp4"
   ],
   "bytes": 8673254,
-  "date": "07.12.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "030f45a791b5e8d3fe2c28c96fd65dbd5fc318fcd390493061d426f8296fecba",
   "path": "aaro/880273.mp4",
-  "duration_s": 25
+  "duration_s": 25,
+  "date_taken": "2022-07-12",
+  "date_posted": "2023-04-19"
  },
  {
   "dvids_id": "843620",
@@ -520,11 +550,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2205/DOD_108981629/DOD_108981629.mp4"
   ],
   "bytes": 1512357,
-  "date": "05.17.2022",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "52a2c050524d34b28a6b1b62f02f33d7049182ee96305b28d6c97f2c00e20758",
   "path": "aaro/843620.mp4",
-  "duration_s": 10
+  "duration_s": 10,
+  "date_taken": "2022-05-17",
+  "date_posted": "2022-05-17"
  },
  {
   "dvids_id": "955825",
@@ -537,11 +568,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110872545/DOD_110872545-1920x1080-9000k.mp4"
   ],
   "bytes": 29258870,
-  "date": "11.01.2004",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "f90d1bad6b620b2d1bb8eae8dc3b81b7baf9034f21ecd8a015885d090c860e93",
   "path": "aaro/955825.mp4",
-  "duration_s": 76
+  "duration_s": 76,
+  "date_taken": "2004-11-01",
+  "date_posted": "2025-03-19"
  },
  {
   "dvids_id": "956955",
@@ -554,11 +586,12 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110891172/DOD_110891172.mp4"
   ],
   "bytes": 28531994,
-  "date": "01.01.2015",
   "listed_on": "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
   "sha256": "3268896e14d2022ce9d39d97bf47a2a08f218618c15f269757cc2faecd1a80b8",
   "path": "aaro/956955.mp4",
-  "duration_s": 34
+  "duration_s": 34,
+  "date_taken": "2015-01-01",
+  "date_posted": "2025-03-31"
  },
  {
   "dvids_id": "950338",
@@ -571,10 +604,11 @@
    "https://d34w7g4gy10iej.cloudfront.net/video/2501/DOD_110779879/DOD_110779879.mp4"
   ],
   "bytes": 35196812,
-  "date": "01.23.2025",
   "listed_on": "https://www.aaro.mil/UAP-Records/",
   "sha256": "b1fdfe7aa55865574c617eace967dc57686c61d6840eb6469c25ddd3966e37fd",
   "path": "aaro/950338.mp4",
-  "duration_s": 63
+  "duration_s": 63,
+  "date_taken": "2025-01-23",
+  "date_posted": "2025-01-23"
  }
 ]
