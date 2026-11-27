@@ -1,0 +1,102 @@
+[
+ {
+  "id": "nimitz-2004",
+  "title": "Nimitz \"Tic Tac\" (FLIR1)",
+  "date": "2004-11",
+  "place": "Pacific Ocean, off Southern California",
+  "summary": "Navy pilots from the USS Nimitz carrier strike group reported a white, Tic Tac-shaped object during a training exercise. A later crew recorded the FLIR1 infrared video. The Department of Defense formally released the video on April 27, 2020.",
+  "records": ["flir1", "aaro-video-955825"],
+  "findings": ["dod-navy-video-release-2020-04-27"],
+  "hearings": ["house-oversight-2023-07-26"]
+ },
+ {
+  "id": "gofast-2015",
+  "title": "GoFast",
+  "date": "2015-01",
+  "place": "Atlantic Ocean, off the coast of Florida",
+  "summary": "A Navy F/A-18F's infrared sensor recorded an object that appeared to move at high speed close to the ocean's surface. The Department of Defense formally released the video on April 27, 2020.",
+  "records": ["gofast", "aaro-video-956683", "aaro-gofast-case-resolution-card-methodology-final", "aaro-sasc-aaro-open-hearing-case-slides-19nov2024"],
+  "findings": ["dod-navy-video-release-2020-04-27", "aaro-gofast-resolution"],
+  "hearings": ["sasc-etc-2024-11-19"]
+ },
+ {
+  "id": "gimbal-2015",
+  "title": "GIMBAL",
+  "date": "2015",
+  "place": "Atlantic Ocean, off the U.S. East Coast",
+  "summary": "Infrared targeting-pod video from a Navy F/A-18 with the USS Theodore Roosevelt carrier strike group, showing an object that appears to rotate. The Department of Defense formally released the video on April 27, 2020.",
+  "records": ["gimbal", "aaro-video-956955"],
+  "findings": ["dod-navy-video-release-2020-04-27"],
+  "hearings": []
+ },
+ {
+  "id": "puerto-rico-2013",
+  "title": "Puerto Rico (Aguadilla)",
+  "date": "2013-04-26",
+  "place": "Over Rafael Hernández Airport, Aguadilla, Puerto Rico",
+  "summary": "A U.S. Customs and Border Protection aircraft recorded infrared video of an object that appeared to travel at high speed, split into two, and enter and leave the water.",
+  "records": ["aaro-video-944204", "aaro-video-955936", "aaro-puerto-rico-uap-case-resolution", "aaro-sasc-aaro-open-hearing-case-slides-19nov2024"],
+  "findings": ["aaro-puerto-rico-resolution"],
+  "hearings": ["sasc-etc-2024-11-19"]
+ },
+ {
+  "id": "mt-etna-2018",
+  "title": "Mt. Etna",
+  "date": "2018-12",
+  "place": "Mediterranean Sea, south of Sicily",
+  "summary": "A shortwave infrared camera on a U.S. military drone filmed an eruption of Mt. Etna. For about four and a half minutes, a round object appears to move at high speed and pass through the eruption's plume.",
+  "records": ["aaro-video-944201", "aaro-mt-etna-object", "aaro-sasc-aaro-open-hearing-case-slides-19nov2024"],
+  "findings": ["aaro-mt-etna-resolution"],
+  "hearings": ["sasc-etc-2024-11-19"]
+ },
+ {
+  "id": "al-taqaddum-2017",
+  "title": "Al Taqaddum",
+  "date": "2017-10-23",
+  "place": "Near Al Taqaddum Air Base, Iraq",
+  "summary": "An infrared sensor on a force-protection aerostat recorded 17 minutes of video of an abnormally shaped object near the air base.",
+  "records": ["aaro-video-960331", "aaro-al-taqaddam-case-resolution-final"],
+  "findings": ["aaro-al-taqaddum-resolution"],
+  "hearings": []
+ },
+ {
+  "id": "western-us-2021",
+  "title": "Western United States",
+  "date": "2021",
+  "place": "Military airspace in the western United States",
+  "summary": "Military personnel reported five equidistant lights moving at a steady pace, which they believed could be an incursion into restricted airspace.",
+  "records": ["aaro-video-885193", "aaro-case-resolution-of-western-united-states-uap-508-02262024"],
+  "findings": ["aaro-western-us-resolution"],
+  "hearings": []
+ },
+ {
+  "id": "atmospheric-wakes",
+  "title": "Atmospheric wakes (South Asian objects)",
+  "date": null,
+  "place": "South Asia",
+  "summary": "Drone operators reported objects that appeared to leave a wake behind them, suggesting unusual propulsion. AARO's director showed two of the videos at a Senate hearing on April 19, 2023.",
+  "records": ["aaro-video-880270", "aaro-video-880271", "aaro-case-resolution-of-atmospheric-wakes-508-02262024"],
+  "findings": ["aaro-atmospheric-wakes-resolution"],
+  "hearings": ["sasc-etc-2023-04-19"]
+ },
+ {
+  "id": "uss-russell-2019",
+  "title": "USS Russell \"pyramids\"",
+  "date": "2019-07",
+  "place": "Pacific Ocean, off Southern California",
+  "summary": "Night-vision footage recorded from the destroyer USS Russell shows triangular lights. Filmmaker Jeremy Corbell published it on April 8, 2021; it was not released by the government.",
+  "records": ["corbell-uss-russell-pyramids"],
+  "findings": [],
+  "hearings": ["house-intel-2022-05-17"]
+ },
+ {
+  "id": "uss-omaha-2019",
+  "title": "USS Omaha sphere",
+  "date": "2019-07-15",
+  "place": "Pacific Ocean, off San Diego",
+  "summary": "Footage that Jeremy Corbell says was recorded in the USS Omaha's combat information center shows a spherical object that appears to descend into the water. He published it on May 14, 2021; it was not released by the government.",
+  "records": ["corbell-uss-omaha-sphere"],
+  "findings": [],
+  "hearings": []
+ }
+]

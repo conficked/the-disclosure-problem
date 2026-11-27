@@ -16,7 +16,7 @@ import {
 } from "@/db/schema";
 
 // Build-time aggregates stored in site_meta (see prepare_site_data.py), one indexed row per read.
-async function metaJson<T>(db: Db, key: string): Promise<T> {
+export async function metaJson<T>(db: Db, key: string): Promise<T> {
   const [row] = await db.select({ value: siteMeta.value }).from(siteMeta).where(eq(siteMeta.key, key));
   if (!row?.value) throw new Error(`site_meta.${key} is missing; rebuild the data`);
   return JSON.parse(row.value) as T;

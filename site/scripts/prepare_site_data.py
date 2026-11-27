@@ -31,6 +31,8 @@ REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
 AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
 AARO_VIDEOS = ROOT / "data" / "site" / "aaro_videos.json"
+AARO_PRESS = ROOT / "data" / "site" / "aaro_press.json"
+CASES = ROOT / "data" / "site" / "cases.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_SOURCES = ROOT / "data" / "site" / "bluebook_sources.jsonl"
@@ -627,6 +629,26 @@ def build_aaro(template):
                       "status": "hosted" if hosted else "missing", "source_kind": "dvids" if hosted else "missing",
                       "notes": None if hosted else "larger than the 300 MiB upload limit; not copied yet", "duration_s": v.get("duration_s")})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    for i, f in enumerate(json.loads(AARO_PRESS.read_text()) if AARO_PRESS.exists() else []):
+        rid, pdf = 397000 + i, f["kind"] == "pdf"
+        what = ("transcript" if "(transcript)" in f["title"] else "news story" if "(news story)" in f["title"]
+                else "biography" if pdf else "press release")
+        title = re.sub(r"\s*\((transcript|news story)\)$", "", f["title"])
+        site = "war.gov" if "war.gov" in f["url"] else "aaro.mil" if pdf else "defense.gov"
+        desc = (f"Defense Department {what}, listed by AARO on aaro.mil ({section(f['listed_on'])}). "
+                + ("The PDF as AARO posted it." if pdf else f"The headline and article text from {site}, without the page around it."))
+        date = f["date"]
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["slug"].upper(), "title": title,
+                        "type": "PDF" if pdf else "PAGE",
+                        "agency": AARO if pdf else "Department of War" if site == "war.gov" else "Department of Defense",
+                        "release_date": date, "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
+                        "description": desc, "official_url": f["url"], "collection": "aaro"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "pdf" if pdf else "text",
+                      "mime": "application/pdf" if pdf else "text/plain", "bytes": f["bytes"], "sha256": f["sha256"],
+                      "path": f["path"], "github_release_url": None, "official_url": f["url"], "status": "hosted",
+                      "source_kind": "aaro-wayback", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
 
@@ -675,6 +697,47 @@ def build_record_links(records, media, record_media):
                 out[(r["slug"], s)] = ("the same administrative file, listed twice by the National Archives; that listing has the page scans", None)
                 out[(s, r["slug"])] = ("the same administrative file's other National Archives listing, without scans", None)
     return [{"from_slug": a, "to_slug": b, "relation": rel, "assessment": why} for (a, b), (rel, why) in sorted(out.items())]
+
+
+# cases.json is hand-written: each case names its records, findings and hearings. Everything else on a case
+# page (AARO's conclusion, the claims, the timeline) is derived from those links, so it stays in step.
+def build_cases(records, record_links, claim_records, claims, people, findings, hearings):
+    rec = {r["slug"]: r for r in records}
+    fnd = {f["finding_id"]: f for f in findings}
+    hrg = {h["hearing_id"]: h for h in hearings}
+    clm = {c["claim_id"]: c for c in claims}
+    names = {p["person_id"]: p["name"] for p in people}
+    out = []
+    for case in json.loads(CASES.read_text()) if CASES.exists() else []:
+        missing = ([x for x in case["records"] if x not in rec] + [x for x in case["findings"] if x not in fnd]
+                   + [x for x in case["hearings"] if x not in hrg])
+        if missing:
+            raise SystemExit(f"case {case['id']} names what does not exist: {missing}")
+        slugs = set(case["records"])
+        analyses, seen = [], set()
+        for l in record_links:
+            if l["from_slug"] in slugs and l["assessment"] and l["to_slug"] not in seen:
+                seen.add(l["to_slug"])
+                analyses.append({"slug": l["to_slug"], "title": rec[l["to_slug"]]["title"], "relation": l["relation"],
+                                 "assessment": l["assessment"]})
+        claim_ids = sorted({cr["claim_id"] for cr in claim_records if cr["record_slug"] in slugs},
+                           key=lambda c: (clm[c]["claim_date"] or "9999", c))
+        events = [{"date": case["date"], "kind": "incident", "text": case["title"], "href": None}] if case["date"] else []
+        for slug in case["records"]:
+            r = rec[slug]
+            if r["release_date"] and r["type"] == "VID":
+                events.append({"date": r["release_date"], "kind": "video", "text": r["title"], "href": f"/records/{slug}"})
+        events += [{"date": fnd[f]["document_date"], "kind": "finding", "text": fnd[f]["title"], "href": f"/findings/{f}"}
+                   for f in case["findings"] if fnd[f]["document_date"]]
+        events += [{"date": hrg[h]["hearing_date"], "kind": "hearing", "text": f"{hrg[h]['body'] or 'hearing'}: {hrg[h]['title'] or ''}",
+                    "href": f"/hearings/{h}"} for h in case["hearings"]]
+        for c in claim_ids:
+            q = clm[c]["quote_text"]
+            events.append({"date": clm[c]["claim_date"], "kind": "claim", "href": f"/claims/{c}",
+                           "text": f"{names.get(clm[c]['person_id'], clm[c]['person_id'])}: {q[:140]}{'…' if len(q) > 140 else ''}"})
+        events.sort(key=lambda e: (e["date"] or "9999", e["kind"] != "incident"))
+        out.append({**case, "analyses": analyses, "claim_ids": claim_ids, "events": events})
+    return out
 
 
 NARA_HOST = "https://catalog.archives.gov/"
@@ -1047,7 +1110,7 @@ def build_ocr_search(records, media, record_media):
                 if len(body) >= 50:
                     unit = "part" if d["engine"].startswith("statute") else "page"
                     span = f"{unit} {start}" if start == i else f"{unit}s {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'text from the PDF'}",
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'text of the web page' if d['engine'] == 'web page' else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -1168,6 +1231,8 @@ def main():
     }
     for name, items in tables.items():
         meta[f"count_{name}"] = str(len(items))
+    meta["cases"] = json.dumps(build_cases(records, tables["record_links"], claim_records, claims, people, findings, hearings),
+                               ensure_ascii=False)
     # Aggregates that only change with the data, so pages read one site_meta row instead of scanning records.
     q = lambda sql: [dict(zip(("value", "n"), r)) for r in dst.execute(sql)]
     meta["record_facets"] = json.dumps({

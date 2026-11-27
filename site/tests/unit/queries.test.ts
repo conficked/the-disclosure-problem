@@ -25,7 +25,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(13198);
+    expect(all.total).toBe(13215);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
@@ -33,7 +33,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     expect(missing.total).toBe(0);
     const f = await recordFacets(db);
     expect(f.agencies[0]).toEqual({ value: "U.S. Air Force", n: 10749 });
-    expect(f.agencies).toContainEqual({ value: "Department of War", n: 319 });
+    expect(f.agencies).toContainEqual({ value: "Department of War", n: 320 });
     expect(f.agencies).toContainEqual({ value: "CIA", n: 272 });
     expect(f.collections).toEqual(expect.arrayContaining([
       { value: "cia-ufo", n: 243 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 14 }, { value: "fbi-vault", n: 16 },

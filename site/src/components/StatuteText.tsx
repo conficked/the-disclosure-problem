@@ -1,6 +1,6 @@
 import { formatBytes } from "@/lib/format";
 
-// Plain-text files (statute sections) are small, so the page shows them inline.
+// Plain-text files (statute sections, press releases and transcripts) are small, so the page shows them inline.
 export async function StatuteText({ src, bytes }: { src: string; bytes: number | null }) {
   const res = await fetch(src).catch(() => null);
   const text = res?.ok ? await res.text() : null;

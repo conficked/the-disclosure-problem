@@ -25,6 +25,7 @@ export const NAV = [
   { href: "/releases", label: "releases" },
   { href: "/records", label: "records" },
   { href: "/videos", label: "videos" },
+  { href: "/cases", label: "cases" },
   { href: "/claims", label: "claims" },
   { href: "/people", label: "people" },
   { href: "/hearings", label: "hearings" },
