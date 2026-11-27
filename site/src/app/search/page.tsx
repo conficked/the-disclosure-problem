@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { AsciiArt } from "@/components/AsciiArt";
 import { Facet } from "@/components/Facets";
 import { VideoThumb } from "@/components/VideoThumb";
-import { getDb } from "@/db/client";
+import { getBlueBookDb, getDb } from "@/db/client";
 import { mediaBaseUrl } from "@/lib/env";
 import { formatDuration } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
 import { one, oneOf, type SearchParams } from "@/lib/params";
-import { hrefFor, search, SEARCH_KINDS, type SearchHit, type SearchKind } from "@/lib/queries/search";
+import { hrefFor, search, SEARCH_KINDS, searchScans, type ScanHit, type SearchHit, type SearchKind } from "@/lib/queries/search";
 
 export const metadata: Metadata = { title: "search" };
 
@@ -18,7 +18,7 @@ function Snippet({ text }: { text: string }) {
 }
 
 const TYPE_LABELS: Record<string, string> = { VID: "video", AUD: "audio", IMG: "image", PDF: "record", FILE: "archive file", LAW: "law" };
-const KIND_LABELS: Partial<Record<SearchKind, string>> = { person: "people", video: "videos & audio" };
+const KIND_LABELS: Partial<Record<SearchKind, string>> = { person: "people", video: "videos & audio", scan: "Blue Book scans" };
 
 function hitLabel(h: SearchHit): string {
   if (h.kind === "record") return TYPE_LABELS[h.recordType ?? ""] ?? "record";
@@ -30,7 +30,11 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const q = one(sp, "q") ?? "";
   const kind = oneOf(sp, "kind", SEARCH_KINDS);
   const base = mediaBaseUrl();
-  const { hits, textHits, counts } = q ? await search(getDb(), q, kind) : { hits: [], textHits: [], counts: {} as Record<string, number> };
+  const db = getDb();
+  const [{ hits, textHits, counts }, scans] = q
+    ? await Promise.all([search(db, q, kind), !kind || kind === "scan" ? searchScans(getBlueBookDb(), db, q, kind ? 50 : 5) : null])
+    : [{ hits: [], textHits: [], counts: {} as Record<string, number> }, null];
+  if (scans) counts.scan = scans.files;
   const textShown = new Set(textHits.map((h) => `${h.ref}:${h.title}`));
   return (
     <main>
@@ -63,6 +67,26 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
             </section>
           ) : null}
 
+          {scans?.hits.length ? (
+            <section className={kind ? undefined : "text-hits"} aria-labelledby="scan-hits-h">
+              <h2 id="scan-hits-h" className="dim">
+                in the Blue Book scans · {scans.pages} {scans.pages === 1 ? "page" : "pages"} in {scans.files} {scans.files === 1 ? "file" : "files"}
+                {kind ? (scans.files > scans.hits.length ? `, best page of the first ${scans.hits.length} shown` : "") : <> · <a href={`/search?q=${encodeURIComponent(q)}&kind=scan`}>all</a></>}
+                {" "}· machine-read text, check the scan
+              </h2>
+              <ol className="hits">
+                {scans.hits.map((h: ScanHit) => (
+                  <li key={h.slug}>
+                    <div>
+                      <a href={`/records/${h.slug}#page=${h.page}`}>{h.title ?? h.slug}</a> <span className="dim">page {h.page}</span>
+                      <p><Snippet text={h.snippet} /></p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ) : null}
+
           {hits.length ? (
             <ol className="hits">
               {hits.filter((h) => !textShown.has(`${h.ref}:${h.title}`)).map((h) => (
@@ -80,15 +104,16 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                 </li>
               ))}
             </ol>
-          ) : (
+          ) : null}
+          {!hits.length && !textHits.length && !scans?.hits.length ? (
             <div className="nosignal">
               <AsciiArt piece="tv-static" label="no signal" />
               <p>nothing on file matches “{q}”{kind ? ` in ${KIND_LABELS[kind] ?? `${kind}s`}` : ""}.</p>
             </div>
-          )}
+          ) : null}
         </>
       ) : (
-        <p className="dim">searches record titles and descriptions (videos included), the text of documents (scans included, through machine-read text), claims, findings, people, and hearings. words match their stems; end a word with * for a prefix.</p>
+        <p className="dim">searches record titles and descriptions (videos included), the text of documents (scans included, through machine-read text), every page of the Project Blue Book scans, claims, findings, people, and hearings. words match their stems; end a word with * for a prefix.</p>
       )}
     </main>
   );

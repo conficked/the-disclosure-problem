@@ -3,9 +3,9 @@ import type { Db } from "@/db/client";
 import { dvids, records } from "@/db/schema";
 import { primaryMedia } from "./videos";
 
-export const SEARCH_KINDS = ["record", "video", "document", "claim", "finding", "person", "hearing"] as const;
+export const SEARCH_KINDS = ["record", "video", "document", "scan", "claim", "finding", "person", "hearing"] as const;
 export type SearchKind = (typeof SEARCH_KINDS)[number];
-type IndexKind = Exclude<SearchKind, "video">;
+type IndexKind = Exclude<SearchKind, "video" | "scan">;
 
 export type SearchHit = {
   kind: IndexKind;
@@ -107,4 +107,34 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
     }
   }
   return { hits, textHits, counts: { ...Object.fromEntries(counts.map((c) => [c.kind, c.n])), video: videos } };
+}
+
+export type ScanHit = { slug: string; page: number; snippet: string; title: string | null };
+
+// The Blue Book scans' machine-read text, one row per page in its own database. Results are the best
+// page from each matching file. A failure there leaves the rest of the search page working.
+export async function searchScans(bb: Db, db: Db, input: string, limit = 50) {
+  const q = toFtsQuery(input);
+  const none = { hits: [] as ScanHit[], pages: 0, files: 0 };
+  if (!q) return none;
+  try {
+    const [rows, [count]] = await Promise.all([
+      bb.all<{ naid: number; page: number; snippet: string }>(sql`SELECT naid, page,
+        snippet(bluebook_fts, 2, '‹', '›', '…', 16) AS snippet
+        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${limit * 6}`),
+      bb.all<{ pages: number; files: number }>(sql`SELECT count(*) AS pages, count(DISTINCT naid) AS files
+        FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`),
+    ]);
+    const seen = new Set<number>();
+    const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(0, limit);
+    const slugs = best.map((r) => `bluebook-${r.naid}`);
+    const titles = slugs.length
+      ? new Map((await db.select({ slug: records.slug, title: records.title }).from(records).where(inArray(records.slug, slugs))).map((r) => [r.slug, r.title]))
+      : new Map<string, string | null>();
+    const hits = best.map((r, i) => ({ slug: slugs[i], page: r.page, snippet: r.snippet, title: titles.get(slugs[i]) ?? null }));
+    return { hits, pages: count.pages, files: count.files };
+  } catch (e) {
+    console.error("blue book search failed", e);
+    return none;
+  }
 }

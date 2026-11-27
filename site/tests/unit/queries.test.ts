@@ -6,7 +6,7 @@ import { getHearing, listHearings } from "@/lib/queries/hearings";
 import { getPerson, listPeople } from "@/lib/queries/people";
 import { getRecord, listRecords, recordFacets } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
-import { search } from "@/lib/queries/search";
+import { search, searchScans } from "@/lib/queries/search";
 import { listVideos, videoFacets } from "@/lib/queries/videos";
 import { REGION_KEYS } from "@/lib/regions";
 import { testDb } from "./d1-shim";
@@ -56,6 +56,17 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     }
     const doc = await search(db, "gimbal", "document");
     expect(doc.hits.every((h) => h.thumbnail === undefined)).toBe(true);
+  });
+
+  it.skipIf(!existsSync(new URL("../../build/bluebook.db", import.meta.url)))("Blue Book scan text: best page per file, with titles", async () => {
+    const bb = testDb(new URL("../../build/bluebook.db", import.meta.url).pathname);
+    const r = await searchScans(bb, db, "socorro", 50);
+    expect(r.files).toBeGreaterThan(r.hits.length - 1);
+    expect(r.pages).toBeGreaterThanOrEqual(r.files);
+    expect(new Set(r.hits.map((h) => h.slug)).size).toBe(r.hits.length);
+    expect(r.hits.map((h) => h.slug)).toContain("bluebook-302532129");
+    expect(r.hits.every((h) => h.title && h.page >= 1 && /‹/.test(h.snippet))).toBe(true);
+    expect((await searchScans(bb, db, "\"\"")).hits).toEqual([]);
   });
 
   it("videos list, filters and region buckets", async () => {

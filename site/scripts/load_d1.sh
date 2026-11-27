@@ -12,7 +12,8 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 WRANGLER="$ROOT/wrangler.jsonc"
 declare -A D1_IDS=([disclosure-problem]=87d4a51f-916b-4005-9664-3dfca40f36c0 [disclosure-problem-b]=3ca91b3b-ec1a-4136-9d53-1ae90c40ec24)
-ACTIVE="$(grep -o '"database_name": "[^"]*"' "$WRANGLER" | cut -d'"' -f4)"
+# The first D1 binding (DB) is the site database; the Blue Book text database (BB) is loaded separately.
+ACTIVE="$(grep -o '"database_name": "[^"]*"' "$WRANGLER" | head -1 | cut -d'"' -f4)"
 DB="${D1_NAME:-$ACTIVE}"
 TARGET="${1:---local}"
 ONLY=""

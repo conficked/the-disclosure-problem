@@ -6,4 +6,9 @@ export function getDb() {
   return drizzle(env.DB, { schema });
 }
 
+// The Blue Book scan text, kept in its own database (see scripts/prepare_bluebook_text.py).
+export function getBlueBookDb() {
+  return drizzle(env.BB, { schema });
+}
+
 export type Db = ReturnType<typeof getDb>;

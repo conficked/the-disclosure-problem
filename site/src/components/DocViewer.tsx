@@ -42,6 +42,7 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
           (d) => {
             if (cancelled || !d) return;
             setDoc(d);
+            setPage((n) => Math.min(n, d.numPages));
             setState("ready");
           },
           () => !cancelled && setState("error"),
@@ -54,6 +55,15 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
       task?.destroy();
     };
   }, [src]);
+
+  // A link ending #page=N (search results point into Blue Book scans this way) opens that page.
+  useEffect(() => {
+    const n = Number(/^#page=(\d+)$/.exec(window.location.hash)?.[1]);
+    if (n > 1) {
+      setPage(n);
+      frame.current?.scrollIntoView({ block: "start" });
+    }
+  }, []);
 
   useEffect(() => {
     const c = canvas.current;
