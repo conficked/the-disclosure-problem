@@ -55,8 +55,8 @@ export default async function Home() {
         <DecadeBars decades={perDecade.decades} undated={perDecade.undated} />
       </div>
 
-      <Section n={1} title={`latest release · tranche ${pad2(latest.tranche)} · ${latest.releaseDate}`} id="latest"
-        aside={<><a href={`/releases/${latest.tranche}`}>tranche ledger</a> · <a href="/releases">all {releases.length} releases</a></>}>
+      <Section n={1} title="latest release" id="latest"
+        aside={<>tranche {pad2(latest.tranche)} · {latest.releaseDate} · <a href={`/releases/${latest.tranche}`}>ledger</a> · <a href="/releases">all {releases.length}</a></>}>
         {[...byType].map(([type, rows]) => (
           <div key={type}>
             <RecordLedger caption={`${type.toLowerCase()} · ${rows.length}`} rows={rows.slice(0, HOME_ROWS)} />

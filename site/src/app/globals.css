@@ -297,6 +297,8 @@ details[open] summary h2::after { content: "-"; }
   .feed li { grid-template-columns: 11ch 1fr; }
   .feed li .kind { display: none; }
   h2 .aside { flex-basis: 100%; margin-left: 0; }
+  h2 { letter-spacing: .15em; line-height: 1.5; }
+  .ledger.stack caption { display: block; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 24px; }
   .feature { grid-template-columns: minmax(0, 1fr); }
   .feature-img { aspect-ratio: auto; height: 240px; margin-bottom: 16px; }
