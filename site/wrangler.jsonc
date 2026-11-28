@@ -8,7 +8,7 @@
     { "binding": "BB", "database_name": "disclosure-problem-bluebook", "database_id": "8bd884f4-37cf-4fe2-bc69-aacb729c1efb" }],
   "vars": { "MEDIA_BASE_URL": "https://media.thedisclosureproblem.com" },
   "routes": [{ "pattern": "thedisclosureproblem.com", "custom_domain": true }],
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": false,
   "assets": {
     "directory": "dist/client",
