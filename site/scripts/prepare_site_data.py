@@ -40,6 +40,7 @@ ARCHIVES_NZ_MEDIA = ROOT / "data" / "site" / "archives_nz_media.json"
 ARCHIVES_NZ_SOURCES = ROOT / "data" / "site" / "archives_nz_sources.jsonl"
 ARCHIVES_NZ_HELD = ROOT / "data" / "site" / "archives_nz_held.json"
 RECORD_LINKS = ROOT / "data" / "site" / "record_links.csv"
+DATES = ROOT / "data" / "site" / "dates.csv"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
 OCR_TEXT = ROOT / "data" / "site" / "ocr_text.jsonl"
 PREVIEWS = ROOT / "data" / "site" / "previews.json"
@@ -674,6 +675,18 @@ def link_findings(findings, records, media, record_media):
         f["record_slug"] = slug
 
 
+# dates.csv dates records that have no published incident date: "stated" when the title or description gives
+# the incident date, "document" when the record is about no single incident and is dated by when it was
+# written, "estimated" for Blue Book case files dated by the files filed either side of them.
+def apply_dates(records):
+    by_slug = {r["slug"]: r for r in records}
+    for d in csv.DictReader(DATES.open()) if DATES.exists() else []:
+        r = by_slug.get(d["slug"])
+        if r is None or r["incident_year"] is not None:
+            raise SystemExit(f"dates.csv: {d['slug']} does not exist or already has a date")
+        r.update(incident_date=d["date"], incident_year=int(d["date"][:4]), incident_date_status=d["status"])
+
+
 # record_links.csv is hand-checked; the Blue Book administrative series also lists 52 files twice, once
 # without scans, so each unscanned listing points at the scanned one with the same title.
 def build_record_links(records, media, record_media):
@@ -1173,6 +1186,7 @@ def main():
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
     records += h_records + o_records + n_records + z_records + a_records
+    apply_dates(records)
     media += h_media + o_media + n_media + z_media + a_media
     record_media += h_links + o_links + n_links + z_links + a_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
@@ -1227,6 +1241,7 @@ def main():
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],
         "incident_dates_corrected": str(incident_fixes),
+        **{f"dates_{s}": str(sum(1 for r in records if r["incident_date_status"] == s)) for s in ("stated", "document", "estimated")},
         "records_without_source_id": str(sum(1 for r in records if not r["record_id_raw"])),
     }
     for name, items in tables.items():

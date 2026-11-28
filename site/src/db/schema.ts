@@ -16,7 +16,7 @@ export const records = sqliteTable("records", {
   incidentDate: text("incident_date"),
   incidentYear: integer("incident_year"),
   incidentDateStatus: text("incident_date_status", {
-    enum: ["ok", "pivot_fixed", "corrected", "partial", "free_text", "none"],
+    enum: ["ok", "pivot_fixed", "corrected", "partial", "free_text", "stated", "document", "estimated", "none"],
   }).notNull(),
   location: text("location"),
   redacted: integer("redacted").notNull(),

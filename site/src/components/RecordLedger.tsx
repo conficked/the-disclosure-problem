@@ -42,7 +42,7 @@ export function RecordLedger({ rows, caption, showTranche = false, showType = fa
 export function LedgerNotes() {
   return (
     <p className="dim" style={{ fontSize: 12 }}>
-      * incident date corrected from the published value; hover for the original. <Redacted width={3} label="redacted" /> the record is marked as containing redactions.
+      * incident date corrected from the published value; hover for the original. doc: when the document was written. c.: estimated from the National Archives filing order. <Redacted width={3} label="redacted" /> the record is marked as containing redactions.
     </p>
   );
 }

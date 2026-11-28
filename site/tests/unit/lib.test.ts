@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { bar, barChart, padEnd } from "@/lib/ascii";
-import { excerpt, formatBytes, formatDuration, formatIncidentDate } from "@/lib/format";
+import { excerpt, formatBytes, formatDuration, formatIncidentDate, formatIncidentDateShort } from "@/lib/format";
 import { mediaUrl, playerKind } from "@/lib/media";
 import { hrefFor, toFtsQuery } from "@/lib/queries/search";
 
@@ -38,6 +38,11 @@ describe("format", () => {
       .toBe("Late 2025");
     expect(formatIncidentDate({ incidentDatePublished: "N/A", incidentDate: null, incidentYear: null, incidentDateStatus: "none" }))
       .toBe("not stated");
+    const added = { incidentDatePublished: null, incidentDate: "1952", incidentYear: 1952 };
+    expect(formatIncidentDateShort({ ...added, incidentDateStatus: "estimated" })).toBe("c. 1952");
+    expect(formatIncidentDateShort({ ...added, incidentDate: "1967-07-07", incidentYear: 1967, incidentDateStatus: "document" }))
+      .toBe("1967-07-07 doc");
+    expect(formatIncidentDateShort({ ...added, incidentDate: "2022-05", incidentYear: 2022, incidentDateStatus: "stated" })).toBe("2022-05");
   });
 });
 

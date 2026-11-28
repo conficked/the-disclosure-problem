@@ -11,7 +11,7 @@ CREATE TABLE records (
   incident_date_published TEXT,
   incident_date TEXT,
   incident_year INTEGER,
-  incident_date_status TEXT NOT NULL CHECK (incident_date_status IN ('ok', 'pivot_fixed', 'corrected', 'partial', 'free_text', 'none')),
+  incident_date_status TEXT NOT NULL CHECK (incident_date_status IN ('ok', 'pivot_fixed', 'corrected', 'partial', 'free_text', 'stated', 'document', 'estimated', 'none')),
   location TEXT,
   redacted INTEGER NOT NULL DEFAULT 0,
   featured INTEGER NOT NULL DEFAULT 0,

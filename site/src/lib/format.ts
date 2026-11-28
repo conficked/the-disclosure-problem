@@ -28,7 +28,7 @@ export type IncidentDateFields = {
   incidentDatePublished: string | null;
   incidentDate: string | null;
   incidentYear: number | null;
-  incidentDateStatus: "ok" | "pivot_fixed" | "corrected" | "partial" | "free_text" | "none";
+  incidentDateStatus: "ok" | "pivot_fixed" | "corrected" | "partial" | "free_text" | "stated" | "document" | "estimated" | "none";
 };
 
 export function formatIncidentDate(r: IncidentDateFields): string {
@@ -40,6 +40,12 @@ export function formatIncidentDate(r: IncidentDateFields): string {
       return `${r.incidentDate} (published as ${r.incidentDatePublished?.slice(0, 4)}, corrected to ${r.incidentYear})`;
     case "corrected":
       return `${r.incidentDate} (published as ${r.incidentDatePublished}, corrected)`;
+    case "stated":
+      return `${r.incidentDate} (from the record's title or description; no published incident date)`;
+    case "document":
+      return `${r.incidentDate} (when the document was written; it is not about one incident)`;
+    case "estimated":
+      return `${r.incidentYear} (estimated: the National Archives files Blue Book cases by date, and the files either side are from ${r.incidentYear})`;
     case "free_text":
       return r.incidentDatePublished ?? "—";
     case "none":
@@ -50,6 +56,9 @@ export function formatIncidentDate(r: IncidentDateFields): string {
 // Ledger cells: corrected dates get a marker; the full wording goes in the title attribute.
 export function formatIncidentDateShort(r: IncidentDateFields): string {
   if (r.incidentDateStatus === "pivot_fixed" || r.incidentDateStatus === "corrected") return `${r.incidentDate} *`;
+  if (r.incidentDateStatus === "stated") return r.incidentDate ?? "—";
+  if (r.incidentDateStatus === "document") return `${r.incidentDate} doc`;
+  if (r.incidentDateStatus === "estimated") return `c. ${r.incidentYear}`;
   return formatIncidentDate(r);
 }
 
