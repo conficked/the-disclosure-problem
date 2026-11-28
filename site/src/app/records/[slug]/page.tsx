@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { CiteBox } from "@/components/CiteBox";
 import { DocViewer } from "@/components/DocViewer";
 import { Ledger } from "@/components/Ledger";
 import { PageSources } from "@/components/PageSources";
@@ -12,7 +13,7 @@ import { VerdictBadge } from "@/components/VerdictBadge";
 import { VideoPlayer } from "@/components/VideoPlayer";
 import { YouTubeEmbed, youtubeId } from "@/components/YouTubeEmbed";
 import { getDb } from "@/db/client";
-import { COLLECTIONS } from "@/lib/config";
+import { COLLECTIONS, SITE_NAME, SITE_URL } from "@/lib/config";
 import { mediaBaseUrl } from "@/lib/env";
 import { formatBytes, formatDuration, formatIncidentDate, pad2 } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
@@ -53,6 +54,15 @@ export default async function RecordPage({ params }: Params) {
     ["video pairing", r.videoPairing],
     ["virin", r.virin],
   ];
+  const citation = [
+    r.agency ? `${r.agency}.` : null,
+    `"${r.title.replace(/[.\s]+$/, "")}."`,
+    r.recordKey ? `${r.recordKey}.` : null,
+    r.releaseDate ? `Released ${r.releaseDate}.` : null,
+    r.officialUrl ? `Official copy: ${r.officialUrl}.` : null,
+    `Archived by ${SITE_NAME}: ${SITE_URL}/records/${r.slug}.`,
+    `Accessed ${new Date().toISOString().slice(0, 10)}.`,
+  ].filter(Boolean).join(" ");
 
   return (
     <main>
@@ -177,6 +187,10 @@ export default async function RecordPage({ params }: Params) {
           </table>
         </Section>
       ) : null}
+
+      <Section n={7} title="cite this record" id="cite">
+        <CiteBox text={citation} />
+      </Section>
 
       <nav className="pager" aria-label="Tranche neighbours">
         {prev ? <a href={`/records/${prev.slug}`}>← {prev.title.slice(0, 48)}</a> : <span />}

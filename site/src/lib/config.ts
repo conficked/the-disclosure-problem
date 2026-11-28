@@ -1,4 +1,5 @@
 export const SITE_NAME = "the disclosure problem";
+export const SITE_URL = "https://thedisclosureproblem.com";
 export const SITE_DESCRIPTION =
   "A tracker for U.S. government UAP releases, with primary records and a claims board checked against evidence.";
 

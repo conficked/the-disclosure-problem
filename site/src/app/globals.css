@@ -145,6 +145,8 @@ figure { margin: 0; }
 .prov { font-size: 12px; color: var(--mid); display: grid; gap: 2px; }
 .prov .dim { display: inline-block; min-width: 9ch; }
 .prov .hash { overflow-wrap: anywhere; color: var(--dim); }
+.cite { display: grid; gap: 8px; justify-items: start; }
+.cite-text { font-size: 13px; color: var(--mid); overflow-wrap: anywhere; user-select: all; margin: 0; }
 .doc-entry { margin-bottom: 18px; font-size: 13px; overflow-wrap: anywhere; }
 .summary { border-left: 1px solid var(--faint); padding-left: 14px; margin-top: 8px; max-width: 78ch; }
 .summary-head { display: flex; gap: 12px; font-size: 11px; letter-spacing: .1em; }
