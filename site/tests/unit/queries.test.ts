@@ -104,11 +104,11 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("claims board", async () => {
     const all = await listClaims(db);
-    expect(all.total).toBe(271);
+    expect(all.total).toBe(276);
     const none = await listClaims(db, { evidenceState: "none" });
     expect(none.rows.every((c) => c.nTotal === 0)).toBe(true);
     const mix = await verificationMix(db);
-    expect(mix.reduce((s, m) => s + m.n, 0)).toBe(271);
+    expect(mix.reduce((s, m) => s + m.n, 0)).toBe(276);
     const witness = await listClaims(db, { claimType: "first_hand_witness" });
     expect(witness.total).toBeGreaterThan(0);
   });
@@ -121,7 +121,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
   });
 
   it("people, hearings, findings", async () => {
-    expect(await listPeople(db)).toHaveLength(57);
+    expect(await listPeople(db)).toHaveLength(58);
     const p = await getPerson(db, "david-fravor");
     expect(p?.claims.total).toBeGreaterThan(0);
     const h = await listHearings(db);
