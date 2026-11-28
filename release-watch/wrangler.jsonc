@@ -1,0 +1,14 @@
+{
+  "$schema": "../site/node_modules/wrangler/config-schema.json",
+  "name": "uap-release-watch",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  // Mondays 17:00 UTC (09:00 in California).
+  "triggers": { "crons": ["0 17 * * MON"] },
+  "kv_namespaces": [{ "binding": "STATE", "id": "ccadb2b07d0c4dc78279b75d08025011" }],
+  // Sends only to verified Email Routing destinations, which is free. The recipient is the WATCH_TO secret.
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": { "WATCH_FROM": "release-watch@thedisclosureproblem.com" }
+}
