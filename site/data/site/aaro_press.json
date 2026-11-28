@@ -219,5 +219,31 @@
   "path": "aaro/press/aaro-phillips-bio-2023-12.pdf",
   "bytes": 108778,
   "sha256": "82f3a6c4013bb5cba23f9e614c69aa44a635594dadff1aeb08b2961c491d0392"
+ },
+ {
+  "slug": "aaro-kirkpatrick-bio-2023-03",
+  "title": "Sean Kirkpatrick Biography, Director (March 2023)",
+  "date": "2023-03",
+  "kind": "pdf",
+  "url": "https://www.aaro.mil/Portals/136/PDFs/Dr%20Kirkpatrick%20Bio%20Updated%2003-2023.pdf",
+  "listed_on": "https://www.aaro.mil/About-AARO/",
+  "capture": "20231010101233",
+  "file": "aaro-kirkpatrick-bio-2023-03.pdf",
+  "path": "aaro/press/aaro-kirkpatrick-bio-2023-03.pdf",
+  "bytes": 450587,
+  "sha256": "9b6834c49a6096dd221f86e7d88fa5f92c77a78fcb3be08cea23f09b8ea29523"
+ },
+ {
+  "slug": "aaro-phillips-bio-2024",
+  "title": "Timothy Phillips Biography, Deputy Director (2024)",
+  "date": "2024",
+  "kind": "pdf",
+  "url": "https://www.aaro.mil/Portals/136/Phillips_Timothy_Bio_Deputy_Director_2024_508.pdf",
+  "listed_on": "https://www.aaro.mil/About-AARO/",
+  "capture": "20241123051635",
+  "file": "aaro-phillips-bio-2024.pdf",
+  "path": "aaro/press/aaro-phillips-bio-2024.pdf",
+  "bytes": 88590,
+  "sha256": "a4c61aa6937d9fa2965c9f1005ec366f9cc03ff4de44451c0922d9d5c48e9d66"
  }
 ]

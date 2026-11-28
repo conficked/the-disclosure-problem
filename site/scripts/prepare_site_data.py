@@ -599,12 +599,13 @@ def build_aaro(template):
         date = None if foia else f.get("date")
         title = f"AARO FOIA release {foia.group(1)}" if foia else f["title"]
         desc = (f"Records AARO released under the Freedom of Information Act (request {foia.group(1)}), as posted in its "
-                f"FOIA reading room." if foia else f"Published by AARO on aaro.mil ({section(f['listed_on'])}).")
+                f"FOIA reading room." if foia else f"Published by AARO on aaro.mil ({section(f['listed_on'])})." if f["listed_on"]
+                else "Published by AARO on aaro.mil.")
         records.append({**base, "id": rid, "slug": aaro_slug(stem), "record_key": stem, "title": title, "type": "PDF",
                         "agency": "Deputy Secretary of Defense" if title.startswith("Establishment") else AARO,
                         "incident_date": date, "incident_year": int(date[:4]) if date else None,
                         "incident_date_status": "none" if not date else "partial" if len(date) < 10 else "ok",
-                        "description": f"{desc} {f['pages']} pages.", "official_url": f["listed_on"], "collection": "aaro"})
+                        "description": f"{desc} {f['pages']} pages.", "official_url": f["listed_on"] or f["original"], "collection": "aaro"})
         media.append({"id": rid, "media_key": stem, "filename": f["file"], "tranche": None, "kind": "pdf",
                       "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["original"], "status": "hosted",
