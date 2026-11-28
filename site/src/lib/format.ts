@@ -43,7 +43,7 @@ export function formatIncidentDate(r: IncidentDateFields): string {
     case "stated":
       return `${r.incidentDate} (from the record's title or description; no published incident date)`;
     case "document":
-      return `${r.incidentDate} (when the document was written; it is not about one incident)`;
+      return `${r.incidentDate} (when the document was written, not the date of any incident it describes)`;
     case "estimated":
       return `${r.incidentYear} (estimated: the National Archives files Blue Book cases by date, and the files either side are from ${r.incidentYear})`;
     case "free_text":
