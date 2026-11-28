@@ -89,7 +89,7 @@
       "claim_type": "prosaic_explanation,sensor_data",
       "verification_status": "corroborated",
       "verification_notes": "AARO's own case resolution document supports the slide. Note AARO could not identify the object itself.",
-      "related_record_ids": "",
+      "related_record_ids": "GOFAST,DVIDS 956683",
       "person_id": "jon-kosloski",
       "ingested_at": "2026-11-22T18:45:02Z"
     },
@@ -105,7 +105,7 @@
       "claim_type": "prosaic_explanation,sensor_data",
       "verification_status": "corroborated",
       "verification_notes": "Supported by AARO Puerto Rico case resolution.",
-      "related_record_ids": "",
+      "related_record_ids": "DVIDS 944204,DVIDS 955936",
       "person_id": "jon-kosloski",
       "ingested_at": "2026-11-22T18:45:02Z"
     },
@@ -121,7 +121,7 @@
       "claim_type": "prosaic_explanation,sensor_data",
       "verification_status": "corroborated",
       "verification_notes": "Supported by AARO Mt. Etna case resolution. Moderate confidence only.",
-      "related_record_ids": "",
+      "related_record_ids": "DVIDS 944201",
       "person_id": "jon-kosloski",
       "ingested_at": "2026-11-22T18:45:02Z"
     },
@@ -202,6 +202,17 @@
       "source_date": "2024-11-14",
       "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
       "notes": ""
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-most-resolve-prosaic",
+      "relationship": "supports",
+      "source_kind": "odni_report",
+      "source_title": "2022 Annual Report on Unidentified Aerial Phenomena",
+      "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+      "source_date": "2023-01-12",
+      "excerpt": "26 characterized as Unmanned Aircraft System (UAS) or UAS-like entities; 163 characterized as balloon or balloon-like entities; and 6 attributed to clutter.",
+      "notes": "The ODNI's own count, for the 366 reports it added in 2022, puts most initially characterized cases in balloons and drones. The slides already cited are AARO's, the same office as the speaker.",
+      "added_at": "2026-11-26T19:00:00Z"
     }
   ],
   "gaps": [

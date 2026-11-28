@@ -73,7 +73,7 @@
       "claim_type": "sensor_data,first_hand_witness",
       "verification_status": "unverified",
       "verification_notes": "That the GoFast video is genuine Navy FLIR footage from Jan 2015 is RECORD (DoD Apr 27 2020 statement). That it was attached to this particular email is Gallaudet's uncorroborated recollection.",
-      "related_record_ids": "",
+      "related_record_ids": "GOFAST,DVIDS 956683",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
     },
@@ -89,7 +89,7 @@
       "claim_type": "sensor_data,nhi_craft",
       "verification_status": "contradicted",
       "verification_notes": "PROSAIC: AARO's GoFast case resolution assessed with high confidence the object did not demonstrate anomalous performance: altitude ~13,000 ft, speed in the tens of mph (wind-dependent), with apparent speed an artifact of parallax. The 'flight characteristics' part is contradicted; 'structural characteristics' cannot be assessed from the low-resolution FLIR image. Note DoD's 2020 statement also says the videos were unclassified, not 'declassified'.",
-      "related_record_ids": "",
+      "related_record_ids": "GOFAST,DVIDS 956683",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
     },
@@ -105,7 +105,7 @@
       "claim_type": "classified_program_misID",
       "verification_status": "unverified",
       "verification_notes": "CLASSIFIED-PROGRAM (speculative, undocumented): Gallaudet himself raises and dismisses the classified-test explanation based on policy, not on records. No public record ties GoFast or the 2014-15 East Coast reports to a US test program; AARO's resolution is a slow-moving object (e.g., balloon-like), not a US program.",
-      "related_record_ids": "",
+      "related_record_ids": "GOFAST,DVIDS 956683",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
     },
@@ -217,7 +217,7 @@
       "claim_type": "first_hand_witness",
       "verification_status": "corroborated",
       "verification_notes": "Narrow reading only: that the Navy recorded objects it could not identify in Jan 2015 is RECORD (DoD 2020: phenomena 'remain characterized as unidentified'). This does NOT corroborate that the objects were anomalous; AARO resolved GoFast as non-anomalous.",
-      "related_record_ids": "",
+      "related_record_ids": "GOFAST,DVIDS 956683",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
     }

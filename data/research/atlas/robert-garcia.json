@@ -27,8 +27,8 @@
    "primary_source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
    "primary_source_title": "Hearing transcript, Nov 13 2024",
    "claim_type": "prosaic_explanation",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: spoken by the ranking member at the hearing. Recorded as a member framing statement, not a factual claim about UAP.",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "RECORD: spoken by the ranking member at the hearing. Recorded as a member framing statement, not a factual claim about UAP. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the transcript alone. It is a statement of principle, not a factual claim.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   }

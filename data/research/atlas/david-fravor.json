@@ -77,7 +77,7 @@
    "claim_type": "first_hand_witness,date_specific",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: first-hand account of the sortie tasking. No Princeton/Nimitz logs or controller transcripts are public in this intake.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -93,7 +93,7 @@
    "claim_type": "second_hand,sensor_data,location",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: second-hand from the Princeton air controller as recounted by Fravor. No Aegis/SPY-1 tapes or controller logs are public. The characterization that 'above 80,000 feet is space' is Fravor's; 80,000 ft is still within the atmosphere. Written statement adds that the controller had been observing the objects on the Aegis combat system for the previous 2 weeks.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -109,7 +109,7 @@
    "claim_type": "first_hand_witness,nhi_craft",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: first-hand visual description, said to be shared by four aircrew (Fravor, his WSO, and the wingman aircrew). Object identity is unknown. Later journalism citing Alex Dietrich and others was not independently fetched in this pass. This is the event claim, not the performance claim.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -125,7 +125,7 @@
    "claim_type": "first_hand_witness",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: maneuver description from Fravor's visual pass. No public sensor file of this phase of the encounter.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -141,7 +141,7 @@
    "claim_type": "first_hand_witness,sensor_data",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: performance/visual-loss claim. No public radar or IR file of this acceleration. Split from the later-crew FLIR video, which Fravor says was recorded on a subsequent sortie.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -157,7 +157,7 @@
    "claim_type": "first_hand_witness",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: he and the other aircrew had earlier described unexplained whitewater on an otherwise calm sea. No imagery of the water disturbance is public.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -173,7 +173,7 @@
    "claim_type": "second_hand,sensor_data",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: second-hand from the controller; the implied speed is Fravor's inference. No public radar tape of the relocation. Written statement: 'This Tic Tac Object had just traveled 60 miles in a very short period of time (less than a minute).'",
-   "related_record_ids": "DOW-UAP-D175",
+   "related_record_ids": "DOW-UAP-D175,FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -189,7 +189,7 @@
    "claim_type": "first_hand_witness,sensor_data",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE for the chain of custody (that this specific video was taken by a crew Fravor briefed after landing). A 2004 Navy video later circulated as FLIR1 is separately corroborated as authentic Navy footage of an unidentified phenomenon (see david-fravor-2019-navy-confirms-2004-video). The video is not a recording of Fravor's own visual merge.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -205,7 +205,7 @@
    "claim_type": "sensor_data,second_hand",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: in Q&A he said the jamming was experienced by the crew that launched after he landed, not necessarily by his own aircraft: 'My crew that launched after we landed experienced significant jamming to the APG–73 radar... it did pretty much everything you could do—range, velocity, aspect—and then it split the lock, then the targeting pod is passive.' No radar tape is public.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -221,7 +221,7 @@
    "claim_type": "first_hand_witness,government_coverup",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: an absence claim. In Q&A he also said the backseaters gave a standard carrier intel-center debrief, and that 'That captain was aware. The admiral was aware. Nothing was done.' He later said Jay Stratton contacted him in 2009 to investigate, which is in tension with a categorical 'never investigated' if that 2009 contact is counted. No official 2004 investigation file is public.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -253,7 +253,7 @@
    "claim_type": "second_hand",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: Fravor does not name the report in the hearing. CLASSIFIED-PROGRAM / contractor context (documented): the Nov 2010 BAASS self-assessment (DOW-UAP-D175) contains a 'TIC TAC' incident analysis section; whether that is the document Fravor means was not confirmed from his words.",
-   "related_record_ids": "DOW-UAP-D175",
+   "related_record_ids": "DOW-UAP-D175,FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -269,7 +269,7 @@
    "claim_type": "first_hand_witness,nhi_craft",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: Fravor's performance assessment and a hypothetical about capture/reverse-engineering. No public kinematic data independently establish the claimed performance. Written statement: 'far superior in performance to my brand-new F/A-18F and did not operate with any of the known aerodynamic principles.'",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -285,7 +285,7 @@
    "claim_type": "nhi_craft,prosaic_explanation",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: answer to whether the Tic Tac could be the product of any nation on Earth. This is an inference from observed performance, not a material analysis. CLASSIFIED-PROGRAM (speculative, undocumented): a classified U.S. test article on a training range would be consistent with the owner's working hypothesis but is not supported by a public program identification for this event.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -301,7 +301,7 @@
    "claim_type": "first_hand_witness",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: answer to whether a U.S. aircraft could have shot the Tic Tac down. Follows from the untested public performance claims. He also said he 'never felt threatened at all.'",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -333,7 +333,7 @@
    "claim_type": "first_hand_witness,government_coverup",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: describes a standard intel debrief plus awareness at command level without a formal follow-up. Complements, and slightly qualifies, the 'never investigated' opening-statement claim.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -365,7 +365,7 @@
    "claim_type": "first_hand_witness,nhi_craft",
    "verification_status": "unverified",
    "verification_notes": "ANECDOTE: performance judgment extending to current and future U.S. systems. No public technical comparison is available. Local verified copy of the written statement was read; primary URL is the committee event page.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
   {
@@ -381,7 +381,7 @@
    "claim_type": "sensor_data",
    "verification_status": "corroborated",
    "verification_notes": "RECORD: this row is limited to the claim that a ~90-second 2004 Navy video of the incident exists and was later released. Navy spokesman Joseph Gradisher told NBC News in 2019 that 'The three videos (one from 2004 and two from 2015) show incursions into our military training ranges by unidentified aerial phenomena' and 'The Navy has characterized the observed phenomena as unidentified.' That corroborates authenticity and an official 'unidentified' label, not anomalous performance or non-human origin. The official DoD April 27, 2020 release statement was not fetched in this pass.",
-   "related_record_ids": "",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   }
  ],

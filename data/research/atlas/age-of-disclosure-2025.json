@@ -322,7 +322,7 @@
    "claim_type": "sensor_data,location,date_specific",
    "verification_status": "contradicted",
    "verification_notes": "Speaker: labeled Jay in the Google Docs transcript. This is the 2013 Aguadilla, Puerto Rico CBP thermal video. AARO's case resolution reconstructs the sensor geometry and finds the objects drifted at wind speed over land and never entered the water; the apparent speed is motion parallax.",
-   "related_record_ids": "",
+   "related_record_ids": "DVIDS 944204,DVIDS 955936",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
   {

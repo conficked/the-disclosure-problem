@@ -19,9 +19,9 @@
    "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
    "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
    "claim_type": "first_hand_witness",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: he gave the interview and describes being tasked to the area after Fravor's flight. Consistent with Fravor's account of the second sortie.",
-   "related_record_ids": "",
+   "verification_status": "unverified",
+   "verification_notes": "RECORD: he gave the interview and describes being tasked to the area after Fravor's flight. Consistent with Fravor's account of the second sortie. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. No independent record of the tasking is on file; Fravor's 2023 House testimony does not mention it.",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
   {
@@ -35,9 +35,9 @@
    "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
    "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
    "claim_type": "sensor_data,first_hand_witness",
-   "verification_status": "corroborated",
-   "verification_notes": "Important limit on the FLIR1 video: the pilot who filmed it did not visually observe the object. It corroborates that the video is a sensor product, not a corroborated visual observation.",
-   "related_record_ids": "",
+   "verification_status": "unverified",
+   "verification_notes": "Important limit on the FLIR1 video: the pilot who filmed it did not visually observe the object. It corroborates that the video is a sensor product, not a corroborated visual observation. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. It is his own account of what he saw, with no independent record on file.",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
   {
@@ -51,9 +51,9 @@
    "primary_source_url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html",
    "primary_source_title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
    "claim_type": "first_hand_witness",
-   "verification_status": "corroborated",
-   "verification_notes": "Explains his 15-year silence; relevant to the stigma discussion, not to the object's nature.",
-   "related_record_ids": "",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Explains his 15-year silence; relevant to the stigma discussion, not to the object's nature. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. It is his view of the stigma around the subject, which no record can test.",
+   "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],

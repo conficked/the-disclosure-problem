@@ -19,8 +19,8 @@
    "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "primary_source_title": "Hearing transcript, May 17 2022",
    "claim_type": "prosaic_explanation",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: he said it under oath in response to a question about following the facts. It is a statement of method; how it was applied is a separate question, and AARO's later resolutions show prosaic attributions were in fact pursued.",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "RECORD: he said it under oath in response to a question about following the facts. It is a statement of method; how it was applied is a separate question, and AARO's later resolutions show prosaic attributions were in fact pursued. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the transcript alone. It is a statement of approach; whether it was followed is a separate question.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -61,6 +61,17 @@
    "source_date": "2022-05-17",
    "excerpt": "First and foremost, the Secretary of Defense is chartering this effort. This is not someone lower in the Department of Defense.",
    "notes": "Verbatim from the transcript that carries the claim."
+  },
+  {
+   "claim_id": "ronald-moultrie-2022-secdef-chartered-office",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "Unclassified Summary of Report No. DODIG-2023-109, Evaluation of the DoD's Actions Regarding Unidentified Anomalous Phenomena",
+   "source_url": "https://media.defense.gov/2024/Jan/25/2003381266/-1/-1/1/UNCLASSIFIED%20SUMMARY_UNIDENTIFIED%20ANOMALOUS%20PHENOMENA%20SECURE.PDF",
+   "source_date": "2024-01-24",
+   "excerpt": "In a November 2021 memorandum, the Deputy Secretary of Defense directed the OUSD(I&S) to establish the Airborne Object Identification and Management Synchronization Group (AOIMSG) as the successor to the UAPTF",
+   "notes": "The Inspector General confirms the effort was directed from the department's top office. The memo was signed by the Deputy Secretary of Defense, not the Secretary as Moultrie said; the July 2022 memo establishing AARO was also the Deputy Secretary's.",
+   "added_at": "2026-11-26T19:00:00Z"
   }
  ],
  "gaps": []

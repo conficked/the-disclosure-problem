@@ -19,9 +19,9 @@
    "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "primary_source_title": "Hearing transcript, May 17 2022",
    "claim_type": "prosaic_explanation,sensor_data",
-   "verification_status": "corroborated",
-   "verification_notes": "PROSAIC_EXPLANATION: the Deputy Director of Naval Intelligence described on the record how a multi-year 'triangle' video was resolved to UAS, with the triangular shape produced by night-vision goggles and an SLR camera. This is an official resolution of a specific UAP case, not a general claim about all cases.",
-   "related_record_ids": "",
+   "verification_status": "unverified",
+   "verification_notes": "PROSAIC_EXPLANATION: the Deputy Director of Naval Intelligence described on the record how a multi-year 'triangle' video was resolved to UAS, with the triangular shape produced by night-vision goggles and an SLR camera. This is an official resolution of a specific UAP case, not a general claim about all cases. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of his own testimony alone. No separate report of the case's resolution is on file; AARO's Southeast Asia Triangles report covers a different case.",
+   "related_record_ids": "CORBELL-2021-PYRAMIDS",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
   {
@@ -67,6 +67,28 @@
    "source_date": "2022-05-17",
    "excerpt": "The triangular appearance is a result of light passing through the night vision goggles and then being recorded by an SLR camera.",
    "notes": "The mechanism he gave for the triangular shape."
+  },
+  {
+   "claim_id": "scott-bray-2022-five-explanation-bins",
+   "relationship": "official_finding",
+   "source_kind": "odni_report",
+   "source_title": "Preliminary Assessment: Unidentified Aerial Phenomena",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Our analysis of the data supports the construct that if and when individual UAP incidents are resolved they will fall into one of five potential explanatory categories: airborne clutter, natural atmospheric phenomena, USG or U.S. industry developmental programs, foreign adversary systems, and a catchall “other” bin.",
+   "notes": "The ODNI's June 2021 assessment sets out the same five categories Bray listed to the committee eleven months later.",
+   "added_at": "2026-11-26T18:00:00Z"
+  },
+  {
+   "claim_id": "scott-bray-2022-four-hundred-reports",
+   "relationship": "official_finding",
+   "source_kind": "odni_report",
+   "source_title": "2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "These 366 additional reports, when combined with the 144 reports identified in the preliminary assessment, bring the total UAP reports catalogued to date to 510.",
+   "notes": "The ODNI counted 510 reports as of 30 August 2022, three and a half months after Bray gave his figure of about 400 on 17 May 2022. The two counts are consistent with a database growing from 144 in 2021.",
+   "added_at": "2026-11-26T18:00:00Z"
   }
  ],
  "gaps": []

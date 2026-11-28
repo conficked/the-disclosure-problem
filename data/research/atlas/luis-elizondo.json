@@ -769,6 +769,17 @@
    "excerpt": null,
    "notes": "DIA's own reading room publishes the AAWSAP statement of work and the Bigelow Aerospace Advanced Space Studies contract status documents for the same programme. That establishes AAWSAP as a real DIA contract effort that a later office could be a successor to. It does not establish that Elizondo preceded it, worked in it, or that any material of unknown origin was collected. Relationship set to contextual on review: a contract document in DIA's reading room is a primary record, not an official finding, and it does not speak to what AAWSAP was collecting.",
    "added_at": "2026-11-23T17:41:16Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-ig-complaint",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "The DoD Inspector General Complaint of Luis Elizondo: A Document Archive (The Black Vault)",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-dod-inspector-general-complaint-of-luis-elizondo-a-document-archive/",
+   "source_date": "2025-03-18",
+   "excerpt": "In May 2021, Luis Elizondo, a former Department of Defense (DoD) intelligence officer … submitted a formal complaint to the DoD Inspector General (DoD IG).",
+   "notes": "An archive of records released by the DoD Inspector General under FOIA, compiled independently of Elizondo. It confirms the complaint was filed; it does not show the allegations were substantiated.",
+   "added_at": "2026-11-26T19:00:00Z"
   }
  ],
  "gaps": [

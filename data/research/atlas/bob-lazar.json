@@ -252,7 +252,7 @@
    "primary_source_title": "Source in Channel 8’s UFO series pleads guilty to pandering charge (Las Vegas Review-Journal, June 19, 1990)",
    "claim_type": "first_hand_witness,date_specific",
    "verification_status": "corroborated",
-   "verification_notes": "RECORD: contemporaneous Review-Journal report of a Monday (June 18, 1990) felony pandering guilty plea. This is a fact about the criminal case, not about S-4. Nevada Current's author also wrote that he covered the case for KTNV and remembered the plea.",
+   "verification_notes": "RECORD: contemporaneous Review-Journal report of a Monday (June 18, 1990) felony pandering guilty plea. This is a fact about the criminal case, not about S-4. Nevada Current's author also wrote that he covered the case for KTNV and remembered the plea. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. UPDATE (2026-11-26): corroborated again by two sources independent of the Review-Journal: the state's July 27, 1990 pre-sentence report and UFO Magazine's Sept/Oct 1990 issue.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -267,8 +267,8 @@
    "primary_source_url": "http://www.otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lv-review-journal-8-21-1990/",
    "primary_source_title": "Judge gives UFO ‘witness’ Lazar probation on pandering charge (Las Vegas Review-Journal, August 21, 1990)",
    "claim_type": "first_hand_witness,date_specific",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched.",
+   "verification_status": "unverified",
+   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. The July 27, 1990 pre-sentence report confirms the case and a sentencing set for August 6, 1990, but it predates the sentence and does not give its terms.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -443,8 +443,8 @@
    "primary_source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
    "primary_source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
    "claim_type": "location,date_specific,classified_program_misID",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: a contemporaneous laboratory letter. It establishes a 1982 on-site presence as a Kirk-Mayer contractor, and the phone-book listing. It does not establish any role beyond contractor status, and it undercuts 'staff physicist at Los Alamos'. CLASSIFIED_PROGRAM_EXPLANATION is not applicable here; the point is a mundane contractor arrangement, not a classified program.",
+   "verification_status": "unverified",
+   "verification_notes": "RECORD: a contemporaneous laboratory letter. It establishes a 1982 on-site presence as a Kirk-Mayer contractor, and the phone-book listing. It does not establish any role beyond contractor status, and it undercuts 'staff physicist at Los Alamos'. CLASSIFIED_PROGRAM_EXPLANATION is not applicable here; the point is a mundane contractor arrangement, not a classified program. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the laboratory's own letter alone. The 1982 Los Alamos Monitor article places him at the Meson Physics Facility that year but does not name his employer.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   }
@@ -705,6 +705,61 @@
    "excerpt": "Appearance: unknown; only a few atoms have ever been produced.",
    "notes": "The lab that would have made the material describes element 115 as an artificially produced species existing a few atoms at a time. That is the physical context a 500-pound stockpile claim has to survive; the page does not itself address Lazar.",
    "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-united-nuclear-business",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Bob Lazar Says the FBI Raided Him to Seize Area 51's Alien Fuel. The Truth Is Weirder (Vice)",
+   "source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "source_date": "2019-11-13",
+   "excerpt": "He eventually opened a business called United Nuclear Scientific, a scientific supplies and equipment store",
+   "notes": "Independent reporting that describes the business; the DOJ case listing is the claim's own source.",
+   "added_at": "2026-11-26T19:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-2007-cpsc-fine",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Bob Lazar Says the FBI Raided Him to Seize Area 51's Alien Fuel. The Truth Is Weirder (Vice)",
+   "source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "source_date": "2019-11-13",
+   "excerpt": "was sentenced to a $7,500 fine and three years federal probation.",
+   "notes": "Vice, citing federal court records, gives the same fine and probation. It attributes them to Lazar's 2006 guilty plea under the Federal Hazardous Substances Act, where DOJ's listing names the company and July 20, 2007.",
+   "added_at": "2026-11-26T19:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-element-115-stockpile",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Bob Lazar: The Man Behind Element 115 (KLAS / lasvegasnow, George Knapp)",
+   "source_url": "http://www.lasvegasnow.com/news/bob-lazar-the-man-behind-element-115/80762696",
+   "source_date": "2005-01-01",
+   "excerpt": "Scientists at the Lawrence Livermore Lab created a miniscule amount of 115 last year. A profound development, but the material decayed almost instantly.",
+   "notes": "Reporting on Lawrence Livermore's synthesis of element 115: the element decays almost at once, which a stable 500-pound stockpile cannot square with.",
+   "added_at": "2026-11-26T19:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-pandering-plea",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Nevada Department of Parole and Probation, Pre-Sentence Report, State v. Robert Lazar, case no. 94922 (July 27, 1990), p. 3",
+   "source_url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report",
+   "source_date": "1990-07-27",
+   "excerpt": "On 6-18-90, defendant pled guilty to Pandering (F). Rendition of sentence 8-6-90, Dept. X.",
+   "notes": "The state's own pre-sentence report, a scanned court record hosted by a Lazar document archive. It also records the plea terms: the preliminary hearing was waived and the State agreed not to file a multiple-count indictment.",
+   "added_at": "2026-11-26T20:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-pandering-plea",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "UFO Magazine, Vol. 5 No. 5 (Sept/Oct 1990), p. 16, 'Lazar Update' (Don Ecker)",
+   "source_url": "https://archive.org/details/ufo-magazine-1990-9-10",
+   "source_date": "1990-09",
+   "excerpt": "As a result of a plea bargain with the Clark County District Attorney, Lazar pled guilty to one charge of pandering, for admitting he set up a computer, programmed the software, and helped install a security system for an operating brothel in Clark County.",
+   "notes": "A separate 1990 report in a UFO trade magazine, in different words from the Review-Journal story.",
+   "added_at": "2026-11-26T20:00:00Z"
   }
  ],
  "gaps": [

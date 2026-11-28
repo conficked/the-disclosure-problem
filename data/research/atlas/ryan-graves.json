@@ -459,6 +459,17 @@
    "source_date": "2019-05-27",
    "excerpt": "'It turned from a potentially classified drone program to a safety issue,' Lieutenant Graves said.",
    "notes": "Navy spokesman Joseph Gradisher quoted: 'we don't know who's doing this, we don't have enough data to track this.'"
+  },
+  {
+   "claim_id": "ryan-graves-2023-commercial-above-40000-jhooks",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Information Paper: Correlations of Starlink Satellite Flaring with UAP Observations",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AARO_Satellite_Flaring_Paper_508_FINAL_04222025.pdf",
+   "source_date": "2024-12",
+   "excerpt": "Consequently, the anomalous lights reported by the pilot are very likely Starlink and other satellite flares.",
+   "notes": "AARO's worked example is an airline pilot at 35,000 feet who reported multiple lights moving in different directions. It does not address the specific reports Graves describes.",
+   "added_at": "2026-11-26T21:00:00Z"
   }
  ],
  "gaps": [
