@@ -27,7 +27,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const data = await getRecord(getDb(), slug);
   if (!data) return { title: "not found" };
   const r = data.record;
-  return pageMeta(r.recordKey ?? r.title, `/records/${slug}`, r.recordKey ? `${r.title}. ${r.description ?? ""}` : r.description);
+  const title = r.recordKey && r.recordKey !== r.title ? `${r.title} · ${r.recordKey}` : r.title;
+  return pageMeta(title, `/records/${slug}`, r.description);
 }
 
 export default async function RecordPage({ params }: Params) {
