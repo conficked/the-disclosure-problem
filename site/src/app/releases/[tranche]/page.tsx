@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
@@ -11,7 +12,8 @@ type Params = { params: Promise<{ tranche: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { tranche } = await params;
-  return { title: `tranche ${tranche.padStart(2, "0")}` };
+  const n = tranche.padStart(2, "0");
+  return pageMeta(`tranche ${n}`, `/releases/${tranche}`, `every record in tranche ${n} of the U.S. government's UAP releases.`);
 }
 
 export default async function TranchePage({ params }: Params) {

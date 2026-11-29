@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { CiteBox } from "@/components/CiteBox";
 import { DocViewer } from "@/components/DocViewer";
@@ -24,7 +25,9 @@ type Params = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const data = await getRecord(getDb(), slug);
-  return { title: data ? (data.record.recordKey ?? data.record.title) : "not found" };
+  if (!data) return { title: "not found" };
+  const r = data.record;
+  return pageMeta(r.recordKey ?? r.title, `/records/${slug}`, r.recordKey ? `${r.title}. ${r.description ?? ""}` : r.description);
 }
 
 export default async function RecordPage({ params }: Params) {

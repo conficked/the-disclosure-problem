@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { AsciiBar } from "@/components/AsciiBar";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
@@ -13,7 +14,8 @@ type Params = { params: Promise<{ personId: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { personId } = await params;
   const data = await getPerson(getDb(), personId);
-  return { title: data?.person.name ?? "not found" };
+  if (!data) return { title: "not found" };
+  return pageMeta(data.person.name, `/people/${personId}`, `claims by ${data.person.name}, each rated against the evidence on file.`);
 }
 
 export default async function PersonPage({ params }: Params) {

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ClaimScoreboard } from "@/components/ClaimScoreboard";
 import { DecadeBars } from "@/components/DecadeBars";
 import { Featured } from "@/components/Featured";
@@ -11,6 +12,8 @@ import { recentFindings } from "@/lib/queries/findings";
 import { listHearings } from "@/lib/queries/hearings";
 import { randomFeature, recordsByTranche, recordsPerDecade, type RecordListItem } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 // The featured record is a fresh random pick per visit, so this page must never come from the page cache.
 export const dynamic = "force-dynamic";

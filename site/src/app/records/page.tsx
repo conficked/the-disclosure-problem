@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { FilterPanel, Pager } from "@/components/Facets";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { AsciiArt } from "@/components/AsciiArt";
@@ -9,7 +10,7 @@ import { bool, int, one, oneOf, type SearchParams } from "@/lib/params";
 import { listRecords, recordFacets } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
 
-export const metadata: Metadata = { title: "records" };
+export const metadata: Metadata = pageMeta("records", "/records");
 
 const SORTS = ["release", "incident", "title"] as const;
 

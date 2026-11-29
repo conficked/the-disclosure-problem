@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { AsciiArt } from "@/components/AsciiArt";
 import { Facet } from "@/components/Facets";
 import { VideoThumb } from "@/components/VideoThumb";
@@ -9,7 +10,7 @@ import { mediaUrl } from "@/lib/media";
 import { one, oneOf, type SearchParams } from "@/lib/params";
 import { hrefFor, search, SEARCH_KINDS, searchScans, type ScanHit, type SearchHit, type SearchKind } from "@/lib/queries/search";
 
-export const metadata: Metadata = { title: "search" };
+export const metadata: Metadata = pageMeta("search", "/search");
 
 // snippet() marks hits with ‹ ›; split on them instead of trusting any HTML in the indexed text.
 function Snippet({ text }: { text: string }) {

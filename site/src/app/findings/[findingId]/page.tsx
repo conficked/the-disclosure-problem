@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { Ledger } from "@/components/Ledger";
 import { Section } from "@/components/Section";
@@ -11,7 +12,8 @@ type Params = { params: Promise<{ findingId: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { findingId } = await params;
   const data = await getFinding(getDb(), findingId);
-  return { title: data?.finding.title ?? "not found" };
+  if (!data) return { title: "not found" };
+  return pageMeta(data.finding.title, `/findings/${findingId}`);
 }
 
 export default async function FindingPage({ params }: Params) {

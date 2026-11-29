@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/config";
 
-export const metadata: Metadata = { title: "privacy" };
+export const metadata: Metadata = pageMeta("privacy", "/about/privacy");
 
 export default function PrivacyPage() {
   return (

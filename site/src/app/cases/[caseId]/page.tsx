@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
@@ -11,8 +12,10 @@ import { recordsBySlugs } from "@/lib/queries/records";
 type Params = { params: Promise<{ caseId: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const c = await getCase(getDb(), (await params).caseId);
-  return { title: c ? c.title : "not found" };
+  const { caseId } = await params;
+  const c = await getCase(getDb(), caseId);
+  if (!c) return { title: "not found" };
+  return pageMeta(c.title, `/cases/${caseId}`, c.summary);
 }
 
 export default async function CasePage({ params }: Params) {

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
 import { listPeople } from "@/lib/queries/people";
 
-export const metadata: Metadata = { title: "people" };
+export const metadata: Metadata = pageMeta("people", "/people");
 
 export default async function PeoplePage() {
   const people = await listPeople(getDb());

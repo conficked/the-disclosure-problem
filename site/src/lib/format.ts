@@ -31,6 +31,10 @@ export type IncidentDateFields = {
   incidentDateStatus: "ok" | "pivot_fixed" | "corrected" | "partial" | "free_text" | "stated" | "document" | "estimated" | "none";
 };
 
+export function plural(n: number, one: string, many = `${one}s`): string {
+  return `${formatCount(n)} ${n === 1 ? one : many}`;
+}
+
 export function formatIncidentDate(r: IncidentDateFields): string {
   switch (r.incidentDateStatus) {
     case "ok":

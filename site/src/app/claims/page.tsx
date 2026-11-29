@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { AsciiArt } from "@/components/AsciiArt";
 import { AsciiBar } from "@/components/AsciiBar";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
@@ -9,7 +10,7 @@ import { EVIDENCE_LABELS, VERDICTS, type Verdict } from "@/lib/config";
 import { int, one, oneOf, type SearchParams } from "@/lib/params";
 import { claimFacets, evidenceMix, listClaims, verificationMix } from "@/lib/queries/claims";
 
-export const metadata: Metadata = { title: "claims" };
+export const metadata: Metadata = pageMeta("claims", "/claims");
 
 const STATUSES = Object.keys(VERDICTS) as Verdict[];
 const STATES = ["has_evidence", "contextual_only", "none"] as const;

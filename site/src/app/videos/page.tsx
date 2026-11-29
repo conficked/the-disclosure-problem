@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { AsciiArt } from "@/components/AsciiArt";
 import { FilterPanel, Pager } from "@/components/Facets";
 import { Redacted } from "@/components/Redacted";
@@ -13,7 +14,7 @@ import { int, one, oneOf, type SearchParams } from "@/lib/params";
 import { listVideos, VIDEO_SORTS, videoFacets, type VideoItem } from "@/lib/queries/videos";
 import { OTHER_REGION, REGION_KEYS, REGIONS } from "@/lib/regions";
 
-export const metadata: Metadata = { title: "videos" };
+export const metadata: Metadata = pageMeta("videos", "/videos");
 
 const KINDS = ["VID", "AUD"] as const;
 

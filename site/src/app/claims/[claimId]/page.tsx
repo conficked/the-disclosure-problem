@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
@@ -31,7 +32,8 @@ function host(url: string) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { claimId } = await params;
   const data = await getClaim(getDb(), claimId);
-  return { title: data ? `${data.person.name}, ${data.claim.claimDate ?? "undated"}` : "not found" };
+  if (!data) return { title: "not found" };
+  return pageMeta(`${data.person.name}, ${data.claim.claimDate ?? "undated"}`, `/claims/${claimId}`, data.claim.quoteText);
 }
 
 export default async function ClaimPage({ params }: Params) {

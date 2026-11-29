@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { Section } from "@/components/Section";
 import { getDb } from "@/db/client";
 import { bar } from "@/lib/ascii";
 import { formatBytes, pad2 } from "@/lib/format";
 import { listReleases } from "@/lib/queries/releases";
 
-export const metadata: Metadata = { title: "releases" };
+export const metadata: Metadata = pageMeta("releases", "/releases");
 
 export default async function ReleasesPage() {
   const releases = await listReleases(getDb());

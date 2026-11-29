@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
 import { Ledger } from "@/components/Ledger";
@@ -12,7 +13,8 @@ type Params = { params: Promise<{ hearingId: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { hearingId } = await params;
   const data = await getHearing(getDb(), hearingId);
-  return { title: data ? `${data.hearing.body ?? "hearing"} ${data.hearing.hearingDate}` : "not found" };
+  if (!data) return { title: "not found" };
+  return pageMeta(`${data.hearing.body ?? "hearing"} ${data.hearing.hearingDate}`, `/hearings/${hearingId}`, data.hearing.title);
 }
 
 export default async function HearingPage({ params }: Params) {
