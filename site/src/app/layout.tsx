@@ -7,7 +7,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: SITE_NAME, template: `%s · ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
-  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark" };
