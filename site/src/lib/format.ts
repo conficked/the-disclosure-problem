@@ -97,3 +97,9 @@ export function excerpt(text: string, max = 340): string {
   if (out.length <= max) return out;
   return `${out.slice(0, out.lastIndexOf(" ", max))}…`;
 }
+
+// Same words in the same order, ignoring case, punctuation, quote style and spacing.
+export function sameWords(a: string | null | undefined, b: string | null | undefined): boolean {
+  const words = (s: string | null | undefined) => (s ?? "").toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(" ") ?? "";
+  return words(a) === words(b);
+}

@@ -16,7 +16,7 @@ import { YouTubeEmbed, youtubeId } from "@/components/YouTubeEmbed";
 import { getDb } from "@/db/client";
 import { COLLECTIONS, SITE_NAME, SITE_URL } from "@/lib/config";
 import { mediaBaseUrl } from "@/lib/env";
-import { formatBytes, formatDuration, formatIncidentDate, pad2 } from "@/lib/format";
+import { formatBytes, formatDuration, formatIncidentDate, pad2, sameWords } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
 import { getRecord } from "@/lib/queries/records";
 
@@ -159,7 +159,12 @@ export default async function RecordPage({ params }: Params) {
               {dvids.url ? <tr><th scope="row">page</th><td><a href={dvids.url} rel="noreferrer">dvidshub.net</a></td></tr> : null}
             </tbody>
           </table>
-          {dvids.description && dvids.description !== r.description ? <p className="mid">{dvids.description}</p> : null}
+          {dvids.description && !sameWords(dvids.description, r.description) ? (
+            <details className="dvids-desc">
+              <summary>dvids description (worded differently from the release text)</summary>
+              <p className="mid">{dvids.description}</p>
+            </details>
+          ) : null}
         </Section>
       ) : null}
 

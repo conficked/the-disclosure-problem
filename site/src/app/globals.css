@@ -166,9 +166,9 @@ figure { margin: 0; }
 .facet .n { color: var(--dim); }
 .facet-more { flex-basis: 100%; }
 .facet-more[open] > summary { display: none; }
-.facet-more summary, .filters > summary, .more-filters > summary { cursor: pointer; color: var(--mid); list-style: none; padding: 3px 0; }
-.facet-more summary::-webkit-details-marker, .filters > summary::-webkit-details-marker, .more-filters > summary::-webkit-details-marker { display: none; }
-.facet-more summary:hover, .filters > summary:hover, .more-filters > summary:hover { color: var(--ink); }
+.facet-more summary, .filters > summary, .more-filters > summary, .dvids-desc > summary { cursor: pointer; color: var(--mid); list-style: none; padding: 3px 0; }
+.facet-more summary::-webkit-details-marker, .filters > summary::-webkit-details-marker, .more-filters > summary::-webkit-details-marker, .dvids-desc > summary::-webkit-details-marker { display: none; }
+.facet-more summary:hover, .filters > summary:hover, .more-filters > summary:hover, .dvids-desc > summary:hover { color: var(--ink); }
 .filterbar { display: grid; gap: 6px; margin: 18px 0 12px; padding: 10px 0; border-top: 1px solid var(--faint); border-bottom: 1px solid var(--faint); font-size: 12px; }
 .fb-line { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; }
 .fb-count { color: var(--ink); }
@@ -233,6 +233,8 @@ details summary h2::after { content: "+"; color: var(--dim); margin-left: 4px; }
 details[open] summary h2::after { content: "-"; }
 .method { display: grid; gap: 14px; font-size: 13px; color: var(--mid); max-width: 86ch; }
 .method p { margin: 0; }
+.dvids-desc { margin-top: 14px; font-size: 13px; }
+.dvids-desc > p { margin: 10px 0 0; max-width: 86ch; }
 .fates { border-collapse: collapse; }
 .fates td { padding: 3px 18px 3px 0; vertical-align: top; }
 .fates td:first-child { color: var(--ink); white-space: nowrap; }
@@ -346,12 +348,12 @@ a, .top nav a { transition: color .15s, border-color .15s; }
   @keyframes develop { from { filter: brightness(.4) grayscale(1); } }
 
   /* The section eases open to its height where the browser can animate to auto (Chrome, Edge); elsewhere it opens at once and only fades. */
-  .method-block { interpolate-size: allow-keywords; }
-  .method-block::details-content {
+  .method-block, .dvids-desc { interpolate-size: allow-keywords; }
+  .method-block::details-content, .dvids-desc::details-content {
     block-size: 0; overflow: clip;
     transition: block-size .4s cubic-bezier(.25, .8, .25, 1), content-visibility .4s allow-discrete;
   }
-  .method-block[open]::details-content { block-size: auto; }
-  .method-block[open] > .method { animation: settle .5s cubic-bezier(.25, .8, .25, 1) both; }
+  .method-block[open]::details-content, .dvids-desc[open]::details-content { block-size: auto; }
+  .method-block[open] > .method, .dvids-desc[open] > p { animation: settle .5s cubic-bezier(.25, .8, .25, 1) both; }
   @keyframes settle { from { opacity: 0; transform: translateY(-4px); } }
 }
