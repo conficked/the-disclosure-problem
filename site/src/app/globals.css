@@ -321,3 +321,37 @@ details[open] summary h2::after { content: "-"; }
 .fates.related td:first-child { white-space: normal; min-width: 40%; }
 @media (max-width: 760px) { .fates.related tr { display: block; margin-bottom: 10px; } .fates.related td { display: block; } }
 .page-sources td:nth-child(3) { white-space: nowrap; }
+
+/* Motion. Everything below is off for visitors who ask their system for reduced motion. */
+@property --p { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+a, .top nav a { transition: color .15s, border-color .15s; }
+.ledger tbody tr { transition: background-color .15s; }
+.ledger tbody tr:hover { background: #0d0d0c; }
+.feature-img img { transition: filter .3s, transform .6s; }
+.feature-img:hover img { transform: scale(1.015); }
+
+@media (prefers-reduced-motion: no-preference) {
+  main > * { animation: rise .45s cubic-bezier(.2, .7, .2, 1) both; }
+  main > :nth-child(2) { animation-delay: .04s; } main > :nth-child(3) { animation-delay: .08s; }
+  main > :nth-child(4) { animation-delay: .12s; } main > :nth-child(5) { animation-delay: .16s; }
+  main > :nth-child(n+6) { animation-delay: .2s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+
+  .decades .bars .db { animation: grow .9s cubic-bezier(.2, .7, .2, 1) .25s both; }
+  @keyframes grow { from { --p: 0%; } }
+  .sbar-fill { transform-origin: left; animation: sweep .8s cubic-bezier(.2, .7, .2, 1) .25s both; }
+  @keyframes sweep { from { transform: scaleX(0); } }
+
+  .feature-img img { animation: develop 1.2s ease-out both; }
+  @keyframes develop { from { filter: brightness(.4) grayscale(1); } }
+
+  /* The section eases open to its height where the browser can animate to auto (Chrome, Edge); elsewhere it opens at once and only fades. */
+  .method-block { interpolate-size: allow-keywords; }
+  .method-block::details-content {
+    block-size: 0; overflow: clip;
+    transition: block-size .4s cubic-bezier(.25, .8, .25, 1), content-visibility .4s allow-discrete;
+  }
+  .method-block[open]::details-content { block-size: auto; }
+  .method-block[open] > .method { animation: settle .5s cubic-bezier(.25, .8, .25, 1) both; }
+  @keyframes settle { from { opacity: 0; transform: translateY(-4px); } }
+}
