@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { count } from "drizzle-orm";
+import { count, sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { summaries } from "@/db/schema";
 import { CONTACT_EMAIL, EVIDENCE_LABELS, REPORT_ERROR_URL, SITE_NAME, VERDICTS } from "@/lib/config";
@@ -21,14 +21,17 @@ function Block({ n, title, id, children }: { n: number; title: string; id: strin
 
 export default async function MethodPage() {
   const db = getDb();
-  const [meta, provenance, evidence, [{ n: summaryCount }]] = await Promise.all([
+  const [meta, provenance, evidence, [{ n: summaryCount }], listedOnly] = await Promise.all([
     getSiteMeta(db), mediaProvenance(db), evidenceMix(db), db.select({ n: count() }).from(summaries),
+    db.all<{ collection: string; n: number }>(sql`SELECT collection, count(*) AS n FROM records r
+      WHERE collection IN ('usaf-bluebook', 'archives-nz') AND NOT EXISTS (SELECT 1 FROM record_media m WHERE m.record_id = r.id) GROUP BY collection`),
   ]);
   // The ai-summaries section describes summaries the site shows, so it appears only once there are some.
   let blockN = 0;
   const next = () => ++blockN;
   const prov = Object.fromEntries(provenance.map((p) => [p.sourceKind ?? "unknown", p]));
   const ev = Object.fromEntries(evidence.map((e) => [e.state, e.n]));
+  const unheld = Object.fromEntries(listedOnly.map((r) => [r.collection, r.n]));
   return (
     <main>
       <OpenFromHash />
@@ -43,9 +46,9 @@ export default async function MethodPage() {
       </Block>
 
       <Block n={next()} title="sources and access" id="sources">
-        <p>records come from the U.S. government's PURSUE releases on war.gov/UFO, along with the three Navy videos the Defense Department released in 2020. the site also brings in the National Archives' UAP Records Collection, the U.S. laws that set up that collection and AARO, the full transcripts of the congressional UAP hearings, the Defense Department Inspector General's UAP evaluation summary, the Condon report, the FBI's UFO file, and UFO collections from the CIA and the DIA. all of these are archived here in full.</p>
-        <p>the U.S. Air Force's Project Blue Book files come from the National Archives' scans, copied here as PDFs. files from the UK National Archives and Library and Archives Canada stay with those archives, and each record links to the original. a few records come from FOIA requests or from footage published outside official channels, and each one says where it came from.</p>
-        <p>claims, people, hearings and findings are compiled from hearing transcripts, official reports, FOIA releases and on-the-record statements, and every entry links to its source. news articles and social media posts are linked, never copied.</p>
+        <p>records come from the U.S. government's PURSUE releases on war.gov/UFO, along with the three Navy videos the Defense Department released in 2020. the site also brings in the National Archives' UAP Records Collection, the U.S. Air Force's Project Blue Book case files, the reports and videos published by the All-domain Anomaly Resolution Office (AARO), the U.S. laws that set up that collection and AARO, the full transcripts of the congressional UAP hearings, the Defense Department Inspector General's UAP evaluation summary, the Condon report, the FBI's UFO file, UFO collections from the CIA, the DIA and the NSA, and New Zealand government UFO files from Archives New Zealand. the files are copied here, apart from the exceptions below.</p>
+        <p>the Project Blue Book files are made from the National Archives' scans and copied here as PDFs; {formatCount(unheld["usaf-bluebook"] ?? 0)} Blue Book files are listed but not copied yet, and link to the National Archives. Archives New Zealand files are copied where Archives NZ has digitised them; the other {formatCount(unheld["archives-nz"] ?? 0)} are listed with a link to its catalogue. files from the UK National Archives and Library and Archives Canada stay with those archives, and each record links to the original. a few records come from FOIA requests or from footage published outside official channels, and each one says where it came from.</p>
+        <p>claims, people, hearings and findings are compiled from hearing transcripts, official reports, FOIA releases and on-the-record statements, and every entry links to its source. news articles are linked, never copied. posts on X that bear on a person's claims are shown on that person's page, with a link to each post.</p>
       </Block>
 
       <Block n={next()} title="statuses" id="statuses">
@@ -119,7 +122,7 @@ export default async function MethodPage() {
 
       <Block n={next()} title="known gaps" id="gaps">
         <p>{formatCount(ev.none ?? 0)} claims have no evidence rows yet. they show "no evidence rows yet" rather than implying a check that has not happened.</p>
-        <p>{prov.missing?.n ?? 0} files are not yet archived. other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, DIA, FBI, UK and Canadian collections are covered as of 2026-11-23, and Project Blue Book as of the National Archives catalog on 2026-11-24. Blue Book files whose scans are not copied here yet link to the National Archives, and Blue Book's pages are not searchable yet. image-only scans (all the CIA files, and some DIA, tranche and NARA files) are searched through text read by OCR (Tesseract); the other DIA files and the FBI file are searched through the text layer in the agency's own PDFs. that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
+        <p>{prov.missing?.n ?? 0} files are not yet archived. other DoD media are not covered yet. NARA's record group is covered as of its catalog on 2026-11-23; items added to it since then are not. the CIA, DIA, FBI, UK and Canadian collections are covered as of 2026-11-23, and Project Blue Book as of the National Archives catalog on 2026-11-24. Blue Book files whose scans are not copied here yet link to the National Archives. image-only scans (all the CIA files, and some DIA, tranche and NARA files) are searched through text read by OCR (Tesseract); the other DIA files and the FBI file are searched through the text layer in the agency's own PDFs. that text is machine-read, so it has errors, especially on poor or handwritten pages; search results from it are labeled "machine-read (OCR)", and the scan itself is the record. LAC's own catalogue was not reachable, so the Canadian documents are only those its 2005 exhibit showed.</p>
       </Block>
 
       <Block n={next()} title="update history" id="updates">

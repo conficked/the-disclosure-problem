@@ -3,7 +3,7 @@ import { claims, hearings, officialFindings, people, records, releases } from "@
 import { SITE_URL } from "@/lib/config";
 import { listCases } from "@/lib/queries/cases";
 
-const STATIC = ["/", "/releases", "/records", "/videos", "/cases", "/claims", "/people", "/hearings", "/findings", "/about/method"];
+const STATIC = ["/", "/releases", "/records", "/videos", "/cases", "/claims", "/people", "/hearings", "/findings", "/about/method", "/about/privacy"];
 
 export async function GET() {
   const db = getDb();

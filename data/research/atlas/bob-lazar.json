@@ -595,17 +595,17 @@
    "relationship": "contradicts",
    "source_kind": "foia",
    "source_title": "LANL reply, April 6 1990",
-   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_url": "https://www.papooselake.org/media/pdfs/los-alamos-reply.pdf",
    "source_date": "1990-04-06",
    "excerpt": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you.",
-   "notes": "Released/transcribed by the Papoose Lake archive; the underlying scans were not retrievable (the site's PDF links returned stubs)."
+   "notes": "Scan of the lab's one-page reply, as posted by the Papoose Lake archive."
   },
   {
    "claim_id": "bob-lazar-1990-kirk-mayer-contractor",
    "relationship": "supports",
    "source_kind": "foia",
    "source_title": "LANL reply, April 6 1990",
-   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_url": "https://www.papooselake.org/media/pdfs/los-alamos-reply.pdf",
    "source_date": "1990-04-06",
    "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
    "notes": ""

@@ -8,7 +8,7 @@ export function PageSources({ pages, source }: { pages: Page[]; source: "nara" |
   const nz = source === "archives-nz";
   return (
     <details className="page-sources">
-      <summary>page sources · each of the {pages.length} pages and the {nz ? "Archives NZ scan it is" : "National Archives image it was made from"}</summary>
+      <summary>page sources · each of the {pages.length} pages and the {nz ? "Archives NZ scan file it reproduces" : "National Archives image it was made from"}</summary>
       <p className="dim">
         {nz
           ? "each page is Archives New Zealand's scan, unchanged. each row gives that scan's Archives NZ file id, with its size and SHA-256 hash, so any page can be checked against the original."

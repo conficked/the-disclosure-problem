@@ -44,7 +44,7 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
   return (
     <main>
       <h1 className="page-h">records</h1>
-      <p className="lede">every record in the collection, from war.gov, the National Archives, the CIA, DIA and FBI, U.S. law, and UK and Canadian archives. each one says where it came from.</p>
+      <p className="lede">every record in the collection, from war.gov, the National Archives (including Project Blue Book), AARO, the CIA, DIA, FBI and NSA, U.S. law, and archives in the UK, Canada and New Zealand. each one says where it came from, and whether its file is copied here or held at the source.</p>
       <FilterPanel sp={sp} path="/records" total={result.total} noun="records"
         sortDefault="release"
         sort={[{ value: "incident", label: "incident" }, { value: "title", label: "title" }]}

@@ -272,6 +272,7 @@ details[open] summary h2::after { content: "-"; }
   padding-top: 40px; padding-bottom: 48px; border-top: 1px solid var(--faint); margin-top: 24px;
   color: var(--dim); font-size: 12px;
 }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 2ch; }
 
 @media (max-width: 760px) {
   .facet { grid-template-columns: minmax(0, 1fr); }
