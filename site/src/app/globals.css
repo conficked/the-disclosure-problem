@@ -123,6 +123,7 @@ h2 .aside { margin-left: auto; letter-spacing: .1em; }
 .crumbs a { color: var(--mid); border-bottom-color: var(--faint); }
 main > h1 { margin-top: 14px; }
 .lede { color: var(--mid); max-width: 78ch; margin: 0 0 8px; }
+.lede.after-media { margin: 14px 0 18px; }
 .facts { border-collapse: collapse; font-size: 13px; }
 .facts th { color: var(--dim); font-weight: 400; text-align: left; padding: 3px 24px 3px 0; vertical-align: top; white-space: nowrap; }
 .facts td { padding: 3px 0; color: var(--ink); }

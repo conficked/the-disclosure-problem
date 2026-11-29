@@ -40,6 +40,11 @@ export default async function RecordPage({ params }: Params) {
   const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
   const analyses = related.filter((l) => l.assessment);
   const others = related.filter((l) => !l.assessment);
+  // On a video record the player comes first and the description sits under it, where a viewer looks next.
+  const isVideo = (m: (typeof media)[number]) => m.kind === "video" || m.kind === "audio_video" || (m.status === "external" && !!youtubeId(m.officialUrl));
+  const firstVideo = media.find(isVideo);
+  const videoFirst = !!firstVideo;
+  const description = r.description ? <p className={videoFirst ? "lede after-media" : "lede"}>{r.description}</p> : null;
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
@@ -74,7 +79,7 @@ export default async function RecordPage({ params }: Params) {
         <a href="/records">records</a> / {releaseLink} / {r.recordKey ?? r.slug}
       </div>
       <h1>{r.title}</h1>
-      {r.description ? <p className="lede">{r.description}</p> : null}
+      {videoFirst ? null : description}
 
       <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
         {!media.length ? (
@@ -104,6 +109,7 @@ export default async function RecordPage({ params }: Params) {
               ) : (
                 <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
               )}
+              {m === firstVideo ? description : null}
               <ProvenanceLine media={m} />
               <PageSources pages={pages.filter((p) => p.mediaId === m.id)} source={m.sourceKind === "archives-nz" ? "archives-nz" : "nara"} />
             </div>

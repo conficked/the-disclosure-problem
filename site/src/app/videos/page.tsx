@@ -26,7 +26,7 @@ function VideoCard({ v, base }: { v: VideoItem; base: string }) {
   const title = v.videoTitle ?? shortTitle(v.title);
   return (
     <li className="vcard">
-      <a href={`/records/${v.slug}#file`}>
+      <a href={`/records/${v.slug}`}>
         <span className="vthumb">
           <VideoThumb src={v.thumbnail} videoSrc={!v.thumbnail && v.mediaPath ? mediaUrl(base, v.mediaPath) : null} label={v.type === "AUD" ? "audio" : "video"} />
           {v.duration != null ? <span className="vdur">{formatDuration(v.duration)}</span> : null}

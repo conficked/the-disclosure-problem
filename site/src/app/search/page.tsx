@@ -93,7 +93,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
               {hits.filter((h) => !textShown.has(`${h.ref}:${h.title}`)).map((h) => (
                 <li key={`${h.kind}:${h.ref}:${h.title}`} className={h.thumbnail !== undefined ? "hit-media" : undefined}>
                   {h.thumbnail !== undefined ? (
-                    <a className="vthumb" href={`${hrefFor(h.kind, h.ref)}#file`} tabIndex={-1} aria-hidden="true">
+                    <a className="vthumb" href={hrefFor(h.kind, h.ref)} tabIndex={-1} aria-hidden="true">
                       <VideoThumb src={h.thumbnail ?? null} videoSrc={h.mediaPath ? mediaUrl(base, h.mediaPath) : null} label={hitLabel(h)} />
                       {h.duration != null ? <span className="vdur">{formatDuration(h.duration)}</span> : null}
                     </a>
