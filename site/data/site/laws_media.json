@@ -110,5 +110,13 @@
   "path": "laws/law-pl-119-60-sec-1673.txt",
   "bytes": 1202,
   "sha256": "76b80dfb88e44ad6de8f2211a50952293807c10b2727d1ec648c35ae58ad2256"
+ },
+ {
+  "catalog_ref": "PL 118-31 sec. 1687",
+  "slug": "law-pl-118-31-sec-1687",
+  "file": "law-pl-118-31-sec-1687.txt",
+  "path": "laws/law-pl-118-31-sec-1687.txt",
+  "bytes": 2427,
+  "sha256": "75ca3635e0b6c4fc8bad4c43d9e91a0cc22ddd5a5710a0fdfbc80b72366f0c42"
  }
 ]

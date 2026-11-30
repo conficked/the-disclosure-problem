@@ -22,7 +22,7 @@ export default async function PersonPage({ params }: Params) {
   const { personId } = await params;
   const data = await getPerson(getDb(), personId);
   if (!data) notFound();
-  const { person: p, claims, mix, appearances, posts } = data;
+  const { person: p, claims, mix, appearances, posts, cited } = data;
   let n = 0;
   return (
     <main>
@@ -45,6 +45,20 @@ export default async function PersonPage({ params }: Params) {
           <div style={{ height: 14 }} />
           <ClaimLedger rows={claims.rows} showPerson={false} />
           <ClaimLedgerNotes />
+        </Section>
+      ) : null}
+
+      {cited.length ? (
+        <Section n={++n} title={`records behind these claims · ${cited.length}`} id="records">
+          <Ledger
+            rows={cited}
+            rowKey={(r) => r.slug}
+            columns={[
+              { key: "record", label: "record", className: "main", render: (r) => <a href={`/records/${r.slug}`}>{r.title}</a> },
+              { key: "n", label: "claims citing it", className: "nowrap", render: (r) => r.n },
+            ]}
+          />
+          <p className="dim">records on file that one or more of these claims cite as a source.</p>
         </Section>
       ) : null}
 

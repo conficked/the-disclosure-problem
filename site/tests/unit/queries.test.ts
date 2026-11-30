@@ -25,7 +25,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(13223);
+    expect(all.total).toBe(13301);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
@@ -36,7 +36,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     expect(f.agencies).toContainEqual({ value: "Department of War", n: 320 });
     expect(f.agencies).toContainEqual({ value: "CIA", n: 272 });
     expect(f.collections).toEqual(expect.arrayContaining([
-      { value: "cia-ufo", n: 243 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 14 }, { value: "fbi-vault", n: 16 },
+      { value: "cia-ufo", n: 243 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 15 }, { value: "congress-record", n: 44 }, { value: "japan-diet", n: 33 }, { value: "fbi-vault", n: 16 },
     ]));
   });
 
@@ -116,7 +116,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
   it("claim detail groups evidence", async () => {
     const c = await getClaim(db, "david-grusch-2023-us-possesses-uaps");
     expect(c?.person.name).toMatch(/Grusch/);
-    expect(c?.records.map((r) => r.slug).sort()).toEqual(["dow-uap-d183", "dow-uap-d186"]);
+    expect(c?.records.map((r) => r.slug).sort()).toEqual(["dow-uap-d183", "dow-uap-d186", "nara-330uap000005-released"]);
     expect(Object.keys(c!.evidence)).toEqual(expect.arrayContaining(["supports", "contradicts", "official_finding", "contextual"]));
   });
 

@@ -14,7 +14,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, unquote, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SRC = str(ROOT.parent / "data" / "uap.db")
@@ -27,6 +27,8 @@ DIA_MEDIA = ROOT / "data" / "site" / "dia_media.json"
 LAWS_MEDIA = ROOT / "data" / "site" / "laws_media.json"
 FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
+CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
+DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
 AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
@@ -471,6 +473,64 @@ def build_hearing_transcripts(template, hearings):
     return records, media, record_media
 
 
+# Congressional Record items on UAP (scripts/congress_record.py): floor statements, amendments and conferees'
+# explanatory statements. Long items keep only their UAP passages and say so.
+CREC_NAMED = re.compile(r"^(Text of Senate Amendment \d+|.*(AUTHORIZATION ACT|EXPLANATORY|DISCLOSURE|S\. Res\.).*)$", re.I)
+
+
+def build_congress_record(template):
+    if not CREC_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(CREC_MEDIA.read_text())):
+        rid = 398000 + i
+        named = f["heading"] or (f["granule_title"] if CREC_NAMED.match(f["granule_title"]) else None)
+        if named and named.isupper():
+            named = named.title().replace(" For ", " for ").replace(" Of ", " of ").replace(" The ", " the ").replace(" On ", " on ")
+        place = f"Congressional Record, {f['chamber']}, {f['date']}, p. {f['page']}"
+        title = f"{named} ({place})" if named else f"{f['chamber']} proceedings: passages on UAP ({place})"
+        what = ("Only the passages that discuss UAP are kept here; […] marks text left out. The full item is on govinfo.gov."
+                if f["excerpt"] else "The full text of this item.")
+        again = "".join(f" Printed again on {a['date']} ({a['granule'].split('-Pg')[1]})." for a in f["also_printed"])
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["granule"], "title": title,
+                        "type": "CREC", "agency": "Congress", "release_date": f["date"], "incident_date": f["date"],
+                        "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": f"{f['granule_title']}, from the Congressional Record of {f['date']} ({f['chamber']}). {what}{again}",
+                        "official_url": f["url"], "collection": "congress-record"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["html_url"], "status": "hosted",
+                      "source_kind": "govinfo-crec-excerpt" if f["excerpt"] else "govinfo-crec", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Japan's National Diet: meetings where UFOs or UAP were raised (scripts/japan_diet.py), in the original Japanese.
+def build_japan_diet(template):
+    if not DIET_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(DIET_MEDIA.read_text())):
+        rid = 399000 + i
+        people = ", ".join(f["speakers"])
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f"{f['house']} {f['meeting']} {f['issue']}",
+                        "title": f"Japan's Diet on UFOs and UAP: {f['house_en']}, {f['meeting_en']}, {f['date']}",
+                        "type": "DIET", "agency": "National Diet of Japan", "release_date": f["date"],
+                        "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": f"The passages on UFOs and UAP from the official minutes of the {f['house_en']} "
+                                       f"{f['meeting_en']} ({f['house']} {f['meeting']} {f['issue']}), in the original Japanese. "
+                                       f"Speakers: {people}. No official English translation exists.",
+                        "official_url": f["meeting_url"], "collection": "japan-diet"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["meeting_url"], "status": "hosted",
+                      "source_kind": "ndl-kokkai", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
 # The DoD IG's UAP evaluation summary and the Condon report (scripts/official_reports.py).
 def build_official_reports(template):
     if not REPORTS_MEDIA.exists():
@@ -656,8 +716,17 @@ def build_aaro(template):
 
 # A finding whose source document is hosted here links to that record. Matched on the official file URL;
 # two need naming: the HRR is held as the National Archives' copy, and the Starlink row cites aaro.mil's home page.
+# The National Archives' copies of these reports carry its own catalogue description naming the same report.
 FINDING_RECORDS = {"aaro-hr2-vol1-2024": "nara-330uap000005-released",
-                   "aaro-starlink-flaring": "aaro-satellite-flaring-paper-508-final-04222025"}
+                   "aaro-starlink-flaring": "aaro-satellite-flaring-paper-508-final-04222025",
+                   "odni-prelim-2021-06-25": "nara-576uap0003",
+                   "odni-annual-2022": "nara-naid-493495782",
+                   "odni-fy2023-annual": "nara-330uap000001-released",
+                   "odni-fy2024-annual": "nara-330uap000007-released",
+                   "aaro-fy2025-annual": "aaro-fy2025-consolidated-annual-report-on-uap"}
+
+# Documents cited by claims under an address other than the one the held copy came from.
+SOURCE_RECORDS = {"hhrg-118-go06-transcript-20241113.pdf": "transcript-house-oversight-2024-11-13"}
 
 
 def link_findings(findings, records, media, record_media):
@@ -970,11 +1039,16 @@ def build_documents(src):
     return docs, links
 
 
+def doc_leaf(u):
+    leaf = unquote(urlsplit((u or "").strip()).path.rstrip("/").rsplit("/", 1)[-1]).lower()
+    return leaf if re.search(r"\.(pdf|txt|mp4)$", leaf) else None
+
+
 def url_key(u):
     return re.sub(r"^https?://(www\.)?", "", (u or "").strip()).rstrip("/").lower()
 
 
-def build_claim_derived(claims, evidence, records, media, record_media):
+def build_claim_derived(claims, evidence, records, media, record_media, findings):
     counts = defaultdict(Counter)
     for e in evidence:
         counts[e["claim_id"]][e["relationship"]] += 1
@@ -1018,9 +1092,15 @@ def build_claim_derived(claims, evidence, records, media, record_media):
     for rm in record_media:
         if media_url.get(rm["media_id"]):
             by_url[url_key(media_url[rm["media_id"]])].add(slug_by_id[rm["record_id"]])
+    # A report cited at any of its official addresses (dni.gov, odni.gov, archive.dni.gov, aaro.mil) is the
+    # finding's held copy; matched on the file name, so only links to a document count, never an index page.
+    by_leaf = dict(SOURCE_RECORDS)
+    for f in findings:
+        if f["record_slug"] and doc_leaf(f["source_url"]):
+            by_leaf.setdefault(doc_leaf(f["source_url"]), f["record_slug"])
     cited = [(c["claim_id"], c["primary_source_url"]) for c in claims] + [(e["claim_id"], e["source_url"]) for e in evidence]
     for cid, u in cited:
-        slugs = by_url.get(url_key(u), ())
+        slugs = by_url.get(url_key(u), ()) or ({by_leaf[doc_leaf(u)]} if doc_leaf(u) in by_leaf else ())
         if u and len(slugs) <= 2:
             claim_records += [{"claim_id": cid, "record_slug": sl} for sl in sorted(slugs)]
     seen, unique = set(), []
@@ -1122,9 +1202,9 @@ def build_ocr_search(records, media, record_media):
             if sum(len(b) for b in buf) >= OCR_CHUNK or i == len(pages):
                 body = "\n".join(b for b in buf if b)
                 if len(body) >= 50:
-                    unit = "part" if d["engine"].startswith("statute") else "page"
+                    unit = "part" if d["engine"].startswith(("statute", "congressional", "ndl")) else "page"
                     span = f"{unit} {start}" if start == i else f"{unit}s {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'text of the web page' if d['engine'] == 'web page' else 'text from the PDF'}",
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'Congressional Record text' if d['engine'].startswith('congressional') else 'Diet minutes (Japanese)' if d['engine'].startswith('ndl') else 'text of the web page' if d['engine'] == 'web page' else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -1183,13 +1263,15 @@ def main():
     n_records, n_media, n_links = build_nsa_ufo(records[0])
     z_records, z_media, z_links = build_archives_nz(records[0])
     a_records, a_media, a_links = build_aaro(records[0])
+    c_records, c_media, c_links = build_congress_record(records[0])
+    j_records, j_media, j_links = build_japan_diet(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media
-    record_media += h_links + o_links + n_links + z_links + a_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1205,7 +1287,7 @@ def main():
                           "author_affiliation, created_at, text, lang, conversation_id, referenced_post_ids, "
                           "public_metrics_json, has_media, archive_url, captured_at, notes "
                           "FROM x_sources ORDER BY post_id")
-    claim_stats, claim_records = build_claim_derived(claims, evidence, records, media, record_media)
+    claim_stats, claim_records = build_claim_derived(claims, evidence, records, media, record_media, findings)
     releases = build_releases(records, media)
     search = (build_search(records, docs, doc_links, claims, findings, people, hearings) + nara_search
               + build_ocr_search(records, media, record_media))
@@ -1235,6 +1317,8 @@ def main():
         "cia_record_count": str(sum(1 for r in records if r["collection"] == "cia-ufo")),
         "dia_record_count": str(sum(1 for r in records if r["collection"] == "dia-aawsap")),
         "law_record_count": str(sum(1 for r in records if r["collection"] == "us-law")),
+        "crec_record_count": str(sum(1 for r in records if r["collection"] == "congress-record")),
+        "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),

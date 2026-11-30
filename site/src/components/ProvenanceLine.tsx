@@ -14,6 +14,9 @@ const SOURCE: Record<string, string> = {
   "dia-wayback": "fetched from an Internet Archive capture of the DIA reading room's own file, matched to the capture's checksum and checked against the DIA's title, because dia.mil blocks automated downloads",
   "fbi-wayback": "fetched from an Internet Archive capture of the FBI Vault's own file, matched to the capture's checksum, because vault.fbi.gov blocks automated downloads",
   govinfo: "the section's text, taken from the official copy of the law on govinfo.gov (U.S. Government Publishing Office)",
+  "govinfo-crec": "the full text of this item, from the Congressional Record on govinfo.gov (U.S. Government Publishing Office)",
+  "ndl-kokkai": "the passages on UFOs and UAP from the official minutes, through the National Diet Library's minutes API, in the original Japanese; [\u2026] marks speeches left out. Statements made in public in the Diet may be reused under art. 40 of Japan's Copyright Act",
+  "govinfo-crec-excerpt": "the passages on UAP from this item, from the Congressional Record on govinfo.gov (U.S. Government Publishing Office); [\u2026] marks text left out",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 

@@ -54,6 +54,8 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
     heldLink: "Archives NZ catalogue entry",
   },
   "us-law": { label: "U.S. law: UAP sections of the National Defense Authorization Acts", short: "us law", dated: true },
+  "japan-diet": { label: "Japan's National Diet: UFO and UAP questions and answers in the official minutes (in Japanese)", short: "japan diet", dated: true },
+  "congress-record": { label: "Congressional Record: floor statements, amendments and explanatory statements on UAP", short: "cong. record", dated: true },
   "uk-mod": {
     label: "UK National Archives UFO files (Ministry of Defence and Air Ministry)", short: "uk mod", dated: true,
     held: "this file is held at The National Archives (UK) and is not copied here, because TNA's terms don't allow its scans to be republished.", heldLink: "catalogue entry",

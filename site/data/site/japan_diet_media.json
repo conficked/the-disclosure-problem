@@ -1,0 +1,944 @@
+[
+ {
+  "issue_id": "107515270X00119750329",
+  "date": "1975-03-29",
+  "session": 75,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "予算委員会第四分科会",
+  "meeting_en": "Budget Committee, Fourth Subcommittee",
+  "issue": "第1号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "菅沼照夫（防衛庁参事官）",
+   "加藤進",
+   "宮之原貞光"
+  ],
+  "slug": "diet-1975-03-29-hc-107515270x00119750329",
+  "file": "diet-1975-03-29-hc-107515270x00119750329.txt",
+  "path": "japan-diet/diet-1975-03-29-hc-107515270x00119750329.txt",
+  "bytes": 4527,
+  "sha256": "8f642196f89c99951026cfdc1835c85b3cba06276e5d5b6344c99d32860e9c0b",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/107515270X00119750329",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/107515270X00119750329/339"
+  ]
+ },
+ {
+  "issue_id": "111203895X00319880324",
+  "date": "1988-03-24",
+  "session": 112,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "沖縄及び北方問題に関する特別委員会",
+  "meeting_en": "Special Committee on Okinawa and Northern Problems",
+  "issue": "第3号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "柳澤協二（防衛庁教育訓練局訓練課長）",
+   "中路雅弘"
+  ],
+  "slug": "diet-1988-03-24-hr-111203895x00319880324",
+  "file": "diet-1988-03-24-hr-111203895x00319880324.txt",
+  "path": "japan-diet/diet-1988-03-24-hr-111203895x00319880324.txt",
+  "bytes": 5458,
+  "sha256": "22a496af01298c41614709e95dacff97ed840b7950f25b10812e0ea58b6096f7",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/111203895X00319880324",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/111203895X00319880324/163"
+  ]
+ },
+ {
+  "issue_id": "113213928X00319950310",
+  "date": "1995-03-10",
+  "session": 132,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "科学技術特別委員会",
+  "meeting_en": "Special Committee on Science and Technology",
+  "issue": "第3号",
+  "speeches_kept": 5,
+  "speeches_matching": 2,
+  "speakers": [
+   "志村哲良",
+   "鈴木栄治",
+   "田中眞紀子（科学技術庁長官・原子力委員長・宇宙開発委員長）"
+  ],
+  "slug": "diet-1995-03-10-hc-113213928x00319950310",
+  "file": "diet-1995-03-10-hc-113213928x00319950310.txt",
+  "path": "japan-diet/diet-1995-03-10-hc-113213928x00319950310.txt",
+  "bytes": 16746,
+  "sha256": "6740ca96a96d3c86aea4e641cbf32f10aa49da991763d9806995c94cf17ebeda",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/113213928X00319950310",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/113213928X00319950310/16",
+   "https://kokkai.ndl.go.jp/txt/113213928X00319950310/17"
+  ]
+ },
+ {
+  "issue_id": "116214601X00420050310",
+  "date": "2005-03-10",
+  "session": 162,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "総務委員会",
+  "meeting_en": "Committee on Internal Affairs and Communications",
+  "issue": "第4号",
+  "speeches_kept": 7,
+  "speeches_matching": 3,
+  "speakers": [
+   "麻生太郎（総務大臣）",
+   "山根隆治"
+  ],
+  "slug": "diet-2005-03-10-hc-116214601x00420050310",
+  "file": "diet-2005-03-10-hc-116214601x00420050310.txt",
+  "path": "japan-diet/diet-2005-03-10-hc-116214601x00420050310.txt",
+  "bytes": 17601,
+  "sha256": "4e38ae1973f8f2cea251d8006956acfac0807919d581c86f0ac71e7846bcdfc4",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/116214601X00420050310",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/116214601X00420050310/37",
+   "https://kokkai.ndl.go.jp/txt/116214601X00420050310/39",
+   "https://kokkai.ndl.go.jp/txt/116214601X00420050310/40"
+  ]
+ },
+ {
+  "issue_id": "117103815X00420090409",
+  "date": "2009-04-09",
+  "session": 171,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第4号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "高見澤將林（防衛省防衛政策局長）",
+   "山口壯"
+  ],
+  "slug": "diet-2009-04-09-hr-117103815x00420090409",
+  "file": "diet-2009-04-09-hr-117103815x00420090409.txt",
+  "path": "japan-diet/diet-2009-04-09-hr-117103815x00420090409.txt",
+  "bytes": 4205,
+  "sha256": "8a5ac6d58304ec2686ab6af898c1c1fbcea39e0c6113dcdd8d0319711bd1106d",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/117103815X00420090409",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/117103815X00420090409/52"
+  ]
+ },
+ {
+  "issue_id": "118504291X00520131101",
+  "date": "2013-11-01",
+  "session": 185,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "国家安全保障に関する特別委員会",
+  "meeting_en": "Special Committee on National Security",
+  "issue": "第5号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "小野寺五典（防衛大臣）",
+   "山田宏",
+   "石井正文（外務省国際法局長）"
+  ],
+  "slug": "diet-2013-11-01-hr-118504291x00520131101",
+  "file": "diet-2013-11-01-hr-118504291x00520131101.txt",
+  "path": "japan-diet/diet-2013-11-01-hr-118504291x00520131101.txt",
+  "bytes": 4256,
+  "sha256": "b55d1d56ac78f8297ba6509578bae18799bdcf53b5e71ed2e3d8718dd3908b6c",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/118504291X00520131101",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/118504291X00520131101/112"
+  ]
+ },
+ {
+  "issue_id": "118605261X01120140219",
+  "date": "2014-02-19",
+  "session": 186,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "予算委員会",
+  "meeting_en": "Budget Committee",
+  "issue": "第11号",
+  "speeches_kept": 5,
+  "speeches_matching": 2,
+  "speakers": [
+   "小野寺五典（防衛大臣）",
+   "玉城デニー"
+  ],
+  "slug": "diet-2014-02-19-hr-118605261x01120140219",
+  "file": "diet-2014-02-19-hr-118605261x01120140219.txt",
+  "path": "japan-diet/diet-2014-02-19-hr-118605261x01120140219.txt",
+  "bytes": 7737,
+  "sha256": "914edc2dfbf0f39c6f912b3d66179f5c880d4818c95fd649aa961988ac499b5d",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/118605261X01120140219",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/118605261X01120140219/290",
+   "https://kokkai.ndl.go.jp/txt/118605261X01120140219/291"
+  ]
+ },
+ {
+  "issue_id": "118603968X01820140530",
+  "date": "2014-05-30",
+  "session": 186,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "外務委員会",
+  "meeting_en": "Committee on Foreign Affairs",
+  "issue": "第18号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "岡真臣（防衛省地方協力局次長）",
+   "玉城デニー",
+   "若宮健嗣（防衛大臣政務官）"
+  ],
+  "slug": "diet-2014-05-30-hr-118603968x01820140530",
+  "file": "diet-2014-05-30-hr-118603968x01820140530.txt",
+  "path": "japan-diet/diet-2014-05-30-hr-118603968x01820140530.txt",
+  "bytes": 4676,
+  "sha256": "e7d2a6ecb1989adecbeb63efd85fdedfce41714de51bfccfc9257c054456b107",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/118603968X01820140530",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/118603968X01820140530/137"
+  ]
+ },
+ {
+  "issue_id": "118915261X01520150401",
+  "date": "2015-04-01",
+  "session": 189,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "予算委員会",
+  "meeting_en": "Budget Committee",
+  "issue": "第15号",
+  "speeches_kept": 5,
+  "speeches_matching": 2,
+  "speakers": [
+   "岸宏一",
+   "アントニオ猪木",
+   "中谷元（防衛大臣）",
+   "安倍晋三（内閣総理大臣）"
+  ],
+  "slug": "diet-2015-04-01-hc-118915261x01520150401",
+  "file": "diet-2015-04-01-hc-118915261x01520150401.txt",
+  "path": "japan-diet/diet-2015-04-01-hc-118915261x01520150401.txt",
+  "bytes": 7221,
+  "sha256": "ff9d7904e6c0c538a8cc5e7cb97e7bb89330e364a2f0f591dafacb7cbb737548",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/118915261X01520150401",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/118915261X01520150401/220",
+   "https://kokkai.ndl.go.jp/txt/118915261X01520150401/221"
+  ]
+ },
+ {
+  "issue_id": "118914305X00420150422",
+  "date": "2015-04-22",
+  "session": 189,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "国際経済・外交に関する調査会",
+  "meeting_en": "Research Committee on International Economy and Foreign Affairs",
+  "issue": "第4号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "柳田稔",
+   "アントニオ猪木",
+   "加藤久和（明治大学政治経済学部教授）"
+  ],
+  "slug": "diet-2015-04-22-hc-118914305x00420150422",
+  "file": "diet-2015-04-22-hc-118914305x00420150422.txt",
+  "path": "japan-diet/diet-2015-04-22-hc-118914305x00420150422.txt",
+  "bytes": 5331,
+  "sha256": "5404490eaeb5ed060f3ae6677574e508d10c165297e0bc4173813313c25f4292",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/118914305X00420150422",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/118914305X00420150422/52"
+  ]
+ },
+ {
+  "issue_id": "119013950X00420160310",
+  "date": "2016-03-10",
+  "session": 190,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "外交防衛委員会",
+  "meeting_en": "Committee on Foreign Affairs and Defense",
+  "issue": "第4号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "前田哲（防衛省防衛政策局長）",
+   "アントニオ猪木",
+   "中谷元（防衛大臣）"
+  ],
+  "slug": "diet-2016-03-10-hc-119013950x00420160310",
+  "file": "diet-2016-03-10-hc-119013950x00420160310.txt",
+  "path": "japan-diet/diet-2016-03-10-hc-119013950x00420160310.txt",
+  "bytes": 4275,
+  "sha256": "c238ac9af454ae8f5712028c8c45191d15994918d11df562ff1c43b8f4625a6f",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/119013950X00420160310",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/119013950X00420160310/144"
+  ]
+ },
+ {
+  "issue_id": "119315261X01120170313",
+  "date": "2017-03-13",
+  "session": 193,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "予算委員会",
+  "meeting_en": "Budget Committee",
+  "issue": "第11号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "安倍晋三（内閣総理大臣）",
+   "アントニオ猪木",
+   "田中正朗（文部科学省研究開発局長）"
+  ],
+  "slug": "diet-2017-03-13-hc-119315261x01120170313",
+  "file": "diet-2017-03-13-hc-119315261x01120170313.txt",
+  "path": "japan-diet/diet-2017-03-13-hc-119315261x01120170313.txt",
+  "bytes": 5172,
+  "sha256": "6d0a16209abd497108c9043886b07ed0d7252666d6c948f7767357f7a023c096",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/119315261X01120170313",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/119315261X01120170313/512"
+  ]
+ },
+ {
+  "issue_id": "119605261X00720180207",
+  "date": "2018-02-07",
+  "session": 196,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "予算委員会",
+  "meeting_en": "Budget Committee",
+  "issue": "第7号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "小野寺五典（防衛大臣）",
+   "原口一博",
+   "古川一夫（国立研究開発法人新エネルギー・産業技術総合開発機構理事長）"
+  ],
+  "slug": "diet-2018-02-07-hr-119605261x00720180207",
+  "file": "diet-2018-02-07-hr-119605261x00720180207.txt",
+  "path": "japan-diet/diet-2018-02-07-hr-119605261x00720180207.txt",
+  "bytes": 9099,
+  "sha256": "8ac1977443d9d8360ff1c5e520a5a9e9ebe5962a0fcfdaa5eeaf67bf1e0849b4",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/119605261X00720180207",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/119605261X00720180207/200"
+  ]
+ },
+ {
+  "issue_id": "120413950X00620210330",
+  "date": "2021-03-30",
+  "session": 204,
+  "house": "参議院",
+  "house_en": "House of Councillors",
+  "meeting": "外交防衛委員会",
+  "meeting_en": "Committee on Foreign Affairs and Defense",
+  "issue": "第6号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "岸信夫（防衛大臣）",
+   "白眞勲"
+  ],
+  "slug": "diet-2021-03-30-hc-120413950x00620210330",
+  "file": "diet-2021-03-30-hc-120413950x00620210330.txt",
+  "path": "japan-diet/diet-2021-03-30-hc-120413950x00620210330.txt",
+  "bytes": 2093,
+  "sha256": "feabfa21c2369fbc29ff122ef5f34edfc075e00d89ee05071a8cb25181e1b272",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120413950X00620210330",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120413950X00620210330/93"
+  ]
+ },
+ {
+  "issue_id": "120804889X00220220204",
+  "date": "2022-02-04",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "内閣委員会",
+  "meeting_en": "Committee on Cabinet",
+  "issue": "第2号",
+  "speeches_kept": 7,
+  "speeches_matching": 2,
+  "speakers": [
+   "二之湯智（国家公安委員会委員長・内閣府特命担当大臣（防災・海洋政策））",
+   "浅川義治",
+   "上野賢一郎"
+  ],
+  "slug": "diet-2022-02-04-hr-120804889x00220220204",
+  "file": "diet-2022-02-04-hr-120804889x00220220204.txt",
+  "path": "japan-diet/diet-2022-02-04-hr-120804889x00220220204.txt",
+  "bytes": 11012,
+  "sha256": "51c851a41f78a094248a5b212fd09bfa1a59104768354f480638de48b4b6eacb",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804889X00220220204",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804889X00220220204/355",
+   "https://kokkai.ndl.go.jp/txt/120804889X00220220204/359"
+  ]
+ },
+ {
+  "issue_id": "120804319X00320220309",
+  "date": "2022-03-09",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "国土交通委員会",
+  "meeting_en": "Committee on Land, Infrastructure, Transport and Tourism",
+  "issue": "第3号",
+  "speeches_kept": 8,
+  "speeches_matching": 4,
+  "speakers": [
+   "宇野善昌（国土交通省都市局長）",
+   "浅川義治",
+   "斉藤鉄夫（国土交通大臣）",
+   "高科淳（内閣官房国際博覧会推進本部事務局次長）"
+  ],
+  "slug": "diet-2022-03-09-hr-120804319x00320220309",
+  "file": "diet-2022-03-09-hr-120804319x00320220309.txt",
+  "path": "japan-diet/diet-2022-03-09-hr-120804319x00320220309.txt",
+  "bytes": 7715,
+  "sha256": "8dabf393afd1f59b80c150fb9b4cd0749ed2633901b72d58c13bb41c33ac4468",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804319X00320220309",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804319X00320220309/111",
+   "https://kokkai.ndl.go.jp/txt/120804319X00320220309/112",
+   "https://kokkai.ndl.go.jp/txt/120804319X00320220309/113",
+   "https://kokkai.ndl.go.jp/txt/120804319X00320220309/115"
+  ]
+ },
+ {
+  "issue_id": "120804889X01720220408",
+  "date": "2022-04-08",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "内閣委員会",
+  "meeting_en": "Committee on Cabinet",
+  "issue": "第17号",
+  "speeches_kept": 17,
+  "speeches_matching": 7,
+  "speakers": [
+   "上野賢一郎",
+   "浅川義治",
+   "海谷厚志（国土交通省航空局次長）",
+   "大野敬太郎（内閣府副大臣）",
+   "田中英之（文部科学副大臣）",
+   "二之湯智（国家公安委員会委員長・内閣府特命担当大臣（防災・海洋政策））",
+   "鬼木誠（防衛副大臣・内閣府副大臣）",
+   "松野博一（内閣官房長官）",
+   "緒方林太郎"
+  ],
+  "slug": "diet-2022-04-08-hr-120804889x01720220408",
+  "file": "diet-2022-04-08-hr-120804889x01720220408.txt",
+  "path": "japan-diet/diet-2022-04-08-hr-120804889x01720220408.txt",
+  "bytes": 12750,
+  "sha256": "9e3f538651963a0ade8965495e2f28088d37530c1220f2d1bbd9ed6e4d22f25a",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804889X01720220408",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/75",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/77",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/80",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/81",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/83",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/84",
+   "https://kokkai.ndl.go.jp/txt/120804889X01720220408/91"
+  ]
+ },
+ {
+  "issue_id": "120804536X00620220419",
+  "date": "2022-04-19",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "消費者問題に関する特別委員会",
+  "meeting_en": "Special Committee on Consumer Affairs",
+  "issue": "第6号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "村井正親（消費者庁政策立案総括審議官）",
+   "浅川義治",
+   "淵上孝（文部科学省大臣官房審議官）"
+  ],
+  "slug": "diet-2022-04-19-hr-120804536x00620220419",
+  "file": "diet-2022-04-19-hr-120804536x00620220419.txt",
+  "path": "japan-diet/diet-2022-04-19-hr-120804536x00620220419.txt",
+  "bytes": 5452,
+  "sha256": "89b1c0fe116aac3f313dea036a4a0ea00558993ed32673c00b139f49d63b9c0d",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804536X00620220419",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804536X00620220419/62"
+  ]
+ },
+ {
+  "issue_id": "120804601X01320220419",
+  "date": "2022-04-19",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "総務委員会",
+  "meeting_en": "Committee on Internal Affairs and Communications",
+  "issue": "第13号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "二宮清治（総務省総合通信基盤局長）",
+   "阿部弘樹",
+   "赤羽一嘉"
+  ],
+  "slug": "diet-2022-04-19-hr-120804601x01320220419",
+  "file": "diet-2022-04-19-hr-120804601x01320220419.txt",
+  "path": "japan-diet/diet-2022-04-19-hr-120804601x01320220419.txt",
+  "bytes": 2466,
+  "sha256": "1e1cbad8b5c355c6f822aa09542f1636bac52ed74390e09bfa0befd05b18400a",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804601X01320220419",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804601X01320220419/155"
+  ]
+ },
+ {
+  "issue_id": "120804889X02220220427",
+  "date": "2022-04-27",
+  "session": 208,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "内閣委員会",
+  "meeting_en": "Committee on Cabinet",
+  "issue": "第22号",
+  "speeches_kept": 12,
+  "speeches_matching": 3,
+  "speakers": [
+   "野田聖子（内閣府特命担当大臣（少子化対策・地方創生・男女共同参画））",
+   "浅川義治",
+   "蝦名喜之（内閣官房こども家庭庁設置法案等準備室審議官）",
+   "金村龍那",
+   "上野賢一郎",
+   "足立康史",
+   "佐藤英道（厚生労働副大臣・内閣府副大臣）"
+  ],
+  "slug": "diet-2022-04-27-hr-120804889x02220220427",
+  "file": "diet-2022-04-27-hr-120804889x02220220427.txt",
+  "path": "japan-diet/diet-2022-04-27-hr-120804889x02220220427.txt",
+  "bytes": 17719,
+  "sha256": "eb8f03866d46b5a636b87c737fbd0ccbfc223479db2e184a3796e9763e16925d",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/120804889X02220220427",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/120804889X02220220427/213",
+   "https://kokkai.ndl.go.jp/txt/120804889X02220220427/217",
+   "https://kokkai.ndl.go.jp/txt/120804889X02220220427/223"
+  ]
+ },
+ {
+  "issue_id": "121103815X00320230323",
+  "date": "2023-03-23",
+  "session": 211,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第3号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "浅川義治",
+   "大和太郎（防衛省統合幕僚監部総括官）"
+  ],
+  "slug": "diet-2023-03-23-hr-121103815x00320230323",
+  "file": "diet-2023-03-23-hr-121103815x00320230323.txt",
+  "path": "japan-diet/diet-2023-03-23-hr-121103815x00320230323.txt",
+  "bytes": 1786,
+  "sha256": "8fa20a388893a8dbe74251122a607de6202eeb9d9c7407318d04062cd66ae05d",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121103815X00320230323",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121103815X00320230323/110"
+  ]
+ },
+ {
+  "issue_id": "121103815X00520230406",
+  "date": "2023-04-06",
+  "session": 211,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第5号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "大和太郎（防衛省統合幕僚監部総括官）",
+   "渡辺周",
+   "浜田靖一（防衛大臣）"
+  ],
+  "slug": "diet-2023-04-06-hr-121103815x00520230406",
+  "file": "diet-2023-04-06-hr-121103815x00520230406.txt",
+  "path": "japan-diet/diet-2023-04-06-hr-121103815x00520230406.txt",
+  "bytes": 7012,
+  "sha256": "a803419b02e725983f70bfbba526e0b921cc7716494d95854e037ac6dc83bf57",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121103815X00520230406",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121103815X00520230406/32"
+  ]
+ },
+ {
+  "issue_id": "121103815X00820230414",
+  "date": "2023-04-14",
+  "session": 211,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第8号",
+  "speeches_kept": 19,
+  "speeches_matching": 8,
+  "speakers": [
+   "安藤敦史（防衛省防衛政策局次長）",
+   "浅川義治",
+   "浜田靖一（防衛大臣）",
+   "大和太郎（防衛省統合幕僚監部総括官）",
+   "鬼木誠"
+  ],
+  "slug": "diet-2023-04-14-hr-121103815x00820230414",
+  "file": "diet-2023-04-14-hr-121103815x00820230414.txt",
+  "path": "japan-diet/diet-2023-04-14-hr-121103815x00820230414.txt",
+  "bytes": 16969,
+  "sha256": "ec6ace160645e364f06407c246418b69a41b917ba1ffbeb6549d9d2bcb8cba22",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121103815X00820230414",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/12",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/13",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/18",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/19",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/20",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/22",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/24",
+   "https://kokkai.ndl.go.jp/txt/121103815X00820230414/33"
+  ]
+ },
+ {
+  "issue_id": "121103815X01120230425",
+  "date": "2023-04-25",
+  "session": 211,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第11号",
+  "speeches_kept": 9,
+  "speeches_matching": 3,
+  "speakers": [
+   "鬼木誠",
+   "浅川義治",
+   "折木良一（元統合幕僚長）",
+   "深山延暁（三井住友海上火災保険株式会社公務第一部顧問）",
+   "村山裕三（同志社大学名誉教授）",
+   "佐藤丙午（拓殖大学教授）"
+  ],
+  "slug": "diet-2023-04-25-hr-121103815x01120230425",
+  "file": "diet-2023-04-25-hr-121103815x01120230425.txt",
+  "path": "japan-diet/diet-2023-04-25-hr-121103815x01120230425.txt",
+  "bytes": 12716,
+  "sha256": "83ef30976c1201152d0b23fc09012d130cd4aeac7d290963548d54a64cd64784",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121103815X01120230425",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121103815X01120230425/34",
+   "https://kokkai.ndl.go.jp/txt/121103815X01120230425/38",
+   "https://kokkai.ndl.go.jp/txt/121103815X01120230425/39"
+  ]
+ },
+ {
+  "issue_id": "121203815X00220231109",
+  "date": "2023-11-09",
+  "session": 212,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第2号",
+  "speeches_kept": 14,
+  "speeches_matching": 9,
+  "speakers": [
+   "木原稔（防衛大臣）",
+   "浅川義治",
+   "加野幸司（防衛省防衛政策局長）",
+   "田中利則（防衛省統合幕僚監部総括官）",
+   "簗和生"
+  ],
+  "slug": "diet-2023-11-09-hr-121203815x00220231109",
+  "file": "diet-2023-11-09-hr-121203815x00220231109.txt",
+  "path": "japan-diet/diet-2023-11-09-hr-121203815x00220231109.txt",
+  "bytes": 16918,
+  "sha256": "98358e4f4e4ce406a8ffa2918adc66aabbb84533c4ced1f02906484ad24d1551",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121203815X00220231109",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/173",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/174",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/175",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/176",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/177",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/179",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/180",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/181",
+   "https://kokkai.ndl.go.jp/txt/121203815X00220231109/183"
+  ]
+ },
+ {
+  "issue_id": "121203815X00420231207",
+  "date": "2023-12-07",
+  "session": 212,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第4号",
+  "speeches_kept": 18,
+  "speeches_matching": 10,
+  "speakers": [
+   "木原稔（防衛大臣）",
+   "浅川義治",
+   "萬浪学（内閣官房内閣審議官）",
+   "今給黎学（防衛省大臣官房審議官）",
+   "田中利則（防衛省統合幕僚監部総括官）"
+  ],
+  "slug": "diet-2023-12-07-hr-121203815x00420231207",
+  "file": "diet-2023-12-07-hr-121203815x00420231207.txt",
+  "path": "japan-diet/diet-2023-12-07-hr-121203815x00420231207.txt",
+  "bytes": 18419,
+  "sha256": "78b09a81591959853cd98819a9b1c598e3305d086719fe68eaa50e42a4e261d2",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121203815X00420231207",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/30",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/34",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/35",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/36",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/37",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/38",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/40",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/41",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/42",
+   "https://kokkai.ndl.go.jp/txt/121203815X00420231207/44"
+  ]
+ },
+ {
+  "issue_id": "121305261X00620240208",
+  "date": "2024-02-08",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "予算委員会",
+  "meeting_en": "Budget Committee",
+  "issue": "第6号",
+  "speeches_kept": 6,
+  "speeches_matching": 3,
+  "speakers": [
+   "小野寺五典",
+   "浅川義治",
+   "林芳正（内閣官房長官）"
+  ],
+  "slug": "diet-2024-02-08-hr-121305261x00620240208",
+  "file": "diet-2024-02-08-hr-121305261x00620240208.txt",
+  "path": "japan-diet/diet-2024-02-08-hr-121305261x00620240208.txt",
+  "bytes": 7066,
+  "sha256": "147f84bcfd4e138be60349088f49b830ea092d3d20cabd1157be8f9768319d24",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121305261X00620240208",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121305261X00620240208/408",
+   "https://kokkai.ndl.go.jp/txt/121305261X00620240208/409",
+   "https://kokkai.ndl.go.jp/txt/121305261X00620240208/410"
+  ]
+ },
+ {
+  "issue_id": "121303815X00220240312",
+  "date": "2024-03-12",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第2号",
+  "speeches_kept": 11,
+  "speeches_matching": 5,
+  "speakers": [
+   "上川陽子（外務大臣）",
+   "浅川義治",
+   "木原稔（防衛大臣）",
+   "今給黎学（防衛省大臣官房審議官）",
+   "小泉進次郎"
+  ],
+  "slug": "diet-2024-03-12-hr-121303815x00220240312",
+  "file": "diet-2024-03-12-hr-121303815x00220240312.txt",
+  "path": "japan-diet/diet-2024-03-12-hr-121303815x00220240312.txt",
+  "bytes": 8730,
+  "sha256": "1602922f0d7f59c9e4d5ff60268571f6ec8b384a240690e7f23c9edce25d7289",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121303815X00220240312",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121303815X00220240312/133",
+   "https://kokkai.ndl.go.jp/txt/121303815X00220240312/135",
+   "https://kokkai.ndl.go.jp/txt/121303815X00220240312/137",
+   "https://kokkai.ndl.go.jp/txt/121303815X00220240312/139",
+   "https://kokkai.ndl.go.jp/txt/121303815X00220240312/140"
+  ]
+ },
+ {
+  "issue_id": "121303815X00620240409",
+  "date": "2024-04-09",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第6号",
+  "speeches_kept": 6,
+  "speeches_matching": 3,
+  "speakers": [
+   "青柳肇（防衛省整備計画局長）",
+   "浅川義治",
+   "今給黎学（防衛省大臣官房審議官）",
+   "木原稔（防衛大臣）"
+  ],
+  "slug": "diet-2024-04-09-hr-121303815x00620240409",
+  "file": "diet-2024-04-09-hr-121303815x00620240409.txt",
+  "path": "japan-diet/diet-2024-04-09-hr-121303815x00620240409.txt",
+  "bytes": 7323,
+  "sha256": "96a0105137ea25eab567357b2d6114c022a2306c2cbb2a984d917625205f8644",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121303815X00620240409",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121303815X00620240409/115",
+   "https://kokkai.ndl.go.jp/txt/121303815X00620240409/116",
+   "https://kokkai.ndl.go.jp/txt/121303815X00620240409/117"
+  ]
+ },
+ {
+  "issue_id": "121303815X00920240418",
+  "date": "2024-04-18",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第9号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "木原稔（防衛大臣）",
+   "浅川義治",
+   "今給黎学（防衛省大臣官房審議官）"
+  ],
+  "slug": "diet-2024-04-18-hr-121303815x00920240418",
+  "file": "diet-2024-04-18-hr-121303815x00920240418.txt",
+  "path": "japan-diet/diet-2024-04-18-hr-121303815x00920240418.txt",
+  "bytes": 2869,
+  "sha256": "6c7cc7ce24759eafa91ac07ea5102d0b82b2b41da5ce56fd77b6cae21bccd2dc",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121303815X00920240418",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121303815X00920240418/133"
+  ]
+ },
+ {
+  "issue_id": "121304132X00120240513",
+  "date": "2024-05-13",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "決算行政監視委員会第二分科会",
+  "meeting_en": "Committee on Audit and Oversight of Administration, Second Subcommittee",
+  "issue": "第1号",
+  "speeches_kept": 4,
+  "speeches_matching": 1,
+  "speakers": [
+   "田中利則（防衛省統合幕僚監部総括官）",
+   "浅川義治",
+   "加野幸司（防衛省防衛政策局長）"
+  ],
+  "slug": "diet-2024-05-13-hr-121304132x00120240513",
+  "file": "diet-2024-05-13-hr-121304132x00120240513.txt",
+  "path": "japan-diet/diet-2024-05-13-hr-121304132x00120240513.txt",
+  "bytes": 5210,
+  "sha256": "b8fd75771bbfc56f8f02dfc08a0328d169209da51ed92f15034d0a259fda3bd7",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121304132X00120240513",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121304132X00120240513/261"
+  ]
+ },
+ {
+  "issue_id": "121303815X01120240613",
+  "date": "2024-06-13",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第11号",
+  "speeches_kept": 14,
+  "speeches_matching": 9,
+  "speakers": [
+   "小泉進次郎",
+   "浅川義治",
+   "永井雅規（文部科学省大臣官房審議官）",
+   "北澤歩（国土交通省航空局安全部長）",
+   "坂康之（水産庁増殖推進部長）",
+   "田中利則（防衛省統合幕僚監部総括官）",
+   "木原稔（防衛大臣）",
+   "斎藤アレックス"
+  ],
+  "slug": "diet-2024-06-13-hr-121303815x01120240613",
+  "file": "diet-2024-06-13-hr-121303815x01120240613.txt",
+  "path": "japan-diet/diet-2024-06-13-hr-121303815x01120240613.txt",
+  "bytes": 26624,
+  "sha256": "1facfdf3ab045928a57399c17968d4661ebc3645064b7f92f6e0a85621c81a60",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121303815X01120240613",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/12",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/13",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/14",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/15",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/16",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/18",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/20",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/21",
+   "https://kokkai.ndl.go.jp/txt/121303815X01120240613/22"
+  ]
+ },
+ {
+  "issue_id": "121303815X01320240730",
+  "date": "2024-07-30",
+  "session": 213,
+  "house": "衆議院",
+  "house_en": "House of Representatives",
+  "meeting": "安全保障委員会",
+  "meeting_en": "Committee on Security",
+  "issue": "第13号",
+  "speeches_kept": 8,
+  "speeches_matching": 2,
+  "speakers": [
+   "加野幸司（防衛省大臣官房長）",
+   "浅川義治",
+   "大和太郎（防衛省防衛政策局長）",
+   "木原稔（防衛大臣）"
+  ],
+  "slug": "diet-2024-07-30-hr-121303815x01320240730",
+  "file": "diet-2024-07-30-hr-121303815x01320240730.txt",
+  "path": "japan-diet/diet-2024-07-30-hr-121303815x01320240730.txt",
+  "bytes": 9685,
+  "sha256": "dd705ba18a19ab49480c8e33cbba25b37130d78bda02ad7fec72565d734bbd48",
+  "meeting_url": "https://kokkai.ndl.go.jp/txt/121303815X01320240730",
+  "speech_urls": [
+   "https://kokkai.ndl.go.jp/txt/121303815X01320240730/143",
+   "https://kokkai.ndl.go.jp/txt/121303815X01320240730/147"
+  ]
+ }
+]
