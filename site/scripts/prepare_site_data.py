@@ -29,6 +29,7 @@ FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
 DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
+UK_HANSARD_MEDIA = ROOT / "data" / "site" / "uk_hansard_media.json"
 FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
@@ -528,6 +529,37 @@ def build_japan_diet(template):
                       "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["meeting_url"], "status": "hosted",
                       "source_kind": "ndl-kokkai", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# The UK Parliament's debates, written answers and written questions on UFOs (scripts/uk_hansard.py).
+def build_uk_hansard(template):
+    if not UK_HANSARD_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(UK_HANSARD_MEDIA.read_text())):
+        rid = 520000 + i
+        house = f"House of {f['house']}"
+        if f["kind"] == "written question":
+            desc = (f"Written question {f['uin']} in the {house}"
+                    + (f", answered for the {f['answering_body']} on {f['answered']}." if f["answered"] else ", not yet answered."))
+        else:
+            desc = (f"{'The passages on UFOs from a' if f['excerpt'] else 'The full text of a'} "
+                    f"{'debate' if f['kind'] == 'debate' else 'written answer'} in the {house}, from Hansard"
+                    f"{'; […] marks speeches left out' if f['excerpt'] else ''}.")
+        if f["speakers"]:
+            desc += f" Speakers: {', '.join(f['speakers'][:8])}{' and others' if len(f['speakers']) > 8 else ''}."
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f.get("uin") or f["ext_id"],
+                        "title": f"UK Parliament on UFOs: {f['title']} ({house}, {f['kind']}, {f['date']})",
+                        "type": "HANSARD", "agency": "UK Parliament", "release_date": f["date"],
+                        "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": desc, "official_url": f["url"], "collection": "uk-hansard"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["url"], "status": "hosted",
+                      "source_kind": "uk-hansard-excerpt" if f["excerpt"] else "uk-hansard", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
@@ -1233,9 +1265,9 @@ def build_ocr_search(records, media, record_media):
             if sum(len(b) for b in buf) >= OCR_CHUNK or i == len(pages):
                 body = "\n".join(b for b in buf if b)
                 if len(body) >= 50:
-                    unit = "part" if d["engine"].startswith(("statute", "congressional", "ndl")) else "page"
+                    unit = "part" if d["engine"].startswith(("statute", "congressional", "ndl", "hansard")) else "page"
                     span = f"{unit} {start}" if start == i else f"{unit}s {start}–{i}"
-                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'Congressional Record text' if d['engine'].startswith('congressional') else 'Diet minutes (Japanese)' if d['engine'].startswith('ndl') else 'text of the web page' if d['engine'] == 'web page' else 'text from the PDF'}",
+                    out.append({"kind": "document", "ref": ref, "title": f"{d['name']} · {span} · {'machine-read (OCR)' if d['engine'].startswith('tesseract') or 'OCR' in d['engine'] else 'statute text' if d['engine'].startswith('statute') else 'Congressional Record text' if d['engine'].startswith('congressional') else 'Diet minutes (Japanese)' if d['engine'].startswith('ndl') else 'Hansard text' if d['engine'].startswith('hansard') else 'text of the web page' if d['engine'] == 'web page' else 'text from the PDF'}",
                                 "body": body[:OCR_CHUNK * 2]})
                 start, buf = i + 1, []
     return out
@@ -1297,13 +1329,14 @@ def main():
     c_records, c_media, c_links = build_congress_record(records[0])
     j_records, j_media, j_links = build_japan_diet(records[0])
     g_records, g_media, g_links = build_foreign_gov(records[0])
+    u_records, u_media, u_links = build_uk_hansard(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1351,6 +1384,7 @@ def main():
         "law_record_count": str(sum(1 for r in records if r["collection"] == "us-law")),
         "crec_record_count": str(sum(1 for r in records if r["collection"] == "congress-record")),
         "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
+        "uk_hansard_record_count": str(sum(1 for r in records if r["collection"] == "uk-hansard")),
         "foreign_gov_record_count": str(sum(1 for r in records if r["collection"] in FOREIGN_GOV_IDS)),
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),

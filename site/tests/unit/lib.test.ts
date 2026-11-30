@@ -70,6 +70,8 @@ describe("search query sanitizing", () => {
     expect(toFtsQuery("go fast")).toBe('("go" "fast") OR "gofast"');
     expect(toFtsQuery("go-fast")).toBe('("go-fast") OR "gofast"');
     expect(toFtsQuery("tic tac video")).toBe('("tic" "tac" "video") OR "tictacvideo"');
+    expect(toFtsQuery("UFO")).toBe('("UFO" OR "ovni" OR "ovnis")');
+    expect(toFtsQuery("sighting radar")).toBe('(("sighting" OR "avistamient"* OR "avvistament"* OR "observation"* OR "observac"*) AND "radar") OR "sightingradar"');
     expect(toFtsQuery("rad* site")).toBe('"rad"* "site"');
   });
   it("links each kind", () => {

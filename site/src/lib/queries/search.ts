@@ -21,6 +21,42 @@ export type SearchHit = {
 
 const PLAYABLE = ["VID", "AUD"];
 
+// The Chilean, Argentine, Spanish, Italian, Danish and Brazilian files are searched in their own languages, so
+// an English term also matches its usual equivalents there. Each alternative is a quoted string, optionally a
+// prefix (trailing *), matched without accents; the English word itself is always kept.
+const ALSO: Record<string, string[]> = {
+  ufo: ["ovni", "ovnis"],
+  ufos: ["ovni", "ovnis"],
+  uap: ["fenomenos aereos anomalos", "fenomeno aereo anomalo", "fenomeni aerei anomali"],
+  sighting: ["avistamient*", "avvistament*", "observation*", "observac*"],
+  sightings: ["avistamient*", "avvistament*", "observation*", "observac*"],
+  unidentified: ["no identificad*", "non identificat*", "uidentificer*", "nao identificad*"],
+  witness: ["testig*", "testimon*", "vidne*", "testemunh*"],
+  witnesses: ["testig*", "testimon*", "vidne*", "testemunh*"],
+  light: ["luz", "luces", "luce", "luci", "lys"],
+  lights: ["luz", "luces", "luce", "luci", "lys"],
+  drone: ["dron", "drones"],
+  drones: ["dron", "drones"],
+  pilot: ["piloto*", "pilota", "piloti"],
+  balloon: ["globo*", "pallon*", "ballon*", "balao"],
+  satellite: ["satelite*", "satellit*"],
+  satellites: ["satelite*", "satellit*"],
+  sphere: ["esfera*", "sfera", "sfere", "kugle"],
+  orb: ["esfera*", "sfera", "kugle"],
+  triangle: ["triangul*", "triangol*", "trekant*"],
+  object: ["objeto*", "oggett*", "objekt*"],
+  aircraft: ["aeronave*", "avion*"],
+  airplane: ["avion*", "aereo", "aereos"],
+  fireball: ["bola de fuego", "bolido*", "palla di fuoco", "ildkugle"],
+  meteor: ["meteor*", "bolido*"],
+};
+
+function also(core: string): string {
+  const alts = ALSO[core.toLowerCase()];
+  if (!alts) return `"${core}"`;
+  return `("${core}" OR ${alts.map((a) => (a.endsWith("*") ? `"${a.slice(0, -1)}"*` : `"${a}"`)).join(" OR ")})`;
+}
+
 // Every user token becomes a quoted FTS5 string, so operators and column filters in input are inert.
 // A trailing * on a token is kept as a prefix query. Short all-letter phrases also match their
 // run-together form, so "go fast" and "go-fast" find "GoFast".
@@ -33,17 +69,19 @@ export function toFtsQuery(input: string): string | null {
       const prefix = /\*$/.test(t);
       const core = t.replace(/["*]/g, "").replace(/^[-+^:()]+|[:()]+$/g, "");
       if (core) cores.push(prefix ? "*" : core);
-      return core ? `"${core}"${prefix ? "*" : ""}` : "";
+      return core ? (prefix ? `"${core}"*` : also(core)) : "";
     })
     .filter(Boolean)
     .slice(0, 12);
   if (!tokens.length) return null;
+  // FTS5 needs an explicit AND after a parenthesized group; plain strings may sit side by side.
+  const all = tokens.some((t) => t.startsWith("(")) ? tokens.join(" AND ") : tokens.join(" ");
   const pieces = cores.flatMap((c) => c.split("-"));
   const joined = pieces.join("");
   if (pieces.length >= 2 && pieces.length <= 3 && /^\p{L}+$/u.test(joined) && joined.length <= 16) {
-    return `(${tokens.join(" ")}) OR "${joined}"`;
+    return `(${all}) OR "${joined}"`;
   }
-  return tokens.join(" ");
+  return all;
 }
 
 export function hrefFor(kind: IndexKind, ref: string): string {

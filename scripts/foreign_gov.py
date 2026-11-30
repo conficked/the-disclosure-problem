@@ -4,7 +4,8 @@
 Hermes saved the Chile (DGAC/SEFAA), Argentina (Fuerza Aérea CIAE) and NRC files from a browser session into
 uap-media-staging/hermes-drop/<source>/ with a manifest (URL, size, SHA-256, reuse wording). Italy's and
 Denmark's files were listed there and fetched afterwards from the same URLs; Spain's come from Internet Archive
-captures of the Defence Ministry's virtual library (spain-ea/wayback.json) while it is offline. Files are kept
+captures of the Defence Ministry's virtual library (spain-ea/wayback.json) while it is offline. chile-cefaa-extra
+holds 36 SEFAA analysis reports linked from its monthly posts that the browser run missed, fetched by script. Files are kept
 byte for byte. Search text is each PDF's own text layer, or tesseract where a PDF has none.
 Writes site/data/site/foreign_gov_media.json and the matching entries in ocr_text.jsonl.
 usage: foreign_gov.py [--fetch-spain | --upload]
@@ -72,16 +73,27 @@ def chile(e, text):
     num = e["item_id"] or "-".join(re.findall(r"NN-(\d{4})-", e["saved_as"]))
     report = e["saved_as"].lower().startswith("informe")
     head = text[:3000]
-    place, region, outcome = (None, None, None) if report else (
-        field(head, r"Lugar"), field(head, r"Regi[oó]n"), field(head, r"Clasificaci[oó]n"))
-    seen = es_date(field(head, r"Fecha")) if report else es_date(head.split("Resumen", 1)[-1][:600])
+    # Two layouts: the case-sheet form (Lugar / Región / Clasificación / Resumen) and the report form
+    # (Fecha: … / Testigos / Descripción), which SEFAA also used for some case sheets.
+    form = bool(re.search(r"(?mi)^\s*Lugar\s*:", head))
+    place, region, outcome = (field(head, r"Lugar"), field(head, r"Regi[oó]n"), field(head, r"Clasificaci[oó]n")) if form else (None, None, None)
+    stated = field(head, r"Fecha") or ""
+    year_only = re.fullmatch(r"(\d{4})", stated.strip(" ."))
+    seen = es_date(head.split("Resumen", 1)[-1][:600]) if form else es_date(stated) or (year_only[1] if year_only else None)
+    if not form:
+        story = re.sub(r"\s+", " ", head.split("Descripci", 1)[-1][:900])
+        reg = re.search(r"Regi[oó]n (?:de(?:l)? |de la )?([A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñ' ]{2,30}?)(?=[.,;)]| y | en )", story)
+        town = re.search(r"\bdesde (?:la (?:ciudad|comuna|localidad) de |el (?:sector|cerro|balneario) (?:de )?|la playa (?:de )?)?"
+                         r"([A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñ' ]{2,35}?),[^.]{0,60}?Regi[oó]n", story)
+        region = reg[1].strip() if reg else None
+        place = town[1].strip() if town else None
     reported = e["date_on_page"]
     if seen and reported and seen > reported:
         seen = None
     where = ", ".join(x for x in (place, region) if x)
     what = "analysis report" if report else "case sheet"
     label = f"case {num}" if "-" not in num else "cases " + " and ".join(num.split("-"))
-    title = f"Chile SEFAA {label}: {where}" if where else f"Chile SEFAA {label}: {what}"
+    title = chile_title(label, where, what)
     out = OUTCOME.get((outcome or "").lower().rstrip("."))
     desc = (f"{'Analysis report' if report else 'Case sheet'} for {label} of Chile's civil aviation authority (DGAC), "
             f"published by its anomalous aerial phenomena section SEFAA (formerly CEFAA), in Spanish."
@@ -91,7 +103,28 @@ def chile(e, text):
     return dict(key=f"SEFAA-{num}-{'informe' if report else 'caso'}", slug=f"chile-sefaa-{num}{'-informe' if report else ''}",
                 title=title, date=seen, location=where or None, release_date=None, description=desc,
                 collection="chile-sefaa", agency="Dirección General de Aeronáutica Civil (DGAC), Chile: SEFAA",
-                source_kind="dgac-sefaa")
+                source_kind="dgac-sefaa", _case=(num, label, what))
+
+
+def chile_title(label, where, what):
+    return f"Chile SEFAA {label}: {where}" if where else f"Chile SEFAA {label}: {what}"
+
+
+def share_case_details(items):
+    """A case's sheet and analysis report describe the same sighting; each fills in the place or date the other lacks."""
+    by = {}
+    for i in items:
+        if "_case" in i:
+            by.setdefault(i["_case"][0], []).append(i)
+    for group in by.values():
+        place = next((i["location"] for i in group if i["location"]), None)
+        date = max((i["date"] for i in group if i["date"]), key=len, default=None)
+        for i in group:
+            num, label, what = i.pop("_case")
+            i["location"] = i["location"] or place
+            if date and (not i["date"] or len(date) > len(i["date"])):
+                i["date"] = date
+            i["title"] = chile_title(label, i["location"], what)
 
 
 def argentina(e, text):
@@ -186,7 +219,7 @@ def spain(e, text):
 
 
 SOURCES = {"chile-cefaa": chile, "argentina-cefae": argentina, "us-nrc": nrc, "italy-am": italy, "denmark-forsvaret": denmark,
-           "spain-ea": spain}
+           "spain-ea": spain, "chile-cefaa-extra": chile}
 
 BVD = "bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/"
 
@@ -336,7 +369,20 @@ def main():
     jobs = [(src, e) for src in SOURCES for e in entries(src)]
     with ThreadPoolExecutor(8) as pool:
         done = list(pool.map(one, jobs))
+    share_case_details([d[0] for d in done])
+    # SEFAA sometimes links the same file from two monthly posts; keep the first copy.
+    shas = set()
+    done = [d for d in done if not (d[0]["sha256"] in shas or shas.add(d[0]["sha256"]))]
     items = [d[0] for d in done]
+    # A case SEFAA published twice in different versions keeps both; the later one gets "-2".
+    taken = set()
+    for i in items:
+        if i["slug"] in taken:
+            i["slug"] += "-2"
+            i["key"] += "-2"
+            i["file"] = i["slug"] + ".pdf"
+            i["path"] = f"{i['collection']}/{i['file']}"
+        taken.add(i["slug"])
     slugs = [i["slug"] for i in items]
     if len(set(slugs)) != len(slugs):
         raise SystemExit(f"duplicate slugs: {sorted(s for s in set(slugs) if slugs.count(s) > 1)}")
