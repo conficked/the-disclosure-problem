@@ -56,6 +56,12 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "us-law": { label: "U.S. law: UAP sections of the National Defense Authorization Acts", short: "us law", dated: true },
   "japan-diet": { label: "Japan's National Diet: UFO and UAP questions and answers in the official minutes (in Japanese)", short: "japan diet", dated: true },
   "congress-record": { label: "Congressional Record: floor statements, amendments and explanatory statements on UAP", short: "cong. record", dated: true },
+  "chile-sefaa": { label: "Chile: case files of the civil aviation authority's anomalous aerial phenomena section (DGAC SEFAA, formerly CEFAA), in Spanish", short: "chile sefaa", dated: true },
+  "argentina-ciae": { label: "Argentina: the Air Force's yearly UAP case reports (CEFAe, now CIAE), in Spanish (CC BY 4.0)", short: "argentina ciae", dated: true },
+  "italy-am": { label: "Italy: the Air Force's UFO sighting reports, 1972 to now, in Italian", short: "italy am", dated: true },
+  "denmark-flyvevaabnet": { label: "Denmark: the Air Force's UFO archive, released 2009, in Danish", short: "denmark", dated: true },
+  "spain-ea": { label: "Spain: the Air Force's declassified UFO files (expedientes OVNI), in Spanish", short: "spain ea", dated: true },
+  "nrc-uas": { label: "U.S. Nuclear Regulatory Commission: drone sightings over licensed nuclear facilities", short: "nrc", dated: true },
   "uk-mod": {
     label: "UK National Archives UFO files (Ministry of Defence and Air Ministry)", short: "uk mod", dated: true,
     held: "this file is held at The National Archives (UK) and is not copied here, because TNA's terms don't allow its scans to be republished.", heldLink: "catalogue entry",

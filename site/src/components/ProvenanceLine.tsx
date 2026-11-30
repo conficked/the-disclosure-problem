@@ -17,6 +17,12 @@ const SOURCE: Record<string, string> = {
   "govinfo-crec": "the full text of this item, from the Congressional Record on govinfo.gov (U.S. Government Publishing Office)",
   "ndl-kokkai": "the passages on UFOs and UAP from the official minutes, through the National Diet Library's minutes API, in the original Japanese; [\u2026] marks speeches left out. Statements made in public in the Diet may be reused under art. 40 of Japan's Copyright Act",
   "govinfo-crec-excerpt": "the passages on UAP from this item, from the Congressional Record on govinfo.gov (U.S. Government Publishing Office); [\u2026] marks text left out",
+  "dgac-sefaa": "saved from SEFAA's site (Chile's DGAC) in a normal browser session, unchanged. DGAC allows reuse with credit: Fuente: Dirección General de Aeronáutica Civil, www.dgac.gob.cl",
+  "argentina-gob": "saved from argentina.gob.ar in a normal browser session, unchanged; published under Creative Commons Attribution 4.0",
+  "nrc-adams": "saved from the NRC's ADAMS document library in a normal browser session, unchanged; a U.S. government work",
+  "aeronautica-difesa": "downloaded from the Italian Air Force's site, aeronautica.difesa.it, unchanged",
+  "forsvaret-dk": "downloaded from the Danish Defence site, forsvaret.dk, unchanged",
+  "defensa-bvd-wayback": "fetched from an Internet Archive capture of the Spanish Defence Ministry's virtual library's own download, while the library is offline; the library marks these files Public Domain",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 

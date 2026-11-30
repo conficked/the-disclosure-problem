@@ -29,6 +29,7 @@ FBI_MEDIA = ROOT / "data" / "site" / "fbi_media.json"
 HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
 DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
+FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
 AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
@@ -527,6 +528,36 @@ def build_japan_diet(template):
                       "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["meeting_url"], "status": "hosted",
                       "source_kind": "ndl-kokkai", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Government UFO/UAP files from Chile, Argentina, Italy, Denmark and Spain, and the NRC's drone records
+# (scripts/foreign_gov.py). Each collection has its own id block so adding to one leaves the others' ids alone.
+FOREIGN_GOV_IDS = {"chile-sefaa": 500000, "argentina-ciae": 510000, "nrc-uas": 511000, "italy-am": 512000,
+                   "denmark-flyvevaabnet": 513000, "spain-ea": 514000}
+
+
+def build_foreign_gov(template):
+    if not FOREIGN_GOV_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media, seen = [], [], [], {}
+    for f in json.loads(FOREIGN_GOV_MEDIA.read_text()):
+        c = f["collection"]
+        rid = FOREIGN_GOV_IDS[c] + seen.setdefault(c, 0)
+        seen[c] += 1
+        date = f["date"]
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["key"], "title": f["title"],
+                        "type": "PDF", "agency": f["agency"], "release_date": f["release_date"],
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
+                        "location": f["location"], "description": f"{f['description']} {f['pages']} page{'s' if f['pages'] != 1 else ''}.",
+                        "official_url": f["page_url"], "collection": c})
+        media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": f["source_kind"], "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
@@ -1265,13 +1296,14 @@ def main():
     a_records, a_media, a_links = build_aaro(records[0])
     c_records, c_media, c_links = build_congress_record(records[0])
     j_records, j_media, j_links = build_japan_diet(records[0])
+    g_records, g_media, g_links = build_foreign_gov(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1319,6 +1351,7 @@ def main():
         "law_record_count": str(sum(1 for r in records if r["collection"] == "us-law")),
         "crec_record_count": str(sum(1 for r in records if r["collection"] == "congress-record")),
         "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
+        "foreign_gov_record_count": str(sum(1 for r in records if r["collection"] in FOREIGN_GOV_IDS)),
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
