@@ -137,6 +137,7 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
       const m = bySlug.get(h.ref);
       if (!m) continue;
       h.recordType = m.type;
+      if (h.kind === "document") h.recordTitle = m.title;
       if (h.kind === "record" && m.type && PLAYABLE.includes(m.type)) {
         h.thumbnail = m.thumbnail;
         h.duration = m.duration;

@@ -99,7 +99,11 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                     </a>
                   ) : null}
                   <div>
-                    <span className="dim">{hitLabel(h)}</span> <a href={hrefFor(h.kind, h.ref)}>{h.title}</a>
+                    {h.kind === "document" && h.recordTitle ? (
+                      <><span className="dim">{hitLabel(h)}</span> <a href={hrefFor(h.kind, h.ref)}>{h.recordTitle}</a> <span className="dim">{h.title}</span></>
+                    ) : (
+                      <><span className="dim">{hitLabel(h)}</span> <a href={hrefFor(h.kind, h.ref)}>{h.title}</a></>
+                    )}
                     <p><Snippet text={h.snippet} /></p>
                   </div>
                 </li>

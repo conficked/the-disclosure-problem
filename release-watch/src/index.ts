@@ -6,6 +6,10 @@
 //   Chile    SEFAA's case PDFs (DGAC), from its WordPress media list; new cases are posted monthly
 //   Argentina and Italy  the PDFs linked from the Air Forces' UAP pages (yearly reports)
 //   Spain    whether the Defence Ministry's virtual library is back from maintenance, so its UFO files can be fetched
+//   UK Parliament  written questions and Hansard debate sections that mention UFOs or UAP (Parliament's own APIs);
+//            debate mentions are often figures of speech, so each is a lead to check, not a record
+//   Canada   new House of Commons sittings whose official Hansard XML mentions UFOs or UAP (ourcommons.ca); the last
+//            sitting checked is kept in KV ("ca:cursor") so each run reads only the sittings since
 // Every item ever observed is kept in KV, one key per source ("seen:<source>"), so each run reports only
 // what appeared since. A source's first successful run records its baseline instead of listing everything,
 // and a source that fails leaves its stored list untouched.
@@ -132,9 +136,109 @@ async function spainLibrary(): Promise<Item[]> {
   return down ? [] : [{ key: "spain:online", title: "Spain's Biblioteca Virtual de Defensa UFO collection is answering again: fetch the 62 missing dossiers", url, note: "was in maintenance since 2026-11-30" }];
 }
 
+const TERMS = ["UFO", "UFOs", "unidentified flying", "unidentified aerial", "unidentified anomalous", "UAP"];
+const TERM = /\bUFOs?\b|unidentified (flying|aerial|anomalous)|flying saucers?|\bUAPs?\b/i;
+
+async function ukWrittenQuestions(): Promise<Item[]> {
+  const out = new Map<string, Item>();
+  for (const term of TERMS) {
+    for (let skip = 0; ; skip += 100) {
+      const q = new URLSearchParams({ searchTerm: term, take: "100", skip: String(skip) });
+      const d = await getJson(`https://questions-statements-api.parliament.uk/api/writtenquestions/questions?${q}`);
+      for (const { value: v } of d.results) {
+        // The API matches words loosely ("unidentified" alone), so keep only questions that use the terms.
+        if (!TERM.test(`${v.heading} ${v.questionText} ${v.answerText ?? ""}`)) continue;
+        const date = String(v.dateTabled).slice(0, 10);
+        out.set(`ukwq:${v.id}`, {
+          key: `ukwq:${v.id}`, title: `${v.heading} (${v.house}, ${v.uin})`,
+          url: `https://questions-statements.parliament.uk/written-questions/detail/${date}/${v.uin}`,
+          note: `tabled ${date}${v.dateAnswered ? `, answered ${String(v.dateAnswered).slice(0, 10)}` : ", not yet answered"}`,
+        });
+      }
+      if (skip + 100 >= d.totalResults) break;
+    }
+  }
+  return [...out.values()];
+}
+
+async function ukHansard(): Promise<Item[]> {
+  const out = new Map<string, Item>();
+  for (const term of TERMS) {
+    for (const kind of ["Spoken", "Written"]) {
+      for (let skip = 0; ; skip += 100) {
+        const q = new URLSearchParams({ "queryParameters.searchTerm": term, "queryParameters.take": "100", "queryParameters.skip": String(skip), "queryParameters.startDate": "2024-01-01" });
+        const d = await getJson(`https://hansard-api.parliament.uk/search/contributions/${kind}.json?${q}`);
+        for (const c of d.Results) {
+          const date = String(c.SittingDate).slice(0, 10);
+          const key = `ukhs:${c.DebateSectionExtId}`;
+          if (!out.has(key)) out.set(key, {
+            key, title: `${String(c.DebateSection).trim()} (${c.House ?? "Parliament"}, ${date})`,
+            url: `https://hansard.parliament.uk/search/Contributions?searchTerm=${encodeURIComponent(term)}&startDate=${date}&endDate=${date}`,
+            note: `${kind.toLowerCase()}; ${c.AttributedTo ?? c.MemberName ?? "unattributed"} mentions "${term}"`,
+          });
+        }
+        if (skip + 100 >= (kind === "Spoken" ? d.SpokenResultCount : d.WrittenResultCount)) break;
+      }
+    }
+  }
+  return [...out.values()];
+}
+
+// Parliament and session codes as ourcommons.ca writes them (451 = 45th Parliament, 1st session).
+function nextSessions(ps: string): string[] {
+  const parl = Number(ps.slice(0, -1)), sess = Number(ps.slice(-1));
+  return [`${parl}${sess + 1}`, `${parl + 1}1`];
+}
+
+async function caSitting(ps: string, n: number): Promise<string | null> {
+  const num = String(n).padStart(3, "0");
+  const r = await fetch(`https://www.ourcommons.ca/Content/House/${ps}/Debates/${num}/HAN${num}-E.XML`, { headers: { "User-Agent": UA }, redirect: "manual" });
+  if (r.status === 200) return r.text();
+  if ([301, 302, 404].includes(r.status)) return null;
+  throw new Error(`${r.status} ${r.statusText} from www.ourcommons.ca`);
+}
+
+async function caCommons(env: Env): Promise<Item[]> {
+  // The full scan (scripts/ca_hansard_scan.py) ended at 45-1 sitting 174.
+  const cursor = (await env.STATE.get<{ ps: string; n: number }>("ca:cursor", "json")) ?? { ps: "451", n: 174 };
+  const out: Item[] = [];
+  let { ps, n } = cursor;
+  for (let misses = 0; misses < 3 && out.length < 40; ) {
+    const probe = n + 1 + misses;
+    const xml = await caSitting(ps, probe);
+    if (xml === null) {
+      misses++;
+      if (misses === 3) {
+        // Nothing further in this session; a new session or Parliament starts again at sitting 1.
+        for (const next of nextSessions(ps)) {
+          if (await caSitting(next, 1) !== null) {
+            ps = next; n = 0; misses = 0;
+            break;
+          }
+        }
+      }
+      continue;
+    }
+    n = probe;
+    misses = 0;
+    if (TERM.test(xml)) {
+      const date = xml.match(/Name="Date">([^<]+)</)?.[1] ?? "";
+      const terms = [...new Set([...xml.matchAll(new RegExp(TERM.source, "gi"))].map((m) => m[0].toLowerCase()))];
+      out.push({
+        key: `ca:${ps}-${n}`, title: `House of Commons sitting ${n} (${ps.slice(0, -1)}-${ps.slice(-1)}), ${date}`,
+        url: `https://www.ourcommons.ca/DocumentViewer/en/${ps.slice(0, -1)}-${ps.slice(-1)}/house/sitting-${n}/hansard`,
+        note: `mentions ${terms.join(", ")}`,
+      });
+    }
+    await env.STATE.put("ca:cursor", JSON.stringify({ ps, n }));
+  }
+  return out;
+}
+
 async function run(env: Env) {
   const today = new Date().toISOString().slice(0, 10);
-  const sources: [string, string, () => Promise<Item[]>][] = [
+  // A source marked true starts from a stored cursor instead of a baseline, so its first run reports what it finds.
+  const sources: [string, string, () => Promise<Item[]>, boolean?][] = [
     ["nara", "NARA Record Group 615", nara],
     ["aaro", "AARO", () => captured("aaro.mil/Portals/136/*")],
     ["wargov", "war.gov UFO releases", () => captured("war.gov/medialink/ufo/*")],
@@ -142,17 +246,20 @@ async function run(env: Env) {
     ["ciae", "Argentina CIAE reports", () => pdfLinks("https://www.argentina.gob.ar/fuerzaaerea/centro-de-identificacion-aeroespacial")],
     ["am", "Italy Aeronautica Militare UFO reports", () => pdfLinks("https://www.aeronautica.difesa.it/ovni/")],
     ["spainbvd", "Spain Defence library", spainLibrary],
+    ["ukwq", "UK Parliament written questions", ukWrittenQuestions],
+    ["ukhansard", "UK Hansard debate mentions since 2024", ukHansard],
+    ["cacommons", "Canada House of Commons sittings", () => caCommons(env), true],
   ];
   const lines: string[] = [];
   const baselines: string[] = [];
   const errors: string[] = [];
   let fresh = 0;
-  for (const [id, name, fn] of sources) {
+  for (const [id, name, fn, noBaseline] of sources) {
     try {
       const items = await fn();
       const stored = await env.STATE.get<string[]>(`seen:${id}`, "json");
       const seen = new Set(stored ?? []);
-      if (!stored) {
+      if (!stored && !noBaseline) {
         baselines.push(`${name}: baseline of ${items.length} items recorded`);
       } else {
         const now = items.filter((i) => !seen.has(i.key));
