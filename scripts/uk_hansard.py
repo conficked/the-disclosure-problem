@@ -80,7 +80,8 @@ def main(src, out_dir):
         if not body:
             continue
         written = o.get("Location") == "Written Answers" or h["kind"] == "Written"
-        url = f"https://hansard.parliament.uk/{house}/{date}/{'writtenanswers' if written else 'debates'}/{ext}/{re.sub(r'[^A-Za-z0-9]', '', title.title())}"
+        # Hansard serves written answers under /debates/ too; a /writtenanswers/ path is a 404.
+        url = f"https://hansard.parliament.uk/{house}/{date}/debates/{ext}/{re.sub(r'[^A-Za-z0-9]', '', title.title())}"
         head = f"UK Parliament, House of {house}, {'written answers' if written else 'debate'}: {title}, {date}\nHansard: {url}\n{LICENCE}\n"
         data = (head + "\n" + body + "\n").encode("utf-8")
         name = f"hansard-{date}-{house[0].lower()}-{slugify(title)[:50]}-{ext[:6].lower()}.txt"
