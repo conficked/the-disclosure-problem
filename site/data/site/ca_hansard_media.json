@@ -1,0 +1,85 @@
+[
+ {
+  "kind": "written question",
+  "house": "Commons",
+  "date": "2022-11-14",
+  "uin": "Q-805",
+  "title": "Written question 805: briefings that Canadian government and military officials have received from the Unidentified Aerial Phenomena Task Force (UAPTF) of the United States Office of Naval Intelligence",
+  "excerpt": false,
+  "speakers": [
+   "Mr. Larry Maguire"
+  ],
+  "slug": "cahq-2022-11-14-q805",
+  "file": "cahq-2022-11-14-q805.txt",
+  "path": "ca-hansard/cahq-2022-11-14-q805.txt",
+  "bytes": 1185,
+  "sha256": "db22350d140d10d6fa7d0d4fc63882b5c1d3936be9692cff5ca4a0179cd03d66",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-126/hansard",
+  "answered": null,
+  "parliament": "44-1",
+  "sitting": 126
+ },
+ {
+  "kind": "written question",
+  "house": "Commons",
+  "date": "2024-09-16",
+  "uin": "Q-2800",
+  "title": "Written question 2800: Transport Canada and meetings concerning Unidentified Aerial Phenomena (UAP)",
+  "excerpt": false,
+  "speakers": [
+   "Mr. Larry Maguire",
+   "Hon. Pablo Rodriguez (Minister of Transport, Lib.)"
+  ],
+  "slug": "cahq-2024-09-16-q2800",
+  "file": "cahq-2024-09-16-q2800.txt",
+  "path": "ca-hansard/cahq-2024-09-16-q2800.txt",
+  "bytes": 2253,
+  "sha256": "60e4db3ac6667937289e8d48421cd81799314f26dc4af39671c589561f2e35a9",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-336/hansard",
+  "answered": "2024-09-16",
+  "parliament": "44-1",
+  "sitting": 336
+ },
+ {
+  "kind": "written question",
+  "house": "Commons",
+  "date": "2024-09-16",
+  "uin": "Q-2812",
+  "title": "Written question 2812: the Canadian Armed Forces (CAF) and North American Aerospace Defense Command (NORAD)",
+  "excerpt": false,
+  "speakers": [
+   "Mr. Larry Maguire",
+   "Mrs. Marie-France Lalonde (Parliamentary Secretary to the Minister of National Defence, Lib.)"
+  ],
+  "slug": "cahq-2024-09-16-q2812",
+  "file": "cahq-2024-09-16-q2812.txt",
+  "path": "ca-hansard/cahq-2024-09-16-q2812.txt",
+  "bytes": 2783,
+  "sha256": "5d3c73dd572934a7a33119f5065ca587f7a4f334d532b729ce71c50b75e8d967",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-336/hansard",
+  "answered": "2024-09-16",
+  "parliament": "44-1",
+  "sitting": 336
+ },
+ {
+  "kind": "written question",
+  "house": "Commons",
+  "date": "2024-10-30",
+  "uin": "Q-2934",
+  "title": "Written question 2934: the Canadian Armed Forces (CAF) and their involvement in the inaugural Five Eyes alliance Unidentified Aerial Phenomena caucus working group on May 24",
+  "excerpt": false,
+  "speakers": [
+   "Mr. Larry Maguire",
+   "Mrs. Marie-France Lalonde (Parliamentary Secretary to the Minister of National Defence, Lib.)"
+  ],
+  "slug": "cahq-2024-10-30-q2934",
+  "file": "cahq-2024-10-30-q2934.txt",
+  "path": "ca-hansard/cahq-2024-10-30-q2934.txt",
+  "bytes": 2235,
+  "sha256": "85296c7771ceb611618059d486169115fc846b3a879689038643693e157766e9",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-362/hansard",
+  "answered": "2024-10-30",
+  "parliament": "44-1",
+  "sitting": 362
+ }
+]

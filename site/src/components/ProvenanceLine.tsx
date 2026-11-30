@@ -19,6 +19,7 @@ const SOURCE: Record<string, string> = {
   "govinfo-crec-excerpt": "the passages on UAP from this item, from the Congressional Record on govinfo.gov (U.S. Government Publishing Office); [\u2026] marks text left out",
   "uk-hansard": "the full text of this item from Hansard, the official report of the UK Parliament, through Parliament's APIs. Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
   "uk-hansard-excerpt": "the passages on UFOs from this item in Hansard, the official report of the UK Parliament, through Parliament's APIs; [\u2026] marks speeches left out. Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
+  "ca-hansard": "the written question and answer from the House of Commons Debates (Hansard) on ourcommons.ca, reproduced under the Speaker's permission for accurate, non-commercial reproduction; this is not the official version",
   "dgac-sefaa": "saved from SEFAA's site (Chile's DGAC) in a normal browser session, unchanged. DGAC allows reuse with credit: Fuente: Dirección General de Aeronáutica Civil, www.dgac.gob.cl",
   "argentina-gob": "saved from argentina.gob.ar in a normal browser session, unchanged; published under Creative Commons Attribution 4.0",
   "nrc-adams": "saved from the NRC's ADAMS document library in a normal browser session, unchanged; a U.S. government work",

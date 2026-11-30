@@ -57,6 +57,7 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "japan-diet": { label: "Japan's National Diet: UFO and UAP questions and answers in the official minutes (in Japanese)", short: "japan diet", dated: true },
   "congress-record": { label: "Congressional Record: floor statements, amendments and explanatory statements on UAP", short: "cong. record", dated: true },
   "uk-hansard": { label: "UK Parliament: debates, written answers and written questions on UFOs, from Hansard (Open Parliament Licence)", short: "uk hansard", dated: true },
+  "ca-hansard": { label: "Canada's House of Commons: written questions on UAP, from the official Hansard", short: "canada hansard", dated: true },
   "chile-sefaa": { label: "Chile: case files of the civil aviation authority's anomalous aerial phenomena section (DGAC SEFAA, formerly CEFAA), in Spanish", short: "chile sefaa", dated: true },
   "argentina-ciae": { label: "Argentina: the Air Force's yearly UAP case reports (CEFAe, now CIAE), in Spanish (CC BY 4.0)", short: "argentina ciae", dated: true },
   "italy-am": { label: "Italy: the Air Force's UFO sighting reports, 1972 to now, in Italian", short: "italy am", dated: true },

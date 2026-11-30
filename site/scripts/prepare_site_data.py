@@ -30,6 +30,7 @@ HEARINGS_MEDIA = ROOT / "data" / "site" / "hearings_media.json"
 CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
 DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
 UK_HANSARD_MEDIA = ROOT / "data" / "site" / "uk_hansard_media.json"
+CA_HANSARD_MEDIA = ROOT / "data" / "site" / "ca_hansard_media.json"
 FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
@@ -560,6 +561,32 @@ def build_uk_hansard(template):
                       "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["url"], "status": "hosted",
                       "source_kind": "uk-hansard-excerpt" if f["excerpt"] else "uk-hansard", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Canada's House of Commons: written questions on UAP from the official Hansard (scripts/ca_hansard.py).
+def build_ca_hansard(template):
+    if not CA_HANSARD_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(CA_HANSARD_MEDIA.read_text())):
+        rid = 521000 + i
+        desc = (f"Written question {f['uin']} in Canada's House of Commons ({f['parliament']} Parliament, sitting "
+                f"{f['sitting']}), from the official Hansard"
+                + (f", with the government's answer." if f["answered"] else
+                   "; made an order for return, so the answer was tabled as a sessional paper and is not in Hansard."))
+        desc += f" Speakers: {', '.join(f['speakers'])}."
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["uin"],
+                        "title": f"Canada's House of Commons on UAP: {f['title']} ({f['date']})",
+                        "type": "HANSARD", "agency": "House of Commons of Canada", "release_date": f["date"],
+                        "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": desc, "official_url": f["url"], "collection": "ca-hansard"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["url"], "status": "hosted",
+                      "source_kind": "ca-hansard", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
@@ -1330,13 +1357,14 @@ def main():
     j_records, j_media, j_links = build_japan_diet(records[0])
     g_records, g_media, g_links = build_foreign_gov(records[0])
     u_records, u_media, u_links = build_uk_hansard(records[0])
+    k_records, k_media, k_links = build_ca_hansard(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1384,6 +1412,7 @@ def main():
         "law_record_count": str(sum(1 for r in records if r["collection"] == "us-law")),
         "crec_record_count": str(sum(1 for r in records if r["collection"] == "congress-record")),
         "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
+        "ca_hansard_record_count": str(sum(1 for r in records if r["collection"] == "ca-hansard")),
         "uk_hansard_record_count": str(sum(1 for r in records if r["collection"] == "uk-hansard")),
         "foreign_gov_record_count": str(sum(1 for r in records if r["collection"] in FOREIGN_GOV_IDS)),
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
