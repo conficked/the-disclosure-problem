@@ -62,6 +62,8 @@ export default async function MethodPage() {
         </table>
         <p>a status rates whether a claim is true, not whether it was said: the linked source already shows who said it. a claim is corroborated or contradicted only by a source other than the person making it, so an interview or a transcript cannot corroborate its own speaker. feelings, opinions, and statements of intent are unfalsifiable; a speaker's account of their own experience, with nothing independent on file, is unverified. the rule applies to every speaker alike, officials included.</p>
         <p>a sworn statement is still a claim. official silence is not corroboration. every claim shows whether its quote is exact or a paraphrase. AI summaries never assign or change a status.</p>
+        <p>press reporting is not primary evidence. an article quoting an unnamed official is kept as a supporting row, but the claim stays unverified until the agency itself publishes something.</p>
+        <p>an official finding of "no evidence" contradicts a claim only when the finding addresses that claim&apos;s specific subject, as AARO&apos;s 2024 historical report did for claims of crash-retrieval programs. when the claim rests on access the finding could not test, such as a program the claimant says is classified, the claim&apos;s notes say so. the status records what the official record says, not a verdict on the claimant&apos;s honesty.</p>
         <p>evidence rows are tagged supports, contradicts, official finding, or context. a claim's evidence state is computed from those rows:</p>
         <table className="fates">
           <tbody>
