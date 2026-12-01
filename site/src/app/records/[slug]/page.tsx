@@ -44,7 +44,7 @@ export default async function RecordPage({ params }: Params) {
   const isVideo = (m: (typeof media)[number]) => m.kind === "video" || m.kind === "audio_video" || (m.status === "external" && !!youtubeId(m.officialUrl));
   const firstVideo = media.find(isVideo);
   const videoFirst = !!firstVideo;
-  const description = r.description ? <p className={videoFirst ? "lede after-media" : "lede"}>{r.description}</p> : null;
+  const description = r.description ? <p className={videoFirst ? "lede after-media" : "lede"}>{r.description}{r.releaseTranche != null ? <span className="lede-src">description from the war.gov release listing</span> : null}</p> : null;
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>

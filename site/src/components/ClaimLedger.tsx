@@ -17,7 +17,7 @@ export function ClaimLedger({ rows, showPerson = true }: { rows: ClaimListItem[]
         },
         { key: "status", label: "status", render: (c) => <VerdictBadge status={c.verificationStatus} /> },
         {
-          key: "evidence", label: "evidence", className: "nowrap",
+          key: "evidence", label: "evidence",
           render: (c) => <span className={`e-${c.evidenceState}`}>{EVIDENCE_LABELS[c.evidenceState]}{c.statusBasisGap ? " · ⚑ verdict not yet sourced" : ""}</span>,
         },
       ]}

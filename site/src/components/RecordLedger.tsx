@@ -25,7 +25,7 @@ export function RecordLedger({ rows, caption, showTranche = false, showType = fa
         { key: "id", label: "id", className: "nowrap", render: (r) => <a href={`/records/${r.slug}`}>{r.recordKey ?? r.slug}</a> },
         {
           key: "title", label: "title", className: "main",
-          render: (r) => <>{shortTitle(r.title)}{r.redacted ? <> <Redacted width={3} label="contains redactions" /></> : null}</>,
+          render: (r) => <><a className="rowlink" href={`/records/${r.slug}`}>{shortTitle(r.title)}</a>{r.redacted ? <> <Redacted width={3} label="contains redactions" /></> : null}</>,
         },
         ...(showType ? [{ key: "type", label: "type", render: (r: RecordListItem) => r.type?.toLowerCase() }] : []),
         { key: "agency", label: "agency", render: (r) => r.agency },

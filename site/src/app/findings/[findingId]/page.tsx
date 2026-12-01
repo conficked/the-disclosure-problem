@@ -41,7 +41,6 @@ export default async function FindingPage({ params }: Params) {
       {f.summary ? (
         <Section n={1} title="summary" id="summary">
           <p className="notes">{f.summary}</p>
-          {f.notes ? <p className="dim" style={{ fontSize: 12 }}>{f.notes}</p> : null}
         </Section>
       ) : null}
       <Section n={2} title={`claims it bears on · ${claims.length}`} id="claims">

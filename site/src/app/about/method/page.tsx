@@ -11,9 +11,9 @@ import { OpenFromHash } from "@/components/OpenFromHash";
 
 export const metadata: Metadata = pageMeta("method and disclosures", "/about/method");
 
-function Block({ n, title, id, children }: { n: number; title: string; id: string; children: React.ReactNode }) {
+function Block({ n, title, id, open, children }: { n: number; title: string; id: string; open?: boolean; children: React.ReactNode }) {
   return (
-    <details className="block method-block" id={id}>
+    <details className="block method-block" id={id} open={open}>
       <summary><h2 data-n={String(n).padStart(2, "0")}>{title}</h2></summary>
       <div className="method">{children}</div>
     </details>
@@ -39,7 +39,7 @@ export default async function MethodPage() {
       <h1 className="page-h">method and disclosures</h1>
       <p className="lede">how {SITE_NAME} collects, checks, and labels what it shows, and where it falls short. open any section.</p>
 
-      <Block n={next()} title="why this exists" id="why">
+      <Block n={next()} title="why this exists" id="why" open>
         <p>this is a personal research project. the aim is to understand the complexities of UAP and work through the problems that come with disclosure. i'm not a fanatic, and i tend to be more of a skeptic on this topic overall.</p>
         <p>one problem i see with disclosure is that the information is spread out across a lot of different sources, and once something gets released, the commentators in this space put out their own talking points, which are usually what take hold online, especially on X and YouTube. recently the US government has started releasing documents and data in one place, war.gov.</p>
         <p>even so, the data mostly gets dumped there and left for the public to interpret. most people aren't reading through the tranches, and from what i've seen, the ones who do usually have an angle.</p>

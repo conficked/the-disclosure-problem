@@ -3,8 +3,8 @@
 @theme {
   --color-bg: #000;
   --color-ink: #e4e4e0;
-  --color-mid: #9a9a95;
-  --color-dim: #5c5c58;
+  --color-mid: #b4b4ae;
+  --color-dim: #8e8e88;
   --color-faint: #262624;
   --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 }
@@ -13,8 +13,8 @@
   color-scheme: dark;
   --bg: #000;
   --ink: #e4e4e0;
-  --mid: #9a9a95;
-  --dim: #7a7a75;
+  --mid: #b4b4ae;
+  --dim: #8e8e88;
   --faint: #262624;
   --scope: #7fb37f;
   --scope-dim: #3d5a3d;
@@ -27,6 +27,9 @@ body { font: 14px/1.5 var(--mono); -webkit-font-smoothing: antialiased; }
 pre { font-family: var(--mono); margin: 0; }
 a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--dim); }
 a:hover { border-bottom-color: var(--ink); }
+a.rowlink { border-bottom-color: transparent; }
+a.rowlink:hover { border-bottom-color: var(--ink); }
+.lede-src { display: block; margin-top: 6px; font-size: 11px; color: var(--dim); }
 :focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
 ::selection { background: var(--ink); color: var(--bg); }
 .mid { color: var(--mid); }
@@ -244,7 +247,7 @@ details[open] summary h2::after { content: "-"; }
 .not-archived { display: grid; gap: 10px; color: var(--mid); padding: 12px 0; }
 .not-archived .ascii { color: var(--faint); font-size: 12px; line-height: 1; }
 
-.bars { font-size: clamp(10px, 1.2vw, 13px); line-height: 1.6; color: var(--mid); overflow-x: auto; white-space: pre; }
+.bars { font-size: min(clamp(10px, 1.2vw, 13px), max(8px, calc((100vw - 32px) / 36))); line-height: 1.6; color: var(--mid); overflow-x: auto; white-space: pre; }
 .bars .row { display: block; }
 .bars .row:hover { color: var(--ink); }
 
@@ -334,11 +337,8 @@ a, .top nav a { transition: color .15s, border-color .15s; }
 .feature-img:hover img { transform: scale(1.015); }
 
 @media (prefers-reduced-motion: no-preference) {
-  main > * { animation: rise .45s cubic-bezier(.2, .7, .2, 1) both; }
-  main > :nth-child(2) { animation-delay: .04s; } main > :nth-child(3) { animation-delay: .08s; }
-  main > :nth-child(4) { animation-delay: .12s; } main > :nth-child(5) { animation-delay: .16s; }
-  main > :nth-child(n+6) { animation-delay: .2s; }
-  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+  main > * { animation: rise .2s ease-out both; }
+  @keyframes rise { from { opacity: 0; } }
 
   .decades .bars .db { animation: grow .9s cubic-bezier(.2, .7, .2, 1) .25s both; }
   @keyframes grow { from { --p: 0%; } }
