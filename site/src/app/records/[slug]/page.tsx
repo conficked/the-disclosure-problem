@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { CiteBox } from "@/components/CiteBox";
 import { DocViewer } from "@/components/DocViewer";
 import { Ledger } from "@/components/Ledger";
@@ -34,7 +34,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function RecordPage({ params }: Params) {
   const { slug } = await params;
   const data = await getRecord(getDb(), slug);
-  if (!data) notFound();
+  if (!data) {
+    // Links pasted at the end of a sentence arrive with the punctuation attached.
+    const trimmed = decodeURIComponent(slug).replace(/[.,;:)\]]+$/, "");
+    if (trimmed && trimmed !== slug) permanentRedirect(`/records/${trimmed}`);
+    notFound();
+  }
   const { record: r, media, documents, dvids, claims, summaries, pages, related, prev, next } = data;
   const base = mediaBaseUrl();
   const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
