@@ -22,6 +22,13 @@ export async function metaJson<T>(db: Db, key: string): Promise<T> {
   return JSON.parse(row.value) as T;
 }
 
+// The record count changes only when the data is rebuilt and redeployed, so one read per isolate is enough.
+let recordTotal: number | undefined;
+export async function totalRecords(db: Db): Promise<number | null> {
+  if (recordTotal === undefined) recordTotal = Number(await metaJson<number>(db, "record_count").catch(() => NaN));
+  return Number.isFinite(recordTotal) ? recordTotal : (recordTotal = undefined, null);
+}
+
 export const PAGE_SIZE = 50;
 
 export type RecordFilters = {

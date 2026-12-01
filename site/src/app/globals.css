@@ -228,7 +228,14 @@ input:focus { outline: none; border-bottom-color: var(--ink); }
 .hits li.hit-media .vthumb { border: 1px solid var(--faint); }
 
 mark { background: none; color: var(--ink); border-bottom: 1px solid var(--scope); }
-.top form { display: flex; gap: 8px; } .top input { width: 16ch; font-size: 12px; }
+.top-search { flex-basis: 100%; max-width: 46ch; display: flex; align-items: baseline; gap: 10px; margin: 6px 0 4px;
+  border-bottom: 1px solid var(--dim); transition: border-color .15s; }
+.top-search:hover { border-bottom-color: var(--mid); }
+.top-search:focus-within { border-bottom-color: var(--ink); }
+.top-search span { color: var(--scope-dim); transition: color .15s; }
+.top-search:focus-within span { color: var(--scope); }
+.top-search input { flex: 1; max-width: none; border: 0; font-size: 12px; letter-spacing: .04em; padding: 6px 0; }
+.top-search input::placeholder { color: var(--dim); }
 details summary { list-style: none; cursor: pointer; }
 details summary::-webkit-details-marker { display: none; }
 details summary h2 { margin: 0; }
@@ -296,6 +303,7 @@ details[open] summary h2::after { content: "-"; }
   .ledger.stack td[data-tag]::before { content: attr(data-tag) " "; color: var(--dim); }
   .facet a, .fb-line a, .filters > summary, .more-filters > summary, .facet-more summary { padding: 6px 0; }
   .top nav { gap: 0 18px; margin: 2px 0 6px; }
+  .top-search { max-width: none; }
   .top nav a { display: inline-block; padding: 10px 0; line-height: 1.2; border-bottom: 0; }
   .top nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
   .hits li.hit-media { grid-template-columns: 112px minmax(0, 1fr); gap: 10px; }
