@@ -31,6 +31,8 @@ CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
 DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
 UK_HANSARD_MEDIA = ROOT / "data" / "site" / "uk_hansard_media.json"
 CA_HANSARD_MEDIA = ROOT / "data" / "site" / "ca_hansard_media.json"
+PARLIAMENTS_MEDIA = ROOT / "data" / "site" / "parliaments_media.json"
+NARA_UAP = ROOT / "data" / "site" / "nara_uap_records.json"
 FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
@@ -588,6 +590,82 @@ def build_ca_hansard(template):
                       "github_release_url": None, "official_url": f["url"], "status": "hosted",
                       "source_kind": "ca-hansard", "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# The rest of the National Archives' UAP bulk-download list (scripts/nara_uap_crawl.py): Air Force UFO case
+# files and investigations outside Blue Book, the Roswell report source files, films, photographs and
+# presidential library files. Catalogue only; the scans stay at NARA.
+NARA_UAP_TYPE = {"Textual Records": "FILE", "Photographs and other Graphic Materials": "IMG", "Moving Images": "VID",
+                 "Sound Recordings": "AUD", "Artifacts": "FILE"}
+
+
+def build_nara_uap(template):
+    if not NARA_UAP.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records = []
+    for i, r in enumerate(json.loads(NARA_UAP.read_text())):
+        date, status = nara_title_date(r["title"])
+        if r["date"] and status == "none":
+            date, status = r["date"], "ok" if len(r["date"]) == 10 else "partial"
+        if date and not 1940 <= int(date[:4]) <= 2030:
+            date, status = None, "none"
+        library = r["group"] if r["group"] and "Library" in r["group"] else None
+        # Library and file-unit titles like "9507055" or "[UFO] [1]" only make sense with their series.
+        cryptic = library or not TERM_UFO.search(r["title"]) and len(r["title"]) < 40
+        title = f"{library or 'National Archives'}: {r['series']}, {r['title']}" if cryptic and r["series"] else r["title"]
+        held = f"Held by the {library}" if library else f"Held by the National Archives ({r['group']})" if r["group"] else "Held by the National Archives"
+        scans = (f"{r['objects']} digitized {'file' if r['objects'] == 1 else 'files'} on the National Archives catalog, not copied here"
+                 if r["objects"] else "not digitized by the National Archives")
+        parts = [f"{r['title'].rstrip('.')}.", f"Series: {r['series']}." if r["series"] else "",
+                 f"{r['record_group']}." if r["record_group"] and not library else "", f"{held}; {scans}.",
+                 f"FOIA case {r['foia']}." if r["foia"] else "",
+                 f"NARA marks access as {r['access'].lower()}." if r["access"] and r["access"] != "Unrestricted" else ""]
+        if r["scope"]:
+            scope = re.sub(r"\s+", " ", r["scope"]).strip()
+            parts.append(scope if len(scope) <= 600 else scope[:scope.rfind(" ", 0, 597)] + "…")
+        records.append({**base, "id": 600000 + i, "slug": f"nara-uap-{r['naid']}", "record_key": f"NAID {r['naid']}",
+                        "title": title if len(title) <= 200 else title[:title.rfind(" ", 0, 197)] + "…",
+                        "type": NARA_UAP_TYPE.get((r["types"] or ["Textual Records"])[0], "FILE"),
+                        "agency": library or "National Archives", "incident_date": date,
+                        "incident_year": int(date[:4]) if date else None, "incident_date_status": status,
+                        "location": place[1] if (place := re.match(r"^\d{4}: (.+?), [A-Z][a-z]+ \d", r["title"])) else None,
+                        "description": " ".join(p for p in parts if p),
+                        "official_url": f"https://catalog.archives.gov/id/{r['naid']}", "collection": "nara-uap"})
+    return records, [], []
+
+
+TERM_UFO = re.compile(r"unidentified|\bUFOs?\b|\bUAPs?\b|saucer|blue ?book|roswell|sighting", re.I)
+
+
+# European Parliament questions with their answers, Bundestag papers and Oireachtas written answers
+# (scripts/parliaments.py). An EP question's answer is a second file on the same record.
+PARLIAMENT_IDS = {"eu-parliament": 522000, "germany-bundestag": 523000, "ireland-oireachtas": 524000}
+PARLIAMENT_SOURCE = {"eu-parliament": "europarl", "germany-bundestag": "bundestag-dip", "ireland-oireachtas": "oireachtas"}
+
+
+def build_parliaments(template):
+    if not PARLIAMENTS_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media, seen = [], [], [], {}
+    for f in json.loads(PARLIAMENTS_MEDIA.read_text()):
+        c = f["collection"]
+        rid = PARLIAMENT_IDS[c] + seen.setdefault(c, 0)
+        seen[c] += 1
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["key"], "title": f["title"],
+                        "type": "HANSARD" if c == "ireland-oireachtas" else "PDF", "agency": f["agency"],
+                        "release_date": f["date"], "incident_date": f["date"], "incident_year": int(f["date"][:4]),
+                        "incident_date_status": "ok", "description": f["description"],
+                        "official_url": f["page_url"], "collection": c})
+        for n, x in enumerate(f["files"]):
+            mid = rid + 500 * n
+            media.append({"id": mid, "media_key": x["file"].rsplit(".", 1)[0], "filename": x["file"], "tranche": None,
+                          "kind": x["kind"], "mime": x["mime"].split(";")[0], "bytes": x["bytes"], "sha256": x["sha256"],
+                          "path": x["path"], "github_release_url": None, "official_url": x["official_url"],
+                          "status": "hosted", "source_kind": PARLIAMENT_SOURCE[c], "notes": None, "duration_s": None})
+            record_media.append({"record_id": rid, "media_id": mid, "role": x["role"]})
     return records, media, record_media
 
 
@@ -1358,13 +1436,15 @@ def main():
     g_records, g_media, g_links = build_foreign_gov(records[0])
     u_records, u_media, u_links = build_uk_hansard(records[0])
     k_records, k_media, k_links = build_ca_hansard(records[0])
+    p_records, p_media, p_links = build_parliaments(records[0])
+    q_records, q_media, q_links = build_nara_uap(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + p_records + q_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + p_media + q_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + p_links + q_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1414,10 +1494,12 @@ def main():
         "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
         "ca_hansard_record_count": str(sum(1 for r in records if r["collection"] == "ca-hansard")),
         "uk_hansard_record_count": str(sum(1 for r in records if r["collection"] == "uk-hansard")),
+        "parliaments_record_count": str(sum(1 for r in records if r["collection"] in PARLIAMENT_IDS)),
         "foreign_gov_record_count": str(sum(1 for r in records if r["collection"] in FOREIGN_GOV_IDS)),
         "fbi_record_count": str(sum(1 for r in records if r["collection"] == "fbi-vault")),
         "uk_record_count": str(sum(1 for r in records if r["collection"] == "uk-mod")),
         "ca_record_count": str(sum(1 for r in records if r["collection"] == "ca-lac")),
+        "nara_uap_record_count": str(sum(1 for r in records if r["collection"] == "nara-uap")),
         "bluebook_record_count": str(sum(1 for r in records if r["collection"] == "usaf-bluebook")),
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],

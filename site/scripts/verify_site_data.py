@@ -11,16 +11,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECT_RECORDS = 14831
-# Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives, so these records have no media.
-HELD_ELSEWHERE = 11501
+EXPECT_RECORDS = 16370
+# Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives (Blue Book and the other NARA UFO records), so these records have no media.
+HELD_ELSEWHERE = 13011
 EXPECT_CLAIMS = 276
 EXPECT_EVIDENCE = 246
 # Blue Book scans are added as scripts/bluebook_scans.py copies them, so their count comes from its manifest.
 _BB = Path(__file__).resolve().parent.parent / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_HOSTED = len(json.loads(_BB.read_text())) if _BB.exists() else 0
-EXPECT_MEDIA = 3326 + BLUEBOOK_HOSTED
-EXPECT_MEDIA_HOSTED = 3322 + BLUEBOOK_HOSTED
+EXPECT_MEDIA = 3369 + BLUEBOOK_HOSTED
+EXPECT_MEDIA_HOSTED = 3365 + BLUEBOOK_HOSTED
 EXPECT_INCIDENT_FIXES = 78
 
 SSN = re.compile(r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])")
@@ -41,11 +41,11 @@ def check(build):
     expect(one("SELECT count(*) FROM records WHERE slug IS NULL") == 0, "null slugs")
     expect(one("SELECT count(DISTINCT slug) FROM records") == EXPECT_RECORDS, "slugs not unique")
     expect(one("SELECT count(*) FROM records WHERE id NOT IN (SELECT record_id FROM record_media) "
-               "AND collection NOT IN ('uk-mod', 'ca-lac', 'usaf-bluebook') "
+               "AND collection NOT IN ('uk-mod', 'ca-lac', 'usaf-bluebook', 'nara-uap') "
                "AND NOT (collection = 'archives-nz' AND id >= 390100)") == 0, "records without media link")
-    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook') AND official_url IS NULL") == 0,
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook', 'nara-uap') AND official_url IS NULL") == 0,
            "catalogue-only records need a link")
-    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook')") == HELD_ELSEWHERE,
+    expect(one("SELECT count(*) FROM records WHERE collection IN ('uk-mod', 'ca-lac', 'usaf-bluebook', 'nara-uap')") == HELD_ELSEWHERE,
            "catalogue-only record count")
     expect(one("SELECT count(*) FROM media WHERE id NOT IN (SELECT media_id FROM record_media)") == 0,
            "media without record link")

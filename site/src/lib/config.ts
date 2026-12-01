@@ -58,6 +58,9 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "congress-record": { label: "Congressional Record: floor statements, amendments and explanatory statements on UAP", short: "cong. record", dated: true },
   "uk-hansard": { label: "UK Parliament: debates, written answers and written questions on UFOs, from Hansard (Open Parliament Licence)", short: "uk hansard", dated: true },
   "ca-hansard": { label: "Canada's House of Commons: written questions on UAP, from the official Hansard", short: "canada hansard", dated: true },
+  "eu-parliament": { label: "European Parliament: written questions on UFOs and UAP, with the Commission's or Council's answers", short: "eu parliament", dated: true },
+  "germany-bundestag": { label: "Germany's Bundestag: questions, answers and reports on UFOs and UAP, in German", short: "bundestag", dated: true },
+  "ireland-oireachtas": { label: "Ireland's Dáil Éireann: written answers on UFOs and UAP, from the Official Report (CC BY 4.0)", short: "oireachtas", dated: true },
   "chile-sefaa": { label: "Chile: case files of the civil aviation authority's anomalous aerial phenomena section (DGAC SEFAA, formerly CEFAA), in Spanish", short: "chile sefaa", dated: true },
   "argentina-ciae": { label: "Argentina: the Air Force's yearly UAP case reports (CEFAe, now CIAE), in Spanish (CC BY 4.0)", short: "argentina ciae", dated: true },
   "italy-am": { label: "Italy: the Air Force's UFO sighting reports, 1972 to now, in Italian", short: "italy am", dated: true },
@@ -72,6 +75,11 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
     label: "Library and Archives Canada UFO files (from LAC's 2005 exhibit)", short: "canada lac",
     held: "this document is held at Library and Archives Canada and is not copied here.",
     heldLink: "archived copy of LAC's exhibit page",
+  },
+  "nara-uap": {
+    label: "National Archives: other UFO records (Air Force investigations, Roswell report files, films, photographs, presidential libraries)", short: "nara ufo", dated: true,
+    held: "this record is listed here from the National Archives catalog; its scans are on the National Archives site and are not copied here.",
+    heldLink: "National Archives catalog entry",
   },
   "usaf-bluebook": {
     label: "Project Blue Book (U.S. Air Force, 1947–1969; National Archives Record Group 341)", short: "blue book",
