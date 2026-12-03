@@ -267,8 +267,8 @@
    "primary_source_url": "http://www.otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lv-review-journal-8-21-1990/",
    "primary_source_title": "Judge gives UFO ‘witness’ Lazar probation on pandering charge (Las Vegas Review-Journal, August 21, 1990)",
    "claim_type": "first_hand_witness,date_specific",
-   "verification_status": "unverified",
-   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. The July 27, 1990 pre-sentence report confirms the case and a sentencing set for August 6, 1990, but it predates the sentence and does not give its terms.",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. The July 27, 1990 pre-sentence report confirms the case and a sentencing set for August 6, 1990, but it predates the sentence and does not give its terms. UPDATE (2026-12-03): corroborated by the court's own docket. The Eighth Judicial District Court case summary for case 90C094922, sent by the Clark County Clerk in reply to a records request, records an August 20, 1990 disposition of guilty with a suspended sentence, three years' probation with conditions, 150 hours of community service and a counseling program. It does not list a condition to stay away from brothels, and its sentencing entries name no judge; Jack Lehman heard the arraignment and the 1991 probation motion. The docket also records an order honorably discharging him from probation on July 29, 1993, and a 1996 petition to withdraw the guilty plea, denied on November 21, 1996.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -760,6 +760,17 @@
    "excerpt": "As a result of a plea bargain with the Clark County District Attorney, Lazar pled guilty to one charge of pandering, for admitting he set up a computer, programmed the software, and helped install a security system for an operating brothel in Clark County.",
    "notes": "A separate 1990 report in a UFO trade magazine, in different words from the Review-Journal story.",
    "added_at": "2026-11-26T20:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-probation-sentence",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Eighth Judicial District Court (Clark County, Nevada), Case Summary, The State of Nevada vs Robert S Lazar, case no. 90C094922, pp. 2-3",
+   "source_url": "https://media.thedisclosureproblem.com/court/lazar-1990-case-summary-90C094922.pdf",
+   "source_date": "1990-08-20",
+   "excerpt": "Sentence# 0002: PROBATION WITH CONDITIONS Minimum 3 Years to Maximum 3 Years Converted Disposition: Sentence# 0003: COMMUNITY SERVICE Minimum 150 Hours to Maximum 150 Hours",
+   "notes": "The court's own docket, printed December 2, 2026 and sent by the Clark County Clerk in reply to records request Ticket-166569. The entries are dated August 20, 1990 (Disposition and Adult Adjudication: pandering, guilty). Sentence 0001 is suspended, 3 years; 0004 is a counseling program.",
+   "added_at": "2026-12-03T12:00:00Z"
   }
  ],
  "gaps": [

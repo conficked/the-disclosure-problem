@@ -68,5 +68,16 @@
   "fetched_at": "2026-11-22T19:45:00+00:00",
   "archive_url": "",
   "note": "Replaces a 167-byte Cloudflare 301 HTML stub committed in the first push. LANL 6 Apr 1990 reply: no personnel or medical records; directory listed Lazar as a Kirk-Mayer employee."
+ },
+ {
+  "url": "https://media.thedisclosureproblem.com/court/lazar-1990-case-summary-90C094922.pdf",
+  "local_path": "data/raw/court/lazar-1990-case-summary-90C094922.pdf",
+  "http_status": null,
+  "content_type": "application/pdf",
+  "bytes": 120590,
+  "sha256": "5c0bdf10dd72dfbf9ea7dd39319df52a2efe9206896a102959a8879366136e3f",
+  "fetched_at": "2026-12-02T23:07:00+00:00",
+  "archive_url": null,
+  "note": "Eighth Judicial District Court case summary, State v. Robert S Lazar, 90C094922; sent by the Clark County Clerk in reply to records request Ticket-166569 (printed 12/02/2026 3:07 PM)"
  }
 ]

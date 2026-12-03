@@ -13,8 +13,8 @@ id,hearing_id,person_id,sworn,role,opening_statement_url,truth_in_testimony_url,
 12,house-oversight-2024-11-13,mike-gold,1,witness,,,Sworn. Statement and Truth in Testimony on the event page.
 13,sasc-etc-2024-11-19,jon-kosloski,,witness,,,Director of AARO. Sole public witness. Statement for the record is listed on AARO's Congressional/Press Products page.
 14,sasc-etc-2024-11-19,kirsten-gillibrand,0,member,,,"Subcommittee chair, presiding, per transcript."
-15,house-oversight-2025-09-09,jeffrey-nuccetelli,,witness,,,Confirm sworn status from the official record. Vandenberg 2003-2005 account.
-16,house-oversight-2025-09-09,alexandro-wiggins,,witness,,,"Confirm sworn status from the official record. USS Jackson, Feb 15, 2023, W-291."
-17,house-oversight-2025-09-09,george-knapp,,witness,,,Identified in the hearing record as UAP journalist. Confirm sworn status from the official record.
-18,house-oversight-2025-09-09,dylan-borland,,witness,,,Confirm sworn status from the official record.
-19,house-oversight-2025-09-09,joe-spielberger,,minority_witness,,,"Minority witness, Project on Government Oversight."
+15,house-oversight-2025-09-09,jeffrey-nuccetelli,1,witness,,,Vandenberg 2003-2005 account. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+16,house-oversight-2025-09-09,alexandro-wiggins,1,witness,,,"USS Jackson, Feb 15, 2023, W-291. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."
+17,house-oversight-2025-09-09,george-knapp,1,witness,,,Identified in the hearing record as UAP journalist. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+18,house-oversight-2025-09-09,dylan-borland,1,witness,,,Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+19,house-oversight-2025-09-09,joe-spielberger,1,minority_witness,,,"Minority witness, Project on Government Oversight. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."
