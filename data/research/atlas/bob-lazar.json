@@ -252,7 +252,7 @@
    "primary_source_title": "Source in Channel 8’s UFO series pleads guilty to pandering charge (Las Vegas Review-Journal, June 19, 1990)",
    "claim_type": "first_hand_witness,date_specific",
    "verification_status": "corroborated",
-   "verification_notes": "RECORD: contemporaneous Review-Journal report of a Monday (June 18, 1990) felony pandering guilty plea. This is a fact about the criminal case, not about S-4. Nevada Current's author also wrote that he covered the case for KTNV and remembered the plea. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. UPDATE (2026-11-26): corroborated again by two sources independent of the Review-Journal: the state's July 27, 1990 pre-sentence report and UFO Magazine's Sept/Oct 1990 issue.",
+   "verification_notes": "RECORD: contemporaneous Review-Journal report of a Monday (June 18, 1990) felony pandering guilty plea. This is a fact about the criminal case, not about S-4. Nevada Current's author also wrote that he covered the case for KTNV and remembered the plea. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. UPDATE (2026-11-26): corroborated again by two sources independent of the Review-Journal: the state's July 27, 1990 pre-sentence report and UFO Magazine's Sept/Oct 1990 issue. UPDATE (2026-12-03): the court's Judgment of Conviction records the June 18, 1990 guilty plea to pandering, a felony under NRS 201.300, for an offence on April 12, 1990.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -268,7 +268,7 @@
    "primary_source_title": "Judge gives UFO ‘witness’ Lazar probation on pandering charge (Las Vegas Review-Journal, August 21, 1990)",
    "claim_type": "first_hand_witness,date_specific",
    "verification_status": "corroborated",
-   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. The July 27, 1990 pre-sentence report confirms the case and a sentencing set for August 6, 1990, but it predates the sentence and does not give its terms. UPDATE (2026-12-03): corroborated by the court's own docket. The Eighth Judicial District Court case summary for case 90C094922, sent by the Clark County Clerk in reply to a records request, records an August 20, 1990 disposition of guilty with a suspended sentence, three years' probation with conditions, 150 hours of community service and a counseling program. It does not list a condition to stay away from brothels, and its sentencing entries name no judge; Jack Lehman heard the arraignment and the 1991 probation motion. The docket also records an order honorably discharging him from probation on July 29, 1993, and a 1996 petition to withdraw the guilty plea, denied on November 21, 1996.",
+   "verification_notes": "RECORD: contemporaneous sentencing report. The typo 'preform' is in the archived article text as fetched. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the Review-Journal report alone. No court record or second outlet is on file yet. The July 27, 1990 pre-sentence report confirms the case and a sentencing set for August 6, 1990, but it predates the sentence and does not give its terms. UPDATE (2026-12-03): corroborated by the court's own docket. The Eighth Judicial District Court case summary for case 90C094922, sent by the Clark County Clerk in reply to a records request, records an August 20, 1990 disposition of guilty with a suspended sentence, three years' probation with conditions, 150 hours of community service and a counseling program. It does not list a condition to stay away from brothels, and its sentencing entries name no judge; Jack Lehman heard the arraignment and the 1991 probation motion. The docket also records an order honorably discharging him from probation on July 29, 1993, and a 1996 petition to withdraw the guilty plea, denied on November 21, 1996. UPDATE (2026-12-03, later): the Judgment of Conviction and its two amendments, sent by the Clark County Clerk on the same request, confirm the Review-Journal's account in full. The judgment is signed by District Judge Jack Lehman, and its conditions are 150 hours of community service, no contact with prostitutes or brothels, legal or illegal, weekly psychotherapy for a year, and surrendering his passport during probation. An October 17, 1990 amendment added a search clause; a February 11, 1991 amendment released him from the psychotherapy condition.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -771,6 +771,50 @@
    "excerpt": "Sentence# 0002: PROBATION WITH CONDITIONS Minimum 3 Years to Maximum 3 Years Converted Disposition: Sentence# 0003: COMMUNITY SERVICE Minimum 150 Hours to Maximum 150 Hours",
    "notes": "The court's own docket, printed December 2, 2026 and sent by the Clark County Clerk in reply to records request Ticket-166569. The entries are dated August 20, 1990 (Disposition and Adult Adjudication: pandering, guilty). Sentence 0001 is suspended, 3 years; 0004 is a counseling program.",
    "added_at": "2026-12-03T12:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-probation-sentence",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Eighth Judicial District Court (Clark County, Nevada), Judgment of Conviction (Plea), The State of Nevada vs. Robert Lazar, case no. C94922 (90C094922), Dept. X, p. 2",
+   "source_url": "https://media.thedisclosureproblem.com/court/lazar-1990-judgment-of-conviction-90C094922.pdf",
+   "source_date": "1990-09-20",
+   "excerpt": "Three (3) years Nevada State Prison; sentence is suspended, and the Defendant is placed on probation not to exceed three (3) years with the following conditions: 1.) Complete 150 community service hours during period of probation; 2.) Have no contact with prostitutes or brothels, legal or illegal; 3.) Attend and participate in psychotherapy once per week",
+   "notes": "The judgment itself, signed by District Judge Jack Lehman on September 20, 1990 and filed September 24, 1990. It records the sentence given on August 20, 1990. A fourth condition required him to give up his passport during probation and not reapply without the court's permission. Plain copy sent by the Clark County Clerk on December 3, 2026 in reply to records request Ticket-166569.",
+   "added_at": "2026-12-03T23:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-probation-sentence",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Eighth Judicial District Court (Clark County, Nevada), Amended Judgment of Conviction (Plea), The State of Nevada vs. Robert Lazar, case no. C94922 (90C094922), Dept. X, pp. 1-2",
+   "source_url": "https://media.thedisclosureproblem.com/court/lazar-1990-amended-judgment-of-conviction-90C094922.pdf",
+   "source_date": "1990-11-08",
+   "excerpt": "sentenced defendant to the Nevada State Prison for THREE (3) years; sentence suspended; placed on probation for an indeterminate period not to exceed THREE (3) years. Conditions: (1) Complete 150 hours community service during probation; (2) Have no contact with prostitutes or brothels, legal or illegal;",
+   "notes": "Signed by Judge Jack Lehman on November 8, 1990. Restates the August 20, 1990 sentence and adds that on October 17, 1990 the court made a search clause a condition of probation, \"for detection that defendant is engaged in or assisting in pandering.\" Plain copy sent by the Clark County Clerk on December 3, 2026 in reply to records request Ticket-166569.",
+   "added_at": "2026-12-03T23:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-probation-sentence",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Eighth Judicial District Court (Clark County, Nevada), Second Amended Judgment of Conviction (Plea), The State of Nevada vs. Robert Lazar, case no. C94922X (90C094922), Dept. X, p. 2",
+   "source_url": "https://media.thedisclosureproblem.com/court/lazar-1991-second-amended-judgment-of-conviction-90C094922.pdf",
+   "source_date": "1991-04-25",
+   "excerpt": "FURTHER, that on February 11, 1991, the Judgment is amended a second time to add the condition that the defendant be released from condition No. 3 and is no longer required to participate in psychotherapy once a week and has been released by said professional.",
+   "notes": "Signed by Judge Jack Lehman on April 25, 1991; index #3 on the court's docket. Restates the August 20, 1990 sentence and both amendments. Unlike the first two judgments, which name Chief Deputy District Attorney John Lukens as present at sentencing, this one names Deputy District Attorney Alexandra Chrysthanis. Plain copy sent by the Clark County Clerk on December 3, 2026 in reply to records request Ticket-166569.",
+   "added_at": "2026-12-03T23:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-pandering-plea",
+   "relationship": "supports",
+   "source_kind": "court_record",
+   "source_title": "Eighth Judicial District Court (Clark County, Nevada), Judgment of Conviction (Plea), The State of Nevada vs. Robert Lazar, case no. C94922 (90C094922), Dept. X, p. 1",
+   "source_url": "https://media.thedisclosureproblem.com/court/lazar-1990-judgment-of-conviction-90C094922.pdf",
+   "source_date": "1990-06-18",
+   "excerpt": "WHEREAS, on the 18th day of June, 1990, the defendant ROBERT LAZAR, appeared before the Court herein with his counsel and entered a plea of guilty to the crime of PANDERING - Felony",
+   "notes": "The court's judgment, signed by District Judge Jack Lehman on September 20, 1990. The offence is dated April 12, 1990, in violation of NRS 201.300; defence counsel was William Smith. Plain copy sent by the Clark County Clerk on December 3, 2026 in reply to records request Ticket-166569.",
+   "added_at": "2026-12-03T23:00:00Z"
   }
  ],
  "gaps": [

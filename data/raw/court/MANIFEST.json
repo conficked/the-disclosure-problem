@@ -79,5 +79,38 @@
   "fetched_at": "2026-12-02T23:07:00+00:00",
   "archive_url": null,
   "note": "Eighth Judicial District Court case summary, State v. Robert S Lazar, 90C094922; sent by the Clark County Clerk in reply to records request Ticket-166569 (printed 12/02/2026 3:07 PM)"
+ },
+ {
+  "url": "https://media.thedisclosureproblem.com/court/lazar-1990-judgment-of-conviction-90C094922.pdf",
+  "local_path": "data/raw/court/lazar-1990-judgment-of-conviction-90C094922.pdf",
+  "http_status": null,
+  "content_type": "application/pdf",
+  "bytes": 331824,
+  "sha256": "cb1c86089c93e65ac039d54129ffd4cd8abc3d2b5e25d3a90ac4e4a2cc3cb5ba",
+  "fetched_at": "2026-12-03T22:42:00+00:00",
+  "archive_url": null,
+  "note": "Judgment of Conviction (Plea), State of Nevada v. Robert Lazar, case C94922 (90C094922), Dept. X; signed by District Judge Jack Lehman September 20, 1990, filed September 24, 1990. Plain copy sent by the Clark County Clerk on records request Ticket-166569, 2026-12-03"
+ },
+ {
+  "url": "https://media.thedisclosureproblem.com/court/lazar-1990-amended-judgment-of-conviction-90C094922.pdf",
+  "local_path": "data/raw/court/lazar-1990-amended-judgment-of-conviction-90C094922.pdf",
+  "http_status": null,
+  "content_type": "application/pdf",
+  "bytes": 395215,
+  "sha256": "5a435eb77abd96382b9f9158a342f4dc24bbd011fc393b7c0a8f0d4535b0661f",
+  "fetched_at": "2026-12-03T22:42:00+00:00",
+  "archive_url": null,
+  "note": "Amended Judgment of Conviction (Plea), State of Nevada v. Robert Lazar, case C94922 (90C094922); signed by Judge Jack Lehman November 8, 1990 (search clause added October 17, 1990). Plain copy sent by the Clark County Clerk on Ticket-166569, 2026-12-03"
+ },
+ {
+  "url": "https://media.thedisclosureproblem.com/court/lazar-1991-second-amended-judgment-of-conviction-90C094922.pdf",
+  "local_path": "data/raw/court/lazar-1991-second-amended-judgment-of-conviction-90C094922.pdf",
+  "http_status": null,
+  "content_type": "application/pdf",
+  "bytes": 495025,
+  "sha256": "783285ba0f62234ae92c2f26bf1be7d592e064dbfe741cd2a3df9170aaf0d829",
+  "fetched_at": "2026-12-03T22:42:00+00:00",
+  "archive_url": null,
+  "note": "Second Amended Judgment of Conviction (Plea), State of Nevada v. Robert Lazar, case C94922X (90C094922); signed by Judge Jack Lehman April 25, 1991 (psychotherapy condition lifted February 11, 1991). Plain copy sent by the Clark County Clerk on Ticket-166569, 2026-12-03"
  }
 ]
