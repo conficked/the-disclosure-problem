@@ -1,0 +1,91 @@
+{
+ "person_id": "mike-rounds",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps"
+  },
+  {
+   "title": "Pub. L. 118-31 (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "mike-rounds-2023-review-board-rejected",
+   "person_id": "mike-rounds",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Majority Leader Schumer on the FY2024 NDAA conference report",
+   "quote_text": "shortcomings of the conference committee agreement that are now being voted on were the rejection, first of all, of a government-wide review board composed of expert citizens, presidentially appointed and Senate confirmed, to control the process of reviewing the records",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "",
+   "verification_status": "corroborated",
+   "verification_notes": "The enacted FY2024 NDAA (Pub. L. 118-31, sections 1841-1843) creates a UAP records collection at the National Archives and sets grounds for postponing disclosure, but establishes no review board. The board in the Schumer-Rounds amendment (SA 797) was dropped in conference.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-other-agencies-hold-data",
+   "person_id": "mike-rounds",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Majority Leader Schumer on the FY2024 NDAA conference report",
+   "quote_text": "there is, we believe, information and data that has been collected by more than just the Department of Defense, but by other agencies of the federal government as well",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "He does not name the agencies or the records. Agencies such as the FBI and CIA have released UFO files of their own, but nothing public shows what any agency still holds beyond those releases.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-recovered-material-private-entities",
+   "person_id": "mike-rounds",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Majority Leader Schumer on the FY2024 NDAA conference report",
+   "quote_text": "a requirement as a transparency measure for the government to obtain any recovered UAP material or biological remains that may have been provided to private entities in the past and thereby hidden from Congress and the American people",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "crash_retrieval,non_human_biologics,government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Framed as a possibility ('may have been provided'), with no entity, material or date named, so public records cannot test it. AARO's Historical Record Report Vol. I found no empirical evidence that any recovered extraterrestrial craft exists.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "mike-rounds-2023-review-board-rejected",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "National Defense Authorization Act for Fiscal Year 2024, Pub. L. 118-31, sec. 1841",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "Not later than 60 days after the date of the enactment of this Act, the Archivist shall commence establishment of a collection of unidentified anomalous phenomena",
+   "notes": "Sections 1841-1843 are the UAP provisions as enacted; none of them establishes a review board. Read from the govinfo text of the public law.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-recovered-material-private-entities",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "General finding; it does not address any specific transfer to a private entity.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "The July 2023 Schumer-Rounds press release only describes the amendment; its statements of purpose were not recorded as claims."
+ ]
+}

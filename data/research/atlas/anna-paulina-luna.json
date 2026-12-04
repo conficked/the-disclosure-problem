@@ -1,0 +1,101 @@
+{
+ "person_id": "anna-paulina-luna",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, Task Force on the Declassification of Federal Secrets, Sept. 9, 2025 (govinfo CHRG-119hhrg61718 PDF)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "anna-paulina-luna-2025-secrecy-stigma",
+   "person_id": "anna-paulina-luna",
+   "claim_date": "2025-09-09",
+   "venue": "congressional_testimony",
+   "venue_detail": "Task Force on the Declassification of Federal Secrets hearing, Sept. 9, 2025, Chairwoman's opening statement",
+   "quote_text": "For too long, the issue of unidentified anomalous phenomena, commonly known as UAPs, has been shrouded in secrecy, stigma, and in some cases outright dismissal.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+   "primary_source_title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, hearing transcript, Sept. 9, 2025",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This is a characterization of the government's handling of UAP information. No public record fetched in this pass tests whether the subject was shrouded in secrecy in a measurable way.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-eglin-cover-up",
+   "person_id": "anna-paulina-luna",
+   "claim_date": "2025-09-09",
+   "venue": "congressional_testimony",
+   "venue_detail": "Task Force on the Declassification of Federal Secrets hearing, Sept. 9, 2025, Chairwoman's opening statement (relaying whistleblower allegations)",
+   "quote_text": "the United States Air Force was covering up UAP activity at Eglin Air Force Base",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+   "primary_source_title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, hearing transcript, Sept. 9, 2025",
+   "claim_type": "second_hand,government_coverup,location",
+   "verification_status": "unverified",
+   "verification_notes": "Luna relays allegations from unnamed active-duty pilot whistleblowers about the Eglin incident. The AARO Eglin case resolution was the official check, but the aaro.mil copy returned HTTP 403 and was not read, so the claim remains untested here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-dod-access-restricted",
+   "person_id": "anna-paulina-luna",
+   "claim_date": "2025-09-09",
+   "venue": "congressional_testimony",
+   "venue_detail": "Task Force on the Declassification of Federal Secrets hearing, Sept. 9, 2025, Chairwoman's opening statement",
+   "quote_text": "the Department of Defense notified the Committee staff that, due to the Department’s special access program rules, only members of the House Armed Services Committee, as well as the Defense Subcommittee on House Appropriations, also known as HAC-D, were allowed to be read in onto such programs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+   "primary_source_title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, hearing transcript, Sept. 9, 2025",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Luna describes a DoD access limit she says was communicated to committee staff. No DoD or HASC primary document was fetched to confirm the rule or its scope.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-34-officials-broke-silence",
+   "person_id": "anna-paulina-luna",
+   "claim_date": "2025-09-09",
+   "venue": "congressional_testimony",
+   "venue_detail": "Task Force on the Declassification of Federal Secrets hearing, Sept. 9, 2025, Chairwoman's opening statement",
+   "quote_text": "In fact, 34 senior military government and intelligent officials have broken their silence.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+   "primary_source_title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, hearing transcript, Sept. 9, 2025",
+   "claim_type": "second_hand,government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "The count of 34 officials is not itemized in the hearing record or in any source fetched here. Individuals she names in the same passage were not checked against their own statements.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-reports-brushed-aside",
+   "person_id": "anna-paulina-luna",
+   "claim_date": "2025-09-09",
+   "venue": "congressional_testimony",
+   "venue_detail": "Task Force on the Declassification of Federal Secrets hearing, Sept. 9, 2025, Chairwoman's opening statement",
+   "quote_text": "But the reality, the reports come in are too often brushed aside, slow-walked, or met with skepticism rather than serious investigation.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hhrg61718.pdf",
+   "primary_source_title": "Restoring Public Trust Through UAP Transparency and Whistleblower Protection, hearing transcript, Sept. 9, 2025",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This describes how reports are handled, with no case file, processing record, or timing data fetched to test it. Official handling records were not reviewed.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "AARO's Eglin case resolution (aaro.mil PDF, listed in official_findings.txt) returned HTTP 403 to WebFetch; not retried, so the Eglin claim has no official check.",
+  "The oversight.house.gov opening-statement release and the Nov. 13, 2024 GO12 hearing transcript (docs.house.gov) were not fetched.",
+  "The 34-officials count is not itemized in anything fetched; the named officials (Rubio, Rounds, Gillibrand, Clapper) were not checked against their own statements.",
+  "No DoD, HASC or HAC-D document was fetched to confirm the special access briefing rule Luna describes.",
+  "Luna's letters to the Secretary of Defense and the Task Force's requests for AARO video files were not fetched.",
+  "Quotes were taken from a pdftotext extraction of the fetched govinfo PDF; hyphenated line breaks in the source (e.g., 'mili-tary') were rejoined to the full word."
+ ]
+}

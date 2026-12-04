@@ -1,0 +1,176 @@
+{
+ "person_id": "chuck-schumer",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Congressional Record, Senate, July 13, 2023, p. S2953 (SA 797, UAP Disclosure Act of 2023) - PDF text layer read locally",
+   "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf"
+  },
+  {
+   "title": "Schumer and Rounds introduce legislation to declassify UAP and UFO records as NDAA amendment (Senate Democrats press release, July 2023)",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-rounds-introduce-new-legislation-to-declassify-government-records-related-to-unidentified-anomalous-phenomena-and-ufos_modeled-after-jfk-assassination-records-collection-act--as-an-amendment-to-ndaa"
+  },
+  {
+   "title": "Majority Leader Schumer floor remarks on Republicans attempting to block bipartisan UAP legislation (Senate Democrats, dated 12.04.2023 on page)",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-floor-remarks-on-republicans-attempting-to-block-bipartisan-legislation-on-unidentified-aerial-phenomena"
+  },
+  {
+   "title": "Majority Leader Schumer and Sen. Rounds floor colloquy on UAP provisions in the NDAA and future legislation (Senate Democrats, Dec. 13, 2023)",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps"
+  },
+  {
+   "title": "NARA memo AC 13.2024 (Feb. 6, 2024): Unidentified Anomalous Phenomena Records Collection",
+   "url": "https://www.archives.gov/records-mgmt/memos/ac-13-2024"
+  },
+  {
+   "title": "NARA Research by Topic: UAP Records Collection FAQ",
+   "url": "https://www.archives.gov/research/topics/uaps/faqs"
+  },
+  {
+   "title": "DoD/AARO Fiscal Year 2024 Consolidated Annual Report on UAP (Nov. 14, 2024)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "chuck-schumer-2023-records-findings",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-07-13",
+   "venue": "written_statement",
+   "venue_detail": "Findings in amendment SA 797 (UAP Disclosure Act of 2023), submitted by Schumer for himself and others to S. 2226 (FY2024 NDAA), Congressional Record p. S2953",
+   "quote_text": "Legislation is necessary because credible evidence and testimony indicates that Federal Government unidentified anomalous phenomena records exist that have not been declassified or subject to mandatory declassification review as set forth in Executive Order 13526",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf",
+   "primary_source_title": "Congressional Record, Senate, July 13, 2023, p. S2953 (SA 797)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This is a finding in the amendment's text and cites no specific evidence. Enactment of a NARA records collection shows Congress acted on the issue, not that the specific undeclassified records described here were found.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-national-archives-collection",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Sen. Rounds on UAP provisions in the FY2024 NDAA, as published by Senate Democrats",
+   "quote_text": "for the first time, the National Archives will gather records from across the federal government on UAPs",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "NARA's memo says Sections 1841-1843 of the FY2024 NDAA (Public Law 118-31) require NARA to establish a UAP Records Collection, which supports the sentence's core claim. The 'for the first time' wording was not separately checked.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-declassification-left-to-agencies",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Sen. Rounds on UAP provisions in the FY2024 NDAA, as published by Senate Democrats",
+   "quote_text": "declassification of UAP records will be largely up to the same entities",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "The enacted FY2024 NDAA (sections 1841-1843) has no review board, so release decisions stay with the originating agencies, which bears out the structural point. That those agencies 'blocked and obfuscated' disclosure is his characterization and is not tested here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-house-refused-to-work",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Sen. Rounds on UAP provisions in the FY2024 NDAA, as published by Senate Democrats",
+   "quote_text": "the House has refused to work with us on all the important elements",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This describes conference negotiations between chambers, and no public record of those negotiations was found to test it. The claim is about the House's conduct, not about UAP itself.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-told-withheld-from-congress",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-12-13",
+   "venue": "speech",
+   "venue_detail": "Senate floor colloquy with Sen. Rounds on UAP provisions in the FY2024 NDAA, as published by Senate Democrats",
+   "quote_text": "We have also been notified by multiple credible sources that information on UAPs has also been withheld from Congress, which if true is a violation of laws requiring full notification to the legislative branch",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
+   "claim_type": "government_coverup,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The sources are unnamed and the withheld information is not described, so public records cannot test it. AARO said in March 2024 that it found no indication information was illegally or inappropriately withheld from Congress, but that is the office's own review.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-right-to-learn",
+   "person_id": "chuck-schumer",
+   "claim_date": "2023-07-14",
+   "venue": "written_statement",
+   "venue_detail": "Senate Democrats press release announcing the UAP Disclosure Act of 2023 amendment",
+   "quote_text": "The American public has a right to learn about technologies of unknown origins,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-rounds-introduce-new-legislation-to-declassify-government-records-related-to-unidentified-anomalous-phenomena-and-ufos_modeled-after-jfk-assassination-records-collection-act--as-an-amendment-to-ndaa",
+   "primary_source_title": "Schumer and Rounds introduce legislation to declassify UAP and UFO records as NDAA amendment (Senate Democrats, July 2023)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "The sentence states a public right rather than a checkable fact. AARO's FY2024 report says it has found no evidence of extraterrestrial beings, activity, or technology, which bears on the premise but does not address 'unknown origin' generally.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "chuck-schumer-2023-national-archives-collection",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "NARA memo AC 13.2024: Unidentified Anomalous Phenomena Records Collection (Feb. 6, 2024)",
+   "source_url": "https://www.archives.gov/records-mgmt/memos/ac-13-2024",
+   "source_date": "2024-02-06",
+   "excerpt": "Sections 1841-1843 of the 2024 National Defense Authorization Act (Public Law 118-31)",
+   "notes": "NARA cites these sections as the legal basis for the collection. Excerpt is from the fetched memo text.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-right-to-learn",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO Fiscal Year 2024 Consolidated Annual Report on UAP (page 3, Executive Summary)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Official finding on extraterrestrial origin. Does not test the broader 'unknown origin' wording.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-national-archives-collection",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "National Defense Authorization Act for Fiscal Year 2024, Pub. L. 118-31, sec. 1841",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "Not later than 60 days after the date of the enactment of this Act, the Archivist shall commence establishment of a collection of unidentified anomalous phenomena",
+   "notes": "The enacted provision directing the Archivist to create the UAP Records Collection.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Searched for the full text of Schumer's July 2023 floor remarks on the UAP Disclosure Act. Only the amendment text in the Congressional Record (July 13, 2023, p. S2953) was found and read; no transcript of his floor speech was located.",
+  "The enacted FY2024 NDAA text (Sections 1841-1843, Public Law 118-31) could not be read directly. congress.gov bill text returned 403 and was not retried. The NARA memo and FAQ were used instead, so whether the review board and the presumption of disclosure were dropped is not confirmed from statute text.",
+  "Schumer's July 14, 2023 press release and December 2023 colloquy were read through a text-extraction tool that returned paraphrases and short fragments, not full pages. Quotes were limited to fragments the tool returned verbatim; the press release date comes from the same tool.",
+  "The floor-remarks page (democrats.senate.gov, dated 12.04.2023 on the page) returned only a summary; no verbatim sentence from it was usable, so it is not cited as a claim source.",
+  "AARO's Historical Record Report Vol. 1 (aaro.mil) returned 403 and was not retried. The DoD memo establishing AARO (media.defense.gov) also returned 403.",
+  "No Schumer statement on crash retrieval, non-human biologics, or specific incidents was found in the sources reached.",
+  "No Schumer X post, interview, or op-ed on UAP was found in this pass."
+ ]
+}

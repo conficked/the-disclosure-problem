@@ -1,0 +1,77 @@
+{
+ "person_id": "jim-semivan",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Liberation Times, 'Why Can't Former CIA Officials Stop Talking About UFOs?' (2 Feb 2022)",
+   "url": "https://liberationtimes.squarespace.com/home/why-cant-former-cia-officials-stop-talking-about-ufos"
+  },
+  {
+   "title": "Coast to Coast AM guest page, James Semivan",
+   "url": "https://coasttocoastam.com/guest/james-semivan"
+  },
+  {
+   "title": "CIA, 'CIA's Role in the Study of UFOs, 1947-90' (Gerald K. Haines)",
+   "url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf"
+  },
+  {
+   "title": "Newsweek, 'I know what I saw' (2018), Semivan not quoted",
+   "url": "https://www.newsweek.com/do-aliens-exist-blink-182-co-founder-ex-pentagon-official-prove-we-are-not-1129299"
+  },
+  {
+   "title": "Military.com, 'How Believers in the Paranormal Birthed the Pentagon's New Hunt for UFOs' (7 Mar 2022); fetch failed (expired certificate)",
+   "url": "https://365.military.com/daily-news/2022/03/07/how-believers-paranormal-birthed-pentagons-new-hunt-ufos.html"
+  },
+  {
+   "title": "To The Stars blog, 'UFOs and the CIA' (summary, no direct quotes)",
+   "url": "https://tothestars.media/blogs/press-and-news/ufos-and-the-cia"
+  },
+  {
+   "title": "Prime Video, The Age of Disclosure cast list",
+   "url": "https://www.primevideo.com/detail/0NVVP9AVUZEJKG9CJC4RQE9J27"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "jim-semivan-2022-no-cia-uap-office",
+   "person_id": "jim-semivan",
+   "claim_date": "2022-01-30",
+   "venue": "interview",
+   "venue_detail": "Coast to Coast AM with George Knapp, 30 Jan 2022, as quoted in Liberation Times (2 Feb 2022)",
+   "quote_text": "there's no place I know of at the CIA dealing with UFOs or the phenomena",
+   "quote_type": "exact",
+   "primary_source_url": "https://liberationtimes.squarespace.com/home/why-cant-former-cia-officials-stop-talking-about-ufos",
+   "primary_source_title": "Liberation Times, 'Why Can't Former CIA Officials Stop Talking About UFOs?' (2 Feb 2022)",
+   "claim_type": "government_coverup,program_name",
+   "verification_status": "unverified",
+   "verification_notes": "The claim is about what Semivan knew in 2022. The CIA's own 1997 historical study documents CIA involvement with UFOs from 1947 to 1990 and says CIA's attention was 'limited and peripheral' after the early 1950s, so it does not settle whether any CIA unit dealt with UFOs in 2022. The Coast to Coast transcript itself was not retrieved.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "jim-semivan-2022-bedroom-encounter",
+   "person_id": "jim-semivan",
+   "claim_date": "2022-01-30",
+   "venue": "interview",
+   "venue_detail": "Coast to Coast AM with George Knapp, 30 Jan 2022, as quoted in Liberation Times (2 Feb 2022)",
+   "quote_text": "It was an experience that happened to us while we were in our bedroom, middle of the night kind of thing, beings showed up.",
+   "quote_type": "exact",
+   "primary_source_url": "https://liberationtimes.squarespace.com/home/why-cant-former-cia-officials-stop-talking-about-ufos",
+   "primary_source_title": "Liberation Times, 'Why Can't Former CIA Officials Stop Talking About UFOs?' (2 Feb 2022)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "A private, unwitnessed night-time encounter in a bedroom. No public record or independent observer exists that could test it. Semivan's own account is the only source.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "Searched for direct, dated Semivan quotes from Coast to Coast AM (2022), The US Sun interview, and UAP Studies Episode 94. Only the Liberation Times article reproduced his words, and it is a secondary outlet; the Coast to Coast transcript was not retrieved.",
+  "Military.com (7 Mar 2022) could not be fetched (certificate expired); its Semivan content is unverified.",
+  "Could not confirm Semivan's role at To The Stars Academy from a primary source. Sources disagree on which co-founders are named. The esoteric-wisdom.onrender.com page is a fan site and was not used for claims.",
+  "Could not confirm from a primary source whether Semivan appears in The Age of Disclosure. Prime Video lists him in the cast, but gives no role.",
+  "Searched for a Semivan quote about 'the story of the millennia'. Not found in fetched pages.",
+  "Only two claims met the sourcing rules. The person has no congressional testimony found, and no written statement, op-ed or book passage was located."
+ ]
+}

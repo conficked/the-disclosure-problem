@@ -114,11 +114,11 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("claims board", async () => {
     const all = await listClaims(db);
-    expect(all.total).toBe(276);
+    expect(all.total).toBe(345);
     const none = await listClaims(db, { evidenceState: "none" });
     expect(none.rows.every((c) => c.nTotal === 0)).toBe(true);
     const mix = await verificationMix(db);
-    expect(mix.reduce((s, m) => s + m.n, 0)).toBe(276);
+    expect(mix.reduce((s, m) => s + m.n, 0)).toBe(345);
     const witness = await listClaims(db, { claimType: "first_hand_witness" });
     expect(witness.total).toBeGreaterThan(0);
   });

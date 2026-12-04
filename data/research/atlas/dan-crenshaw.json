@@ -1,0 +1,89 @@
+{
+ "person_id": "dan-crenshaw",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Fox 26 Houston: Texas Rep. Dan Crenshaw gives insight into White House briefing to Congress on unidentified objects shot down (Feb. 15, 2023)",
+   "url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down"
+  },
+  {
+   "title": "House Permanent Select Committee on Intelligence subcommittee transcript, Unidentified Aerial Phenomena, May 17, 2022 (PDF text layer read locally)",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "dan-crenshaw-2023-radars-not-adjusted",
+   "person_id": "dan-crenshaw",
+   "claim_date": "2023-02-15",
+   "venue": "interview",
+   "venue_detail": "Statement quoted in a Fox 26 Houston report on the February 2023 congressional briefing on three objects shot down; the article says he shared updates on Twitter, but does not say this quote was a post",
+   "quote_text": "UAPs weren’t detected before because our radars were not adjusted for slow-moving objects.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
+   "primary_source_title": "Fox 26 Houston: Crenshaw on White House briefing to Congress on objects shot down (Feb. 15, 2023)",
+   "claim_type": "sensor_data,prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2021 assessment names sensor limitations as an obstacle to UAP data collection, but does not say radars were unadjusted for slow objects. No public record of the radar settings for these objects was found.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-third-object-balloon",
+   "person_id": "dan-crenshaw",
+   "claim_date": "2023-02-15",
+   "venue": "interview",
+   "venue_detail": "Statement quoted in a Fox 26 Houston report on the February 2023 congressional briefing; medium of the quote is not stated in the article",
+   "quote_text": "The third resembled a balloon, and was easier for the radar to pick up.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
+   "primary_source_title": "Fox 26 Houston: Crenshaw on White House briefing to Congress on objects shot down (Feb. 15, 2023)",
+   "claim_type": "prosaic_explanation,date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "No official finding on the third February 2023 object was fetched, so the description of it as balloon-like is unchecked. The claim is his account of what officials told members of Congress.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-chinese-balloon-altitude",
+   "person_id": "dan-crenshaw",
+   "claim_date": "2023-02-15",
+   "venue": "interview",
+   "venue_detail": "Crenshaw's remarks about the briefing as paraphrased in a Fox 26 Houston news story; the story does not state where the remarks were made, so the venue value is a placeholder",
+   "quote_text": "Crenshaw said the Chinese balloon was above 60,000 feet and posed no threat to commercial aircraft.",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
+   "primary_source_title": "Fox 26 Houston: Crenshaw on White House briefing to Congress on objects shot down (Feb. 15, 2023)",
+   "claim_type": "location,prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "This paraphrase comes from a news report of a closed briefing. No official altitude or threat assessment for the balloon was fetched, so the claim is unchecked.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "dan-crenshaw-2023-radars-not-adjusted",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021), section 'UAP Collection Challenges'",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Sociocultural stigmas and sensor limitations remain obstacles to collecting data on UAP.",
+   "notes": "Supports only that sensor limitations are a general obstacle. Says nothing about radar tuning for slow-moving objects in 2023.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "No Crenshaw statement at the May 17, 2022 House Intelligence subcommittee hearing was found. The transcript's attendance list (Carson, Schiff, Welch, Himes, Krishnamoorthi, Wenstrup, Crawford, Gallagher, Mullin, LaHood) does not include him, and his name does not appear in the transcript text. The brief's lead was therefore not usable.",
+  "No Crenshaw statement on UAP was found in his own words in the other sources reached. The Black Vault page on his February 2021 comments returned 404.",
+  "The Fox 26 Houston article quotes Crenshaw in several places. The three claims above are the only ones that were verbatim quotes or clearly attributed to him; other lines (including 'We still don't know what these other 3 objects were') were left out because their context was not confirmed.",
+  "Crenshaw's role in the Age of Disclosure film (listed on the Prime Video source in people.txt) was not confirmed. The film's site (theageofdisclosure.com) does not name him.",
+  "A Fox News opinion piece surfaced in search and was checked; it is by Robert Maginnis, not Crenshaw, and was excluded.",
+  "The Fox 26 Houston article does not identify the medium of its quotes, so the x_post venue for the first two claims is an inference from the article's statement that he shared updates on Twitter. This should be confirmed against his X account if available."
+ ]
+}

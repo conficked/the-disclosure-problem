@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 EXPECT_RECORDS = 16370
 # Catalogue-only collections: the files stay with the UK, Canadian and U.S. National Archives (Blue Book and the other NARA UFO records), so these records have no media.
 HELD_ELSEWHERE = 13011
-EXPECT_CLAIMS = 276
-EXPECT_EVIDENCE = 251
+EXPECT_CLAIMS = 345
+EXPECT_EVIDENCE = 277
 # Blue Book scans are added as scripts/bluebook_scans.py copies them, so their count comes from its manifest.
 _BB = Path(__file__).resolve().parent.parent / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_HOSTED = len(json.loads(_BB.read_text())) if _BB.exists() else 0

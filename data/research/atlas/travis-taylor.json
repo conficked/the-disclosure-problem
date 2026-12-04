@@ -1,0 +1,148 @@
+{
+ "person_id": "travis-taylor",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "George Knapp, 8 News Now: UFO scientist speaks publicly for the first time on decades of work (AMP)",
+   "url": "https://www.8newsnow.com/investigators/i-team-ufo-scientist-speaks-publicly-for-the-first-time-on-decades-of-work/amp"
+  },
+  {
+   "title": "The Black Vault: Pentagon Releases Details about Dr. Travis Taylor's UAP Task Force Involvement (June 29, 2022)",
+   "url": "https://www.theblackvault.com/documentarchive/pentagon-releases-details-about-dr-travis-taylors-uap-task-force-involvement/"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. 1 (govinfo copy)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "Wikipedia: Travis S. Taylor (lead only, not cited as evidence)",
+   "url": "https://en.wikipedia.org/wiki/Travis_S._Taylor"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "travis-taylor-2022-asked-to-be-chief-scientist",
+   "person_id": "travis-taylor",
+   "claim_date": "2022",
+   "venue": "interview",
+   "venue_detail": "Interview with George Knapp, 8 News Now (exact publication date not shown in fetched copy; 2022)",
+   "quote_text": "Jay Stratton, the director of the UAP Task Force asked me if I would be interested in being the chief scientist,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.8newsnow.com/investigators/i-team-ufo-scientist-speaks-publicly-for-the-first-time-on-decades-of-work/amp",
+   "primary_source_title": "8 News Now (George Knapp): UFO scientist speaks publicly for the first time on decades of work",
+   "claim_type": "program_name,first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "A Pentagon written reply reported by The Black Vault says Stratton was leading the effort and informally referred to Taylor as his chief scientist. That confirms the informal designation, not the private offer Taylor describes, and the Pentagon described the title as informal.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-task-force-report-to-congress",
+   "person_id": "travis-taylor",
+   "claim_date": "2022",
+   "venue": "interview",
+   "venue_detail": "Interview with George Knapp, 8 News Now (2022)",
+   "quote_text": "One of the primary jobs of the task force was to write a report to Congress summarizing the known evidence about UFOs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.8newsnow.com/investigators/i-team-ufo-scientist-speaks-publicly-for-the-first-time-on-decades-of-work/amp",
+   "primary_source_title": "8 News Now (George Knapp): UFO scientist speaks publicly for the first time on decades of work",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI's June 2021 preliminary assessment was prepared for the congressional intelligence and armed services committees, so a report to Congress on UAP evidence was written. Whether writing it was the task force's primary job is not established by this source.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-144-cases-still-unexplained",
+   "person_id": "travis-taylor",
+   "claim_date": "2022",
+   "venue": "interview",
+   "venue_detail": "Interview with George Knapp, 8 News Now (2022)",
+   "quote_text": "And out of those 144 to 143 of them, we still couldn't figure out what they were,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.8newsnow.com/investigators/i-team-ufo-scientist-speaks-publicly-for-the-first-time-on-decades-of-work/amp",
+   "primary_source_title": "8 News Now (George Knapp): UFO scientist speaks publicly for the first time on decades of work",
+   "claim_type": "first_hand_witness,date_specific",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI's 2021 assessment identified one of the 144 reports with high confidence, a large deflating balloon, and said the others remain unexplained. This supports the unexplained count as of 2021, but unexplained means not identified from the data, not that the objects were anomalous.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-144-best-cases",
+   "person_id": "travis-taylor",
+   "claim_date": "2022",
+   "venue": "interview",
+   "venue_detail": "Interview with George Knapp, 8 News Now (2022)",
+   "quote_text": "The task force whittled down a huge database into 144 of the very best cases.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.8newsnow.com/investigators/i-team-ufo-scientist-speaks-publicly-for-the-first-time-on-decades-of-work/amp",
+   "primary_source_title": "8 News Now (George Knapp): UFO scientist speaks publicly for the first time on decades of work",
+   "claim_type": "program_name,date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2021 assessment confirms 144 reports from US government sources and a filter toward firsthand, reliable-system reports. It does not say these were the very best cases, which is a subjective judgment.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "travis-taylor-2022-asked-to-be-chief-scientist",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "The Black Vault: Pentagon Releases Details about Dr. Travis Taylor's UAP Task Force Involvement (Pentagon written reply, quoted)",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-releases-details-about-dr-travis-taylors-uap-task-force-involvement/",
+   "source_date": "2022-06-29",
+   "excerpt": "was leading the effort and informally referred to Dr. Taylor as his chief scientist",
+   "notes": "Pentagon written reply to The Black Vault. Supports the informal chief-scientist designation only; the Pentagon's reply describes the title as informal and does not address the private offer.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-task-force-report-to-congress",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "ODNI prepared this report for the Congressional Intelligence and Armed Services Committees.",
+   "notes": "Confirms a UAP assessment was prepared for Congress. The 'primary jobs' characterization is not addressed.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-144-cases-still-unexplained",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "We were able to identify one reported UAP with high confidence. In that case, we identified the object as a large, deflating balloon. The others remain unexplained.",
+   "notes": "Line breaks in the PDF are removed in this excerpt. ODNI's 'unexplained' refers to the dataset as of 2021.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-144-best-cases",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "144 reports originated from USG sources.",
+   "notes": "Confirms the 144 count only. The 'very best cases' wording is not tested.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "The Age of Disclosure (2025): no source found placing Taylor in the film or recording any statement by him about its claims. Film credits and interview transcripts not checked.",
+  "No AARO or Pentagon statement specifically about Taylor after 2022 was found. The Pentagon's reply that Taylor worked as a 'contributing scientist and engineer' appeared only in a search snippet of The Black Vault, not in a fetched page, so it was not used.",
+  "Science (Keith Kloor, June 29, 2022), the article quoting Pentagon spokesperson Susan Gough on the chief-scientist title, returned HTTP 403. Not used.",
+  "The 8 News Now interview's publication date was not shown in the fetched copy ('4 years ago'); the 2022 date is inferred from the Black Vault and Singular Fortean coverage.",
+  "Quotes from 8 News Now were taken from a WebFetch summary rather than a raw page copy; verbatim wording should be re-checked against the raw article before publication.",
+  "ODNI 2021 PDF was fetched after a redirect to archive.dni.gov. Its text was extracted from the saved binary with pdftotext, so excerpts reflect that extraction (line breaks removed).",
+  "AARO Historical Record Report Vol. 1 was fetched from a govinfo copy; aaro.mil and media.defense.gov returned HTTP 403 and were not used.",
+  "Wikipedia (Travis S. Taylor) was used only to find leads and was not cited as evidence."
+ ]
+}

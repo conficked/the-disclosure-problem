@@ -1,0 +1,65 @@
+{
+ "person_id": "mike-gallagher",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "HHRG-117-IG05 Transcript 20220517, House Intelligence C3 Subcommittee open hearing on Unidentified Aerial Phenomena (congress.gov PDF)",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  },
+  {
+   "title": "Amendment to Rules Committee Print 117-54 offered by Mr. Gallagher of Wisconsin, 'Unidentified Aerial Phenomena Reporting Procedures' (House Rules Committee PDF, July 1, 2022)",
+   "url": "https://amendments-rules.house.gov/amendments/UAP%20Reporting%20Procedures220705122640993.pdf"
+  },
+  {
+   "title": "Statement by Rep. Mike Gallagher (R-WI) on the DNI's unclassified UAP report, Jan. 13, 2023 (WisPolitics)",
+   "url": "https://www.wispolitics.com/2023/u-s-rep-gallagher-statement-on-unclassified-uap-report"
+  },
+  {
+   "title": "Public Law 117-263, FY2023 National Defense Authorization Act, table of contents (congress.gov)",
+   "url": "https://www.congress.gov/117/plaws/publ263/PLAW-117publ263.htm"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "mike-gallagher-2022-aatip-more-recent-projects",
+   "person_id": "mike-gallagher",
+   "claim_date": "2022-05-17",
+   "venue": "hearing_qa",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, questioning of DoD witnesses",
+   "quote_text": "It has also been well reported in our briefing and in other places that we have more recent projects, specifically AATIP.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "program_name,date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "Gallagher's statement that AATIP was a more recent project is a reference to press and briefing reporting. The DoD witness confirmed knowing AATIP, but no primary DoD record on AATIP's scope was fetched here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "person_id": "mike-gallagher",
+   "claim_date": "2022-05-17",
+   "venue": "hearing_qa",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, questioning of DoD witnesses",
+   "quote_text": "It has also been reported that there have been UAP observed and interacting with and flying over sensitive military facilities, not just ranges but some facilities housing our strategic nuclear forces.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "location,second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "Gallagher framed this as a report he was relaying and said he was not commenting on its accuracy. The DoD witness said the Malmstrom data was not in the UAP Task Force holdings, which is official silence and not corroboration.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "The enacted text of Sec. 1673 of Pub. L. 117-263 could not be read: the congress.gov page was truncated before Title XVI in every fetch, so whether the enacted section contains the nondisclosure override in the 2022 amendment is unconfirmed.",
+  "The enacted title ('anomalous') differs from the amendment's title ('aerial'); this was not resolved.",
+  "The Politico and other press remarks in which Gallagher described NDA-bound witnesses were not fetched.",
+  "No Gallagher op-eds, interviews with major outlets, or floor statements from 2022 were fetched, beyond the hearing transcript and the two items above.",
+  "The Jan. 13, 2023 quote was taken from a WebFetch extraction of the WisPolitics page; it is recorded as a paraphrase for that reason.",
+  "The Malmstrom and AATIP statements have no independent corroboration in this pass; the DoD witness answers in the same transcript are not independent evidence."
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "person_id": "tim-phillips",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Senate Armed Services Committee hearing page: Emerging Threats and Capabilities, April 19, 2023 (AARO)",
+   "url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-mission-activities-oversight-and-budget-of-the-all-domain-anomaly-resolution-office"
+  },
+  {
+   "title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
+   "url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf"
+  },
+  {
+   "title": "SASC ETC hearing transcript, April 19, 2023",
+   "url": "https://armed-services.senate.gov/download/transcript-4-19-2023?download=1"
+  },
+  {
+   "title": "Scientific American: Here's What I Learned as the U.S. Government's UFO Hunter (Kirkpatrick op-ed)",
+   "url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/"
+  },
+  {
+   "title": "The Black Vault: DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024), WordPress post",
+   "url": "https://www.theblackvault.com/documentarchive/wp-json/wp/v2/posts/19251"
+  },
+  {
+   "title": "Senate Democrats press release, July 14, 2023: Schumer and Rounds UAP records amendment",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-rounds-introduce-new-legislation-to-declassify-government-records-related-to-unidentified-anomalous-phenomena_modeled-after-jfk-assassination-records-collection-act--as-an-amendment-to-ndaa"
+  },
+  {
+   "title": "Congressional Record, July 13, 2023, p. S2953 (text of SA 797)",
+   "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena, June 25, 2021",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "Congressional Record, July 29, 2025 (SA 3111, Schumer/Rounds/Gillibrand): searched, no Rounds statement found",
+   "url": "https://www.congress.gov/119/crec/2025/07/29/171/130/modified/CREC-2025-07-29-pt1-PgS4847-3.htm"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "tim-phillips-2024-no-verifiable-et",
+   "person_id": "tim-phillips",
+   "claim_date": "2024-03-06",
+   "venue": "interview",
+   "venue_detail": "On-record press briefing on AARO Historical Record Report Vol. 1 (transcript reproduced by The Black Vault)",
+   "quote_text": "AARO has found no verifiable evidence that any UAP sighting has represented extraterrestrial activity.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
+   "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "This is AARO's own assessment in its Historical Record Report. No independent public record was found that tests it, so it is not rated corroborated.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-hidden-programs",
+   "person_id": "tim-phillips",
+   "claim_date": "2024-03-06",
+   "venue": "interview",
+   "venue_detail": "On-record press briefing on AARO Historical Record Report Vol. 1 (transcript reproduced by The Black Vault)",
+   "quote_text": "AARO assesses that alleged hidden UAP programs either do not exist",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
+   "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
+   "claim_type": "program_name,reverse_engineering",
+   "verification_status": "unverified",
+   "verification_notes": "AARO assessed the hidden-program allegations using the government records it reviewed. Those records were not released, so the assessment cannot be checked independently.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-no-withholding-congress",
+   "person_id": "tim-phillips",
+   "claim_date": "2024-03-06",
+   "venue": "interview",
+   "venue_detail": "On-record press briefing on AARO Historical Record Report Vol. 1 (transcript reproduced by The Black Vault)",
+   "quote_text": "AARO has found no indications that any information was illegally or inappropriately withheld from Congress.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
+   "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This is AARO's statement about its own review. It is not supported by any independent record in the sources checked.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-circular-reporting",
+   "person_id": "tim-phillips",
+   "claim_date": "2024-03-06",
+   "venue": "interview",
+   "venue_detail": "On-record press briefing on AARO Historical Record Report Vol. 1 (transcript reproduced by The Black Vault)",
+   "quote_text": "We assess that claims of such hidden programs are largely the result of circular reporting",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
+   "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
+   "claim_type": "second_hand,prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "This is AARO's characterization of the sources behind the claims. The sources it relied on are not public, so the assessment cannot be checked.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "Kirkpatrick April 19, 2023 hearing: the official statement and the transcript were read via PDF text extraction. Only the passages quoted were checked; the rest of the 2,800-line transcript was not read.",
+  "aaro.mil (Congressional/Press Products page, Historical Record Report Vol. 1 PDF, Phillips bio) returned 403 and was not used. Phillips's quotes come from a Black Vault reproduction of the DoD transcript, which was read through a summarizing fetch, not from war.gov (also 403).",
+  "esd.whs.mil reading-room copy of the Kirkpatrick statement returned 403; the official SASC copy was used instead.",
+  "globalsecurity.org reprint of the March 8, 2024 DoD News story returned 403 and was not used.",
+  "The Black Vault post is a reproduction of the transcript and was read through a summarizing fetch. Quotes were checked against that summary, not the official war.gov transcript.",
+  "The March 6 briefing date comes from the Black Vault post. Other sources give March 8, 2024, which is the public release date.",
+  "The defense.gov/war.gov transcript and the AARO Historical Record Report Vol. 1 PDF could not be read. No independent evidence on the Phillips claims was found, so all four are unverified.",
+  "No other Phillips public statements (interviews, testimony, or X posts) were found in the sources reached. Only the March 2024 briefing is covered."
+ ]
+}

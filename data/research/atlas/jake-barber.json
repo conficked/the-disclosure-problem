@@ -1,0 +1,111 @@
+{
+ "person_id": "jake-barber",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "NewsNation (Ross Coulthart): UAP recovery video shows 'egg-shaped' object (AMP)",
+   "url": "https://www.newsnationnow.com/space/ufo/uap-recovery-video-shows-egg-shaped-object-exclusive/amp/"
+  },
+  {
+   "title": "NewsNation (Ross Coulthart): UAP whistleblower says UFO retrieval program exists (AMP)",
+   "url": "https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/amp"
+  },
+  {
+   "title": "Rep. Eric Burlison press release: Burlison names UAP whistleblower Jake Barber senior adviser (Nov 18, 2026)",
+   "url": "https://burlison.house.gov/media/press-releases/burlison-names-uap-whistleblower-jake-barber-senior-adviser"
+  },
+  {
+   "title": "ODNI/AARO Historical Record Report Vol. 1 (govinfo copy)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "jake-barber-2025-object-not-human",
+   "person_id": "jake-barber",
+   "claim_date": "2025-01",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview with Ross Coulthart, January 2025 (exact broadcast date not confirmed; month from Burlison press release)",
+   "quote_text": "It was not human.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/amp",
+   "primary_source_title": "NewsNation (Ross Coulthart): UAP whistleblower says UFO retrieval program exists",
+   "claim_type": "nhi_craft,first_hand_witness",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Barber describes a recovery he says was classified, with no public document, data or named witnesses that would let the claim about this object be tested. The AARO finding on alleged recovery programs is general and does not address this specific object.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "jake-barber-2025-egg-white-object",
+   "person_id": "jake-barber",
+   "claim_date": "2025-01",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview with Ross Coulthart, January 2025 (exact broadcast date not confirmed)",
+   "quote_text": "I saw an egg, a white egg.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/uap-recovery-video-shows-egg-shaped-object-exclusive/amp/",
+   "primary_source_title": "NewsNation (Ross Coulthart): UAP recovery video shows 'egg-shaped' object",
+   "claim_type": "first_hand_witness,nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "Barber says he saw a white egg-shaped object, and NewsNation reported footage of an egg-shaped object slung below a helicopter. No public analysis of the footage's provenance or identity was found, and the fetched copy did not establish how the footage was authenticated.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "jake-barber-2025-program-confirmed-nhi",
+   "person_id": "jake-barber",
+   "claim_date": "2025-01",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview with Ross Coulthart, January 2025 (exact broadcast date not confirmed). Barber says the confirmation came from ranking members of the UAP task force over the prior couple of years.",
+   "quote_text": "that what we were working with that night was, in fact, NHI (nonhuman intelligence) and it was not a unique experience,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/amp",
+   "primary_source_title": "NewsNation (Ross Coulthart): UAP whistleblower says UFO retrieval program exists",
+   "claim_type": "nhi_craft,second_hand,government_coverup",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's Historical Record Report Vol. 1 (2024) found no empirical evidence that any UAP investigation since 1945 has uncovered verifiable information about the recovery or existence of extraterrestrial beings or craft. This conflicts with the claim that the recovered object was NHI technology, though it does not address Barber's specific night.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "jake-barber-2025-team-reaction-extraordinary",
+   "person_id": "jake-barber",
+   "claim_date": "2025-01",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview with Ross Coulthart, January 2025 (exact broadcast date not confirmed)",
+   "quote_text": "I can also tell you that the reaction by my team, we all knew we were dealing with something extraordinary.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/amp",
+   "primary_source_title": "NewsNation (Ross Coulthart): UAP whistleblower says UFO retrieval program exists",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "Barber's account of his team's reaction is an unnamed, first-hand description with no records, so no public evidence tests it either way. 'Extraordinary' is his characterization.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "jake-barber-2025-program-confirmed-nhi",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. 1 (Feb 2024; cleared Mar 2024), govinfo copy",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "Report p. 35-36. Line break after 'uncovered verifiable information' is removed in this excerpt. Says nothing specific about the 2025 retrieval account.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "No congressional testimony or hearing record by Barber was found. The Burlison press release (Nov 18, 2026) confirms only his appointment as senior adviser and repeats that he came forward publicly in January 2025.",
+  "The exact broadcast date of the NewsNation reports was not shown in the fetched copies ('2 years ago'). January 2025 is taken from the Burlison press release.",
+  "NewsNation's non-AMP article URL returned HTTP 403 with a Retry-After header. Per the brief, NewsNation was not fetched again. The quotes above come from AMP copies fetched before that block, via WebFetch summaries rather than raw page text, so they must be checked verbatim before publication.",
+  "Barber's account of the helicopter line retrieval (150-200 ft line, within 150 ft of the object) appeared only in search snippets, not in a fetched page, so it is not used.",
+  "Barber's claim that AARO has seen his videos, data and report appeared only in secondary sources, so it is not used.",
+  "AARO's response to the Barber claims: the only sources found for a Pentagon or AARO statement (Feb 2025, 'AARO is aware of Barber's claims and is investigating them') were on Liberation Times and similar sites, which are not used. No primary AARO or DoD statement was fetched; aaro.mil and war.gov returned HTTP 403.",
+  "Name variant: at least one secondary source spells the name 'Jacob' Barber. The Burlison release uses 'Jake'.",
+  "The egg-shaped footage's provenance and the metallic object's identity were not examined. Metabunk discussion was not used because it is a forum."
+ ]
+}

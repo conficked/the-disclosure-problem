@@ -1,0 +1,86 @@
+{
+ "person_id": "mario-woods",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "BroBible, 'Air Force Sergeant Recalls Encounter With UFO The Size Of A Walmart And Four Beings' (Douglas Charles, 22 May 2024)",
+   "url": "https://brobible.com/culture/article/air-force-sergeant-ufo-size-walmart-four-beings"
+  },
+  {
+   "title": "Coast to Coast AM guest page, Mario Woods",
+   "url": "https://www.coasttocoastam.com/guest/mario-woods"
+  },
+  {
+   "title": "Podcast UFO show #563 notes, Mario Woods (26 Jun 2023)",
+   "url": "https://podcastufo.com/?p=4597"
+  },
+  {
+   "title": "New York Post via AOL, Robert Salas Danny Jones Podcast remarks (17 Mar 2026), Woods not named",
+   "url": "https://www.aol.com/articles/former-air-force-missile-officer-075729519.html"
+  },
+  {
+   "title": "Prime Video, The Age of Disclosure cast list",
+   "url": "https://www.primevideo.com/detail/0NVVP9AVUZEJKG9CJC4RQE9J27"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "mario-woods-1977-light-toward-ellsworth",
+   "person_id": "mario-woods",
+   "claim_date": "2024-05-22",
+   "venue": "interview",
+   "venue_detail": "Quoted in BroBible article (Douglas Charles, 22 May 2024) describing the 1977 Ellsworth AFB event",
+   "quote_text": "I just happened to look to my east which in the direction of Ellsworth Air Force Base, about 55 miles away",
+   "quote_type": "exact",
+   "primary_source_url": "https://brobible.com/culture/article/air-force-sergeant-ufo-size-walmart-four-beings",
+   "primary_source_title": "BroBible, 'Air Force Sergeant Recalls Encounter With UFO The Size Of A Walmart And Four Beings' (22 May 2024)",
+   "claim_type": "first_hand_witness,date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "A single-witness account of a light seen from a control center in 1977. No Air Force, AARO or other official record confirming the event was found. Woods's own AARO testimony is not public in any fetched source.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mario-woods-1977-object-size",
+   "person_id": "mario-woods",
+   "claim_date": "2024-05-22",
+   "venue": "interview",
+   "venue_detail": "Quoted in BroBible article (Douglas Charles, 22 May 2024) describing the 1977 Ellsworth AFB event",
+   "quote_text": "the size of a Walmart building, and as long as an aircraft carrier",
+   "quote_type": "exact",
+   "primary_source_url": "https://brobible.com/culture/article/air-force-sergeant-ufo-size-walmart-four-beings",
+   "primary_source_title": "BroBible, 'Air Force Sergeant Recalls Encounter With UFO The Size Of A Walmart And Four Beings' (22 May 2024)",
+   "claim_type": "first_hand_witness,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "A visual size estimate from a witness at close range at night, with no measurement or instrument data. No public record independently confirms the object or its size.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mario-woods-1977-four-beings",
+   "person_id": "mario-woods",
+   "claim_date": "2024-05-22",
+   "venue": "interview",
+   "venue_detail": "Quoted in BroBible article (Douglas Charles, 22 May 2024) describing the 1977 Ellsworth AFB event",
+   "quote_text": "I saw these four beings, three small and one tall, about 20 feet away,",
+   "quote_type": "exact",
+   "primary_source_url": "https://brobible.com/culture/article/air-force-sergeant-ufo-size-walmart-four-beings",
+   "primary_source_title": "BroBible, 'Air Force Sergeant Recalls Encounter With UFO The Size Of A Walmart And Four Beings' (22 May 2024)",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "A personal account of beings seen at close range, with no independent witness, photo or official record. It cannot be tested with public evidence.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "No Woods statement from a transcript, AARO record or his own article was retrieved. The only verbatim Woods quotes come from the BroBible article (22 May 2024), which is a secondary outlet, and the article's quote text was checked over two fetches with a summarizing model.",
+  "Woods's claimed AARO testimony (4+ hour session) appears only in Podcast UFO show notes, written by the show; not his own words, and no AARO document confirming it was found. Not included as a claim.",
+  "Could not find an AARO or Air Force record of the 1977 Ellsworth event. The aaro.mil site was not fetched because aaro.mil PDFs return HTTP 403 for this session.",
+  "Service dates conflict across sources (1975-1979 with 44th Security Police Squadron; 1975-1983 Security Response Team; left AF 1983 per Coast to Coast). Not used in any claim.",
+  "The Age of Disclosure cast list (Prime Video) names Mario Woods, but gives no role. Not confirmed as an interview in the film; no claim drawn from the film.",
+  "The AOL/New York Post article (17 Mar 2026) is about Robert Salas, not Mario Woods. Not used.",
+  "Could not verify the 'Ellsworth UFO Case' feature in Unidentified season 2 from a primary source."
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "person_id": "leslie-kean",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "ADN reprint of NYT, 'Are UFOs Real? A Pentagon Program Tried to Find Out' (Dec 16, 2017; bylines Cooper, Blumenthal, Kean)",
+   "url": "https://www.adn.com/nation-world/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out/"
+  },
+  {
+   "title": "The Debrief, 'Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin' (June 5, 2023; Kean and Blumenthal)",
+   "url": "https://thedebrief.org/uap/intelligence-officials-say-u-s-has-retrieved-non-human-craft"
+  },
+  {
+   "title": "Gulf News copy of NYT, 'Wow, What Is That? Navy Pilots Report Unexplained Flying Objects' (May 26, 2019; Cooper, Blumenthal, Kean)",
+   "url": "https://gulfnews.com/world/americas/ufos-spotted-in-us-wow-what-is-that-navy-pilots-report-unexplained-flying-objects-1.64220161"
+  },
+  {
+   "title": "The Black Vault, 'The Pentagon Corrects Record on Secret UFO Program' (Dec 6, 2019; quotes spokesperson Susan Gough)",
+   "url": "https://www.theblackvault.com/documentarchive/the-pentagon-corrects-record-on-secret-ufo-program-2019/"
+  },
+  {
+   "title": "ABC News, Pentagon statement on AATIP (Dec 18, 2017)",
+   "url": "https://abc7news.com/post/believe-pentagon-confirms-existence-of-ufo-program/2794632/"
+  },
+  {
+   "title": "Space.com, 'Pentagon UFO office finds no evidence of alien technology in new report' (Mar 8, 2024; quotes AARO Historical Record Report Vol. I)",
+   "url": "https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology"
+  },
+  {
+   "title": "Los Angeles Magazine, House UAP event coverage (June 9, 2026; quotes Kean)",
+   "url": "https://lamag.com/news-and-politics/of-course-something-is-going-on-congress-dodges-questions-on-missing-scientists-at-ufo-transparency-push/"
+  },
+  {
+   "title": "News 12 New Jersey, House UAP hearing coverage (July 27, 2023; no Kean quote)",
+   "url": "https://newjersey.news12.com/congress-holds-uap-hearing-whistleblower-claims-us-government-has-recovered-nonhuman-life"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "leslie-kean-2026-not-alone-knowledge",
+   "person_id": "leslie-kean",
+   "claim_date": "2026-06-09",
+   "venue": "speech",
+   "venue_detail": "Remarks at a Capitol press event urging release of more UAP records, June 9, 2026, as reported by Los Angeles Magazine",
+   "quote_text": "\"Knowledge that we are not alone does not belong to any government or military,\" Kean said. \"It belongs to all of humanity.\"",
+   "quote_type": "paraphrase",
+   "primary_source_url": "https://lamag.com/news-and-politics/of-course-something-is-going-on-congress-dodges-questions-on-missing-scientists-at-ufo-transparency-push/",
+   "primary_source_title": "Los Angeles Magazine, House UAP event coverage, June 9, 2026",
+   "claim_type": "government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The statement presumes that knowledge of extraterrestrial life exists, which public evidence cannot test. It is a normative statement about who should hold such knowledge.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2017-aatip-22m",
+   "person_id": "leslie-kean",
+   "claim_date": "2017-12-16",
+   "venue": "article",
+   "venue_detail": "The New York Times, co-written with Helene Cooper and Ralph Blumenthal",
+   "quote_text": "the $22 million spent on the Advanced Aerospace Threat Identification Program was almost impossible to find",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.adn.com/nation-world/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out/",
+   "primary_source_title": "Are UFOs real? A Pentagon program tried to find out (The New York Times, Dec. 16, 2017; syndicated copy in the Anchorage Daily News)",
+   "claim_type": "program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "AARO's Historical Record Report Vol. I confirms that the FY2008 and FY2010 defense appropriations gave DIA $22 million for the program (AAWSAP, also known as AATIP).",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2017-bigelow-sighting-documents",
+   "person_id": "leslie-kean",
+   "claim_date": "2017-12-16",
+   "venue": "article",
+   "venue_detail": "The New York Times, co-written with Helene Cooper and Ralph Blumenthal",
+   "quote_text": "Working with Bigelow's Las Vegas-based company, the program produced documents that describe sightings of aircraft that seemed to move at very high velocities with no visible signs of propulsion, or that hovered with no apparent means of lift.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.adn.com/nation-world/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out/",
+   "primary_source_title": "Are UFOs real? A Pentagon program tried to find out (The New York Times, Dec. 16, 2017; syndicated copy in the Anchorage Daily News)",
+   "claim_type": "program_name,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "AARO says the contractor did UFO research, including reviewing new and Project Blue Book cases, though this was not in its statement of work; in 2019 a Pentagon spokesperson said AATIP's technical studies and reports did not cover UAP. Neither source confirms or rules out documents describing such sightings.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2017-las-vegas-storage",
+   "person_id": "leslie-kean",
+   "claim_date": "2017-12-16",
+   "venue": "article",
+   "venue_detail": "The New York Times, co-written with Helene Cooper and Ralph Blumenthal",
+   "quote_text": "Under Bigelow's direction, the company modified buildings in Las Vegas for the storage of metal alloys and other materials that Elizondo and program contractors said had been recovered from unidentified aerial phenomena.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.adn.com/nation-world/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out/",
+   "primary_source_title": "Are UFOs real? A Pentagon program tried to find out (The New York Times, Dec. 16, 2017; syndicated copy in the Anchorage Daily News)",
+   "claim_type": "crash_retrieval,location",
+   "verification_status": "unverified",
+   "verification_notes": "The storage is reported; the origin of the materials is attributed to Elizondo and contractors. AARO's Historical Record Report mentions only proposals to set up laboratories for any recovered UFO materials, and found no evidence of recovered extraterrestrial craft.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2019-radar-upgrade",
+   "person_id": "leslie-kean",
+   "claim_date": "2019-05-26",
+   "venue": "article",
+   "venue_detail": "The New York Times, co-written with Helene Cooper and Ralph Blumenthal",
+   "quote_text": "The pilots began noticing the objects after their 1980s-era radar was upgraded to a more advanced system.",
+   "quote_type": "exact",
+   "primary_source_url": "https://gulfnews.com/world/americas/ufos-spotted-in-us-wow-what-is-that-navy-pilots-report-unexplained-flying-objects-1.64220161",
+   "primary_source_title": "Gulf News copy of NYT, 'Wow, What Is That? Navy Pilots Report Unexplained Flying Objects,' May 26, 2019",
+   "claim_type": "sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "The timing comes from the pilots' own accounts. No public Navy analysis of the tracks or the radar change was found.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "leslie-kean-2017-aatip-22m",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 22",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "the Defense Appropriations Acts of Fiscal Years 2008 and 2010 appropriated $22 million for the DIA to assess long-term and over-the-horizon foreign advanced aerospace threats to the United States.",
+   "notes": "AARO adds that AAWSAP and AATIP were names used interchangeably for this program.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2017-bigelow-sighting-documents",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 23",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "the selected private sector organization conducted UFO research with the support of the DIA program manager.",
+   "notes": "AARO does not name the organization in this passage.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2017-bigelow-sighting-documents",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Pentagon spokesperson Susan Gough, statement to The Black Vault (Dec 2019)",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-pentagon-corrects-record-on-secret-ufo-program/",
+   "source_date": "2019-12",
+   "excerpt": "when implemented, AATIP did not pursue research and investigation into unidentified aerial phenomena; that was not part of the technical studies nor the reports produced by the program.",
+   "notes": "Reproduced by The Black Vault; reverses a May 2019 Pentagon statement.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "nytimes.com blocked fetching (fetch error) for every NYT article; the Dec 16, 2017 and May 26, 2019 NYT pieces were read via the ADN and Gulf News reprints, which were fetched and extracted by WebFetch. Quotes from those reprints are marked paraphrase, not exact, because extraction was not verified character-for-character.",
+  "aaro.mil returned HTTP 403 (Congressional-Press-Products page and PDFs). Per the brief, that site was not retried. AARO Vol. I text was not read directly; the contradiction rests on Space.com's quotation.",
+  "The man.fas.org copy of AARO Vol. I returned no text, and a Black Vault copy returned HTTP 404.",
+  "The July 23, 2020 NYT article by Blumenthal and Kean on the UAP Task Force was identified only through a secondary repost and was not fetched. No claims from it are included.",
+  "No direct first-person Kean statements on UAP secrecy, Congress or legislation were found in an interview or hearing transcript in this pass. Her 2010 book and any podcast appearances were not searched.",
+  "The House Oversight July 26, 2023 hearing transcript was not fetched; the Kean-related content from the News 12 article contains no quotation from her.",
+  "nytimes.com could not be fetched; the 2017 and 2019 articles were read from syndicated copies. Rows that only relayed David Grusch's or officials' statements were left out; those belong to the original speakers."
+ ]
+}

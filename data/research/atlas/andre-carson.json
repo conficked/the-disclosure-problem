@@ -1,0 +1,117 @@
+{
+ "person_id": "andre-carson",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "HHRG-117-IG05 Transcript 20220517, House Intelligence C3 Subcommittee open hearing on Unidentified Aerial Phenomena (congress.gov PDF)",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  },
+  {
+   "title": "50 U.S.C. 3373, Establishment of All-domain Anomaly Resolution Office (Cornell LII mirror of the U.S. Code)",
+   "url": "https://www.law.cornell.edu/uscode/text/50/3373"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "andre-carson-2022-uaps-real",
+   "person_id": "andre-carson",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, Chairman's opening remarks (oral)",
+   "quote_text": "UAPs are unexplained, it is true, but they are real.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "Carson's assertion that the phenomena are real is a framing statement and is not tested by any independent record in this pass. The hearing transcript itself records that most cases were unresolved but does not establish what the objects are.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-dod-swept-under-rug",
+   "person_id": "andre-carson",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, Chairman's opening remarks (oral)",
+   "quote_text": "DOD officials relegated the issue to the back room or swept it under the rug entirely, fearful of a skeptical national security community.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "This characterizes DoD officials' motives and handling of reports. No independent record fetched in this pass shows what officials intended, and official silence would not corroborate it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-dod-restarted-org-2017",
+   "person_id": "andre-carson",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, Chairman's opening remarks (oral)",
+   "quote_text": "In 2017, we learned for the first time that the Department of Defense had quietly restarted a similar organization, tracking what we now call unidentified aerial phenomena, or UAPs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "program_name,date_specific,government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "The 2017 public disclosure of a Pentagon program (AATIP) was acknowledged by DoD in press reporting, but DoD later stated that program was not UAP-related according to secondary reporting. The DoD primary statements were not fetched, so whether the program tracked UAP remains unresolved here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-aoimsg-congress-rewrote-charter",
+   "person_id": "andre-carson",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, Chairman's opening remarks (oral)",
+   "quote_text": "Last year Congress rewrote the charter for that organization, now called the Airborne Object Identification and Management Synchronization Group, or AOIMSG for short.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "program_name",
+   "verification_status": "unverified",
+   "verification_notes": "The enacted provision (Pub. L. 117-81, sec. 1683) did direct creation of a UAP office, but the codified text fetched does not name AOIMSG. Secondary reporting says DoD announced the AOIMSG name in November 2021, before enactment, so the name was not Congress's.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-pilots-avoided-reporting",
+   "person_id": "andre-carson",
+   "claim_date": "2022-05-17",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Intelligence C3 Subcommittee open hearing, May 17, 2022, Chairman's opening remarks (oral)",
+   "quote_text": "Pilots avoided reporting or were laughed at when they did.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
+   "claim_type": "second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The claim is a general statement about pilot behavior with no named cases, counts, or dates, so public records cannot test it as written. No specific incident is cited to check against.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "andre-carson-2022-aoimsg-congress-rewrote-charter",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "50 U.S.C. 3373, Establishment of All-domain Anomaly Resolution Office (history note)",
+   "source_url": "https://www.law.cornell.edu/uscode/text/50/3373",
+   "source_date": "2021-12-27",
+   "excerpt": "Pub. L. 117–81, div. A, title XVI, § 1683, Dec. 27, 2021, 135 Stat. 2118.",
+   "notes": "Shows the enacted section that directed a UAP office. The codified text does not use the name Airborne Object Identification and Management Synchronization Group. Excerpt is from a WebFetch extraction of the Cornell LII page, not a byte-level copy; the statute was not read on govinfo.gov.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Chairman Carson's written opening statement is a 'COMMITTEE INSERT' in the transcript, not extractable text, so only his oral remarks were used.",
+  "DoD primary statements on AATIP (2017 and the later denial that it was UAP-related) were not fetched; the Black Vault copy of the later DoD statement was not opened.",
+  "Pub. L. 117-81 sec. 1683 was not read on congress.gov or govinfo.gov; the 50 U.S.C. 3373 text came from a third-party mirror (Cornell LII) via WebFetch extraction.",
+  "No other Carson written statements, op-eds, or press releases were found or fetched in this pass.",
+  "Quotes from the congress.gov transcript were taken from a pdftotext extraction of the fetched PDF; line-break hyphenation was not present in the quoted lines.",
+  "Carson's questioning of witnesses (e.g., on public release of encounter details) was not used as a claim because it is a question, not an assertion."
+ ]
+}

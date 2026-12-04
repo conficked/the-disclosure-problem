@@ -1,0 +1,55 @@
+{
+ "person_id": "mick-west",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Mick West, Substack open letter to Ryan Graves, 'No Mere Balloons?' (28 Feb 2023)",
+   "url": "https://mickwest.substack.com/p/no-mere-balloons"
+  },
+  {
+   "title": "TWiT, 'Unraveling truth: Mick West' (11 Feb 2025), AI-created article, no direct quotes",
+   "url": "https://twit.tv/posts/tech/unraveling-truth-mick-west-ufos-conspiracy-theories-and-importance-critical-thinking"
+  },
+  {
+   "title": "Metabunk, 'Gimbal UFO - A New Analysis' (forum; opening post by Mick West, 13 Mar 2022); not used as a source",
+   "url": "https://www.metabunk.org/threads/gimbal-ufo-a-new-analysis.12333/"
+  },
+  {
+   "title": "Metabunk, 'GO FAST Footage from Tom DeLonge's To The Stars Academy' (forum thread; not used as a source)",
+   "url": "https://www.metabunk.org/goto/post?id=328478"
+  },
+  {
+   "title": "Skeptic magazine listing page (fetch did not return the Navy video article)",
+   "url": "https://skeptic.com/?p=42784"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "person_id": "mick-west",
+   "claim_date": "2023-02-28",
+   "venue": "article",
+   "venue_detail": "Open letter to Ryan Graves on Mick West's Substack, responding to Graves's Politico article",
+   "quote_text": "But the statement “advanced objects demonstrating cutting-edge technology that we cannot explain are routinely flying over our military bases or entering restricted airspace” is not backed up by the data (according to ODNI/AARO).",
+   "quote_type": "exact",
+   "primary_source_url": "https://mickwest.substack.com/p/no-mere-balloons",
+   "primary_source_title": "Mick West, 'No Mere Balloons?' (Substack, 28 Feb 2023)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "West says the claim that advanced objects routinely fly over military bases or enter restricted airspace is not supported by the data. The ODNI and AARO reports he cites were not compared against his statement, so this is untested here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "The full sentence containing 'is not backed up by the data' could not be retrieved verbatim, because the fetch tool limits quoted text. quote_text is the exact closing phrase only.",
+  "No Mick West GoFast or Gimbal conclusion was retrieved from a non-forum primary source. Metabunk is a forum (brief says skip forum-only sources), so the Metabunk opening post of 13 Mar 2022 and the GoFast thread were not used as claims. The Gimbal glare argument appears there but is not usable under these rules.",
+  "Could not check West's explanations against AARO's GoFast case resolution (aaro-gofast-resolution). aaro.mil returned HTTP 403 on the PDF, so that site is stopped under the brief's rule. Not retried.",
+  "Could not check West's explanations against AARO's Western US, Eglin, or parallax papers for the same reason; aaro.mil was not used further.",
+  "Escaping the Rabbit Hole (2018, revised edition) was not available as text. Search results show it covers UFOs in its revised edition, but no passage was retrieved.",
+  "The skeptic.com article on the Navy videos (2021) was not found in fetchable text; the page fetched was a listing. Its byline could not be confirmed.",
+  "The TWiT article (Feb 2025) is AI-created and paraphrases West; no direct quote was taken from it.",
+  "Mick West's X account and Tales from the Rabbit Hole episodes were not reviewed."
+ ]
+}

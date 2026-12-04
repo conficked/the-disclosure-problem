@@ -1,0 +1,121 @@
+{
+ "person_id": "kirsten-gillibrand",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "SASC Subcommittee on Emerging Threats and Capabilities stenographic transcript, hearing on the mission, activities, oversight, and budget of AARO, April 19, 2023 (PDF text layer read locally)",
+   "url": "https://www.armed-services.senate.gov/download/transcript-4-19-2023"
+  },
+  {
+   "title": "Gillibrand, Rubio lead 16 senators in bipartisan push for full funding of AARO (Gillibrand press release, Feb. 16, 2023)",
+   "url": "https://www.gillibrand.senate.gov/?p=29738"
+  },
+  {
+   "title": "Gillibrand secures full funding for UAP office in Senate defense bill markup (Gillibrand press release, June 23, 2023)",
+   "url": "https://www.gillibrand.senate.gov/?p=31598"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "kirsten-gillibrand-2023-strong-evidence-advanced-tech",
+   "person_id": "kirsten-gillibrand",
+   "claim_date": "2023-04-19",
+   "venue": "congressional_testimony",
+   "venue_detail": "Opening statement, SASC Emerging Threats and Capabilities subcommittee hearing on AARO, April 19, 2023 (open session; Gillibrand presiding)",
+   "quote_text": "there was strong evidence of advanced technology reflected in the features and performance characteristics of many objects observed by our highly-trained service members operating top of the line military equipment.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.armed-services.senate.gov/download/transcript-4-19-2023",
+   "primary_source_title": "SASC ETC subcommittee transcript, AARO hearing, April 19, 2023",
+   "claim_type": "nhi_craft,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2021 preliminary assessment found that a handful of UAP appeared to demonstrate advanced technology (18 incidents in 21 reports) and said more analysis was needed. That is narrower than 'strong evidence' across 'many objects', but it does not show her claim is false.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-pilots-encounters",
+   "person_id": "kirsten-gillibrand",
+   "claim_date": "2023-04-19",
+   "venue": "congressional_testimony",
+   "venue_detail": "Opening statement, SASC Emerging Threats and Capabilities subcommittee hearing on AARO, April 19, 2023",
+   "quote_text": "We learned that for at least the past eight years military pilots frequently encountered unknown objects in controlled airspace off both the East and West Coasts, across the continental United States, in test and training areas and ranges.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.armed-services.senate.gov/download/transcript-4-19-2023",
+   "primary_source_title": "SASC ETC subcommittee transcript, AARO hearing, April 19, 2023",
+   "claim_type": "first_hand_witness,location",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2021 assessment counts 144 U.S. government reports from 2004 to 2021, mostly from the last two years, which fits pilot reporting in general. It does not establish 'frequently', the coastal areas, or controlled airspace.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-aaro-funding-request",
+   "person_id": "kirsten-gillibrand",
+   "claim_date": "2023-04-19",
+   "venue": "congressional_testimony",
+   "venue_detail": "Opening statement, SASC Emerging Threats and Capabilities subcommittee hearing on AARO, April 19, 2023",
+   "quote_text": "But despite our best efforts the President's budget for fiscal years '23 and '24 requested only enough funding to defray the operating expenses of AARO.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.armed-services.senate.gov/download/transcript-4-19-2023",
+   "primary_source_title": "SASC ETC subcommittee transcript, AARO hearing, April 19, 2023",
+   "claim_type": "program_name",
+   "verification_status": "unverified",
+   "verification_notes": "The claim concerns what the FY2023 and FY2024 budget requests contained. No budget justification document was fetched to check it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-aaro-created-by-fy22-amendment",
+   "person_id": "kirsten-gillibrand",
+   "claim_date": "2023-02-16",
+   "venue": "written_statement",
+   "venue_detail": "Gillibrand press release on bipartisan letter seeking full AARO funding",
+   "quote_text": "Gillibrand and Rubio’s groundbreaking AARO was created following their UAP amendment in the FY22 NDAA",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.gillibrand.senate.gov/?p=29738",
+   "primary_source_title": "Gillibrand, Rubio lead 16 senators in bipartisan push for full funding of AARO (Feb. 16, 2023)",
+   "claim_type": "legacy_program,program_name",
+   "verification_status": "unverified",
+   "verification_notes": "Her office's own release makes this claim. The DoD memo establishing AARO, which secondary reports say cites FY2022 NDAA section 1683, returned 403 and could not be read, so the link between her amendment and the office is not independently confirmed here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "kirsten-gillibrand-2023-strong-evidence-advanced-tech",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021), section 'And a Handful of UAP Appear to Demonstrate Advanced Technology'",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "In 18 incidents, described in 21 reports, observers reported unusual UAP movement patterns or flight characteristics.",
+   "notes": "The same section says 'We are conducting further analysis to determine if breakthrough technologies were demonstrated.'",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-pilots-encounters",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "These reports describe incidents that occurred between 2004 and 2021, with the majority coming in the last two years as the new reporting mechanism became better known to the military aviation community.",
+   "notes": "Covers the reporting base only. It does not address the coastal locations or the word 'frequently'.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "The April 19, 2023 transcript was read from its PDF text layer. Line numbers and page headers were stripped, and one sentence in the opening statement was reassembled from a passage whose lines were out of order; words were checked against the text, but the exact layout of that sentence should be confirmed against the official PDF before publication.",
+  "Gillibrand's questions to Kirkpatrick were located but only partly reviewed. Her clearest request was that Kirkpatrick help write language 'so we can put it in the defense bill this year,' which is a request, not a claim, so it was not used. Other questions were not fully read.",
+  "The FY2023 and FY2024 budget requests were not checked against any budget justification document.",
+  "The DoD memo establishing AARO (media.defense.gov) returned 403 and was not retried. The congressional text of the FY2022 NDAA (including section 1683) was not reached.",
+  "Gillibrand's June 23, 2023 press release was read through a text-extraction tool; its quotes are about funding and are opinion, so they were not used as claims.",
+  "No Gillibrand statement on crash retrieval, non-human biologics, or specific incidents was found in the sources reached.",
+  "No Gillibrand op-ed, interview, or X post on UAP was found in this pass."
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "person_id": "ross-coulthart",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Jason Colavito: Review of 'In Plain Sight' by Ross Coulthart (Aug 11, 2021)",
+   "url": "https://www.jasoncolavito.com/blog/review-of-in-plain-sight-by-ross-coulthart"
+  },
+  {
+   "title": "Yahoo (syndicated NewsNation segment): World UFO Day, Ross Coulthart renews calls for public disclosure (July 2, 2025)",
+   "url": "https://www.yahoo.com/news/world-ufo-day-ross-coulthart-114053314.html"
+  },
+  {
+   "title": "NewsNation (Ross Coulthart): UAP recovery video shows 'egg-shaped' object (AMP), reporter byline",
+   "url": "https://www.newsnationnow.com/space/ufo/uap-recovery-video-shows-egg-shaped-object-exclusive/amp/"
+  },
+  {
+   "title": "ODNI/AARO Historical Record Report Vol. 1 (govinfo copy)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "Wikipedia: Ross Coulthart (lead only, not cited as evidence)",
+   "url": "https://en.wikipedia.org/wiki/Ross_Coulthart"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "ross-coulthart-2021-non-human-tech-recovered-by-us",
+   "person_id": "ross-coulthart",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "In Plain Sight (2021), as quoted in Jason Colavito's review of Aug 11, 2021. The book itself was not accessed.",
+   "quote_text": "technology not made by human hands has been recovered, not only by the US but by Russia and China.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.jasoncolavito.com/blog/review-of-in-plain-sight-by-ross-coulthart",
+   "primary_source_title": "Jason Colavito: Review of 'In Plain Sight' by Ross Coulthart",
+   "claim_type": "nhi_craft,crash_retrieval,government_coverup",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's Historical Record Report Vol. 1 (2024) found no empirical evidence of verifiable recovery of extraterrestrial craft by any US investigation and reported that the aggregate USG findings have not found one case of UAP representing off-world technology. The Russia and China parts are not addressed by this source.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "ross-coulthart-2021-insiders-reckoning",
+   "person_id": "ross-coulthart",
+   "claim_date": "2021",
+   "venue": "book",
+   "venue_detail": "In Plain Sight (2021), as quoted in Jason Colavito's review of Aug 11, 2021. The book itself was not accessed.",
+   "quote_text": "Too many insiders have dropped too many hints for me not to think that there is a reckoning coming.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.jasoncolavito.com/blog/review-of-in-plain-sight-by-ross-coulthart",
+   "primary_source_title": "Jason Colavito: Review of 'In Plain Sight' by Ross Coulthart",
+   "claim_type": "government_coverup,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "This is a prediction based on unnamed insiders' hints, with no identified source or document. Public evidence cannot test it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "ross-coulthart-2025-public-told-truth",
+   "person_id": "ross-coulthart",
+   "claim_date": "2025-07-02",
+   "venue": "interview",
+   "venue_detail": "NewsNation video segment summary, syndicated on Yahoo, July 2, 2025",
+   "quote_text": "It's time for the public to be told the truth",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.yahoo.com/news/world-ufo-day-ross-coulthart-114053314.html",
+   "primary_source_title": "Yahoo (NewsNation): World UFO Day, Ross Coulthart renews calls for public disclosure",
+   "claim_type": "government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "This is a call for disclosure, not a factual assertion, so no public record can confirm or contradict it. It is recorded for completeness.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "ross-coulthart-2021-non-human-tech-recovered-by-us",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. 1 (Feb 2024; cleared Mar 2024), govinfo copy",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "The aggregate findings of all USG investigations to date have not found even one case of UAP representing off-world technology.",
+   "notes": "Report executive summary, p. 10 (approximate). The excerpt is from the bullet list; line break removed. Russia and China are not covered.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Coulthart's own book text was not accessed. The three book claims come from a reviewer's quotations (Jason Colavito's blog), which were taken from a WebFetch summary, so they must be checked against the book before publication. The blog is a single reviewer's site, not an established outlet.",
+  "Coulthart's NewsNation reporting: newsnationnow.com returned HTTP 403 on a non-AMP page, and per the brief it was not fetched again. Only the reporter byline was taken from the AMP copy, and no Coulthart narration was recovered.",
+  "Coulthart's claim that Trump authorized shootdowns to recover non-human technology (reported by Cybernews, Aug 2026) could not be used: cybernews.com returned HTTP 403.",
+  "The Washington Post 2023 article on a NewsNation correction to Coulthart's reporting returned HTTP 403 and was not used.",
+  "The Newcastle Herald review of In Plain Sight returned HTTP 403 and was not used. The TLS review by Pippa Goldschmidt could not be fetched.",
+  "No Coulthart congressional testimony, written statement or official-site statement was found. His November 2024 House hearing Q&A appeared only as a NewsNation video link with no text.",
+  "No Navy or Pentagon response to Coulthart's Nimitz reporting was found in an accessible source.",
+  "Wikipedia (Ross Coulthart) was used only for leads and was not cited as evidence."
+ ]
+}

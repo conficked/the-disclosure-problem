@@ -1,0 +1,190 @@
+{
+ "person_id": "sean-kirkpatrick",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Senate Armed Services Committee hearing page: Emerging Threats and Capabilities, April 19, 2023 (AARO)",
+   "url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-mission-activities-oversight-and-budget-of-the-all-domain-anomaly-resolution-office"
+  },
+  {
+   "title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
+   "url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf"
+  },
+  {
+   "title": "SASC ETC hearing transcript, April 19, 2023",
+   "url": "https://armed-services.senate.gov/download/transcript-4-19-2023?download=1"
+  },
+  {
+   "title": "Scientific American: Here's What I Learned as the U.S. Government's UFO Hunter (Kirkpatrick op-ed)",
+   "url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/"
+  },
+  {
+   "title": "The Black Vault: DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024), WordPress post",
+   "url": "https://www.theblackvault.com/documentarchive/wp-json/wp/v2/posts/19251"
+  },
+  {
+   "title": "Senate Democrats press release, July 14, 2023: Schumer and Rounds UAP records amendment",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-rounds-introduce-new-legislation-to-declassify-government-records-related-to-unidentified-anomalous-phenomena_modeled-after-jfk-assassination-records-collection-act--as-an-amendment-to-ndaa"
+  },
+  {
+   "title": "Congressional Record, July 13, 2023, p. S2953 (text of SA 797)",
+   "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena, June 25, 2021",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "Congressional Record, July 29, 2025 (SA 3111, Schumer/Rounds/Gillibrand): searched, no Rounds statement found",
+   "url": "https://www.congress.gov/119/crec/2025/07/29/171/130/modified/CREC-2025-07-29-pt1-PgS4847-3.htm"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "sean-kirkpatrick-2023-no-credible-evidence",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2023-04-19",
+   "venue": "written_statement",
+   "venue_detail": "Statement for the Record, SASC Emerging Threats and Capabilities subcommittee, April 19, 2023",
+   "quote_text": "in our research AARO has found no credible evidence thus far of extraterrestrial activity, off-world technology, or objects that defy the known laws of physics.",
+   "quote_type": "exact",
+   "primary_source_url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf",
+   "primary_source_title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "This is AARO's own assessment of its research, and no public record independent of AARO tests it. The same office later reached a similar conclusion in its 2024 Historical Record Report briefing, but that is still an AARO finding.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-small-percentage-anomalous",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2023-04-19",
+   "venue": "written_statement",
+   "venue_detail": "Statement for the Record, SASC Emerging Threats and Capabilities subcommittee, April 19, 2023",
+   "quote_text": "only a very small percentage of UAP reports display signatures that could reasonably be described as ‘anomalous.’",
+   "quote_type": "exact",
+   "primary_source_url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf",
+   "primary_source_title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "The statement gives AARO's internal proportion and no case-level data. Public reporting does not allow an independent count.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-majority-mundane",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2023-04-19",
+   "venue": "written_statement",
+   "venue_detail": "Statement for the Record, SASC Emerging Threats and Capabilities subcommittee, April 19, 2023",
+   "quote_text": "The majority of unidentified objects reported to AARO demonstrate mundane characteristics of balloons, unmanned aerial systems, clutter, natural phenomena, or other readily explainable sources.",
+   "quote_type": "exact",
+   "primary_source_url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf",
+   "primary_source_title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "The ODNI 2021 preliminary assessment could attribute only one reported case to a specific explanation because data was limited. That is an earlier, smaller dataset, so it neither confirms nor refutes the 2023 AARO figure.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-foreign-capabilities",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2023-04-19",
+   "venue": "hearing_qa",
+   "venue_detail": "SASC Emerging Threats and Capabilities subcommittee, April 19, 2023, oral question-and-answer (transcript)",
+   "quote_text": "I have indicators that some are related to foreign capabilities.",
+   "quote_type": "exact",
+   "primary_source_url": "https://armed-services.senate.gov/download/transcript-4-19-2023?download=1",
+   "primary_source_title": "SASC ETC hearing transcript, April 19, 2023",
+   "claim_type": "classified_program_misID",
+   "verification_status": "unverified",
+   "verification_notes": "Kirkpatrick said AARO had indicators but did not release them. No public evidence has been released that tests which cases, if any, involve foreign systems.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-650-cases",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2023-04-19",
+   "venue": "hearing_qa",
+   "venue_detail": "SASC Emerging Threats and Capabilities subcommittee, April 19, 2023, oral question-and-answer (transcript)",
+   "quote_text": "as of this week we are tracking over -- a total of 650 cases.",
+   "quote_type": "exact",
+   "primary_source_url": "https://armed-services.senate.gov/download/transcript-4-19-2023?download=1",
+   "primary_source_title": "SASC ETC hearing transcript, April 19, 2023",
+   "claim_type": "date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "This is a case count given orally by AARO's director. No public release of the underlying case list was found to check it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2024-none-about-aliens",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2024-01-19",
+   "venue": "article",
+   "venue_detail": "Scientific American op-ed, 'Here's What I Learned as the U.S. Government's UFO Hunter'",
+   "quote_text": "AARO discovered a few things, and none were about aliens.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "primary_source_title": "Scientific American, 'Here's What I Learned as the U.S. Government's UFO Hunter'",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "This restates AARO's own finding in an op-ed by its former director. No public record independent of AARO was found that tests it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2024-misrepresentations",
+   "person_id": "sean-kirkpatrick",
+   "claim_date": "2024-01-19",
+   "venue": "article",
+   "venue_detail": "Scientific American op-ed, 'Here's What I Learned as the U.S. Government's UFO Hunter'",
+   "quote_text": "Some are misrepresentations, and some derive from pure, unsupported beliefs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "primary_source_title": "Scientific American, 'Here's What I Learned as the U.S. Government's UFO Hunter'",
+   "claim_type": "second_hand",
+   "verification_status": "unverified",
+   "verification_notes": "This is Kirkpatrick's characterization of unnamed public claims. It cannot be tested against a specific claim as written.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "sean-kirkpatrick-2023-majority-mundane",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "we currently lack sufficient information in our dataset to attribute incidents to specific explanations.",
+   "notes": "Earlier dataset, 2004-2021. Context only. Confirms the attribution gap in 2021, not the 2023 AARO count.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-foreign-capabilities",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Some UAP may be technologies deployed by China, Russia,",
+   "notes": "ODNI lists foreign adversary systems as one of five possible categories. It says it could not confirm that any collected report was one. Context only.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Kirkpatrick April 19, 2023 hearing: the official statement and the transcript were read via PDF text extraction. Only the passages quoted were checked; the rest of the 2,800-line transcript was not read.",
+  "aaro.mil (Congressional/Press Products page, Historical Record Report Vol. 1 PDF, Phillips bio) returned 403 and was not used. Phillips's quotes come from a Black Vault reproduction of the DoD transcript, which was read through a summarizing fetch, not from war.gov (also 403).",
+  "esd.whs.mil reading-room copy of the Kirkpatrick statement returned 403; the official SASC copy was used instead.",
+  "globalsecurity.org reprint of the March 8, 2024 DoD News story returned 403 and was not used.",
+  "Scientific American op-ed (Jan 2024): text read through a summarizing fetch, so quoted sentences were checked against the extraction, not the printed page. The date Jan 19, 2024 came from a search snippet, not the fetched page.",
+  "The 2023 hearing's written Q&A with Sen. Rounds, Gillibrand and Ernst was not reviewed beyond the passages cited.",
+  "AARO Historical Record Report Vol. 1 (2024) PDF was not read, so there is no independent check of AARO's 'no credible/verifiable evidence' statements.",
+  "No public record was found that independently confirms or refutes the 650-case count or the 'foreign capabilities' indicators."
+ ]
+}
