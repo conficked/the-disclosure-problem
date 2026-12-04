@@ -13,6 +13,22 @@
   {
    "title": "House Oversight joint subcommittee transcript, November 13 2024",
    "url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf"
+  },
+  {
+   "title": "House Oversight subcommittee hearing transcript, July 26, 2023 (CHRG-118hhrg53022, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm"
+  },
+  {
+   "title": "House Rules Committee: amendment to Rules Committee Print 118-36 offered by Mr. Robert Garcia (PDF)",
+   "url": "https://amendments-rules.house.gov/amendments/GARCRO_115_xml240603100309110.pdf"
+  },
+  {
+   "title": "DoD All-domain Anomaly Resolution Office: FY2024 Consolidated Annual Report on UAP (DOE-hosted public domain copy)",
+   "url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC%20DOMAIN%20-%20FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508-%20PUBLIC%20DOMAIN.pdf"
+  },
+  {
+   "title": "NASA UAP Independent Study Team Final Report (Sept 2023)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf"
   }
  ],
  "claims": [
@@ -31,6 +47,70 @@
    "verification_notes": "RECORD: spoken by the ranking member at the hearing. Recorded as a member framing statement, not a factual claim about UAP. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the transcript alone. It is a statement of principle, not a factual claim.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-aaro-uncharacterized-count",
+   "person_id": "robert-garcia",
+   "claim_date": "2024-11-13",
+   "venue": "speech",
+   "venue_detail": "House Oversight joint subcommittee hearing, Nov 13, 2024, Garcia opening statement",
+   "quote_text": "Now, the All-domain Anomaly Resolution Office, AARO, has reported hundreds of UAPs that remain, quote, ``uncharacterized and unattributed''",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440)",
+   "claim_type": "sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "The quoted phrase comes from the 2022 ODNI/AARO annual report, which left 171 reports 'uncharacterized and unattributed'. The FY2024 report adds 21 cases for further analysis and 444 archived for lack of data, so 'hundreds' unresolved holds across the reports.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-amendment-filed-uapda",
+   "person_id": "robert-garcia",
+   "claim_date": "2024-11-13",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight joint subcommittee hearing, Nov 13, 2024, Garcia remarks in the questioning period",
+   "quote_text": "I had filed an amendment to include the UAP Disclosure Act, which would create a UAP Records Review Board",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440)",
+   "claim_type": "government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "A House Rules Committee document shows Garcia offered an NDAA amendment with a UAP Disclosure subtitle creating a UAP Records Review Board, which matches the claim that he filed it. The later statement that the amendment was blocked is not verified here.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "person_id": "robert-garcia",
+   "claim_date": "2024-11-13",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight joint subcommittee hearing, Nov 13, 2024, Garcia remarks on civilian pilot reporting",
+   "quote_text": "there is still enormous stigma, and essentially we do not have a system where folks are feeling free to be able to report what they are seeing.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440)",
+   "claim_type": "second_hand,government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Garcia says he has talked with pilots who contacted his office, which is second-hand and unnamed. No public record was checked that would show whether a civilian UAP reporting system exists or how it works.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2023-nasa-study-june-2022",
+   "person_id": "robert-garcia",
+   "claim_date": "2023-07-26",
+   "venue": "speech",
+   "venue_detail": "House Oversight subcommittee hearing, July 26, 2023, Garcia opening statement",
+   "quote_text": "NASA announced that the agency is commissioning a study to, of course, examine unidentified anomalous phenomena.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+   "primary_source_title": "House Oversight subcommittee hearing transcript, July 26, 2023 (CHRG-118hhrg53022)",
+   "claim_type": "date_specific,program_name",
+   "verification_status": "corroborated",
+   "verification_notes": "NASA's independent study team report states that NASA announced an independent study of UAP on June 9, 2022. The report confirms the study and date; it does not test Garcia's characterization of the study's purpose.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
  "evidence": [
@@ -43,7 +123,59 @@
    "source_date": "2024-11-13",
    "excerpt": "We should always ground these conversations in facts, evidence, and the data in front of us.",
    "notes": "Verbatim from the transcript that carries the claim."
+  },
+  {
+   "claim_id": "robert-garcia-2024-aaro-uncharacterized-count",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena (Jan. 2023)",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "This initial characterization better enables AARO and ODNI to efficiently and effectively leverage resources against the remaining 171 uncharacterized and unattributed UAP reports.",
+   "notes": "Source of the phrase Garcia quotes.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-aaro-uncharacterized-count",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP (DOE-hosted public domain copy; dni.gov copy blocked)",
+   "source_url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC%20DOMAIN%20-%20FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508-%20PUBLIC%20DOMAIN.pdf",
+   "source_date": "",
+   "excerpt": "AARO determined 21 cases merit further analysis by its IC and science and technology (S&T) partners.",
+   "notes": "The report also says the remaining 444 cases lacked sufficient data and were placed in the Active Archive. The quoted phrases 'uncharacterized and unattributed' and 'unusual flight characteristics' do not appear in this copy.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-amendment-filed-uapda",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "House Rules Committee: amendment to Rules Committee Print 118-36 offered by Mr. Robert Garcia (UAP Disclosure subtitle)",
+   "source_url": "https://amendments-rules.house.gov/amendments/GARCRO_115_xml240603100309110.pdf",
+   "source_date": "2024-06-03",
+   "excerpt": "OFFERED BY MR. ROBERT GARCIA",
+   "notes": "Legislative document dated June 3, 2024. The source_kind list has no legislative-record value, so 'statute' is used as the closest category.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2023-nasa-study-june-2022",
+   "relationship": "supports",
+   "source_kind": "academic",
+   "source_title": "NASA UAP Independent Study Team Final Report",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "On June 9, 2022, NASA announced an independent study of unidentified anomalous phenomena (UAP)",
+   "notes": "Federal agency report; 'academic' is the closest source_kind value.",
+   "added_at": "2026-12-03T00:00:00Z"
   }
  ],
- "gaps": []
+ "gaps": [
+  "The dni.gov copies of the FY2023 AARO report and the FY2024 report returned 'Access Denied' from the server. Stopped using dni.gov per the brief. The FY2023 wording about 'bias toward restricted military airspace' was not verified.",
+  "Garcia's statement that the Senate 'included the amendment by Senators Rounds and Schumer' was not verified. A Congressional Record entry shows the Rounds-Schumer amendment submitted for S.4638, and Liberation Times reports it excluded from the FY2025 Senate package, but neither is a primary confirmation of the outcome. Not used.",
+  "The statement that the amendment 'was blocked' was not verified from the Rules Committee's decision record; only secondary reporting was found. Not used.",
+  "The Garcia prepared opening statement on Oversight Democrats was not retrieved (direct PDF download failed); the transcript text was used.",
+  "The Safe Airspace for Americans Act and the bill-text descriptions in his remarks were not used, because the brief says describing a bill is not a claim.",
+  "Garcia's 2024 questions asking witnesses whether the government conceals evidence were not used; the answers belong to the witnesses.",
+  "Garcia's 2025 Sept hearing: he does not appear in the transcript, so no 2025 claims were drawn."
+ ]
 }

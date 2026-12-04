@@ -5,6 +5,34 @@
   {
    "title": "Guardian: 'A lot of stories but very few facts': sceptics push back on buzzy UFO documentary (Dec 15 2025)",
    "url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary"
+  },
+  {
+   "title": "Fox News: Rubio says national security is more important than UFO stigma (June 5, 2021)",
+   "url": "https://www.foxnews.com/politics/rubio-national-security-ufo"
+  },
+  {
+   "title": "The War Zone / TWZ: government UAP report coverage (June 25, 2021)",
+   "url": "https://www.twz.com/41245/here-is-the-much-anticipated-government-report-on-unidentified-aerial-phenomenon.md"
+  },
+  {
+   "title": "The Black Vault: Senator Marco Rubio Issues Statement Just Prior To UAP Report Release (June 25, 2021)",
+   "url": "https://www.theblackvault.com/documentarchive/senator-marco-rubio-issues-statement-just-prior-to-uap-report-release/"
+  },
+  {
+   "title": "Miami Herald via Yahoo News: Rubio says we can't ignore it after UFO whistleblowers come forward (June 30, 2023)",
+   "url": "https://www.yahoo.com/news/rubio-says-t-ignore-ufo-231108486.html"
+  },
+  {
+   "title": "NewsNation: UFO whistleblower claims deserve serious investigation: Rubio (undated amp page)",
+   "url": "https://digital-release.newsnationnow.com/space/ufo/ufo-whistleblower-deserve-serious-investigation-rubio/amp"
+  },
+  {
+   "title": "Newsweek: Marco Rubio says 'we can't allow stigma' of UFOs (undated)",
+   "url": "https://www.newsweek.com/marco-rubio-we-cant-allow-stigma-ufos-keep-us-serively-investigating-encounters-1590554"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
   }
  ],
  "claims": [
@@ -23,8 +51,132 @@
    "verification_notes": "RECORD: he said this on Fox News and did not disavow the film. It corroborates that his on-screen nuclear-facility claim was relayed second-hand, which is how it is recorded in the film file. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. It is his own account of where his information came from, with no independent record on file.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-military-encounter-reports",
+   "person_id": "marco-rubio",
+   "claim_date": "2021-06-05",
+   "venue": "interview",
+   "venue_detail": "Fox News interview, June 5, 2021 (Rubio as Senate Select Committee on Intelligence vice chairman)",
+   "quote_text": "Men and women we have entrusted with the defense of our country are reporting encounters with unidentified aircraft",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/politics/rubio-national-security-ufo",
+   "primary_source_title": "Fox News: Rubio says national security is more important than UFO stigma",
+   "claim_type": "first_hand_witness",
+   "verification_status": "corroborated",
+   "verification_notes": "The ODNI preliminary assessment, released three weeks later, reports 144 UAP reports from U.S. government sources, most describing objects that interrupted military training. It confirms the reporting, not what the objects were.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-things-over-military-installations",
+   "person_id": "marco-rubio",
+   "claim_date": "2021-06-05",
+   "venue": "interview",
+   "venue_detail": "Fox News interview, June 5, 2021",
+   "quote_text": "The facts are that there are things flying over our military installations.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/politics/rubio-national-security-ufo",
+   "primary_source_title": "Fox News: Rubio says national security is more important than UFO stigma",
+   "claim_type": "location,sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI found UAP sightings clustered around U.S. training and testing grounds and that most reported UAP probably represent physical objects. ODNI adds that the clustering may partly reflect collection bias.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-technological-advancement",
+   "person_id": "marco-rubio",
+   "claim_date": "2021-06-05",
+   "venue": "interview",
+   "venue_detail": "Fox News and Fox News Radio interviews, June 2021",
+   "quote_text": "They seem to evidence some technological advancement that we don’t have and have never seen",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/politics/rubio-national-security-ufo",
+   "primary_source_title": "Fox News: Rubio says national security is more important than UFO stigma",
+   "claim_type": "reverse_engineering,nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "His own inference. The ODNI assessment left the objects unexplained and said it was still analysing whether breakthrough technologies were demonstrated.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2023-clearances-of-witnesses",
+   "person_id": "marco-rubio",
+   "claim_date": "2023-06-30",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview, June 2023 (amp page undated; interview reported in Miami Herald via Yahoo, June 30, 2023)",
+   "quote_text": "I find most of these people, at some point or even currently, have held very high clearances",
+   "quote_type": "exact",
+   "primary_source_url": "https://digital-release.newsnationnow.com/space/ufo/ufo-whistleblower-deserve-serious-investigation-rubio/amp",
+   "primary_source_title": "NewsNation: UFO whistleblower claims deserve serious investigation: Rubio",
+   "claim_type": "first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "Rubio's statement about the clearance history of unnamed people who approached Congress cannot be tested with public records. Clearance histories for these witnesses are not public.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2023-entrusted-people-incredible-things",
+   "person_id": "marco-rubio",
+   "claim_date": "2023-06-30",
+   "venue": "interview",
+   "venue_detail": "NewsNation interview, June 2023, as quoted in Miami Herald syndicated on Yahoo News (June 30, 2023)",
+   "quote_text": "People who we entrusted to do some really important things for our country are saying some pretty incredible things",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.yahoo.com/news/rubio-says-t-ignore-ufo-231108486.html",
+   "primary_source_title": "Miami Herald via Yahoo News: Rubio says we can't ignore it after UFO whistleblowers come forward",
+   "claim_type": "first_hand_witness,second_hand",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Rubio refers to unnamed people who made claims he had heard in closed briefings. Public evidence cannot test who they are or what they said.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
- "gaps": []
+ "evidence": [
+  {
+   "claim_id": "marco-rubio-2021-military-encounter-reports",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "144 reports originated from USG sources. Of these, 80 reports involved observation with multiple sensors. o Most reports described UAP as objects that interrupted pre-planned training or other military activity.",
+   "notes": "Count of reports only; the assessment does not explain the objects.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-things-over-military-installations",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAP sightings also tended to cluster around U.S. training and testing grounds, but we assess that this may result from a collection bias",
+   "notes": "Supports the presence of reported objects over military ranges; ODNI cautions the clustering may be partly a collection effect.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-technological-advancement",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "We are conducting further analysis to determine if breakthrough technologies were demonstrated.",
+   "notes": "Leaves the question open; neither confirms nor rules out advanced technology.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Rubio's own June 25, 2021 statement on rubio.senate.gov was not retrieved. Search returned only archived copies. The Black Vault page was fetched but returned only a summary, so no claim quotes that statement directly.",
+  "The 2021 Fox News quotes were taken from a WebFetch extraction of the page, not a verbatim copy check. Quotes were truncated where the extraction cut them, and the surrounding sentences were not confirmed.",
+  "The ODNI Preliminary Assessment (June 25, 2021) PDF could not be read on dni.gov, odni.gov, archive.dni.gov, or intelligence.gov. No claim is corroborated on the ODNI text itself.",
+  "Rubio's role in the FY2021 Intelligence Authorization Act UAP report language (2020 committee report) was not verified against a primary text. The Black Vault and Debrief summaries describe it but were not checked against the statute or report.",
+  "Rubio's reported co-sponsorship or support for the AARO provisions in the FY2022 NDAA (50 U.S.C. 3373) was not found in any fetched source.",
+  "The NewsNation transcript was not available. Only the amp page was fetched and it is undated, so the June 2023 date rests on the Miami Herald/Yahoo article.",
+  "The Axios 60 Minutes interview (May 2021) returned HTTP 403, so it was not used. The Newsweek quotes were undated and were not used.",
+  "No independent source was found confirming or contradicting Rubio's statements about the clearance histories of people who approached Congress.",
+  "No claims were added from the Dec 2025 Washington Times or later remarks by Rubio as Secretary of State, since they are outside the period covered by the requested claims."
+ ]
 }

@@ -1,0 +1,125 @@
+{
+ "person_id": "brett-feddersen",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take"
+  },
+  {
+   "title": "TWZ: FAA insider on drone incursions over military bases (Aug 15, 2025; no UAP statements)",
+   "url": "https://www.twz.com/air/foreign-nexus-in-military-base-drone-incursions-detailed-by-government-insider"
+  },
+  {
+   "title": "House Oversight hearing, Sept 9, 2025, Serial 119-44 (Feddersen not a witness)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "DHS, FBI, FAA & DoD joint statement on drone sightings (Dec. 16, 2024)",
+   "url": "https://www.dhs.gov/archive/news/2024/12/16/dhs-fbi-faa-dod-joint-statement-ongoing-response-reported-drone-sightings"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "brett-feddersen-2025-uap-real-global",
+   "person_id": "brett-feddersen",
+   "claim_date": "2025-08-21",
+   "venue": "interview",
+   "venue_detail": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "quote_text": "UAPs are a real thing that we can’t identify across the globe; it’s not just in the United States.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take",
+   "primary_source_title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "claim_type": "location",
+   "verification_status": "unverified",
+   "verification_notes": "Feddersen says unidentified objects are reported worldwide, not only in the United States. He gives no incident, dataset, or source, and no independent public record was checked that tests the statement.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-extreme-capabilities",
+   "person_id": "brett-feddersen",
+   "claim_date": "2025-08-21",
+   "venue": "interview",
+   "venue_detail": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "quote_text": "Some of the UAPs and their capabilities are so extreme that we are finding it hard to believe that they’re man-made.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take",
+   "primary_source_title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "This is his opinion that some reported objects are too capable to be man-made, not a claim about their origin. In the same interview he declined to say whether they are non-human (\"I don’t want to comment\"). No public record reviewed establishes the capabilities of any specific object.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-defy-aviation-capabilities",
+   "person_id": "brett-feddersen",
+   "claim_date": "2025-08-21",
+   "venue": "interview",
+   "venue_detail": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "quote_text": "But you know, some of these defy our current aviation capabilities and aerial capabilities, and they defy the abilities that we believe that our adversaries have, so we’re having a hard time figuring out what it is.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take",
+   "primary_source_title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "He says some objects exceed both US aviation capabilities and what the US believes adversaries can do, and that officials cannot yet identify them. No public record reviewed confirms or tests this against specific data.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-adversary-most-accepted",
+   "person_id": "brett-feddersen",
+   "claim_date": "2025-08-21",
+   "venue": "interview",
+   "venue_detail": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "quote_text": "I would say that I think the adversarial view is probably the most accepted view, for obvious reasons.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take",
+   "primary_source_title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "His opinion that an adversary-made origin is the most accepted view, stated without evidence. No independent source reviewed confirms or rejects it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-nj-no-true-uaps",
+   "person_id": "brett-feddersen",
+   "claim_date": "2025-08-21",
+   "venue": "interview",
+   "venue_detail": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "quote_text": "I don’t recall any true UAPs being seen in the New Jersey incident, but it’s just one of those things that the government should also take seriously.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/news-features/what-were-those-jersey-drones-former-high-ranking-faa-official-gives-his-take",
+   "primary_source_title": "TWZ interview with Brett Feddersen (Howard Altman), updated Aug 21, 2025",
+   "claim_type": "location,prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "The Dec. 16, 2024 DHS, FBI, FAA and DoD joint statement found the New Jersey sightings were lawful drones, manned aircraft and stars, and that nothing anomalous was identified.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "brett-feddersen-2025-nj-no-true-uaps",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "DHS, FBI, FAA & DoD Joint Statement on Ongoing Response to Reported Drone Sightings (Dec. 16, 2024)",
+   "source_url": "https://www.dhs.gov/archive/news/2024/12/16/dhs-fbi-faa-dod-joint-statement-ongoing-response-reported-drone-sightings",
+   "source_date": "2024-12-16",
+   "excerpt": "We have not identified anything anomalous and do not assess the activity to date to present a national security or public safety risk over the civilian airspace in New Jersey or other states in the northeast.",
+   "notes": "Joint federal assessment; independent of Feddersen.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Searched for Feddersen testimony, op-eds and interviews. The only on-the-record UAP-related statements found are in the TWZ interview; no hearing testimony or op-ed turned up.",
+  "The Sept 9, 2025 House Oversight UAP hearing (govinfo CHRG-119hhrg61718) does not name him; fetch read the first 100,000 of 161,309 characters, so the final portion was not checked.",
+  "The DHS/FBI New Jersey statement (fbi.gov) returned HTTP 403 and was not used, so the New Jersey claim has no independent evidence row.",
+  "The second TWZ article (Aug 15, 2025) contains drone and FAA statements but no UAP or non-human statements, so no claims were taken from it.",
+  "A ufopedia wiki quote from a May 2026 clip ('This type of technology is not man-made') was not used: it is a fan-wiki relay of an X post with no outlet coverage found.",
+  "The ODNI 2021 preliminary assessment PDF could not be read through WebFetch, so no contextual evidence row was added to the capability claims."
+ ]
+}

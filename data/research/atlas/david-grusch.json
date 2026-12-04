@@ -159,8 +159,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "crash_retrieval,second_hand,nhi_craft",
-   "verification_status": "unverified",
-   "verification_notes": "ANECDOTE: answer to whether the government is in possession of UAPs. The 'over 40 witnesses' count and the interviews are not independently documented. He said people with firsthand knowledge provided a protected disclosure to the Inspector General and that he knows exact locations, which he would not name publicly. The existence of a recovered-craft program is addressed in david-grusch-2023-us-possesses-uaps.",
+   "verification_status": "contradicted",
+   "verification_notes": "ANECDOTE: answer to whether the government is in possession of UAPs. The 'over 40 witnesses' count and the interviews are not independently documented. He said people with firsthand knowledge provided a protected disclosure to the Inspector General and that he knows exact locations, which he would not name publicly. The existence of a recovered-craft program is addressed in david-grusch-2023-us-possesses-uaps. UPDATE (2026-12-03): His yes answer affirms that the U.S. possesses recovered non-human craft. AARO's Historical Record Report Vol. I found no empirical evidence of any recovered extraterrestrial craft; see also david-grusch-2023-us-possesses-uaps, rated the same way.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -565,6 +565,17 @@
    "source_date": "2024-11-14",
    "excerpt": "all 174 cases have been finalized as resolved to prosaic objects including balloons, birds, UAS, satellites, and aircraft",
    "notes": "Covers the resolution backlog, not the existence of a retrieval program; the direct denial is the June 2023 DoD statement."
+  },
+  {
+   "claim_id": "david-grusch-2023-forty-witnesses-us-possession",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "",
+   "added_at": "2026-12-03T00:00:00Z"
   }
  ],
  "gaps": [

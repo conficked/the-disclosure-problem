@@ -1184,6 +1184,61 @@
    "source_date": "2023-07-26",
    "excerpt": "Tim Burchett calls the Pentagon 'a bunch of war pimps' amid House UFO hearing",
    "notes": "Headline only (article body is paywalled); supports the speaker attribution, not the claim."
+  },
+  {
+   "claim_id": "luis-elizondo-2025-atomic-sites",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "The Administrator for Nuclear Security and Chairman of the Nuclear Regulatory Commission categorized all of these incidents as UAS.",
+   "notes": "AARO received 18 reports of incidents near U.S. nuclear infrastructure, weapons and launch sites in the period; all were categorized as drones.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-gallaudet-2025-underwater-tracking",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "708 occurred in the air domain, 49 occurred in the space domain, and none occurred in the maritime or transmedium domains",
+   "notes": "Covers reports received May 2023 to June 2024; it does not address the earlier tracking he describes.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 29",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO interviewed five former USAF members who served in and around U.S. intercontinental ballistic missile (ICBM) silos at Malmstrom, Ellsworth, Vandenberg, and Minot USAF bases between 1966 and 1977.",
+   "notes": "AARO says it is researching related U.S. and adversarial activity and will report unresolved allegations in Volume II.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-jacobs-2025-big-sur-beam",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 29",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "one interviewee and a USAF videographer claimed to have observed and recorded a UAP destroying an ICBM loaded with a “dummy” warhead, mid-flight.",
+   "notes": "AARO lists this among allegations still under research, including U.S. programs that tested defensive ballistic missile capabilities; results are due in Volume II.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-nuclear-weapons-activated",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 29",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO interviewed five former USAF members who served in and around U.S. intercontinental ballistic missile (ICBM) silos at Malmstrom, Ellsworth, Vandenberg, and Minot USAF bases between 1966 and 1977.",
+   "notes": "AARO says it is researching related U.S. and adversarial activity and will report unresolved allegations in Volume II.",
+   "added_at": "2026-12-03T00:00:00Z"
   }
  ],
  "gaps": [

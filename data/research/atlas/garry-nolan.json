@@ -1,0 +1,104 @@
+{
+ "person_id": "garry-nolan",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Fox News: Aliens have been on Earth long time (Nolan, May 27, 2023)",
+   "url": "https://www.foxnews.com/us/aliens-have-been-earth-long-time-stanford-professor.amp"
+  },
+  {
+   "title": "The Debrief: Garry Nolan profile (May 22, 2023)",
+   "url": "https://thedebrief.org/garry-nolan-a-stanford-professors-quest-to-resolve-unidentified-anomalous-phenomena/"
+  },
+  {
+   "title": "Stanford Magazine: First Contact (Nolan interview, May 2023)",
+   "url": "https://stanfordmag.org/contents/first-contact"
+  },
+  {
+   "title": "arXiv 2502.06794: The New Science of Unidentified Aerospace-Undersea Phenomena (Nolan is co-author)",
+   "url": "https://arxiv.org/abs/2502.06794"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "garry-nolan-2023-aliens-on-earth-long-time",
+   "person_id": "garry-nolan",
+   "claim_date": "2023-05-27",
+   "venue": "interview",
+   "venue_detail": "Remarks reported in a Fox News article dated May 27, 2023; the setting is not stated in the fetched text",
+   "quote_text": "Aliens have been on Earth for a long time and are still here.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/us/aliens-have-been-earth-long-time-stanford-professor.amp",
+   "primary_source_title": "Fox News: 'Aliens have been on Earth long time: Stanford Professor' (May 27, 2023)",
+   "claim_type": "nhi_craft",
+   "verification_status": "unverified",
+   "verification_notes": "A factual assertion with no public evidence offered. AARO's historical review found no verifiable evidence of extraterrestrial beings or craft.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2023-reverse-engineering-experiences",
+   "person_id": "garry-nolan",
+   "claim_date": "2023-05-27",
+   "venue": "interview",
+   "venue_detail": "Remarks reported in a Fox News article dated May 27, 2023; the setting is not stated in the fetched text",
+   "quote_text": "my experiences with people who have worked or working on reverse engineering programs of downed crafts.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/us/aliens-have-been-earth-long-time-stanford-professor.amp",
+   "primary_source_title": "Fox News: 'Aliens have been on Earth long time: Stanford Professor' (May 27, 2023)",
+   "claim_type": "reverse_engineering,first_hand_witness",
+   "verification_status": "unverified",
+   "verification_notes": "The people are unnamed, so the account cannot be checked. AARO's historical review says no extraterrestrial craft or bodies were ever collected; that is context, since Nolan does not say the craft were extraterrestrial in this sentence.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2023-people-know-hidden",
+   "person_id": "garry-nolan",
+   "claim_date": "2023-05-22",
+   "venue": "interview",
+   "venue_detail": "Undated interview quoted in The Debrief article published May 22, 2023",
+   "quote_text": "people know that something is being hidden.",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/uap/garry-nolan-a-stanford-professors-quest-to-resolve-unidentified-anomalous-phenomena",
+   "primary_source_title": "The Debrief: 'Garry Nolan: A Stanford Professor's Quest to Resolve Unidentified Anomalous Phenomena' (May 22, 2023)",
+   "claim_type": "government_coverup",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The statement does not say what is hidden, by whom, or from whom, so no public record can test it. It is an assertion about general public knowledge.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "garry-nolan-2023-aliens-on-earth-long-time",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (2024), govinfo PDF",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945",
+   "notes": "AARO's Vol. I (p. 35-36) states that no UAP effort has uncovered verifiable information about the recovery or existence of extraterrestrial beings or crafts. Context only: the claim concerns a present-day presence.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2023-reverse-engineering-experiences",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (2024), govinfo PDF",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "It is critical to note that no extraterrestrial craft or bodies were ever collected",
+   "notes": "AARO's Vol. I (p. 35) on the KONA BLUE proposal. This sentence is the official finding that conflicts with the premise of reverse-engineering downed craft.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "WebFetch returns model-summarized text, so direct quotes from news pages could not be checked character-for-character. Those claims are recorded as paraphrase. Only text from the AARO and ODNI PDFs (extracted with pdftotext) is exact.",
+  "ScienceDirect (Progress in Aerospace Sciences) returned HTTP 403. aaro.mil returned HTTP 403. Yahoo (NYT syndication) returned HTTP 403. Popular Mechanics refused the fetch. Per the brief, these sites were not retried.",
+  "The 2022 Progress in Aerospace Sciences paper (Nolan, Vallee, Jiang, Lemke) could not be read: ScienceDirect returned 403. Only search summaries were available, so none of its findings are cited.",
+  "The 2021 Vice interview about roughly 10 to 12 metal fragments was not fetched. Only search summaries were available, so the fragment claims are not included.",
+  "The Debrief article and Stanford Magazine article were fetched but contain no statement about the Council Bluffs sample. No claim about that sample is recorded.",
+  "The arXiv review (co-authored by Nolan) was fetched; its abstract contains no assertion by Nolan specific to UAP materials, so it is not cited as a claim source."
+ ]
+}

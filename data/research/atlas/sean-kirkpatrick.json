@@ -51,8 +51,8 @@
    "primary_source_url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf",
    "primary_source_title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
    "claim_type": "nhi_craft",
-   "verification_status": "unverified",
-   "verification_notes": "This is AARO's own assessment of its research, and no public record independent of AARO tests it. The same office later reached a similar conclusion in its 2024 Historical Record Report briefing, but that is still an AARO finding.",
+   "verification_status": "corroborated",
+   "verification_notes": "This is AARO's own assessment of its research, and no public record independent of AARO tests it. The same office later reached a similar conclusion in its 2024 Historical Record Report briefing, but that is still an AARO finding. UPDATE (2026-12-03): NASA's independent study team found no conclusive evidence of an extraterrestrial origin for UAP in the peer-reviewed literature, which supports the core of his statement. His wider point about objects that defy physics rests on AARO's own case work.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -174,6 +174,28 @@
    "source_date": "2021-06-25",
    "excerpt": "Some UAP may be technologies deployed by China, Russia,",
    "notes": "ODNI lists foreign adversary systems as one of five possible categories. It says it could not confirm that any collected report was one. Context only.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-no-credible-evidence",
+   "relationship": "supports",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 24",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "To date, in the peer-reviewed scientific literature, there is no conclusive evidence suggesting an extraterrestrial origin for UAP.",
+   "notes": "NASA's study team was independent of AARO.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-650-cases",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "bring the total UAP reports catalogued to date to 510.",
+   "notes": "As of August 30, 2022. The FY2024 report gives 1,652 in total as of October 24, 2024, so 650 in April 2023 fits the trend.",
    "added_at": "2026-12-03T00:00:00Z"
   }
  ],

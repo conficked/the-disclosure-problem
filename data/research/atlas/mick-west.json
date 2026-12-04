@@ -21,6 +21,14 @@
   {
    "title": "Skeptic magazine listing page (fetch did not return the Navy video article)",
    "url": "https://skeptic.com/?p=42784"
+  },
+  {
+   "title": "Metabunk: \"GO FAST\" Footage from Tom DeLonge's To The Stars Academy. Bird? Balloon?",
+   "url": "https://www.metabunk.org/threads/go-fast-footage-from-tom-delonges-to-the-stars-academy-bird-balloon.9569/"
+  },
+  {
+   "title": "Mick West on Substack",
+   "url": "https://mickwest.substack.com/"
   }
  ],
  "claims": [
@@ -39,9 +47,145 @@
    "verification_notes": "West says the claim that advanced objects routinely fly over military bases or enter restricted airspace is not supported by the data. The ODNI and AARO reports he cites were not compared against his statement, so this is untested here.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2018-gofast-13000-feet",
+   "person_id": "mick-west",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Metabunk forum, Go Fast thread, opening post by West (the site's founder), March 9, 2018",
+   "quote_text": "So assuming those numbers are more or less accurate then it's an object that's around 13,000 feet ((25000 feet) - (1.95 nautical miles)) in altitude, viewed from a jet at 25,000 feet.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.metabunk.org/threads/go-fast-footage-from-tom-delonges-to-the-stars-academy-bird-balloon.9569/",
+   "primary_source_title": "Metabunk: \"GO FAST\" Footage from Tom DeLonge's To The Stars Academy. Bird? Balloon?",
+   "claim_type": "prosaic_explanation,sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "NASA's UAP Independent Study Team (2023) used the same on-screen range, angle and altitude figures and put the object at 13,000 feet.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2018-gofast-parallax",
+   "person_id": "mick-west",
+   "claim_date": "2018-03-09",
+   "venue": "article",
+   "venue_detail": "Metabunk forum, Go Fast thread, opening post by West (the site's founder), March 9, 2018",
+   "quote_text": "Hence the perceived motion of the object against the ocean surface, even if it were moving very slowly",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.metabunk.org/threads/go-fast-footage-from-tom-delonges-to-the-stars-academy-bird-balloon.9569/",
+   "primary_source_title": "Metabunk: \"GO FAST\" Footage from Tom DeLonge's To The Stars Academy. Bird? Balloon?",
+   "claim_type": "prosaic_explanation,sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "NASA's study team concluded the impression of rapid motion is at least partly due to the jet's speed and parallax, and estimated the object's own speed at about 40 mph, a typical wind speed at that altitude.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-2022-report-mostly-balloons",
+   "person_id": "mick-west",
+   "claim_date": "2023-01-12",
+   "venue": "article",
+   "venue_detail": "Mick West's Substack, 'The New UAP Report', January 12, 2023",
+   "quote_text": "We do know that all the accurately characterized objects turned out to be mundane objects, with the majority being balloons.",
+   "quote_type": "exact",
+   "primary_source_url": "https://mickwest.substack.com/p/the-new-uap-report",
+   "primary_source_title": "Mick West, The New UAP Report (Substack)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI's 2022 annual report initially characterized 195 of 366 new reports: 163 as balloons or balloon-like, 26 as drones and 6 as clutter. ODNI adds that initial characterization does not mean positively resolved.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2026-reports-confirm-no-alien-craft",
+   "person_id": "mick-west",
+   "claim_date": "2026-02-20",
+   "venue": "article",
+   "venue_detail": "Mick West's Substack, 'Disclosure Again? Why I'm Not Holding My Breath', February 20, 2026",
+   "quote_text": "Its reports to date have not confirmed alien craft or reverse-engineering programs.",
+   "quote_type": "exact",
+   "primary_source_url": "https://mickwest.substack.com/p/disclosure-again-why-im-not-holding",
+   "primary_source_title": "Mick West, Disclosure Again? (Substack)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "corroborated",
+   "verification_notes": "AARO's Historical Record Report Vol. I found no empirical evidence of any recovered extraterrestrial craft and no verifiable reverse-engineering program.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2022-brazil-flap-starlink",
+   "person_id": "mick-west",
+   "claim_date": "2022-11-10",
+   "venue": "article",
+   "venue_detail": "Mick West's Substack, on Brazilian pilot and webcam UFO reports, November 10, 2022",
+   "quote_text": "It's 100% Starlink.",
+   "quote_type": "exact",
+   "primary_source_url": "https://mickwest.substack.com/p/brazil-ufo-flap-solved-starlink-again",
+   "primary_source_title": "Mick West, Brazil UFO Flap Solved - Starlink Again (Substack)",
+   "claim_type": "prosaic_explanation",
+   "verification_status": "unverified",
+   "verification_notes": "West matched the webcam lights to Starlink satellite positions himself, with another analyst. No Brazilian authority has published a finding on these reports. AARO has resolved other cases as Starlink flaring, which shows the effect is real but does not settle this one.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "mick-west-2018-gofast-13000-feet",
+   "relationship": "supports",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 27",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "Using items 1, 3, and 4, plus a bit of trigonometry, we calculate that the object is at an altitude of 13,000 feet",
+   "notes": "",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2018-gofast-parallax",
+   "relationship": "supports",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 27",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "we may conclude that the impression of rapid motion is at least partly due to the high velocity of the sensor, coupled with the parallax effect.",
+   "notes": "",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-2022-report-mostly-balloons",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "163 characterized as balloon or balloon-like entities",
+   "notes": "Of 366 newly identified reports; 26 were characterized as UAS and 6 as clutter, and 171 remained uncharacterized.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2026-reports-confirm-no-alien-craft",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2022-brazil-flap-starlink",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Correlations of Starlink Satellite Flaring with UAP Observations (2024)",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AARO_Satellite_Flaring_Paper_508_FINAL_04222025.pdf",
+   "source_date": "2024-12",
+   "excerpt": "This paper discusses specular and diffuse reflection of sunlight from man-made satellites and how these effects can be interpreted as unidentified anomalous phenomena (UAP).",
+   "notes": "AARO's paper shows the effect is real and a known source of UAP reports; it does not address the Brazil sightings.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
  "gaps": [
   "The full sentence containing 'is not backed up by the data' could not be retrieved verbatim, because the fetch tool limits quoted text. quote_text is the exact closing phrase only.",
   "No Mick West GoFast or Gimbal conclusion was retrieved from a non-forum primary source. Metabunk is a forum (brief says skip forum-only sources), so the Metabunk opening post of 13 Mar 2022 and the GoFast thread were not used as claims. The Gimbal glare argument appears there but is not usable under these rules.",

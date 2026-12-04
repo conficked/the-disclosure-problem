@@ -104,6 +104,17 @@
    "excerpt": "Pub. L. 117–81, div. A, title XVI, § 1683, Dec. 27, 2021, 135 Stat. 2118.",
    "notes": "Shows the enacted section that directed a UAP office. The codified text does not use the name Airborne Object Identification and Management Synchronization Group. Excerpt is from a WebFetch extraction of the Cornell LII page, not a byte-level copy; the statute was not read on govinfo.gov.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-dod-restarted-org-2017",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 23",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "the selected private sector organization conducted UFO research with the support of the DIA program manager.",
+   "notes": "AARO dates the program (AAWSAP, also called AATIP) to 2009-2012 and says UFO research was not in the contract's statement of work.",
+   "added_at": "2026-12-03T00:00:00Z"
   }
  ],
  "gaps": [

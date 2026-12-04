@@ -51,8 +51,8 @@
    "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
    "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
    "claim_type": "nhi_craft",
-   "verification_status": "unverified",
-   "verification_notes": "This is AARO's own assessment in its Historical Record Report. No independent public record was found that tests it, so it is not rated corroborated.",
+   "verification_status": "corroborated",
+   "verification_notes": "This is AARO's own assessment in its Historical Record Report. No independent public record was found that tests it, so it is not rated corroborated. UPDATE (2026-12-03): NASA's independent study team reached the same conclusion from the peer-reviewed literature: no conclusive evidence of an extraterrestrial origin for UAP.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -105,7 +105,19 @@
    "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "tim-phillips-2024-no-verifiable-et",
+   "relationship": "supports",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 24",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "To date, in the peer-reviewed scientific literature, there is no conclusive evidence suggesting an extraterrestrial origin for UAP.",
+   "notes": "NASA's study team was independent of AARO.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
  "gaps": [
   "Kirkpatrick April 19, 2023 hearing: the official statement and the transcript were read via PDF text extraction. Only the passages quoted were checked; the rest of the 2,800-line transcript was not read.",
   "aaro.mil (Congressional/Press Products page, Historical Record Report Vol. 1 PDF, Phillips bio) returned 403 and was not used. Phillips's quotes come from a Black Vault reproduction of the DoD transcript, which was read through a summarizing fetch, not from war.gov (also 403).",

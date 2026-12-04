@@ -89,7 +89,19 @@
    "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "anna-paulina-luna-2025-eglin-cover-up",
+   "relationship": "contextual",
+   "source_kind": "case_resolution",
+   "source_title": "AARO, Eglin UAP Case Resolution (Oct 14, 2023)",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+   "source_date": "2023-10-14",
+   "excerpt": "AARO assesses the reported UAP very likely was an ordinary object and was not exhibiting anomalous or exceptional characteristics or flight behaviors.",
+   "notes": "AARO resolved a January 26, 2023 Eglin range report as very likely a lighter-than-air object. It is not clear this is the incident Luna's whistleblowers described.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
  "gaps": [
   "AARO's Eglin case resolution (aaro.mil PDF, listed in official_findings.txt) returned HTTP 403 to WebFetch; not retried, so the Eglin claim has no official check.",
   "The oversight.house.gov opening-statement release and the Nov. 13, 2024 GO12 hearing transcript (docs.house.gov) were not fetched.",

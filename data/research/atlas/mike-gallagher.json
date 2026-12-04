@@ -17,6 +17,10 @@
   {
    "title": "Public Law 117-263, FY2023 National Defense Authorization Act, table of contents (congress.gov)",
    "url": "https://www.congress.gov/117/plaws/publ263/PLAW-117publ263.htm"
+  },
+  {
+   "title": "The War Zone on the Gallagher amendment",
+   "url": "https://www.twz.com/ufo-whistleblowers-would-get-protection-under-new-amendment"
   }
  ],
  "claims": [
@@ -51,9 +55,64 @@
    "verification_notes": "Gallagher framed this as a report he was relaying and said he was not commenting on its accuracy. The DoD witness said the Malmstrom data was not in the UAP Task Force holdings, which is official silence and not corroboration.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-wilson-memo",
+   "person_id": "mike-gallagher",
+   "claim_date": "2022-05-17",
+   "venue": "hearing_qa",
+   "venue_detail": "House Intelligence subcommittee hearing on UAP, May 17, 2022, questioning",
+   "quote_text": "in which a former head of DIA claims to have had a conversation with a Dr. Eric Wilson and claims to have sort of been made aware of certain contractors or DOD programs that he tried to get full access to and was denied access to",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "primary_source_title": "House Intelligence subcommittee hearing transcript, May 17, 2022",
+   "claim_type": "second_hand,legacy_program,government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Gallagher said he was not commenting on the document's veracity. Neither witness knew of it. The memo's provenance has not been established by any official source, and AARO's Historical Record Report Vol. I does not address it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-future-humans-bend-space-time",
+   "person_id": "mike-gallagher",
+   "claim_date": "2022-05-18",
+   "venue": "interview",
+   "venue_detail": "The Pat McAfee Show, the day after the May 2022 hearing, as quoted by The War Zone",
+   "quote_text": "So go from our point in history, forward 200 years, and whoever’s left, at that point, if we can avoid nuking ourselves, is gonna say, ‘Wait, you guys can’t bend space and time? We figured that out like 50, 100 years ago.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.twz.com/ufo-whistleblowers-would-get-protection-under-new-amendment",
+   "primary_source_title": "The War Zone: UFO Whistleblowers Would Get Protection Under New Amendment",
+   "claim_type": "nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Offered as speculation that UAP could be future human technology; no observation or record could test it.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 29",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO interviewed five former USAF members who served in and around U.S. intercontinental ballistic missile (ICBM) silos at Malmstrom, Ellsworth, Vandenberg, and Minot USAF bases between 1966 and 1977.",
+   "notes": "AARO says it is researching U.S. and adversarial activity related to these events and will report unresolved allegations in Volume II.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-aatip-more-recent-projects",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 23",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "the selected private sector organization conducted UFO research with the support of the DIA program manager.",
+   "notes": "AARO dates the program (AAWSAP, also called AATIP) to 2009-2012 and says UFO research was not in the contract's statement of work.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
  "gaps": [
   "The enacted text of Sec. 1673 of Pub. L. 117-263 could not be read: the congress.gov page was truncated before Title XVI in every fetch, so whether the enacted section contains the nondisclosure override in the 2022 amendment is unconfirmed.",
   "The enacted title ('anomalous') differs from the amendment's title ('aerial'); this was not resolved.",

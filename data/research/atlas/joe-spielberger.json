@@ -6,6 +6,14 @@
     {
       "title": "Hearing transcript Sept 9 2025",
       "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    },
+    {
+      "title": "DefenseScoop: Military whistleblowers share new evidence of alleged UAP at transparency hearing (September 9, 2025)",
+      "url": "https://defensescoop.com/2025/09/09/military-whistleblowers-share-new-evidence-alleged-uap-ufo-hearing/"
+    },
+    {
+      "title": "PBS NewsHour / AP: Trump fires more than a dozen independent inspectors general at government agencies (January 25, 2025)",
+      "url": "https://www.pbs.org/newshour/politics/trump-fires-more-than-a-dozen-independent-inspectors-general-at-government-agencies"
     }
   ],
   "claims": [
@@ -24,10 +32,60 @@
       "related_record_ids": "",
       "person_id": "joe-spielberger",
       "ingested_at": "2026-11-22T18:42:39Z"
+    },
+    {
+      "claim_id": "joe-spielberger-2025-whistleblowers-risk-jobs",
+      "person_id": "joe-spielberger",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets hearing, September 9, 2025, opening statement (minority witness, POGO)",
+      "quote_text": "Whistleblowers risk losing their jobs, careers, livelihoods, and reputations.",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "House Oversight hearing transcript, September 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "retaliation",
+      "verification_status": "unverified",
+      "verification_notes": "A general statement about the risks of whistleblowing, not a specific case. Public records could show reprisals in particular cases but do not test this general claim about UAP whistleblowers.",
+      "related_record_ids": "",
+      "ingested_at": "2026-12-03T00:00:00Z"
+    },
+    {
+      "claim_id": "joe-spielberger-2025-mass-ig-firings",
+      "person_id": "joe-spielberger",
+      "claim_date": "2025-09-09",
+      "venue": "congressional_testimony",
+      "venue_detail": "House Oversight hearing, September 9, 2025, answer to a committee question on retaliation (minority witness, POGO)",
+      "quote_text": "We have seen undermining of independent agency watchdogs, mass firings of inspectors general",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "primary_source_title": "House Oversight hearing transcript, September 9, 2025 (CHRG-119hhrg61718)",
+      "claim_type": "retaliation",
+      "verification_status": "corroborated",
+      "verification_notes": "Independent AP reporting confirms that about 17 inspectors general were fired on January 24, 2025. The statement that this was a mass firing is supported; the broader characterization of undermining watchdogs is his judgment.",
+      "related_record_ids": "",
+      "ingested_at": "2026-12-03T00:00:00Z"
     }
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "claim_id": "joe-spielberger-2025-mass-ig-firings",
+      "relationship": "supports",
+      "source_kind": "news",
+      "source_title": "PBS NewsHour / AP: Trump fires more than a dozen independent inspectors general at government agencies (January 25, 2025)",
+      "source_url": "https://www.pbs.org/newshour/politics/trump-fires-more-than-a-dozen-independent-inspectors-general-at-government-agencies",
+      "source_date": "2025-01-25",
+      "excerpt": "The Trump administration has fired about 17 independent inspectors general at government agencies",
+      "notes": "AP wire story. Independent of Spielberger. No primary notice from the government was fetched; the firing count is 'about 17' in this source. The dismissals began on a Friday night and were effective immediately (same page)."
+    }
+  ],
   "gaps": [
-    "Spielberger statement not mined in detail (lines ~857+ of transcript)."
+    "Spielberger statement not mined in detail (lines ~857+ of transcript).",
+    "The written statement (oversight.house.gov Spielberger-Written-Testimony.pdf) returned binary PDF content from WebFetch and could not be read. No claim quotes the written statement. Its reported points (national security whistleblowers face more obstacles; no independent enforcement mechanism) are unconfirmed and not used.",
+    "The govinfo PDF (CHRG-119hhrg61718.pdf) was also unreadable. The quotes from the opening statement and the Q&A come from a WebFetch extraction of the govinfo HTML page, not a verbatim character check. Quotes should be re-checked against the PDF or the official HTML before publication.",
+    "The opening statement and the Q&A do not discuss UAP specifically in the extracted text. Only the mass IG firings claim is tied to a public fact; the rest are general whistleblower positions.",
+    "POGO's website (pogo.org/testimonies/pogo-to-congress-whistleblowers-protect-national-security) returned HTTP 403. Per the brief, that site was not retried. No POGO article written by Spielberger on UAP whistleblower protections was found.",
+    "The DefenseScoop pre-hearing interview quote ('restart serious bipartisan conversations') was not used because the surrounding sentence could only be read in a split extraction.",
+    "H.R. 5060 (UAP Whistleblower Protection Act) is a bill, not a claim by Spielberger, and was not used as evidence. No POGO statement on H.R. 5060 or its classified-information provisions was found.",
+    "The mikersays.github.io wiki and the anomalyarchives.org page were not used because they are not acceptable sources under the brief."
   ]
 }

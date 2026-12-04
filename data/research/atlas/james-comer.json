@@ -1,0 +1,79 @@
+{
+ "person_id": "james-comer",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "ABC News (ABC7): House Oversight plans UFO hearing after unconfirmed claims of crashed alien spacecraft (June 2023)",
+   "url": "https://abc7.com/ufo-crash-uap-ufos-house-oversight-committee/13359419/"
+  },
+  {
+   "title": "House Oversight press release: Chairman Comer Taps Luna to Lead Task Force on Declassification and Transparency (Feb 11, 2025)",
+   "url": "https://oversight.house.gov/release/chairman-comer-taps-luna-to-lead-task-force-on-declassification-and-transparency/"
+  },
+  {
+   "title": "House Oversight: Letter to DoW Secretary Hegseth on UAPs (landing page)",
+   "url": "https://oversight.house.gov/letter/letter-to-dow-secretary-hegseth-on-uaps/"
+  },
+  {
+   "title": "UAP Request Letter FINAL, Mar 31, 2026 (signed by Rep. Anna Paulina Luna)",
+   "url": "https://oversight.house.gov/wp-content/uploads/2026/03/UAP-Request-Letter-FINAL.pdf"
+  },
+  {
+   "title": "House Oversight press release: Hearing Wrap Up, Government Must Be More Transparent About UAPs (Sept 2025)",
+   "url": "https://oversight.house.gov/release/hearing-wrap-up-government-must-be-more-transparent-about-uaps/"
+  },
+  {
+   "title": "House Oversight subcommittee hearing transcript, July 26, 2023 (CHRG-118hhrg53022, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm"
+  },
+  {
+   "title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+  },
+  {
+   "title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "james-comer-2023-hearing-planned",
+   "person_id": "james-comer",
+   "claim_date": "2023-06-06",
+   "venue": "interview",
+   "venue_detail": "Comer answering a NewsNation reporter's question about Grusch's claims (quoted by ABC News, June 2023)",
+   "quote_text": "We plan on having a hearing.",
+   "quote_type": "exact",
+   "primary_source_url": "https://abc7.com/ufo-crash-uap-ufos-house-oversight-committee/13359419/",
+   "primary_source_title": "ABC News (ABC7): House Oversight plans UFO hearing after unconfirmed claims of crashed alien spacecraft (June 2023)",
+   "claim_type": "government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "The House Oversight subcommittee hearing on UAPs was held on July 26, 2023, which corroborates the announced hearing. It does not show what else Comer intended beyond that hearing.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "james-comer-2023-hearing-planned",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight subcommittee hearing, July 26, 2023 (CHRG-118hhrg53022)",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+   "source_date": "2023-07-26",
+   "excerpt": "Hearing held on July 26, 2023",
+   "notes": "Hearing record table of contents. The hearing is confirmed; Comer's remark itself is not in this transcript.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Comer's own UAP statements are sparse in the public record. He spoke only briefly at the July 26, 2023 hearing (yielded time to Burchett; no UAP claim). He made no UAP remarks at the Nov 13, 2024 hearing (a remark about him was made by another member), and did not speak at the Sept 9, 2025 hearing, which Rep. Anna Paulina Luna chaired.",
+  "The Sept 9, 2025 Eglin whistleblower passage that some search summaries attribute to Comer is in fact Luna's opening statement. Not attributed to Comer.",
+  "The March 31, 2026 UAP request letter to Secretary Hegseth is signed by Rep. Anna Paulina Luna, Task Force chairwoman, not Comer. Not attributed to Comer.",
+  "The Comer quote 'I've heard about it, I don't know anything about it' was reported by ABC; only the 'We plan on having a hearing.' sentence was used as an exact quote. ABC places the remark on a Tuesday before its June 7 spokesperson statement; claim_date 2023-06-06 follows that reading and is unconfirmed.",
+  "No Comer statement on the PURSUE file release (May 2026) or the July 2026 NDA directive was found.",
+  "No Comer interview on UAP (Fox, Newsmax, NewsNation) was located beyond the June 2023 NewsNation exchange reported by ABC.",
+  "The Nov 2026 UAP hearing claim already in the record (hearings-2026-comer-november-hearing) was not repeated.",
+  "The Feb 2025 letters from Comer and Luna requesting UAP records from Rubio, Hegseth and Ratcliffe were described in secondary coverage but not fetched; a request letter is not a factual claim anyway."
+ ]
+}

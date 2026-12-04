@@ -1,0 +1,162 @@
+{
+ "person_id": "robert-salas",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. I (govinfo, PDF)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "Wikipedia, 'Malmstrom UFO incident'",
+   "url": "https://en.wikipedia.org/wiki/Malmstrom_UFO_incident"
+  },
+  {
+   "title": "Skeptical Inquirer (Winter 1993), George, 'The Big Sur UFO' (PDF)",
+   "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1993/01/22165151/p77.pdf"
+  },
+  {
+   "title": "341st Strategic Missile Wing History, 1 Jan - 31 Mar 1967 (Air Force FOIA release, 2001, hosted by The Black Vault)",
+   "url": "https://documents.theblackvault.com/documents/ufos/malmstromufo.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "robert-salas-2010-not-from-earth",
+   "person_id": "robert-salas",
+   "claim_date": "2010-09-23",
+   "venue": "interview",
+   "venue_detail": "Fox News interview ahead of the Sept. 27, 2010 National Press Club event",
+   "quote_text": "There's a strong interest [in our missiles] by these objects, wherever they come from. I personally think they're not from planet Earth.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html",
+   "primary_source_title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "claim_type": "nhi_craft",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "This is Salas's opinion about the objects' origin. No public record can test whether the objects are from Earth.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-2010-air-force-lying",
+   "person_id": "robert-salas",
+   "claim_date": "2010-09-23",
+   "venue": "interview",
+   "venue_detail": "Fox News interview ahead of the Sept. 27, 2010 National Press Club event",
+   "quote_text": "The U.S. Air Force is lying about the national security implications of unidentified aerial objects at nuclear bases and we can prove it",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html",
+   "primary_source_title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Salas asserts the Air Force is lying and offers no evidence in the article. AARO's Historical Record Report Vol. I reports interviews with former ICBM personnel and found no UAP nondisclosure agreements, which does not test this statement.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-object-hovered-over-site",
+   "person_id": "robert-salas",
+   "claim_date": "2010-09-23",
+   "venue": "interview",
+   "venue_detail": "Fox News interview ahead of the Sept. 27, 2010 National Press Club event; describes March 16, 1967 at Malmstrom AFB",
+   "quote_text": "I was on duty when an object came over and hovered directly over the site,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html",
+   "primary_source_title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "claim_type": "first_hand_witness,location,date_specific",
+   "verification_status": "contradicted",
+   "verification_notes": "Salas ties this to March 16, 1967 at Malmstrom, the date of the Echo Flight shutdown. The wing's own history of the investigation says rumors of UFOs around Echo Flight during the fault were disproven, and a mobile strike team in the field that morning reported no sightings.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-missiles-shut-down",
+   "person_id": "robert-salas",
+   "claim_date": "2010-09-23",
+   "venue": "interview",
+   "venue_detail": "Fox News interview ahead of the Sept. 27, 2010 National Press Club event; describes March 16, 1967 at Malmstrom AFB",
+   "quote_text": "The missiles shut down, 10 Minuteman missiles.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html",
+   "primary_source_title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "claim_type": "first_hand_witness,date_specific",
+   "verification_status": "corroborated",
+   "verification_notes": "The 341st Strategic Missile Wing history records that all ten launch facilities of Echo Flight lost strategic alert with No-Go indications at 0845 on 16 March 1967. It confirms the shutdown, not its cause.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-second-site-week-later",
+   "person_id": "robert-salas",
+   "claim_date": "2010-09-23",
+   "venue": "interview",
+   "venue_detail": "Fox News interview ahead of the Sept. 27, 2010 National Press Club event",
+   "quote_text": "And the same thing happened at another site a week later,",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html",
+   "primary_source_title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "claim_type": "date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "Salas says a second site failed a week later. No public record found confirms a second Malmstrom flight shutting down in late March 1967. AARO reports ICBM launch control outages from other interviewees without naming dates or sites.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "robert-salas-1967-object-hovered-over-site",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "341st Strategic Missile Wing History, 1 Jan - 31 Mar 1967 (Air Force FOIA release, 2001, hosted by The Black Vault)",
+   "source_url": "https://documents.theblackvault.com/documents/ufos/malmstromufo.pdf",
+   "source_date": "1967",
+   "excerpt": "Rumors of Unidentified Flying Objects (UFO) around the area of Echo Flight during the time of fault were disproven. A Mobile Strike Team, which had checked all November Flight's LFs on the morning of 16 March 67, were questioned and stated that no unusual activity or sightings were observed.",
+   "notes": "Transcribed from the scanned page (PDF p. 14); the OCR text layer is garbled. The history cites the Engineering Investigation Team's report of 23 Mar 67.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-missiles-shut-down",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "341st Strategic Missile Wing History, 1 Jan - 31 Mar 1967 (Air Force FOIA release, 2001, hosted by The Black Vault)",
+   "source_url": "https://documents.theblackvault.com/documents/ufos/malmstromufo.pdf",
+   "source_date": "1967",
+   "excerpt": "On 16 March 1967 at 0845, all sites in Echo (E) Flight, Malmstrom AFB, shutdown with No-Go indication of Channels 9 and 12 on Voice Reporting Signal Assemble (VRSA). All LF's in E Flight lost strategic alert nearly simultaneously.",
+   "notes": "Transcribed from the scanned page (PDF p. 7). The same page says all 10 sites were returned to strategic alert without equipment replacement.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-second-site-week-later",
+   "relationship": "contextual",
+   "source_kind": "case_resolution",
+   "source_title": "AARO Historical Record Report Vol. I, Section V (PDF p. 30)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Specifically, they said the ICBM launch control facilities went offline or experienced total power failure.",
+   "notes": "Describes other former USAF interviewees' claims about 1966-1977 ICBM outages. Does not name Malmstrom or a date for a second site.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-2010-air-force-lying",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I, Section V (PDF p. 30)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO investigated and reached conclusions on the majority of the claims made in these narratives.",
+   "notes": "Context only. AARO reports resolving most silo-related claims, and separately reports no UAP NDAs discovered.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "National Press Club event of Sept. 27, 2010: no transcript, prepared remarks or Salas statement from the event found. Search results only gave secondary descriptions.",
+  "Faded Giant (2005) and his later books: text not accessed; search snippets only.",
+  "Salas's 2023 AARO testimony: only secondary reports found (podcast listings, search summaries). No AARO transcript retrieved.",
+  "Washington Times 2021 article (m.washingtontimes.com): HTTP 403, not retrieved.",
+  "Official records on whether a second Malmstrom flight (Oscar or other) failed around March 23-25, 1967: none found.",
+  "Existing claim robert-salas-2025-malmstrom-20-missiles was not repeated. Claim robert-salas-1967-missiles-shut-down concerns the 10 missiles of Echo Flight and is adjacent to it."
+ ]
+}

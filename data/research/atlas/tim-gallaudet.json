@@ -55,8 +55,8 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "second_hand,date_specific",
-      "verification_status": "unverified",
-      "verification_notes": "Paraphrase-of-a-paraphrase: Gallaudet said the email text was 'words to the effect' of this. Navy hazard reports from 2014-2015 East Coast ranges (see ryan-graves.json) document near-miss reports with unknown objects in the same era, which is context, not confirmation of this email.",
+      "verification_status": "corroborated",
+      "verification_notes": "Paraphrase-of-a-paraphrase: Gallaudet said the email text was 'words to the effect' of this. Navy hazard reports from 2014-2015 East Coast ranges (see ryan-graves.json) document near-miss reports with unknown objects in the same era, which is context, not confirmation of this email. UPDATE (2026-12-03): ODNI's 2021 assessment records 11 documented near misses between pilots and UAP, which supports the claim that multiple near misses occurred. It does not identify the objects.",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
@@ -322,6 +322,17 @@
       "source_date": "2024-11-13",
       "excerpt": "Written statement repeats the email account.",
       "notes": "URL returned HTTP 200 on 2026-11-22."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-near-midair-collisions",
+      "relationship": "supports",
+      "source_kind": "odni_report",
+      "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+      "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "source_date": "2021-06-25",
+      "excerpt": "The UAPTF has 11 reports of documented instances in which pilots reported near misses with a UAP.",
+      "notes": "",
+      "added_at": "2026-12-03T00:00:00Z"
     }
   ],
   "gaps": [

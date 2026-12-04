@@ -1,0 +1,103 @@
+{
+ "person_id": "james-clapper",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "The Debrief: Ex-Intelligence Director, US Military Has a Lot More on UFOs (May 2021)",
+   "url": "https://thedebrief.org/ufos-officials-on-record-and-media-responses/"
+  },
+  {
+   "title": "IBTimes UK: Area 51 UFO Activity Confirmed By Former US Spy Chief James Clapper (May 6, 2026)",
+   "url": "https://www.ibtimes.co.uk/james-clapper-uap-activity-area-51-1795351"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. I (2024), govinfo PDF",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "PBS NewsHour: We may not know if aliens exist (June 25, 2021; not used, author is John Yang)",
+   "url": "https://www.pbs.org/newshour/show/we-may-not-know-if-aliens-exist-but-ufos-still-pose-a-national-security-risk"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "james-clapper-2021-not-more-transparent",
+   "person_id": "james-clapper",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "CNN remarks, reported by The Debrief in an article dated May 19, 2021; the exact broadcast date is not confirmed (the article says 'over the weekend')",
+   "quote_text": "I don't know why we haven't been more transparent about it in the past, and I'm part of that climate, I guess. In my former capacities I didn't insist on more transparency with respect to this issue.",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/the-intelligence-brief/ufos-officials-on-record-and-media-responses",
+   "primary_source_title": "The Debrief: 'Ex-Intelligence Director: US Military Has a Lot More on UFOs' (reporting on CNN remarks, May 2021)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "No public record tests Clapper's general statement about past transparency. The AARO record shows a related decision by Clapper in 2009, but it does not address transparency directly.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2021-report-filled-ambiguity",
+   "person_id": "james-clapper",
+   "claim_date": "2021-05-16",
+   "venue": "interview",
+   "venue_detail": "CNN remarks, reported by The Debrief in an article dated May 19, 2021; the exact broadcast date is not confirmed",
+   "quote_text": "I expect [the UAP Task Force] report will be filled with ambiguity as well, and people depending on their leanings will extract what they want out of this report.",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/the-intelligence-brief/ufos-officials-on-record-and-media-responses",
+   "primary_source_title": "The Debrief: 'Ex-Intelligence Director: US Military Has a Lot More on UFOs' (reporting on CNN remarks, May 2021)",
+   "claim_type": "sensor_data",
+   "verification_status": "corroborated",
+   "verification_notes": "The ODNI preliminary assessment, released June 25, 2021, describes the reporting as largely inconclusive and says most incidents remain unexplained. That supports the prediction of ambiguity.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "james-clapper-2021-not-more-transparent",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (2024), govinfo PDF",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Deputy Secretary Lynn declined to do so based on the recommendation of then-Under Secretary of Defense for Intelligence, James R. Clapper, Jr., that such a designation was not justified.",
+   "notes": "AARO's Vol. I (p. 23) on the 2009 request to make AAWSAP a Special Access Program. The memorandum itself is cited in AARO's footnotes but its text is not in the fetched report. Context only.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2021-report-filled-ambiguity",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "AVAILABLE REPORTING LARGELY INCONCLUSIVE",
+   "notes": "Section heading of the ODNI 2021 preliminary assessment. Supports the prediction that the UAP Task Force report would be ambiguous.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2021-report-filled-ambiguity",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "The others remain unexplained.",
+   "notes": "ODNI 2021 preliminary assessment, after the single identified incident (a deflating balloon). Supports the claim of ambiguity.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "WebFetch returns model-summarized text, so direct quotes from news pages could not be checked character-for-character. Those claims are recorded as paraphrase. Only text from the AARO and ODNI PDFs (extracted with pdftotext) is exact.",
+  "ScienceDirect (Progress in Aerospace Sciences) returned HTTP 403. aaro.mil returned HTTP 403. Yahoo (NYT syndication) returned HTTP 403. Popular Mechanics refused the fetch. Per the brief, these sites were not retried.",
+  "The 2025 film quotes (Area 51 remarks) are covered in The Age of Disclosure per the brief and are not repeated here. The IBTimes article about them quotes no Clapper words directly, so it is not used as a source for any claim.",
+  "AARO's Vol. I footnotes cite a 17 November 2009 memorandum from Clapper to the Deputy Secretary of Defense. The memorandum text is not in the fetched report, so no Clapper quote is taken from it.",
+  "The Miller Center oral history was checked only for its first 100,000 characters, where no mention of UFOs or UAP appears. The remainder was not read.",
+  "The PBS NewsHour segment (June 25, 2021) is by John Yang and quotes Rep. Andre Carson, not Clapper, so it is not used."
+ ]
+}

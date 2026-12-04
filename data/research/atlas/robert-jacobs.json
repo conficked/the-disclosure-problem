@@ -1,0 +1,82 @@
+{
+ "person_id": "robert-jacobs",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "Fox News, 'Aliens are monitoring our nukes, worry ex-Air Force officers' (Sept. 23, 2010)",
+   "url": "https://www.foxnews.com/tech/2010/09/23/aliens-monitoring-nukes-worry-ex-air-force-officers.html"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. I (govinfo, PDF)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "Wikipedia, 'Malmstrom UFO incident'",
+   "url": "https://en.wikipedia.org/wiki/Malmstrom_UFO_incident"
+  },
+  {
+   "title": "The Black Vault, 'UFO Case: Malmstrom AFB UFO/Missile Incident (March 16, 1967)'",
+   "url": "https://www.theblackvault.com/documentarchive/ufo-case-malmstrom-afb-ufomissile-incident-march-16-1967/"
+  },
+  {
+   "title": "AARO Vol. I (see above)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "UFOs & Nukes (ufohastings.com), 'Big Sur UFO film: government whistleblower reveals he watched it'",
+   "url": "https://ufohastings.com/articles/big-sur-ufo-film-government-whistleblower-reveals-he-watched-it"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "robert-jacobs-1989-not-1964-technology",
+   "person_id": "robert-jacobs",
+   "claim_date": "1989-01-01",
+   "venue": "article",
+   "venue_detail": "Jacobs, 'Deliberate Deception: The Big Sur UFO Filming,' MUFON UFO Journal No. 249 (January 1989), as quoted by Kingston A. George",
+   "quote_text": "This 'craft' was not anything of which our science and technology in 1964 was capable.",
+   "quote_type": "exact",
+   "primary_source_url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1993/01/22165151/p77.pdf",
+   "primary_source_title": "George, Kingston A., 'The Big Sur UFO': An Identified Flying Object, Skeptical Inquirer vol. 17 (Winter 1993)",
+   "claim_type": "nhi_craft,sensor_data",
+   "verification_status": "unverified",
+   "verification_notes": "Jacobs's 1989 MUFON article is not retrieved; this wording is taken from George's 1993 quotation of it. No independent record confirms the film or the craft. George, a project engineer on the 1964 test, disputes Jacobs's reading.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "robert-jacobs-1989-not-1964-technology",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Kingston A. George, 'The Big Sur UFO': An Identified Flying Object, Skeptical Inquirer (Winter 1993)",
+   "source_url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1993/01/22165151/p77.pdf",
+   "source_date": "1993-01-01",
+   "excerpt": "Nothing of the sort happened.",
+   "notes": "Project engineer's rebuttal to Jacobs's account of the warhead being bumped by a beam. Participant account, not an official record.",
+   "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-jacobs-1989-not-1964-technology",
+   "relationship": "contextual",
+   "source_kind": "case_resolution",
+   "source_title": "AARO Historical Record Report Vol. I, Section V (PDF p. 33)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO was able to correlate the general time and location with an antiballistic missile test, which could have been the genesis for this observation.",
+   "notes": "AARO could not recover the 1964 film and links the time and location to an antiballistic missile test. It does not address the craft's technology.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Jacobs's 1982 National Enquirer article and 1989 MUFON UFO Journal article (No. 249): not retrieved. Wording used is George's 1993 quotation of the MUFON piece.",
+  "Only one Jacobs statement could be quoted exactly. The MUFON conclusion 'What we photographed that September day in 1964 was a solid, three-dimensional, intelligently controlled flying device.' was skipped because the PDF text layer letter-spaces words ('W h a t we'), so an exact copy was not possible.",
+  "Jacobs's 2021 press conference: no source found confirming it.",
+  "Early-2000s Disclosure Project interview and CNN interview: mentioned in a secondary search summary; no transcript found.",
+  "Statements about Jacobs by others (House Oversight hearing of Sept. 2025 by a witness, Knapp; ACC and ufohastings pages) are relayed claims and were skipped.",
+  "The 1987 Mansmann letter is the Air Force major's statement, not Jacobs's, and was skipped.",
+  "Official Air Force or Vandenberg/1st Strategic Aerospace Division statement on the 1964 film: none found beyond the AARO report.",
+  "Existing claim robert-jacobs-2025-big-sur-beam was not repeated."
+ ]
+}

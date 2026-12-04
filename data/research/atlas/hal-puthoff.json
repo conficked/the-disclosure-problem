@@ -1,0 +1,47 @@
+{
+ "person_id": "hal-puthoff",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "The Debrief: Fast Movers and Transmedium Vehicles (Dec 2, 2020)",
+   "url": "https://thedebrief.org/fast-movers-and-transmedium-vehicles-the-pentagons-uap-task-force/"
+  },
+  {
+   "title": "IBTimes UK: US Recovered 4 Alien Species (May 16, 2026)",
+   "url": "https://www.ibtimes.co.uk/former-cia-researcher-claims-us-recovered-four-alien-species-1797190"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. I (2024), govinfo PDF",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "hal-puthoff-2020-sasc-staff-briefings",
+   "person_id": "hal-puthoff",
+   "claim_date": "2020-12-02",
+   "venue": "article",
+   "venue_detail": "Statement by email to The Debrief, article dated December 2, 2020",
+   "quote_text": "I have been invited to brief congressional staffers on the Senate Armed Services Committee on UAP matters in the last couple of years, and have done so on more than one occasion.",
+   "quote_type": "exact",
+   "primary_source_url": "https://thedebrief.org/defense/fast-movers-and-transmedium-vehicles-the-pentagons-uap-task-force",
+   "primary_source_title": "The Debrief: 'Fast Movers and Transmedium Vehicles: The Pentagon's UAP Task Force' (December 2, 2020)",
+   "claim_type": "legacy_program",
+   "verification_status": "unverified",
+   "verification_notes": "Only Puthoff's own email describes the briefings. A Dec. 3, 2020 correction on the article says he clarified he had briefed staffers for principal elected leadership, and that the Oct. 2019 SASC briefings were given by Eric Davis.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [],
+ "gaps": [
+  "WebFetch returns model-summarized text, so direct quotes from news pages could not be checked character-for-character. Those claims are recorded as paraphrase. Only text from the AARO and ODNI PDFs (extracted with pdftotext) is exact.",
+  "ScienceDirect (Progress in Aerospace Sciences) returned HTTP 403. aaro.mil returned HTTP 403. Yahoo (NYT syndication) returned HTTP 403. Popular Mechanics refused the fetch. Per the brief, these sites were not retried.",
+  "No fetched first-person source for Puthoff's account of AAWSAP, EarthTech or BAASS work. The Popular Mechanics interview is the likely source but could not be fetched.",
+  "NPR's December 2017 story on the program was requested twice and timed out both times. It is not used.",
+  "Puthoff's statements on the October 2019 Pentagon briefings and on being absent from them come only from search summaries, so they are not recorded.",
+  "AARO's Vol. I does not name Puthoff. Its 'private sector organization' is unnamed, so no claim here is tied to AARO's description of that organization.",
+  "The Skeptoid episode quotes other people, not Puthoff, so it is not used.",
+  "May 2026 Diary of a CEO podcast (four species claim): only IBTimes paraphrase found, no transcript or exact wording, so not recorded."
+ ]
+}

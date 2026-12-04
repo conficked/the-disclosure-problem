@@ -1,0 +1,99 @@
+{
+ "person_id": "eric-burlison",
+ "prepared_at": "2026-12-03T00:00:00Z",
+ "sources_consulted": [
+  {
+   "title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "House Oversight subcommittee hearing transcript, July 26, 2023 (CHRG-118hhrg53022, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm"
+  },
+  {
+   "title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440, HTML)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+  },
+  {
+   "title": "NewsNation: Burlison on UAP footage and secure briefings (Reality Check)",
+   "url": "https://www.newsnationnow.com/space/ufo/uap-footage-lawmaker-skepticism/amp"
+  },
+  {
+   "title": "Space.com: Some UFO records must be released, US Congress says (Dec 16, 2023)",
+   "url": "https://space.com/us-congress-ufo-records-declassified"
+  },
+  {
+   "title": "Burlison press release: Introduces UAP Disclosure Act of 2025 as NDAA amendment (fetched, no quote used)",
+   "url": "https://burlison.house.gov/media/press-releases/rep-burlison-introduces-uap-disclosure-act-2025-amendment-ndaa"
+  },
+  {
+   "title": "Burlison press release: House adopts UAP Disclosure Act amendment (fetched, no quote used)",
+   "url": "https://burlison.house.gov/media/press-releases/house-adopts-burlison-amendment-establishing-uap-disclosure-framework"
+  },
+  {
+   "title": "Burlison press release: Statement on President Trump's UAP NDA directive (fetched, no quote used)",
+   "url": "https://burlison.house.gov/media/press-releases/rep-eric-burlison-releases-statement-president-trumps-uap-nda-directive"
+  },
+  {
+   "title": "Burlison press release: Commends President Trump's release of UAP files (fetched, no quote used)",
+   "url": "https://burlison.house.gov/media/press-releases/burlison-commends-president-trumps-historic-release-uap-files-0"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "eric-burlison-2025-aari-briefing-blocked",
+   "person_id": "eric-burlison",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight Task Force on the Declassification of Federal Secrets hearing, Sept 9, 2025, Burlison questioning",
+   "quote_text": "Last year, we were blocked by someone in House administration from being able to receive a full briefing from AARO, so not an elected official, but someone in staff blocked us.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "No public record was found that confirms or refutes that House staff blocked a member briefing from AARO. Official silence would not corroborate the claim, and no independent account was located.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-uapda-stripped-out",
+   "person_id": "eric-burlison",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight Task Force hearing, Sept 9, 2025, Burlison questioning on the UAP Disclosure Act",
+   "quote_text": "it was stripped out by the House last year, and I cannot get it onto the bill leaving the House this year.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+   "claim_type": "government_coverup",
+   "verification_status": "unverified",
+   "verification_notes": "Space.com reports the core Schumer-Rounds language, including the review board, was dropped from the final FY2024 NDAA. It does not establish which chamber removed it or what happened to the 2024 version he refers to.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "eric-burlison-2025-uapda-stripped-out",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Space.com: Some UFO records must be released, US Congress says",
+   "source_url": "https://space.com/us-congress-ufo-records-declassified",
+   "source_date": "2023-12-16",
+   "excerpt": "The most important components of the Schumer-Rounds language were dropped",
+   "notes": "Quotes researcher Douglas Dean Johnson. The same article says the enacted FY2024 NDAA requires the National Archives to collect UAP records, so a modified version of the Act was enacted.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "gaps": [
+  "Searched for a Burlison press release on the FY2024 NDAA conference; none found. The enacted FY2024 NDAA text was not fetched directly; Space.com was the only fetched source on the outcome.",
+  "Did not verify whether the House or the Senate conferees removed the review-board provisions, which the claim 'stripped out by the House' depends on.",
+  "The Yemen MQ-9 video remarks (Sept 9, 2025) are already in the record as hearing-2025-09-09-burlison-yemen-video and were not repeated.",
+  "Burlison's 2023 hearing remarks (July 26, 2023) were questions to witnesses, not assertions; not used as claims.",
+  "Missourinet (2023 'angels or manmade' remark) and the Yahoo 'Have you seen alien bodies?' piece were located in search results but not fetched; not used.",
+  "The NewsNation article has no date in the fetched copy, so the two NewsNation claims have blank claim_date; the 2026 year in their claim_ids comes from a search snippet and is unconfirmed.",
+  "The 2026 Burlison press releases (UAP Disclosure Act amendment, House adoption, NDA directive, PURSUE file release) were fetched; they contain proposals and commendations, not checkable factual claims, so no claims were drawn from them.",
+  "NewsNation Reality Check remarks (videos in secure briefings; 25-year declassification files) were reported only in paraphrase, so not recorded."
+ ]
+}

@@ -73,7 +73,19 @@
    "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "mario-woods-1977-light-toward-ellsworth",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I, p. 29",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO interviewed five former USAF members who served in and around U.S. intercontinental ballistic missile (ICBM) silos at Malmstrom, Ellsworth, Vandenberg, and Minot USAF bases between 1966 and 1977.",
+   "notes": "AARO says it is researching U.S. and adversarial activity related to these events and will report unresolved allegations in Volume II.",
+   "added_at": "2026-12-03T00:00:00Z"
+  }
+ ],
  "gaps": [
   "No Woods statement from a transcript, AARO record or his own article was retrieved. The only verbatim Woods quotes come from the BroBible article (22 May 2024), which is a secondary outlet, and the article's quote text was checked over two fetches with a summarizing model.",
   "Woods's claimed AARO testimony (4+ hour session) appears only in Podcast UFO show notes, written by the show; not his own words, and no AARO document confirming it was found. Not included as a claim.",

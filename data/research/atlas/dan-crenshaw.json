@@ -36,8 +36,8 @@
    "claim_id": "dan-crenshaw-2023-third-object-balloon",
    "person_id": "dan-crenshaw",
    "claim_date": "2023-02-15",
-   "venue": "interview",
-   "venue_detail": "Statement quoted in a Fox 26 Houston report on the February 2023 congressional briefing; medium of the quote is not stated in the article",
+   "venue": "x_post",
+   "venue_detail": "Post on X after the February 14, 2023 congressional briefing, as quoted by Fox 26 Houston",
    "quote_text": "The third resembled a balloon, and was easier for the radar to pick up.",
    "quote_type": "exact",
    "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
@@ -61,6 +61,22 @@
    "claim_type": "location,prosaic_explanation",
    "verification_status": "unverified",
    "verification_notes": "This paraphrase comes from a news report of a closed briefing. No official altitude or threat assessment for the balloon was fetched, so the claim is unchecked.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-first-two-atv-sized",
+   "person_id": "dan-crenshaw",
+   "claim_date": "2023-02-14",
+   "venue": "x_post",
+   "venue_detail": "Post on X after the February 14, 2023 congressional briefing, as quoted by Fox 26 Houston",
+   "quote_text": "The first two UAPs were smaller, the size of an ATV, and harder to detect",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
+   "primary_source_title": "Fox 26 Houston: Texas Rep. Dan Crenshaw gives insight into White House briefing to Congress on unidentified objects shot down",
+   "claim_type": "date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "His account of what officials told members. The Pentagon has not released a size assessment of the objects shot down over Alaska and Canada.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
