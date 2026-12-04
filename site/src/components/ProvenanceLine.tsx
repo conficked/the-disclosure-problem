@@ -36,7 +36,7 @@ const SOURCE: Record<string, string> = {
 const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "youtube-publisher": "original" };
 
 export function ProvenanceLine({ media }: {
-  media: { filename: string; sourceKind: string | null; officialUrl: string | null; bytes: number | null; sha256: string | null; githubReleaseUrl: string | null; status: string };
+  media: { filename: string; sourceKind: string | null; officialUrl: string | null; bytes: number | null; sha256: string | null; status: string };
 }) {
   return (
     <div className="prov">
@@ -44,7 +44,6 @@ export function ProvenanceLine({ media }: {
       <div><span className="dim">source</span> {SOURCE[media.sourceKind ?? ""] ?? media.sourceKind ?? "unknown"}</div>
       {media.officialUrl ? <div><span className="dim">{LINK_LABEL[media.sourceKind ?? ""] ?? "official"}</span> <a href={media.officialUrl} rel="noreferrer">{new URL(media.officialUrl).host}</a></div> : null}
       {media.sha256 ? <div className="hash"><span className="dim">sha256</span> {media.sha256}</div> : null}
-      {media.githubReleaseUrl ? <div><span className="dim">backup</span> <a href={media.githubReleaseUrl} rel="noreferrer">github release copy</a></div> : null}
     </div>
   );
 }
