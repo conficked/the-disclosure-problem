@@ -1,6 +1,6 @@
 # the disclosure problem
 
-[![CI](https://github.com/conficked/uap-records-db/actions/workflows/ci.yml/badge.svg)](https://github.com/conficked/uap-records-db/actions/workflows/ci.yml)
+[![CI](https://github.com/conficked/the-disclosure-problem/actions/workflows/ci.yml/badge.svg)](https://github.com/conficked/the-disclosure-problem/actions/workflows/ci.yml)
 
 **[thedisclosureproblem.com](https://thedisclosureproblem.com)**
 
