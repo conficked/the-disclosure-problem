@@ -1239,6 +1239,61 @@
    "excerpt": "AARO interviewed five former USAF members who served in and around U.S. intercontinental ballistic missile (ICBM) silos at Malmstrom, Ellsworth, Vandenberg, and Minot USAF bases between 1966 and 1977.",
    "notes": "AARO says it is researching related U.S. and adversarial activity and will report unresolved allegations in Volume II.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-bush-panel-crash-retrievals",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Historical Record Report Vol. I (2024), Executive Summary, p. 7",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": "AARO's review of USG programs reports no evidence for the crash-retrieval and reverse-engineering narrative that the panel was reportedly told about; it does not address any Bush-era panel.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-reid-denied-legacy-access",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Historical Record Report Vol. I (2024), p. 23",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "On 24 June 2009, Senator Reid sent a letter to then Deputy Secretary of Defense William Lynn III requesting that AAWSAP/AATIP be made a DoD Special Access Program. Deputy Secretary Lynn declined to do so",
+   "notes": "A documented 2009 refusal of a Reid request for special-access status for AAWSAP/AATIP; it is a different request from the access denial Elizondo describes, and does not confirm it.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-soviet-1989-recovery",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Historical Record Report Vol. I (2024), p. 35",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—\nforeign, domestic, government, private, or academic—has ever uncovered verifiable information ... regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "AARO's review, which it says covered foreign efforts too, reports no verifiable information on recovered extraterrestrial beings or craft; it does not mention a 1989 Soviet case.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-two-nonhuman-species",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Historical Record Report Vol. I (2024), p. 35",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—\nforeign, domestic, government, private, or academic—has ever uncovered verifiable information ... regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "AARO reports no verifiable information on the existence of extraterrestrial beings from any investigatory effort; the film's source is unnamed.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-flaherty-2025-biological-effects",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 1",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "None of the reports AARO received during the reporting period indicated that observers suffered any adverse health effects.",
+   "notes": "AARO's FY2024 report found no reported health effects in its 2023-2024 reports; it does not address Flaherty's own undated encounters.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

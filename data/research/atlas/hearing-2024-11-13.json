@@ -27,14 +27,26 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
    "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
    "claim_type": "program_name",
-   "verification_status": "unverified",
-   "verification_notes": "Procedural: report entered into the hearing record. Content status: see michael-shellenberger.json.",
+   "verification_status": "corroborated",
+   "verification_notes": "Procedural: report entered into the hearing record. Content status: see michael-shellenberger.json. UPDATE (2026-12-04): The official printed hearing record (CHRG-118hhrg57440) lists the Immaculate Constellation report among items submitted by Rep. Mace. This confirms only that it was entered into the record, not what it says.",
    "related_record_ids": "",
    "person_id": "nancy-mace",
    "ingested_at": "2026-11-22T18:43:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "hearing-2024-11-13-mace-ic-into-record",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight, Unidentified Anomalous Phenomena: Exposing the Truth (Nov 13, 2024), hearing record, list of documents entered",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "source_date": "2024-11-13",
+   "excerpt": "Report, Pentagon, ``Immaculate Constellation''; submitted by Rep. Mace.",
+   "notes": "The official printed hearing record lists the Immaculate Constellation document among items entered into the record by Rep. Mace; this confirms the procedure, not the document's contents.",
+   "added_at": "2026-12-04T00:00:00Z"
+  }
+ ],
  "gaps": [
   "Member statements (Mace, Burchett, Luna, Burlison, Moskowitz, Garcia) not mined; nancy-mace not in people.csv (unseeded person_id).",
   "Questions for the Record to Elizondo (Burlison) listed in transcript front matter; not parsed."

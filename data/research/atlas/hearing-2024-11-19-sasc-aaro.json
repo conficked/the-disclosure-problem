@@ -131,12 +131,12 @@
       "venue": "congressional_testimony",
       "venue_detail": "Senate Armed Services ETC Subcommittee, Nov 19, 2024, Kosloski statement for the record",
       "quote_text": "It is often the case that an object or phenomenon itself is not a security concern, but the location, source, or method used to capture it is still sensitive.",
-      "quote_type": "paraphrase",
-      "primary_source_url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-the-activities-of-the-all-domain-anomaly-resolution-office",
-      "primary_source_title": "Kosloski Statement for the Record (via SASC hearing page)",
+      "quote_type": "exact",
+      "primary_source_url": "https://www.armed-services.senate.gov/download/aaro-statement-112224?download=1",
+      "primary_source_title": "Statement for the Record, Dr. Jon Kosloski, AARO Director, SASC Emerging Threats and Capabilities Subcommittee (Nov. 19, 2024)",
       "claim_type": "classified_program_misID",
       "verification_status": "unverified",
-      "verification_notes": "Official-side claim (AARO director). Statement text from a local copy of the SASC statement for the record; hearing page is cited because the direct PDF URL was not resolved. Explains classification of benign imagery by sensor/source sensitivity; relevant to Graves' 'all UAP videos classified' complaint. Policy statement; not independently auditable.",
+      "verification_notes": "Official-side claim (AARO director). The quote is word for word from the statement for the record on the SASC site. Explains classification of benign imagery by sensor/source sensitivity; relevant to Graves' 'all UAP videos classified' complaint. Policy statement; not independently auditable.",
       "related_record_ids": "",
       "person_id": "jon-kosloski",
       "ingested_at": "2026-11-22T18:45:02Z"
@@ -213,6 +213,17 @@
       "excerpt": "26 characterized as Unmanned Aircraft System (UAS) or UAS-like entities; 163 characterized as balloon or balloon-like entities; and 6 attributed to clutter.",
       "notes": "The ODNI's own count, for the 366 reports it added in 2022, puts most initially characterized cases in balloons and drones. The slides already cited are AARO's, the same office as the speaker.",
       "added_at": "2026-11-26T19:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-classified-because-method",
+      "relationship": "contextual",
+      "source_kind": "statute",
+      "source_title": "Public Law 118-31 (NDAA FY2024), Subtitle C of Title XVIII, Division E",
+      "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+      "source_date": "2023-12-22",
+      "excerpt": "an intelligence source or method which is currently utilized, or reasonably expected to be utilized, by the Federal Government and which has not been officially disclosed, the disclosure of which would interfere with the conduct of intelligence activities",
+      "notes": "Section 1843 of the FY2024 NDAA names protection of intelligence sources and methods as a ground for postponing release of UAP records.",
+      "added_at": "2026-12-04T00:00:00Z"
     }
   ],
   "gaps": [

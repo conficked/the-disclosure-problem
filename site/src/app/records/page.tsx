@@ -10,7 +10,7 @@ import { bool, int, one, oneOf, type SearchParams } from "@/lib/params";
 import { listRecords, recordFacets } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
 
-export const metadata: Metadata = pageMeta("records", "/records");
+export const metadata: Metadata = pageMeta("records", "/records", "every record in the archive, from war.gov, the National Archives, Project Blue Book, AARO, the CIA, DIA, FBI and NSA, Congress, and foreign governments' UFO files, each with its source.");
 
 const SORTS = ["release", "incident", "title"] as const;
 

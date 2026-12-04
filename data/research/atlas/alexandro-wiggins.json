@@ -104,6 +104,39 @@
       "source_date": "2021-06-25",
       "excerpt": "UAP sightings also tended to cluster around U.S. training and testing grounds",
       "notes": "Excerpt verified against local copy of the ODNI PDF; sentence continues: may result from a collection bias."
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-jackson-tictac",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Fox News, 'UFO footage captured by US Navy shows mysterious aircraft launching from sea, expert says' (Julia Bonavita)",
+      "source_url": "https://www.foxnews.com/us/ufo-footage-captured-us-navy-shows-mysterious-aircraft-launching-from-sea-expert-says",
+      "source_date": "2025-04-17",
+      "excerpt": "\"[The All-domain Anomaly Resolution Office] has no record of this alleged UAP incident,\" a Pentagon spokesperson told Fox News Digital in a statement.",
+      "notes": "A Pentagon spokesperson said in April 2025 that AARO had no record of the USS Jackson incident; this is a statement about AARO's records, not a finding on what was seen.",
+      "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-recorded-multisensor",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Fox News, 'UFO footage captured by US Navy shows mysterious aircraft launching from sea, expert says' (Julia Bonavita)",
+      "source_url": "https://www.foxnews.com/us/ufo-footage-captured-us-navy-shows-mysterious-aircraft-launching-from-sea-expert-says",
+      "source_date": "2025-04-17",
+      "excerpt": "\"[The All-domain Anomaly Resolution Office] has no record of this alleged UAP incident,\" a Pentagon spokesperson told Fox News Digital in a statement.",
+      "notes": "A Pentagon spokesperson said in April 2025 that AARO had no record of the USS Jackson incident; this is a statement about AARO's records, not a finding on what was seen.",
+      "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-recorded-multisensor",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Fox News, 'UFO footage captured by US Navy shows mysterious aircraft launching from sea, expert says' (Julia Bonavita)",
+      "source_url": "https://www.foxnews.com/us/ufo-footage-captured-us-navy-shows-mysterious-aircraft-launching-from-sea-expert-says",
+      "source_date": "2025-04-17",
+      "excerpt": "Footage recorded by the Navy warship and obtained by Corbell shows the four aircraft grouping together before racing off in unison.",
+      "notes": "Confirms that footage attributed to the USS Jackson was made public through a journalist; the Navy has not authenticated it.",
+      "added_at": "2026-12-04T00:00:00Z"
     }
   ],
   "gaps": [

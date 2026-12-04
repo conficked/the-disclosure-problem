@@ -6,14 +6,19 @@ import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
 import { VerdictBadge } from "@/components/VerdictBadge";
 import { getDb } from "@/db/client";
+import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/config";
 import { pad2 } from "@/lib/format";
+import { IMAGE } from "@/lib/meta";
 import { claimScoreboard, recentClaims } from "@/lib/queries/claims";
 import { recentFindings } from "@/lib/queries/findings";
 import { listHearings } from "@/lib/queries/hearings";
 import { randomFeature, recordsByTranche, recordsPerDecade, type RecordListItem } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: SITE_DESCRIPTION, url: "/", images: [IMAGE] },
+};
 
 // The featured record is a fresh random pick per visit, so this page must never come from the page cache.
 export const dynamic = "force-dynamic";

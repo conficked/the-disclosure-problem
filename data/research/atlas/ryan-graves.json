@@ -470,6 +470,105 @@
    "excerpt": "Consequently, the anomalous lights reported by the pilot are very likely Starlink and other satellite flares.",
    "notes": "AARO's worked example is an airline pilot at 35,000 feet who reported multiple lights moving in different directions. It does not address the specific reports Graves describes.",
    "added_at": "2026-11-26T21:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-first-hand-experience",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 3",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "the UAPTF focused on reports that involved UAP largely witnessed firsthand by military aviators and that were collected from systems we considered to be reliable.",
+   "notes": "The ODNI report confirms that military aviators filed UAP reports in this period; it does not describe the nature of the objects in Graves's encounters.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-no-visible-propulsion",
+   "relationship": "contextual",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team Final Report (2023), GoFast analysis",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "There is thus no evidence of heat produced by a propulsion system. This further supports the conjecture that the object is most likely drifting with the wind.",
+   "notes": "For the GoFast video from the same East Coast training area, NASA read the lack of visible propulsion as consistent with a wind-drifting object; it does not address Graves's own sightings.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-spherical-mach2-qa",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP (Nov. 2024), p. 7",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "Unidentified lights and round/spherical/orb-shaped objects made up the bulk of cases in which reports provided distinct visual characteristics",
+   "notes": "AARO reports that spherical or orb shapes are the most common reported form, which fits the description but does not confirm the speed.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-spherical-mach2-qa",
+   "relationship": "contextual",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team public meeting, May 31, 2023 (transcript by The Black Vault), remarks by AARO Director Sean Kirkpatrick",
+   "source_url": "https://www.theblackvault.com/documentarchive/nasas-public-uap-meeting-held-may-31-2023/",
+   "source_date": "2023-05-31",
+   "excerpt": "essentially anomalous is anything that is not readily understandable by the operator or the sensor. Right, so is doing something weird, whether that\u2019s maneuvering against the wind at Mach two with no apparent propulsion",
+   "notes": "The AARO director used Mach two as an example of what AARO would call anomalous; it is not a confirmation of the speeds in Graves's encounters.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-gallaudet-siprnet-email",
+   "relationship": "contextual",
+   "source_kind": "testimony",
+   "source_title": "House Oversight hearing, Nov. 13, 2024, Gallaudet statement",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "source_date": "2024-11-13",
+   "excerpt": "Attached to the email is what is now known as the Go Fast video captured on the forward-looking infrared sensor of one of the Navy F/A-18 aircraft participating in the exercise.",
+   "notes": "Gallaudet's own sworn account of the email matches what Graves relayed, but it is the same single source and no copy of the email has been released.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-gallaudet-siprnet-email",
+   "relationship": "contextual",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team Final Report (2023), GoFast analysis",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "we find the object moved about 390 meters during this 22-second interval, which corresponds to an average speed of 40 mph. This is a typical wind speed at 13,000 feet.",
+   "notes": "NASA's analysis of the GoFast video attached to the email found the object need not be moving fast, which bears on what the video shows but not on the near-collision reports.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-all-videos-classified",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "The Black Vault, \"U.S. Navy Says ALL UAP/UFO Videos Are Classified And Exempt From Release\" (quoting Navy FOIA letter)",
+   "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-says-all-uap-ufo-videos-are-classified-and-exempt-from-release/",
+   "source_date": "2022-09-08",
+   "excerpt": "the requested videos contain sensitive information pertaining to Unidentified Aerial Phenomena (UAP) and are classified and are exempt from disclosure in their entirety under exemption 5 U.S.C. \u00a7 552 (b)(1) in accordance with Executive Order 13526 and the UAP Security Classification Guide",
+   "notes": "A 2022 Navy FOIA response treated the requested UAP videos as classified under a UAP security classification guide, which is consistent with the claim but does not show a rule covering all videos since 2021.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-all-videos-classified",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "The Black Vault, Navy FOIA letter on three released videos",
+   "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-says-all-uap-ufo-videos-are-classified-and-exempt-from-release/",
+   "source_date": "2022-09-08",
+   "excerpt": "While three UAP videos were released in the past, the facts specific to those three videos are unique in that those videos were initially released via unofficial channels before official release",
+   "notes": "The Navy explained the 2020 release of three videos as an exception, which bears on how far the blanket classification claim holds.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-all-videos-classified",
+   "relationship": "contextual",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team Final Report (2023)",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "much of the data collected by military sensors or intelligence satellites are classified\u2014often because of what the imagery could reveal about U.S. technical capabilities to our adversaries, and not because of what is actually in the images.",
+   "notes": "NASA's panel describes military UAP imagery as largely classified because of sensor capabilities, the same reason Graves gave at the hearing.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

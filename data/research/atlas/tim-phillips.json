@@ -116,6 +116,50 @@
    "excerpt": "To date, in the peer-reviewed scientific literature, there is no conclusive evidence suggesting an extraterrestrial origin for UAP.",
    "notes": "NASA's study team was independent of AARO.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-hidden-programs",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Vol. I (2024), p. 8",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "provided by interviewees either do not exist; are misidentified authentic, highly sensitive national security programs that are not related to extraterrestrial technology exploitation; or resolve to an unwarranted and disestablished program.",
+   "notes": "The published report states the same assessment Phillips summarized at the briefing; the underlying program records were not released.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-no-withholding-congress",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Vol. I (2024), p. 9",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "None of the programs mentioned by interviewees are UAP reverse-engineering programs, and all the authentic programs have been properly notified and reported to Congress through the congressional defense and/or intelligence committees.",
+   "notes": "The report records AARO's finding that the programs it examined were reported to Congress, matching the briefing statement.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-no-withholding-congress",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Vol. I (2024), Section IX",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "To date, AARO has not discovered any empirical evidence that any sighting of a UAP represented off-world technology or the existence a classified program that had not been properly reported to Congress.",
+   "notes": "The report's conclusion repeats the finding that no unreported classified UAP program was found.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-circular-reporting",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Vol. I (2024), p. 9",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
+   "notes": "The report contains the circular-reporting assessment Phillips described; the interview material it rests on is not public.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

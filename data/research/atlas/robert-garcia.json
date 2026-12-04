@@ -167,6 +167,39 @@
    "excerpt": "On June 9, 2022, NASA announced an independent study of unidentified anomalous phenomena (UAP)",
    "notes": "Federal agency report; 'academic' is the closest source_kind value.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing (Nov 13, 2024), testimony of Michael Gold, former NASA UAP independent study team member",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "source_date": "2024-11-13",
+   "excerpt": "During my work on the UAP independent study team, it quickly became evident that there is no clear or well- publicized process for civilian pilots to report UAP sightings. The stigma associated with UAP hampers the number of pilots that would report such phenomena",
+   "notes": "A separate witness at the same hearing, drawing on the NASA study, described both the stigma and the lack of a clear civilian reporting process.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "supports",
+   "source_kind": "nasa_statement",
+   "source_title": "NASA UAP Independent Study Team, Final Report (2023)",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "In turn, the panel finds that there is currently no standardized system for making civilian UAP reports, resulting in sparse and incomplete data devoid of curation or vetting protocols.",
+   "notes": "NASA's independent panel found in 2023 that no standardized civilian UAP reporting system existed.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP (Nov 2024)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO received the FAA’s civil and commercial aviation UAP reporting logs during this reporting period. These logs contained information on all UAP incidents reported to the FAA since June 2021.",
+   "notes": "Civil and commercial pilots can report UAP through the FAA, and AARO receives those logs, so some channel exists even if it is little known.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

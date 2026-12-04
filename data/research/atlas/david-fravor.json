@@ -495,6 +495,17 @@
    "source_date": "2020-01-01",
    "excerpt": "The United States Navy has just denied access to multiple UFO related documents requested via the Freedom of Information Act (FOIA).",
    "notes": "Shows the underlying Nimitz records remain classified; relevant to why his account is not independently documented."
+  },
+  {
+   "claim_id": "david-fravor-2023-superior-to-inventory",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "The UAPTF holds a small amount of data that appear to show UAP demonstrating acceleration or a degree of signature management. Additional rigorous analysis are necessary by multiple teams or groups of technical experts to determine the nature and validity of these data.",
+   "notes": "ODNI said some UAP data appear to show unusual acceleration but that the data had not been validated; it does not assess the 2004 object specifically.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

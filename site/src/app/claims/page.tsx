@@ -10,7 +10,7 @@ import { EVIDENCE_LABELS, VERDICTS, type Verdict } from "@/lib/config";
 import { int, one, oneOf, type SearchParams } from "@/lib/params";
 import { claimFacets, evidenceMix, listClaims, verificationMix } from "@/lib/queries/claims";
 
-export const metadata: Metadata = pageMeta("claims", "/claims");
+export const metadata: Metadata = pageMeta("claims", "/claims", "statements by officials, witnesses and public figures about UAP, each checked against primary evidence and rated corroborated, contradicted, unverified or unfalsifiable.");
 
 const STATUSES = Object.keys(VERDICTS) as Verdict[];
 const STATES = ["has_evidence", "contextual_only", "none"] as const;

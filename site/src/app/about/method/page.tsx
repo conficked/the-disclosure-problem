@@ -9,7 +9,7 @@ import { evidenceMix } from "@/lib/queries/claims";
 import { getSiteMeta, mediaProvenance } from "@/lib/queries/releases";
 import { OpenFromHash } from "@/components/OpenFromHash";
 
-export const metadata: Metadata = pageMeta("method and disclosures", "/about/method");
+export const metadata: Metadata = pageMeta("method and disclosures", "/about/method", "how the disclosure problem collects, checks and labels UAP records and claims, and where it falls short.");
 
 function Block({ n, title, id, open, children }: { n: number; title: string; id: string; open?: boolean; children: React.ReactNode }) {
   return (

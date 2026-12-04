@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { AsciiBar } from "@/components/AsciiBar";
@@ -11,16 +12,18 @@ import { getPerson } from "@/lib/queries/people";
 
 type Params = { params: Promise<{ personId: string }> };
 
+const loadPerson = cache((personId: string) => getPerson(getDb(), personId));
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { personId } = await params;
-  const data = await getPerson(getDb(), personId);
+  const data = await loadPerson(personId);
   if (!data) return { title: "not found" };
   return pageMeta(data.person.name, `/people/${personId}`, `claims by ${data.person.name}, each rated against the evidence on file.`);
 }
 
 export default async function PersonPage({ params }: Params) {
   const { personId } = await params;
-  const data = await getPerson(getDb(), personId);
+  const data = await loadPerson(personId);
   if (!data) notFound();
   const { person: p, claims, mix, appearances, posts, cited } = data;
   let n = 0;

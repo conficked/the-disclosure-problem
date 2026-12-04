@@ -112,6 +112,94 @@
    "excerpt": "We have not identified anything anomalous and do not assess the activity to date to present a national security or public safety risk over the civilian airspace in New Jersey or other states in the northeast.",
    "notes": "Joint federal assessment; independent of Feddersen.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-uap-real-global",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO notes a continued geographic collection bias based on locations near U.S. military assets and sensors operating globally (see Figure 6).",
+   "notes": "AARO receives reports from US assets worldwide, including the East Asian Seas, so reports are not limited to US territory; this does not test whether the objects are unidentifiable.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-uap-real-global",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), Executive Summary",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Although not the focus of this report, it is worthwhile to note that all official foreign UAP investigatory efforts to date have reached the same general conclusions as USG investigations.",
+   "notes": "Other countries have run official UAP investigations, which AARO says reached the same general conclusions as US efforts.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-extreme-capabilities",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Some UAP appeared to remain stationary in winds aloft, move against the wind, maneuver abruptly, or move at considerable speed, without discernable means of propulsion.",
+   "notes": "ODNI's 2021 assessment recorded a handful of reports describing unusual flight characteristics, while noting further analysis was needed.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-extreme-capabilities",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 5",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "None of these resolved cases substantiated advanced foreign adversarial capabilities or breakthrough aerospace technologies.",
+   "notes": "AARO's resolved cases did not show breakthrough technology; unresolved cases remain under study.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-defy-aviation-capabilities",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "The UAPTF holds a small amount of data that appear to show UAP demonstrating acceleration or a degree of signature management. Additional rigorous analysis are necessary by multiple teams or groups of technical experts to determine the nature and validity of these data.",
+   "notes": "ODNI noted a small amount of data suggesting unusual performance but did not conclude any object exceeded known capabilities.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-defy-aviation-capabilities",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 5",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO is working closely with its IC and S&T partners to understand and attribute the 21 cases received this reporting period that merit further analysis based on reported anomalous characteristics and/or behaviors.",
+   "notes": "AARO lists a small number of cases still under study for anomalous characteristics, without stating they exceed known capabilities.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-adversary-most-accepted",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 1",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "To date, AARO has no indication or confirmation that these activities are attributable to foreign adversaries.",
+   "notes": "AARO reports no confirmation that trailing or shadowing incidents involve foreign adversaries, which bears on how well supported the adversary view is.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-adversary-most-accepted",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "We currently lack data to indicate any UAP are part of a foreign collection program or indicative of a major technological advancement by a potential adversary.",
+   "notes": "ODNI's 2021 assessment found no data tying UAP to a foreign program at that time.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

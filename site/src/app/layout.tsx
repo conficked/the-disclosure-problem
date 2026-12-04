@@ -27,8 +27,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" />
       </head>
       <body>
+        <a className="skip" href="#content">skip to content</a>
         <SiteHeader />
-        {children}
+        <div id="content">{children}</div>
         <SiteFooter />
         <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2bcf08e8a54e4dae8ac271ac5fee935b"}' />
       </body>

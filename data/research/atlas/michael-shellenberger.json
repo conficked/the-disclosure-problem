@@ -131,8 +131,8 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "government_coverup,sensor_data",
-      "verification_status": "unverified",
-      "verification_notes": "Likely RECORD (via FOIA): The Black Vault's Navy FOIA response (Sept 2022) withholding UAP videos as classified was widely reported. Would corroborate withholding, not anomalous content. [Navy letter itself not fetched in this pass.]",
+      "verification_status": "corroborated",
+      "verification_notes": "Likely RECORD (via FOIA): The Black Vault's Navy FOIA response (Sept 2022) withholding UAP videos as classified was widely reported. Would corroborate withholding, not anomalous content. [Navy letter itself not fetched in this pass.] UPDATE (2026-12-04): The Navy's September 2022 FOIA response, reproduced by The Black Vault (case DON-NAVY-2022-010360), confirms that UAP videos exist and withholds them in full as classified. This confirms the withholding only, not what the videos show.",
       "related_record_ids": "",
       "person_id": "michael-shellenberger",
       "ingested_at": "2026-11-22T18:43:00Z"
@@ -194,6 +194,39 @@
       "source_date": "2024-11-14",
       "excerpt": "AARO's ability to resolve cases remains constrained by a lack of timely and actionable sensor data.",
       "notes": ""
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-navy-sept-2022-denial",
+      "relationship": "supports",
+      "source_kind": "foia",
+      "source_title": "The Black Vault, \"U.S. Navy Says ALL UAP/UFO Videos Are Classified And Exempt From Release\" (quoting Navy FOIA letter DON-NAVY-2022-010360)",
+      "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-says-all-uap-ufo-videos-are-classified-and-exempt-from-release/",
+      "source_date": "2022-09-08",
+      "excerpt": "The release of this information will harm national security as it may provide adversaries valuable information regarding Department of Defense/Navy operations, vulnerabilities, and/or capabilities. No portions of the videos can be segregated for release.",
+      "notes": "The Navy FOIA response reproduced by The Black Vault withheld the requested UAP videos in full, confirming that the videos exist and were denied.",
+      "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-trump-obama-said",
+      "relationship": "supports",
+      "source_kind": "news",
+      "source_title": "NBC News, \"Trump says he's heard 'very interesting' things about Roswell\"",
+      "source_url": "https://www.nbcnews.com/politics/donald-trump/trump-says-he-s-heard-very-interesting-things-about-roswell-n1231521",
+      "source_date": "2020-06-19",
+      "excerpt": "Trump responded, “I won’t talk to you about what I know about it, but it’s very interesting.”",
+      "notes": "Trump publicly declined to share what he knew about Roswell, which is consistent with the attribution.",
+      "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-trump-obama-said",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "NBC News, \"Obama on UFO videos: 'We don't know exactly what they are'\"",
+      "source_url": "https://www.nbcnews.com/science/weird-science/obama-ufo-videos-dont-know-exactly-are-rcna963",
+      "source_date": "2021-05-18",
+      "excerpt": "\"What is true, and I'm actually being serious here, is that there is footage and records of objects in the skies that we don't know exactly what they are,\" he said.",
+      "notes": "Obama said footage and records exist, but in this quote he did not say they were being withheld, so it only partly matches the attribution.",
+      "added_at": "2026-12-04T00:00:00Z"
     }
   ],
   "gaps": [

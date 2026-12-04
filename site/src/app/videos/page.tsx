@@ -14,7 +14,7 @@ import { int, one, oneOf, type SearchParams } from "@/lib/params";
 import { listVideos, VIDEO_SORTS, videoFacets, type VideoItem } from "@/lib/queries/videos";
 import { OTHER_REGION, REGION_KEYS, REGIONS } from "@/lib/regions";
 
-export const metadata: Metadata = pageMeta("videos", "/videos");
+export const metadata: Metadata = pageMeta("videos", "/videos", "UAP videos and audio recordings from the government releases, each with its source and any claims that cite it.");
 
 const KINDS = ["VID", "AUD"] as const;
 

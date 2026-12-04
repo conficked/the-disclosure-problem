@@ -83,6 +83,28 @@
    "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
    "notes": "General finding; it does not address any specific transfer to a private entity.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-other-agencies-hold-data",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "National Defense Authorization Act for FY2024, Pub. L. 118-31, Sec. 1842",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "each head of a Government office shall-- (A) identify and organize records in the possession of the Government office or under the control of the Government office relating to unidentified anomalous phenomena",
+   "notes": "The enacted law requires every federal office, not only DoD, to identify its UAP records, but does not show what those offices hold.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-other-agencies-hold-data",
+   "relationship": "contextual",
+   "source_kind": "principal_page",
+   "source_title": "National Archives, Records Related to UFOs and UAPs",
+   "source_url": "https://www.archives.gov/research/topics/uaps",
+   "source_date": "2025-04-24",
+   "excerpt": "UAP records received by NARA from federal agencies in accordance with the 2024 NDAA will be accessioned into Record Group 615: Unidentified Anomalous Phenomena Records Collection",
+   "notes": "NARA collects UAP records from multiple federal agencies, which fits the claim that agencies beyond DoD hold such data.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

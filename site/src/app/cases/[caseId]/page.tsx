@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
@@ -11,16 +12,18 @@ import { recordsBySlugs } from "@/lib/queries/records";
 
 type Params = { params: Promise<{ caseId: string }> };
 
+const loadCase = cache((caseId: string) => getCase(getDb(), caseId));
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { caseId } = await params;
-  const c = await getCase(getDb(), caseId);
+  const c = await loadCase(caseId);
   if (!c) return { title: "not found" };
   return pageMeta(c.title, `/cases/${caseId}`, c.summary);
 }
 
 export default async function CasePage({ params }: Params) {
   const db = getDb();
-  const c = await getCase(db, (await params).caseId);
+  const c = await loadCase((await params).caseId);
   if (!c) notFound();
   const [recs, claims] = await Promise.all([recordsBySlugs(db, c.records), claimsByIds(db, c.claim_ids)]);
   const order = new Map(c.records.map((s, i) => [s, i]));

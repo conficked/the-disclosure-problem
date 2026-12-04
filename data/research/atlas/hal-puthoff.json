@@ -33,7 +33,19 @@
    "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "hal-puthoff-2020-sasc-staff-briefings",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Debrief, \"Fast Movers and Transmedium Vehicles: The Pentagon's UAP Task Force\" (correction of Dec. 3, 2020)",
+   "source_url": "https://thedebrief.org/defense/fast-movers-and-transmedium-vehicles-the-pentagons-uap-task-force",
+   "source_date": "2020-12-02",
+   "excerpt": "Dr. Puthoff contacted The Debrief after publication to clarify that, while he had briefed staffers for principle elected leadership on numerous occasions, there was a miscommunication in his previous statements to us regarding the specific briefings mentioned.",
+   "notes": "The outlet's own correction narrows his statement: the October 2019 SASC briefings were given by Eric Davis, and Puthoff described briefing staffers for elected leadership.",
+   "added_at": "2026-12-04T00:00:00Z"
+  }
+ ],
  "gaps": [
   "WebFetch returns model-summarized text, so direct quotes from news pages could not be checked character-for-character. Those claims are recorded as paraphrase. Only text from the AARO and ODNI PDFs (extracted with pdftotext) is exact.",
   "ScienceDirect (Progress in Aerospace Sciences) returned HTTP 403. aaro.mil returned HTTP 403. Yahoo (NYT syndication) returned HTTP 403. Popular Mechanics refused the fetch. Per the brief, these sites were not retried.",

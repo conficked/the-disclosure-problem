@@ -23,8 +23,8 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "first_hand_witness,retaliation",
-      "verification_status": "unverified",
-      "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.]",
+      "verification_status": "corroborated",
+      "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.] UPDATE (2026-12-04): At NASA's May 31, 2023 public meeting, NASA officials said several panel members had been subjected to online abuse and that NASA security was addressing it. The remarks describe abuse rather than specific threats.",
       "related_record_ids": "",
       "person_id": "mike-gold",
       "ingested_at": "2026-11-22T18:43:00Z"
@@ -98,6 +98,28 @@
       "source_date": "2023-09-14",
       "excerpt": "With 47 years of confidential safety reporting, ASRS has received more than 1,940,000 reports",
       "notes": ""
+    },
+    {
+      "claim_id": "mike-gold-2024-team-harassed",
+      "relationship": "supports",
+      "source_kind": "news",
+      "source_title": "NBC News, 'NASA panel studying UFOs says stigma and poor data pose challenges' (Denise Chow)",
+      "source_url": "https://www.nbcnews.com/science/ufos-and-aerial-phenomena/nasa-ufo-unidentified-aerial-phenomena-panel-hearing-rcna87034",
+      "source_date": "2023-05-31",
+      "excerpt": "In her opening remarks at the hearing, Fox said members of the 16-person panel have faced harassment online for their participation in the work.",
+      "notes": "Contemporary reporting of NASA's science chief confirming online harassment of the panel.",
+      "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-team-harassed",
+      "relationship": "supports",
+      "source_kind": "nasa_statement",
+      "source_title": "Rev transcript, NASA UAP independent study team public meeting, May 31 2023 (remarks by Dan Evans)",
+      "source_url": "https://www.rev.com/blog/transcripts/nasa-holds-first-public-meeting-on-ufos-transcript",
+      "source_date": "2023-05-31",
+      "excerpt": "It’s disheartening to note that several of them have been subjected to online abuse due to their decision to participate on this panel. A NASA security team is actively addressing this issue.",
+      "notes": "NASA officials stated at the public meeting that panel members had been subjected to online abuse.",
+      "added_at": "2026-12-04T00:00:00Z"
     }
   ],
   "gaps": [

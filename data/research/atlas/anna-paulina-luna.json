@@ -100,6 +100,28 @@
    "excerpt": "AARO assesses the reported UAP very likely was an ordinary object and was not exhibiting anomalous or exceptional characteristics or flight behaviors.",
    "notes": "AARO resolved a January 26, 2023 Eglin range report as very likely a lighter-than-air object. It is not clear this is the incident Luna's whistleblowers described.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-secrecy-stigma",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Narratives from aviators in the operational community and analysts from the military and IC describe disparagement associated with observing UAP, reporting it, or attempting to discuss it with colleagues.",
+   "notes": "ODNI acknowledged stigma around UAP reporting inside the military and intelligence community; it does not address secrecy.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-reports-brushed-aside",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Although the effects of these stigmas have lessened as senior members of the scientific, policy, military, and intelligence communities engage on the topic seriously in public, reputational risk may keep many observers silent, complicating scientific pursuit of the topic.",
+   "notes": "ODNI noted that stigma had discouraged reporting, but it does not show that submitted reports were brushed aside or slow-walked.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

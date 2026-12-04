@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
@@ -10,16 +11,18 @@ import { recordsBySlugs } from "@/lib/queries/records";
 
 type Params = { params: Promise<{ hearingId: string }> };
 
+const loadHearing = cache((hearingId: string) => getHearing(getDb(), hearingId));
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { hearingId } = await params;
-  const data = await getHearing(getDb(), hearingId);
+  const data = await loadHearing(hearingId);
   if (!data) return { title: "not found" };
   return pageMeta(`${data.hearing.body ?? "hearing"} ${data.hearing.hearingDate}`, `/hearings/${hearingId}`, data.hearing.title);
 }
 
 export default async function HearingPage({ params }: Params) {
   const { hearingId } = await params;
-  const data = await getHearing(getDb(), hearingId);
+  const data = await loadHearing(hearingId);
   if (!data) notFound();
   const { hearing: h, appearances, claims } = data;
   const [archived] = await recordsBySlugs(getDb(), [`transcript-${h.hearingId}`]);

@@ -4,7 +4,7 @@ import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
 import { listFindings } from "@/lib/queries/findings";
 
-export const metadata: Metadata = pageMeta("findings", "/findings");
+export const metadata: Metadata = pageMeta("findings", "/findings", "official UAP findings: reports, case resolutions and statements issued by government bodies.");
 
 export default async function FindingsPage() {
   const findings = await listFindings(getDb());

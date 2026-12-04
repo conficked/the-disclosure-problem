@@ -79,8 +79,8 @@
    "primary_source_url": "https://www.gillibrand.senate.gov/?p=29738",
    "primary_source_title": "Gillibrand, Rubio lead 16 senators in bipartisan push for full funding of AARO (Feb. 16, 2023)",
    "claim_type": "legacy_program,program_name",
-   "verification_status": "unverified",
-   "verification_notes": "Her office's own release makes this claim. The DoD memo establishing AARO, which secondary reports say cites FY2022 NDAA section 1683, returned 403 and could not be read, so the link between her amendment and the office is not independently confirmed here.",
+   "verification_status": "corroborated",
+   "verification_notes": "Her office's own release makes this claim. The DoD memo establishing AARO, which secondary reports say cites FY2022 NDAA section 1683, returned 403 and could not be read, so the link between her amendment and the office is not independently confirmed here. UPDATE (2026-12-04): ODNI's 2022 annual report states that section 1683 of the FY2022 NDAA established the office later named AARO. The report does not name the section's sponsors.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
@@ -107,6 +107,17 @@
    "excerpt": "These reports describe incidents that occurred between 2004 and 2021, with the majority coming in the last two years as the new reporting mechanism became better known to the military aviation community.",
    "notes": "Covers the reporting base only. It does not address the coastal locations or the word 'frequently'.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-aaro-created-by-fy22-amendment",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, Appendix B",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "Subsection (a) of section 1683 (Establishment of Office, Organizational Structure, and Authorities to Address Unidentified Aerial Phenomena) of the National Defense Authorization Act (NDAA) for Fiscal Year 2022 (Public Law 117-81) established an office designated to replace the Unidentified Aerial Phenomena Task Force (UAPTF),",
+   "notes": "ODNI confirms the office that became AARO was established under section 1683 of the FY2022 NDAA; it does not name the senators who sponsored that section.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

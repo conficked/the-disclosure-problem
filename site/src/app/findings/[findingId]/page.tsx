@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { Ledger } from "@/components/Ledger";
@@ -9,16 +10,18 @@ import { getFinding } from "@/lib/queries/findings";
 
 type Params = { params: Promise<{ findingId: string }> };
 
+const loadFinding = cache((findingId: string) => getFinding(getDb(), findingId));
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { findingId } = await params;
-  const data = await getFinding(getDb(), findingId);
+  const data = await loadFinding(findingId);
   if (!data) return { title: "not found" };
   return pageMeta(data.finding.title, `/findings/${findingId}`);
 }
 
 export default async function FindingPage({ params }: Params) {
   const { findingId } = await params;
-  const data = await getFinding(getDb(), findingId);
+  const data = await loadFinding(findingId);
   if (!data) notFound();
   const { finding: f, relatedDocument, hostedRecord, claims } = data;
   return (

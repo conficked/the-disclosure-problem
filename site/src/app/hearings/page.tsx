@@ -4,7 +4,7 @@ import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
 import { listHearings } from "@/lib/queries/hearings";
 
-export const metadata: Metadata = pageMeta("hearings", "/hearings");
+export const metadata: Metadata = pageMeta("hearings", "/hearings", "U.S. congressional hearings on UAP, with witnesses, sworn status where the record shows it, and the claims made there.");
 
 export default async function HearingsPage() {
   const hearings = await listHearings(getDb());

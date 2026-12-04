@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import { RecordLedger } from "@/components/RecordLedger";
@@ -9,6 +10,8 @@ import { EVIDENCE_LABELS, VERDICTS, type Verdict } from "@/lib/config";
 import { getClaim, RELATIONSHIPS } from "@/lib/queries/claims";
 
 type Params = { params: Promise<{ claimId: string }> };
+
+const loadClaim = cache((claimId: string) => getClaim(getDb(), claimId));
 
 const REL_LABEL: Record<string, string> = {
   supports: "supports",
@@ -31,14 +34,14 @@ function host(url: string) {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { claimId } = await params;
-  const data = await getClaim(getDb(), claimId);
+  const data = await loadClaim(claimId);
   if (!data) return { title: "not found" };
   return pageMeta(`${data.person.name}, ${data.claim.claimDate ?? "undated"}`, `/claims/${claimId}`, data.claim.quoteText);
 }
 
 export default async function ClaimPage({ params }: Params) {
   const { claimId } = await params;
-  const data = await getClaim(getDb(), claimId);
+  const data = await loadClaim(claimId);
   if (!data) notFound();
   const { claim: c, person, stats, evidence, records, appearances } = data;
   const v = VERDICTS[c.verificationStatus as Verdict];

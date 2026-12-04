@@ -75,8 +75,8 @@
    "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
    "primary_source_title": "Majority Leader Schumer and Senator Mike Rounds floor colloquy on UAP provisions in the NDAA (Senate Democrats press office)",
    "claim_type": "government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "The enacted FY2024 NDAA (sections 1841-1843) has no review board, so release decisions stay with the originating agencies, which bears out the structural point. That those agencies 'blocked and obfuscated' disclosure is his characterization and is not tested here.",
+   "verification_status": "corroborated",
+   "verification_notes": "The enacted FY2024 NDAA (sections 1841-1843) has no review board, so release decisions stay with the originating agencies, which bears out the structural point. That those agencies 'blocked and obfuscated' disclosure is his characterization and is not tested here. UPDATE (2026-12-04): The enacted FY2024 NDAA leaves review of UAP records to each agency head (section 1842) and postponement to the original classification authority (section 1843), with no independent review board.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -162,6 +162,39 @@
    "excerpt": "Not later than 60 days after the date of the enactment of this Act, the Archivist shall commence establishment of a collection of unidentified anomalous phenomena",
    "notes": "The enacted provision directing the Archivist to create the UAP Records Collection.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-records-findings",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "Public Law 118-31 (NDAA FY2024), Subtitle C of Title XVIII, Division E",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "Not later than 60 days after the date of the enactment of this Act, the Archivist shall commence establishment of a collection of unidentified anomalous phenomena",
+   "notes": "Congress enacted a NARA UAP records collection in Section 1841; the enacted law does not confirm the amendment's finding that undeclassified records exist.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-declassification-left-to-agencies",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "Public Law 118-31 (NDAA FY2024), Subtitle C of Title XVIII, Division E",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "Not later than 300 days after the date of the enactment of this Act, each head of a Government office shall review, identify, and organize each unidentified anomalous phenomena record in the custody or possession of the office for-- (A) disclosure to the public; and (B) transmission to the Archivist.",
+   "notes": "Section 1842 leaves the review of UAP records to each agency head, with no independent review board.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-declassification-left-to-agencies",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "Public Law 118-31 (NDAA FY2024), Subtitle C of Title XVIII, Division E",
+   "source_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm",
+   "source_date": "2023-12-22",
+   "excerpt": "disclosure of unidentified anomalous phenomena records or particular information in unidentified anomalous phenomena records to the public may be postponed subject to the limitations of this subtitle if the original classification authority makes a determination that there is clear and convincing evidence that--",
+   "notes": "Section 1843 gives the postponement decision to the original classification authority, which is the agency structure Schumer described.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

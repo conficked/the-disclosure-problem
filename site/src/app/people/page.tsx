@@ -4,7 +4,7 @@ import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
 import { listPeople } from "@/lib/queries/people";
 
-export const metadata: Metadata = pageMeta("people", "/people");
+export const metadata: Metadata = pageMeta("people", "/people", "everyone whose statements are on the UAP claims board, plus members and witnesses from the congressional hearings.");
 
 export default async function PeoplePage() {
   const people = await listPeople(getDb());

@@ -92,6 +92,61 @@
    "excerpt": "Sociocultural stigmas and sensor limitations remain obstacles to collecting data on UAP.",
    "notes": "Supports only that sensor limitations are a general obstacle. Says nothing about radar tuning for slow-moving objects in 2023.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-third-object-balloon",
+   "relationship": "supports",
+   "source_kind": "white_house_statement",
+   "source_title": "Remarks by President Biden on the United States' Response to Recent Aerial Objects, Feb. 16, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/16/remarks-by-president-biden-on-the-united-states-response-to-recent-aerial-objects/",
+   "source_date": "2023-02-16",
+   "excerpt": "The intelligence community’s current assessment is that these three objects were most likely balloons tied to private companies, recreation, or research institutions studying weather or conducting other scientific research.",
+   "notes": "The White House said all three objects were most likely balloons; it gave no separate description of the third object.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-chinese-balloon-altitude",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "KSHB 41 (Kansas City), \"Pentagon briefing: Chinese 'surveillance balloon' not physical, military threat\"",
+   "source_url": "https://www.kshb.com/news/local-news/pentagon-briefing-chinese-surveillance-balloon-not-physical-military-threat",
+   "source_date": "2023-02-03",
+   "excerpt": "The balloon is traveling at about 60,000 feet over “the center of the continental United States,” which is well above typical flight paths for commercial air traffic, according to Ryder.",
+   "notes": "The Pentagon press secretary gave the same altitude and said it was above commercial traffic, as reported by KSHB.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-chinese-balloon-altitude",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "KSHB 41 (Kansas City), Pentagon briefing report",
+   "source_url": "https://www.kshb.com/news/local-news/pentagon-briefing-chinese-surveillance-balloon-not-physical-military-threat",
+   "source_date": "2023-02-03",
+   "excerpt": "does not present a military or physical threat to people on the ground at this time.",
+   "notes": "Ryder's public assessment of the balloon's threat level, quoted in the same report.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-first-two-atv-sized",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "PBS NewsHour, \"U.S. shoots down object that crossed into airspace near Alaska\"",
+   "source_url": "https://www.pbs.org/newshour/show/u-s-shoots-down-object-that-crossed-into-airspace-near-alaska",
+   "source_date": "2023-02-10",
+   "excerpt": "National Security Council spokesman John Kirby says it was the size of a small car.",
+   "notes": "The White House described the first (Alaska) object as car-sized, close to Crenshaw's ATV comparison.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-first-two-atv-sized",
+   "relationship": "contextual",
+   "source_kind": "white_house_statement",
+   "source_title": "Remarks by President Biden on the United States' Response to Recent Aerial Objects, Feb. 16, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/16/remarks-by-president-biden-on-the-united-states-response-to-recent-aerial-objects/",
+   "source_date": "2023-02-16",
+   "excerpt": "our military, through the North American Aerospace Defense Command — so-called NOR- — NORAD — closely scrutinized the — our airspace, including enhancing our radar to pick up more slow-moving objects above our country and around the world.",
+   "notes": "NORAD adjusted its radar to detect slower objects before finding these three, which bears on the claim they were hard to detect.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

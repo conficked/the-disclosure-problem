@@ -1,6 +1,6 @@
 # the-disclosure-problem
 
-Private tracker and explorer for U.S. government UAP releases (war.gov/UFO PURSUE), with embedded media, AI-badged summaries, and a claims board checked against primary evidence.
+The web app behind [thedisclosureproblem.com](https://thedisclosureproblem.com): an explorer for official UAP records with embedded media, AI-badged summaries, and a claims board checked against primary evidence. See the [repository README](../README.md) for the architecture.
 
 ## Data build
 

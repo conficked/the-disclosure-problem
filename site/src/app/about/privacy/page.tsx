@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/config";
 
-export const metadata: Metadata = pageMeta("privacy", "/about/privacy");
+export const metadata: Metadata = pageMeta("privacy", "/about/privacy", "the disclosure problem has no accounts, no ads and no cookies; it counts page views with Cloudflare Web Analytics.");
 
 export default function PrivacyPage() {
   return (

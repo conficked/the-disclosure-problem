@@ -6,7 +6,7 @@ import { bar } from "@/lib/ascii";
 import { formatBytes, pad2 } from "@/lib/format";
 import { listReleases } from "@/lib/queries/releases";
 
-export const metadata: Metadata = pageMeta("releases", "/releases");
+export const metadata: Metadata = pageMeta("releases", "/releases", "each PURSUE tranche of U.S. government UAP records as published on war.gov/UFO, with how much of it is archived here.");
 
 export default async function ReleasesPage() {
   const releases = await listReleases(getDb());

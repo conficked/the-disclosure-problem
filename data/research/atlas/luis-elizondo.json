@@ -780,6 +780,72 @@
    "excerpt": "In May 2021, Luis Elizondo, a former Department of Defense (DoD) intelligence officer … submitted a formal complaint to the DoD Inspector General (DoD IG).",
    "notes": "An archive of records released by the DoD Inspector General under FOIA, compiled independently of Elizondo. It confirms the complaint was filed; it does not show the allegations were substantiated.",
    "added_at": "2026-11-26T19:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-aware-of-biologics-reporting",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Historical Record Report Vol. I (2024), p. 35",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—\nforeign, domestic, government, private, or academic—has ever uncovered verifiable information ... regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "AARO reports no verifiable information on recovered extraterrestrial beings; Elizondo's statement was only that he was aware of such reporting.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-if-adversary-intel-failure",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 5",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAP would also represent a national security challenge if they are foreign adversary collection platforms or provide evidence a potential adversary has developed either a breakthrough or disruptive technology.",
+   "notes": "The ODNI likewise frames adversary technology as a national security concern, without finding that any UAP was adversary technology.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-classified-info-could-be-disclosed",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Statement for the Record, Dr. Jon Kosloski, AARO Director, SASC Emerging Threats and Capabilities Subcommittee",
+   "source_url": "https://www.armed-services.senate.gov/download/aaro-statement-112224?download=1",
+   "source_date": "2024-11-19",
+   "excerpt": "In some cases, it may be unclear to the public why DoD classified a piece of information in the first place. Why are photos of seemingly benign objects, such as balloons, classified? It is often the case that an object or phenomenon itself is not a security concern, but the location, source, or method used to capture it is still sensitive.",
+   "notes": "AARO's director gives the official reason some UAP material stays classified, which bears on the releasability argument without settling it.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-observables",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 6",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Some UAP appeared to remain stationary in winds aloft, move against the wind, maneuver abruptly, or move at considerable speed, without discernable means of propulsion.",
+   "notes": "The ODNI recorded reports of unusual movement in a small number of cases but gave no speeds or g-forces like those Elizondo cites.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-observables",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 4",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "In a limited number of incidents, UAP reportedly appeared to exhibit unusual flight characteristics. These observations could be the result of sensor errors, spoofing, or observer misperception and require additional rigorous analysis.",
+   "notes": "The same report cautions that apparent unusual flight characteristics may come from sensor error, spoofing or misperception.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-visitors-security-issue",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 4",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAP clearly pose a safety of flight issue and may pose a challenge to U.S. national security.",
+   "notes": "The ODNI also called UAP a possible national security challenge, but did not attribute them to visitors of any kind.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

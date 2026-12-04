@@ -576,6 +576,28 @@
    "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
    "notes": "",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-interviewed-people-with-direct-knowledge",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024)",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO interviewed approximately 30 people who claimed to have insight into alleged USG involvement in off-world technology exploitation or to possess knowledge of UAP that have allegedly disrupted U.S. nuclear facilities in the past.",
+   "notes": "AARO also interviewed people making similar claims and concluded the reverse-engineering claims were inaccurate; it does not say whether these were the same people Grusch interviewed.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-has-not-seen-bodies",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), Executive Summary",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": "AARO's review found no evidence for the wider recovered-craft claims that Grusch relayed second-hand.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

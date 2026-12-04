@@ -4,6 +4,8 @@ import type { NextConfig } from "next";
 const CSP = "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests";
 
 const nextConfig: NextConfig = {
+  // Metadata goes in <head> for every client, not only the bots on Next's list: AI crawlers and many link-preview fetchers don't run JS.
+  htmlLimitedBots: /.*/,
   async headers() {
     return [
       {

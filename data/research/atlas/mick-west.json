@@ -184,6 +184,39 @@
    "excerpt": "This paper discusses specular and diffuse reflection of sunlight from man-made satellites and how these effects can be interpreted as unidentified anomalous phenomena (UAP).",
    "notes": "AARO's paper shows the effect is real and a known source of UAP reports; it does not address the Brazil sightings.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 5",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "None of these resolved cases substantiated advanced foreign adversarial capabilities or breakthrough aerospace technologies.",
+   "notes": "AARO reports that none of its resolved cases showed advanced or breakthrough technology, consistent with West's reading of the data.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, p. 2",
+   "source_url": "https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "UAP events continue to occur in restricted or sensitive airspace, highlighting possible concerns for safety of flight or adversary collection activity. We continue to assess that this may result from a collection bias due to the number of active aircraft and sensors, combined with focused attention and guidance to report anomalies.",
+   "notes": "ODNI confirms UAP reports in restricted airspace continue, but attributes the clustering partly to collection bias rather than to advanced objects.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), Executive Summary",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "The vast majority of reports almost certainly are the result of misidentification and a direct consequence of the lack of domain awareness",
+   "notes": "AARO's historical review assesses most reports as misidentifications.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

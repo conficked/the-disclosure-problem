@@ -115,6 +115,28 @@
    "excerpt": "the selected private sector organization conducted UFO research with the support of the DIA program manager.",
    "notes": "AARO dates the program (AAWSAP, also called AATIP) to 2009-2012 and says UFO research was not in the contract's statement of work.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-uaps-real",
+   "relationship": "supports",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 4",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Most of the UAP reported probably do represent physical objects given that a majority of UAP were registered across multiple sensors, to include radar, infrared, electro-optical, weapon seekers, and visual observation.",
+   "notes": "The ODNI assessed that most reported UAP were probably physical objects, which matches 'real' in that sense but says nothing about their nature.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-dod-swept-under-rug",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021), p. 6",
+   "source_url": "https://www.odni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Narratives from aviators in the operational community and analysts from the military and IC describe disparagement associated with observing UAP, reporting it, or attempting to discuss it with colleagues.",
+   "notes": "The ODNI documented stigma around UAP reporting in the military; it does not speak to officials' motives.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [

@@ -197,6 +197,50 @@
    "excerpt": "bring the total UAP reports catalogued to date to 510.",
    "notes": "As of August 30, 2022. The FY2024 report gives 1,652 in total as of October 24, 2024, so 650 in April 2023 fits the trend.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-small-percentage-anomalous",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), p. 25",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Of all the reports that AARO investigated and analyzed, none represent extraterrestrial or off-world technology. A small percentage of cases have potentially anomalous characteristics or concerning characteristics.",
+   "notes": "AARO's later historical report repeats the same assessment that only a small share of cases show potentially anomalous characteristics; it is AARO's own finding, not an independent count.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2024-none-about-aliens",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO, Consolidated Annual Report on UAP, FY2024, p. 1",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "AARO's FY2024 annual report states the same finding officially.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2024-none-about-aliens",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), Executive Summary",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
+   "notes": "AARO's historical record review reached the same conclusion on claims of recovered alien technology.",
+   "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2024-misrepresentations",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), Executive Summary",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "In many cases, the interviewees named authentic USG classified programs well-known and understood to those appropriately accessed to them in the Executive Branch and Legislative Branch; however, the interviewees mistakenly associated these authentic USG programs with alien and extraterrestrial activity.",
+   "notes": "AARO's report describes the kind of mistaken claims Kirkpatrick refers to, though it does not name which public claims he meant.",
+   "added_at": "2026-12-04T00:00:00Z"
   }
  ],
  "gaps": [
