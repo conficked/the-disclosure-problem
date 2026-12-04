@@ -58,6 +58,7 @@ export const COLLECTIONS: Record<string, { label: string; short: string; held?: 
   "congress-record": { label: "Congressional Record: floor statements, amendments and explanatory statements on UAP", short: "cong. record", dated: true },
   "uk-hansard": { label: "UK Parliament: debates, written answers and written questions on UFOs, from Hansard (Open Parliament Licence)", short: "uk hansard", dated: true },
   "ca-hansard": { label: "Canada's House of Commons: written questions on UAP, from the official Hansard", short: "canada hansard", dated: true },
+  "ca-committees": { label: "Canada's House of Commons committees: evidence on the February 2023 high-altitude objects", short: "canada committees", dated: true },
   "eu-parliament": { label: "European Parliament: written questions on UFOs and UAP, with the Commission's or Council's answers", short: "eu parliament", dated: true },
   "germany-bundestag": { label: "Germany's Bundestag: questions, answers and reports on UFOs and UAP, in German", short: "bundestag", dated: true },
   "ireland-oireachtas": { label: "Ireland's Dáil Éireann: written answers on UFOs and UAP, from the Official Report (CC BY 4.0)", short: "oireachtas", dated: true },

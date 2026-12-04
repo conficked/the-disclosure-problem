@@ -31,6 +31,7 @@ CREC_MEDIA = ROOT / "data" / "site" / "crec_media.json"
 DIET_MEDIA = ROOT / "data" / "site" / "japan_diet_media.json"
 UK_HANSARD_MEDIA = ROOT / "data" / "site" / "uk_hansard_media.json"
 CA_HANSARD_MEDIA = ROOT / "data" / "site" / "ca_hansard_media.json"
+CA_COMMITTEES_MEDIA = ROOT / "data" / "site" / "ca_committees_media.json"
 PARLIAMENTS_MEDIA = ROOT / "data" / "site" / "parliaments_media.json"
 NARA_UAP = ROOT / "data" / "site" / "nara_uap_records.json"
 FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
@@ -589,6 +590,33 @@ def build_ca_hansard(template):
                       "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["url"], "status": "hosted",
                       "source_kind": "ca-hansard", "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Canada's House of Commons committee evidence on the February 2023 high-altitude objects (scripts/ca_committees.py).
+def build_ca_committees(template):
+    if not CA_COMMITTEES_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(CA_COMMITTEES_MEDIA.read_text())):
+        rid = 525000 + i
+        desc = (f"{'The passages on the subject from' if f['excerpt'] else 'The full text of'} the evidence of the House of "
+                f"Commons {f['committee_name']} ({f['committee']}, {f['parliament']} Parliament, meeting {f['meeting']})"
+                f"{'; […] marks what is left out' if f['excerpt'] else ''}.")
+        if f["speakers"]:
+            desc += f" Speakers: {', '.join(f['speakers'][:8])}{' and others' if len(f['speakers']) > 8 else ''}."
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["uin"],
+                        "title": f"Canada's House of Commons, {f['committee_name']}: {f['title']} ({f['date']})",
+                        "type": "HANSARD", "agency": "House of Commons of Canada", "release_date": f["date"],
+                        "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
+                        "description": desc, "official_url": f["url"], "collection": "ca-committees"})
+        media.append({"id": rid, "media_key": f["slug"], "filename": f["file"], "tranche": None, "kind": "text",
+                      "mime": "text/plain", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["url"], "status": "hosted",
+                      "source_kind": "ca-committee-excerpt" if f["excerpt"] else "ca-committee", "notes": None,
+                      "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
@@ -1436,15 +1464,16 @@ def main():
     g_records, g_media, g_links = build_foreign_gov(records[0])
     u_records, u_media, u_links = build_uk_hansard(records[0])
     k_records, k_media, k_links = build_ca_hansard(records[0])
+    kc_records, kc_media, kc_links = build_ca_committees(records[0])
     p_records, p_media, p_links = build_parliaments(records[0])
     q_records, q_media, q_links = build_nara_uap(records[0])
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + p_records + q_records
+    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + kc_records + p_records + q_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + p_media + q_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + p_links + q_links
+    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + kc_media + p_media + q_media
+    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + kc_links + p_links + q_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1493,6 +1522,7 @@ def main():
         "crec_record_count": str(sum(1 for r in records if r["collection"] == "congress-record")),
         "diet_record_count": str(sum(1 for r in records if r["collection"] == "japan-diet")),
         "ca_hansard_record_count": str(sum(1 for r in records if r["collection"] == "ca-hansard")),
+        "ca_committees_record_count": str(sum(1 for r in records if r["collection"] == "ca-committees")),
         "uk_hansard_record_count": str(sum(1 for r in records if r["collection"] == "uk-hansard")),
         "parliaments_record_count": str(sum(1 for r in records if r["collection"] in PARLIAMENT_IDS)),
         "foreign_gov_record_count": str(sum(1 for r in records if r["collection"] in FOREIGN_GOV_IDS)),

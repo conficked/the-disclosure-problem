@@ -4,7 +4,7 @@
 
 **[thedisclosureproblem.com](https://thedisclosureproblem.com)**
 
-A searchable archive of official UAP/UFO records, plus a scoreboard that checks public claims against primary evidence. It holds 16,370 records from war.gov, AARO, the National Archives, Project Blue Book, the CIA, the FBI and a dozen foreign governments. Every record links back to its official source.
+A searchable archive of official UAP/UFO records, plus a scoreboard that checks public claims against primary evidence. It holds 16,377 records from war.gov, AARO, the National Archives, Project Blue Book, the CIA, the FBI and a dozen foreign governments. Every record links back to its official source.
 
 ![Home page](docs/screenshot.png)
 

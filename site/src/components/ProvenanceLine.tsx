@@ -23,6 +23,8 @@ const SOURCE: Record<string, string> = {
   "bundestag-dip": "the document as published by the German Bundestag in its documentation system (DIP), copied byte for byte; Bundestag papers are official works without copyright (§ 5 UrhG) and may not be altered",
   "oireachtas": "the written question and answer from the Official Report of Dáil Éireann, taken from the Oireachtas open data XML and kept as plain text. Contains Oireachtas information licensed under the Oireachtas (Open Data) PSI Licence",
   "ca-hansard": "the written question and answer from the House of Commons Debates (Hansard) on ourcommons.ca, reproduced under the Speaker's permission for accurate, non-commercial reproduction; this is not the official version",
+  "ca-committee": "the evidence of a House of Commons committee meeting on ourcommons.ca, reproduced under the Speaker's permission for accurate, non-commercial reproduction; this is not the official version",
+  "ca-committee-excerpt": "excerpts from the evidence of a House of Commons committee meeting on ourcommons.ca, with omissions marked […], reproduced under the Speaker's permission for accurate, non-commercial reproduction; this is not the official version",
   "dgac-sefaa": "saved from SEFAA's site (Chile's DGAC) in a normal browser session, unchanged. DGAC allows reuse with credit: Fuente: Dirección General de Aeronáutica Civil, www.dgac.gob.cl",
   "argentina-gob": "saved from argentina.gob.ar in a normal browser session, unchanged; published under Creative Commons Attribution 4.0",
   "nrc-adams": "saved from the NRC's ADAMS document library in a normal browser session, unchanged; a U.S. government work",
