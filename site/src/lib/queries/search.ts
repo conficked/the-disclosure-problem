@@ -1,6 +1,6 @@
-import { inArray, sql } from "drizzle-orm";
+import { inArray, sql, type SQL } from "drizzle-orm";
 import type { Db } from "@/db/client";
-import { dvids, records } from "@/db/schema";
+import { records } from "@/db/schema";
 import { primaryMedia } from "./videos";
 
 export const SEARCH_KINDS = ["record", "video", "document", "scan", "claim", "finding", "person", "hearing"] as const;
@@ -102,6 +102,40 @@ export function hrefFor(kind: IndexKind, ref: string): string {
 
 const playableRefs = sql`(SELECT slug FROM records WHERE type IN ('VID', 'AUD'))`;
 
+// One D1 round trip for several reads; drizzle's own batch cannot bind the parameters of raw queries.
+async function batchAll(db: Db, queries: SQL[]): Promise<unknown[][]> {
+  const d1 = db.$client;
+  const results = await d1.batch(queries.map((q) => {
+    const { sql: text, params } = db.all(q).getQuery();
+    return d1.prepare(text).bind(...params);
+  }));
+  return results.map((r) => r.results);
+}
+
+type HitRow = SearchHit & { recordTitle: string | null; thumbnail: string | null; duration: number | null; mediaPath: string | null };
+
+// With the weights given through rank, FTS5 orders the matches itself, so snippet() and the record
+// lookup run only on the rows kept rather than on every match.
+function rankedHits(q: string, weights: string, filter: SQL, limit: number, tokens: number) {
+  return sql`SELECT h.kind, h.ref, h.title, h.snippet, records.type AS recordType, records.title AS recordTitle,
+      COALESCE(dvids.thumbnail, records.thumbnail_url) AS thumbnail,
+      COALESCE(dvids.duration, ${primaryMedia("duration_s")}) AS duration, ${primaryMedia("path")} AS mediaPath
+    FROM (SELECT rowid AS id, rank AS score, kind, ref, title, snippet(search_fts, 3, '‹', '›', '…', ${tokens}) AS snippet
+      FROM search_fts WHERE search_fts MATCH ${q} AND rank MATCH ${weights} ${filter} ORDER BY rank LIMIT ${limit}) h
+    LEFT JOIN records ON h.kind IN ('record', 'document') AND records.slug = h.ref
+    LEFT JOIN dvids ON dvids.id = records.dvids_id
+    ORDER BY h.score, h.id`;
+}
+
+function toHit({ recordTitle, thumbnail, duration, mediaPath, ...h }: HitRow): SearchHit {
+  const hit: SearchHit = h;
+  if (h.kind === "document") hit.recordTitle = recordTitle;
+  if (h.kind === "record" && h.recordType && PLAYABLE.includes(h.recordType)) {
+    Object.assign(hit, { thumbnail, duration, mediaPath: thumbnail ? null : mediaPath });
+  }
+  return hit;
+}
+
 export async function search(db: Db, input: string, kind?: SearchKind, limit = 50) {
   const q = toFtsQuery(input);
   if (!q) return { hits: [] as SearchHit[], textHits: [] as SearchHit[], counts: {} as Record<string, number> };
@@ -111,41 +145,18 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
     : sql``;
   // Title matches outrank body matches, so on an unfiltered search the documents' own text gets its
   // own short list: the best chunk from each of the top few records.
-  const textQuery = kind ? Promise.resolve([] as SearchHit[]) : db.all<SearchHit>(sql`SELECT kind, ref, title,
-      snippet(search_fts, 3, '‹', '›', '…', 16) AS snippet
-      FROM search_fts WHERE search_fts MATCH ${q} AND kind = 'document' ORDER BY bm25(search_fts, 0, 0, 0, 1) LIMIT 40`);
-  const [hits, counts, [{ n: videos }], textAll] = await Promise.all([
-    db.all<SearchHit>(sql`SELECT kind, ref, title, snippet(search_fts, 3, '‹', '›', '…', 12) AS snippet
-      FROM search_fts WHERE search_fts MATCH ${q} ${kindFilter} ORDER BY bm25(search_fts, 0, 0, 4, 1) LIMIT ${limit}`),
-    db.all<{ kind: string; n: number }>(sql`SELECT kind, count(*) AS n FROM search_fts WHERE search_fts MATCH ${q} GROUP BY kind`),
-    db.all<{ n: number }>(sql`SELECT count(*) AS n FROM search_fts WHERE search_fts MATCH ${q} AND kind = 'record' AND ref IN ${playableRefs}`),
-    textQuery,
-  ]);
+  const [hitRows, counts, textRows = []] = await batchAll(db, [
+    rankedHits(q, "bm25(0, 0, 4, 1)", kindFilter, limit, 12),
+    sql`SELECT kind, count(*) AS n, sum(kind = 'record' AND ref IN ${playableRefs}) AS videos
+      FROM search_fts WHERE search_fts MATCH ${q} GROUP BY kind`,
+    ...(kind ? [] : [rankedHits(q, "bm25(0, 0, 0, 1)", sql`AND kind = 'document'`, 40, 16)]),
+  ]) as [HitRow[], { kind: string; n: number; videos: number }[], HitRow[]?];
   const seen = new Set<string>();
-  const textHits = textAll.filter((h) => !seen.has(h.ref) && seen.add(h.ref)).slice(0, 5);
-
-  const slugs = [...new Set([...hits, ...textHits].filter((h) => h.kind === "record" || h.kind === "document").map((h) => h.ref))];
-  if (slugs.length) {
-    const meta = await db.select({
-      slug: records.slug, type: records.type, title: records.title, thumbnail: sql<string | null>`COALESCE(${dvids.thumbnail}, ${records.thumbnailUrl})`,
-      duration: sql<number | null>`COALESCE(${dvids.duration}, ${primaryMedia("duration_s")})`,
-      mediaPath: sql<string | null>`${primaryMedia("path")}`,
-    }).from(records).leftJoin(dvids, sql`${dvids.id} = ${records.dvidsId}`).where(inArray(records.slug, slugs));
-    const bySlug = new Map(meta.map((m) => [m.slug, m]));
-    for (const h of textHits) h.recordTitle = bySlug.get(h.ref)?.title ?? null;
-    for (const h of hits) {
-      const m = bySlug.get(h.ref);
-      if (!m) continue;
-      h.recordType = m.type;
-      if (h.kind === "document") h.recordTitle = m.title;
-      if (h.kind === "record" && m.type && PLAYABLE.includes(m.type)) {
-        h.thumbnail = m.thumbnail;
-        h.duration = m.duration;
-        h.mediaPath = m.thumbnail ? null : m.mediaPath;
-      }
-    }
-  }
-  return { hits, textHits, counts: { ...Object.fromEntries(counts.map((c) => [c.kind, c.n])), video: videos } };
+  const textHits = textRows.filter((h) => !seen.has(h.ref) && seen.add(h.ref)).slice(0, 5)
+    .map(({ kind, ref, title, snippet, recordTitle }) => ({ kind, ref, title, snippet, recordTitle }));
+  const byKind: Record<string, number> = Object.fromEntries(counts.map((c) => [c.kind, c.n]));
+  byKind.video = counts.reduce((n, c) => n + c.videos, 0);
+  return { hits: hitRows.map(toHit), textHits, counts: byKind };
 }
 
 export type ScanHit = { slug: string; page: number; snippet: string; title: string | null };
@@ -157,13 +168,11 @@ export async function searchScans(bb: Db, db: Db, input: string, limit = 50) {
   const none = { hits: [] as ScanHit[], pages: 0, files: 0 };
   if (!q) return none;
   try {
-    const [rows, [count]] = await Promise.all([
-      bb.all<{ naid: number; page: number; snippet: string }>(sql`SELECT naid, page,
-        snippet(bluebook_fts, 2, '‹', '›', '…', 16) AS snippet
-        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${limit * 6}`),
-      bb.all<{ pages: number; files: number }>(sql`SELECT count(*) AS pages, count(DISTINCT naid) AS files
-        FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`),
-    ]);
+    const [rows, [count]] = await batchAll(bb, [
+      sql`SELECT naid, page, snippet(bluebook_fts, 2, '‹', '›', '…', 16) AS snippet
+        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${limit * 6}`,
+      sql`SELECT count(*) AS pages, count(DISTINCT naid) AS files FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`,
+    ]) as [{ naid: number; page: number; snippet: string }[], { pages: number; files: number }[]];
     const seen = new Set<number>();
     const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(0, limit);
     const slugs = best.map((r) => `bluebook-${r.naid}`);
