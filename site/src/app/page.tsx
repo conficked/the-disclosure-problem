@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { ClaimScoreboard } from "@/components/ClaimScoreboard";
 import { DecadeBars } from "@/components/DecadeBars";
 import { Featured } from "@/components/Featured";
+import { JsonLd } from "@/components/JsonLd";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
 import { VerdictBadge } from "@/components/VerdictBadge";
 import { getDb } from "@/db/client";
-import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/config";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
 import { pad2 } from "@/lib/format";
 import { IMAGE } from "@/lib/meta";
 import { claimScoreboard, recentClaims } from "@/lib/queries/claims";
@@ -58,6 +59,12 @@ export default async function Home() {
   return (
     <main>
       <h1 className="sr-only">the disclosure problem</h1>
+      <JsonLd data={{
+        "@type": "Dataset", name: "The Disclosure Problem: official UFO/UAP records and claims", url: SITE_URL, description: SITE_DESCRIPTION,
+        keywords: ["UAP", "UFO", "UAP disclosure", "AARO", "Project Blue Book", "whistleblowers", "congressional hearings", "declassified records"],
+        license: "https://creativecommons.org/publicdomain/zero/1.0/", isAccessibleForFree: true,
+        creator: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+      }} />
       <div className="hero">
         {feature ? <Featured record={feature} /> : null}
         <DecadeBars decades={perDecade.decades} undated={perDecade.undated} />

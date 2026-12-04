@@ -4,7 +4,7 @@ import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
 import { listCases } from "@/lib/queries/cases";
 
-export const metadata: Metadata = pageMeta("cases", "/cases", "the best-known UAP videos, one page each: the footage, any official analysis, the hearings that discussed it, and every claim about it.");
+export const metadata: Metadata = pageMeta("UAP video cases", "/cases", "the best-known UFO and UAP videos, from the Tic Tac, GoFast and Gimbal to the USS Omaha sphere, with the footage, official analysis, hearings and claims for each.");
 
 export default async function CasesPage() {
   const cases = await listCases(getDb());
@@ -15,6 +15,10 @@ export default async function CasesPage() {
         the best-known UAP videos, one page each: the footage, any official analysis, the hearings that discussed it, and
         every claim on the board about it, in date order. a case page sets the record and the claims side by side; it
         does not rule between them.
+      </p>
+      <p className="lede">
+        they include the three Navy UFO videos the Pentagon released in 2020 (the Nimitz "Tic Tac" FLIR1, GoFast and Gimbal),
+        and later footage such as the Aguadilla thermal video, the USS Omaha sphere and the USS Russell "pyramids".
       </p>
       <Ledger
         rows={cases}

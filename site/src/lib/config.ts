@@ -1,7 +1,7 @@
 export const SITE_NAME = "the disclosure problem";
 export const SITE_URL = "https://thedisclosureproblem.com";
 export const SITE_DESCRIPTION =
-  "A tracker for U.S. government UAP releases, with primary records and a claims board checked against evidence.";
+  "A searchable archive of official UFO and UAP records from the Pentagon, AARO, the National Archives, Project Blue Book, the CIA, the FBI and foreign governments, with a board that checks whistleblower and official claims against the evidence.";
 
 // Required before the launch gate: AI summaries auto-publish and must carry a working error-report link.
 export const CONTACT_EMAIL = "contact@thedisclosureproblem.com";

@@ -10,7 +10,7 @@ import { EVIDENCE_LABELS, VERDICTS, type Verdict } from "@/lib/config";
 import { int, one, oneOf, type SearchParams } from "@/lib/params";
 import { claimFacets, evidenceMix, listClaims, verificationMix } from "@/lib/queries/claims";
 
-export const metadata: Metadata = pageMeta("claims", "/claims", "statements by officials, witnesses and public figures about UAP, each checked against primary evidence and rated corroborated, contradicted, unverified or unfalsifiable.");
+export const metadata: Metadata = pageMeta("UAP claims board", "/claims", "UFO and UAP statements by whistleblowers, officials, witnesses and public figures, each checked against primary evidence and rated corroborated, contradicted, unverified or unfalsifiable.");
 
 const STATUSES = Object.keys(VERDICTS) as Verdict[];
 const STATES = ["has_evidence", "contextual_only", "none"] as const;
@@ -36,6 +36,11 @@ export default async function ClaimsPage({ searchParams }: { searchParams: Promi
       <p className="lede">
         statements by officials, witnesses, and public figures, each checked against primary evidence. a sworn statement is still a claim; official silence is not corroboration.{" "}
         <a href="/about/method#statuses">how statuses are assigned</a>.
+      </p>
+      <p className="lede">
+        the board covers UAP whistleblowers such as <a href="/people/david-grusch">David Grusch</a>, Navy aviators such as{" "}
+        <a href="/people/david-fravor">David Fravor</a> and <a href="/people/ryan-graves">Ryan Graves</a>, former AATIP figure{" "}
+        <a href="/people/luis-elizondo">Luis Elizondo</a>, AARO and Pentagon officials, and the members of Congress pressing for UFO disclosure.
       </p>
 
       <Section n={1} title="verification mix" id="mix">

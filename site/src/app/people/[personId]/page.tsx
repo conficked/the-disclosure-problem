@@ -5,9 +5,10 @@ import { notFound } from "next/navigation";
 import { AsciiBar } from "@/components/AsciiBar";
 import { ClaimLedger, ClaimLedgerNotes } from "@/components/ClaimLedger";
 import { Ledger } from "@/components/Ledger";
+import { JsonLd } from "@/components/JsonLd";
 import { Section } from "@/components/Section";
 import { getDb } from "@/db/client";
-import { VERDICTS, type Verdict } from "@/lib/config";
+import { SITE_URL, VERDICTS, type Verdict } from "@/lib/config";
 import { getPerson } from "@/lib/queries/people";
 
 type Params = { params: Promise<{ personId: string }> };
@@ -18,7 +19,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { personId } = await params;
   const data = await loadPerson(personId);
   if (!data) return { title: "not found" };
-  return pageMeta(data.person.name, `/people/${personId}`, `claims by ${data.person.name}, each rated against the evidence on file.`);
+  const { person: p, claims, appearances } = data;
+  const counts = [
+    claims.total ? `${claims.total} UAP ${claims.total === 1 ? "claim" : "claims"} checked against primary records` : "",
+    appearances.length ? `${appearances.length} congressional hearing ${appearances.length === 1 ? "appearance" : "appearances"}` : "",
+  ].filter(Boolean).join(", ");
+  const desc = `${p.name}: ${p.affiliation}.${counts ? ` ${counts}.` : ""}`;
+  return pageMeta(claims.total ? `${p.name}: UAP claims` : p.name, `/people/${personId}`, desc);
 }
 
 export default async function PersonPage({ params }: Params) {
@@ -31,6 +38,14 @@ export default async function PersonPage({ params }: Params) {
     <main>
       <div className="crumbs dim"><a href="/people">people</a> / {p.name}</div>
       <h1>{p.name}</h1>
+      <JsonLd data={{
+        "@type": "ProfilePage", url: `${SITE_URL}/people/${p.personId}`,
+        mainEntity: {
+          "@type": "Person", name: p.name, description: p.affiliation,
+          ...(p.aliases ? { alternateName: p.aliases } : {}),
+          ...(p.xHandle ? { sameAs: [`https://x.com/${p.xHandle}`] } : {}),
+        },
+      }} />
       <table className="facts">
         <tbody>
           {p.aliases ? <tr><th scope="row">also</th><td>{p.aliases}</td></tr> : null}
