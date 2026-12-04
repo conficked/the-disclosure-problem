@@ -8,7 +8,7 @@ Akoma Ntoso XML is turned into plain text (the matching section only), as for UK
 Writes site/data/site/parliaments_media.json and replaces these collections' entries in ocr_text.jsonl.
 usage: parliaments.py [--upload]
 """
-import hashlib, json, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -88,7 +88,7 @@ def manifest(src):
         data = (d / e["saved_as"]).read_bytes()
         if hashlib.sha256(data).hexdigest() != e["sha256"] or len(data) != int(e["bytes"]):
             raise SystemExit(f"{d / e['saved_as']} does not match the manifest")
-        out.append({**e, "local": str(d / e["saved_as"]), "data": data})
+        out.append({**e, "local": os.path.relpath(d / e["saved_as"], ROOT), "data": data})
     return out
 
 
@@ -112,7 +112,7 @@ def ep_items():
     for qid, group in by_q.items():
         q = next(e for e in group if "-ASW" not in e["saved_as"])
         a = next((e for e in group if "-ASW" in e["saved_as"]), None)
-        qtext = "\f".join(pdf_pages(q["local"]))
+        qtext = "\f".join(pdf_pages(str(ROOT / q["local"])))
         title = re.sub(r"^.*?\|\s*(.+?)\s*\|.*$", r"\1", q["page_title"]).strip()
         member = re.sub(r"^by ", "", q["speakers"][0]) if q["speakers"] else None
         to = re.search(r"to the (Commission|Council|Vice-President[^\n]*)", qtext)
@@ -123,7 +123,7 @@ def ep_items():
         desc = (f"European Parliament {kind} {qid}" + (f" by {member}" if member else "")
                 + (f" to the {to[1].strip()}" if to else "") + f", tabled {q['date_on_page']}.")
         if a:
-            atext = "\f".join(pdf_pages(a["local"]))
+            atext = "\f".join(pdf_pages(str(ROOT / a["local"])))
             who = re.search(r"Answer given by (.+?)\s+on behalf of the (European Commission|Council)", re.sub(r"\s+", " ", atext))
             when = re.search(r"\((\d{1,2})\.(\d{1,2})\.(\d{4})\)", atext)
             desc += (" With the " + (f"answer given by {who[1]} on behalf of the {who[2]}" if who else "answer")
@@ -144,7 +144,7 @@ def bt_items():
     items, texts = [], []
     for e in manifest("germany-bundestag"):
         title, what = BUNDESTAG[e["saved_as"]]
-        pages = pdf_pages(e["local"])
+        pages = pdf_pages(str(ROOT / e["local"]))
         hits = [n + 1 for n, p in enumerate(pages) if TERM.search(re.sub(r"-\s*\n\s*", "", p))]
         num = e["item_id"].split(" ", 1)[1]
         where = (f" The UFO passage is on page {hits[0]} of {len(pages)}." if len(hits) == 1 and len(pages) > 4
@@ -216,7 +216,7 @@ def oir_items():
                       f"{OIR_LICENCE}", "agency": "Houses of the Oireachtas (Ireland)", "page_url": e["file_url"],
                       "language": "en", "speakers": speakers,
                       "files": [{"file": name, "path": f"ireland-oireachtas/{name}", "bytes": len(data), "sha256": sha,
-                                 "official_url": e["file_url"], "role": "primary", "local": str(OUT / name),
+                                 "official_url": e["file_url"], "role": "primary", "local": os.path.relpath(OUT / name, ROOT),
                                  "original_name": e["saved_as"], "source_sha256": e["sha256"],
                                  "mime": "text/plain; charset=utf-8", "kind": "text"}]})
     return items, texts
@@ -249,7 +249,7 @@ def main():
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from r2_put import request
         for f in (f for i in items for f in i["files"]):
-            request("PUT", f["path"], body=Path(f["local"]).read_bytes(),
+            request("PUT", f["path"], body=(ROOT / f["local"]).read_bytes(),
                     headers={"content-type": f["mime"], "cache-control": "public, max-age=31536000, immutable"})
             req = urllib.request.Request(f"https://media.thedisclosureproblem.com/{f['path']}", method="HEAD",
                                          headers={"User-Agent": UA})

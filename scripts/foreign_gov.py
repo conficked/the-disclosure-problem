@@ -10,7 +10,7 @@ byte for byte. Search text is each PDF's own text layer, or tesseract where a PD
 Writes site/data/site/foreign_gov_media.json and the matching entries in ocr_text.jsonl.
 usage: foreign_gov.py [--fetch-spain | --upload]
 """
-import hashlib, json, re, subprocess, sys, tempfile
+import hashlib, json, os, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -357,7 +357,7 @@ def one(args):
     head = subprocess.run(["pdftotext", "-q", "-l", "2", str(path), "-"], capture_output=True, text=True).stdout
     rec = SOURCES[src](e, head)
     name = rec["slug"] + ".pdf"
-    return {**rec, "pages": pages, "file": name, "path": f"{rec['collection']}/{name}", "local": str(path),
+    return {**rec, "pages": pages, "file": name, "path": f"{rec['collection']}/{name}", "local": os.path.relpath(path, ROOT),
             "bytes": len(data), "sha256": sha, "page_url": e["page_url"], "file_url": e["file_url"],
             "original_name": e["saved_as"]}, {"source": rec["collection"], "name": e["saved_as"], "sha256": sha,
                                               "pages": pages, "engine": engine, "text": text}
@@ -402,7 +402,7 @@ def main():
         def up(f):
             for attempt in range(4):
                 try:
-                    request("PUT", f["path"], body=Path(f["local"]).read_bytes(),
+                    request("PUT", f["path"], body=(ROOT / f["local"]).read_bytes(),
                             headers={"content-type": "application/pdf",
                                      "cache-control": "public, max-age=31536000, immutable"})
                     req = urllib.request.Request(f"https://media.thedisclosureproblem.com/{f['path']}", method="HEAD",
