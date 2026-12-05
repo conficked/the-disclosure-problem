@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cached } from "@/lib/cached";
 import { pageMeta } from "@/lib/meta";
 import { FilterPanel, Pager } from "@/components/Facets";
 import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
@@ -30,7 +31,11 @@ export default async function RecordsPage({ searchParams }: { searchParams: Prom
     sort: oneOf(sp, "sort", SORTS),
     page: int(sp, "page"),
   };
-  const [result, facets, releases] = await Promise.all([listRecords(db, filters), recordFacets(db), listReleases(db)]);
+  const [result, facets, releases] = await Promise.all([
+    cached(`records:${JSON.stringify(filters)}`, () => listRecords(db, filters)),
+    cached("records:facets", () => recordFacets(db)),
+    cached("releases", () => listReleases(db)),
+  ]);
   const decades = new Map<number, number>();
   let undated = 0;
   for (const y of facets.years) {

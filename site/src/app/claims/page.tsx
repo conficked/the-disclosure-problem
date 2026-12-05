@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cached } from "@/lib/cached";
 import { pageMeta } from "@/lib/meta";
 import { AsciiArt } from "@/components/AsciiArt";
 import { AsciiBar } from "@/components/AsciiBar";
@@ -27,7 +28,12 @@ export default async function ClaimsPage({ searchParams }: { searchParams: Promi
     evidenceState: oneOf(sp, "evidence", STATES),
     page: int(sp, "page"),
   };
-  const [result, facets, mix, evidence] = await Promise.all([listClaims(db, filters), claimFacets(db), verificationMix(db), evidenceMix(db)]);
+  const [result, facets, mix, evidence] = await Promise.all([
+    cached(`claims:${JSON.stringify(filters)}`, () => listClaims(db, filters)),
+    cached("claims:facets", () => claimFacets(db)),
+    cached("claims:mix", () => verificationMix(db)),
+    cached("claims:evidence", () => evidenceMix(db)),
+  ]);
   const label = (s: string) => s.replace(/_/g, " ");
 
   return (
