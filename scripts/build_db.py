@@ -59,7 +59,7 @@ def main():
     rows = list(csv.DictReader(open(CSV, newline="", encoding="utf-8-sig", errors="replace")))
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     tranche = {"5/8/26": 1, "5/22/26": 2, "6/12/26": 3, "7/10/26": 4,
-               "8/7/26": 5, "9/18/26": 6, "10/23/26": 7, "11/20/26": 8}
+               "8/7/26": 5, "9/18/26": 6, "10/23/26": 7, "11/20/26": 8, "12/11/26": 9}
     seen = {}
     n = 0
     for r in rows:

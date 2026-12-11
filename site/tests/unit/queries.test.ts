@@ -18,14 +18,14 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("releases", async () => {
     const r = await listReleases(db);
-    expect(r).toHaveLength(8);
-    expect(r[0].tranche).toBe(8);
-    expect(r.reduce((s, x) => s + x.recordCount, 0)).toBe(519);
+    expect(r).toHaveLength(9);
+    expect(r[0].tranche).toBe(9);
+    expect(r.reduce((s, x) => s + x.recordCount, 0)).toBe(600);
   });
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(16377);
+    expect(all.total).toBe(16458);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
@@ -33,7 +33,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     expect(missing.total).toBe(0);
     const f = await recordFacets(db);
     expect(f.agencies[0]).toEqual({ value: "U.S. Air Force", n: 10749 });
-    expect(f.agencies).toContainEqual({ value: "Department of War", n: 320 });
+    expect(f.agencies).toContainEqual({ value: "Department of War", n: 387 });
     expect(f.agencies).toContainEqual({ value: "CIA", n: 272 });
     expect(f.collections).toEqual(expect.arrayContaining([
       { value: "cia-ufo", n: 243 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 15 }, { value: "congress-record", n: 44 }, { value: "japan-diet", n: 33 }, { value: "fbi-vault", n: 16 }, { value: "chile-sefaa", n: 1361 }, { value: "argentina-ciae", n: 13 }, { value: "italy-am", n: 31 }, { value: "denmark-flyvevaabnet", n: 4 }, { value: "spain-ea", n: 14 }, { value: "nrc-uas", n: 4 }, { value: "uk-hansard", n: 99 }, { value: "ca-hansard", n: 4 }, { value: "eu-parliament", n: 17 }, { value: "germany-bundestag", n: 7 }, { value: "ireland-oireachtas", n: 5 }, { value: "nara-uap", n: 1510 },
@@ -81,19 +81,19 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("videos list, filters and region buckets", async () => {
     const all = await listVideos(db);
-    expect(all.total).toBe(208);
+    expect(all.total).toBe(211);
     expect(all.rows).toHaveLength(48);
     expect(all.rows.every((v) => (v.thumbnail || v.mediaPath) && v.duration != null)).toBe(true);
     const navy = await listVideos(db, { collection: "navy-2020" });
     expect(navy.rows.map((v) => v.slug).sort()).toEqual(["flir1", "gimbal", "gofast"]);
     expect(navy.rows.every((v) => v.releaseTranche == null && v.mediaPath?.startsWith("navy-2020/") && v.duration! > 0)).toBe(true);
     const f = await videoFacets(db);
-    expect([...f.regions.values()].reduce((a, b) => a + b, 0)).toBe(208);
+    expect([...f.regions.values()].reduce((a, b) => a + b, 0)).toBe(211);
     let sum = 0;
     for (const region of REGION_KEYS) sum += (await listVideos(db, { region })).total;
-    expect(sum).toBe(208);
+    expect(sum).toBe(211);
     const audio = await listVideos(db, { kind: "AUD" });
-    expect(audio.total).toBe(17);
+    expect(audio.total).toBe(20);
     const longest = await listVideos(db, { sort: "longest" });
     expect(longest.rows[0].duration).toBe(5792);
     const space = await listVideos(db, { region: "space", decade: 2020 });
