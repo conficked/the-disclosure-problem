@@ -129,6 +129,17 @@
    "excerpt": "investigatory teams, and proposals to set up laboratories to examine any recovered UFO materials.",
    "notes": "AARO describes proposals for laboratories, not storage of recovered material, and found no evidence of recovered extraterrestrial craft.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "helene-cooper-2019-radar-upgrade",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing, 'Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency' (Serial No. 118-51), testimony of Ryan Graves",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+   "source_date": "2023-07-26",
+   "excerpt": "After upgrades were made to our jet's radar systems, we began detecting unknown objects operating in our airspace.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Statement of Ryan Graves; Q&A with Rep. Garcia. Sworn testimony by Ryan Graves (VFA-11, NAS Oceana, 2014-2015), one of the pilots the 2019 NYT article drew on. A sworn statement is still a claim and Graves is the underlying source, so this is not independent corroboration. In Q&A he said 'anyone that had upgraded their radar systems were seeing these objects' in 'the 2014 to 2015 time period'. US Government work, public domain (17 USC 105).",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

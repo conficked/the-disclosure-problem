@@ -506,6 +506,127 @@
    "excerpt": "The UAPTF holds a small amount of data that appear to show UAP demonstrating acceleration or a degree of signature management. Additional rigorous analysis are necessary by multiple teams or groups of technical experts to determine the nature and validity of these data.",
    "notes": "ODNI said some UAP data appear to show unusual acceleration but that the data had not been validated; it does not assess the 2004 object specifically.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-vfa41-co",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Nimitz Strike Group Concludes Arabian Gulf Operations, USS Nimitz Public Affairs (DVIDS), Sept 26, 2005",
+   "source_url": "https://www.dvidshub.net/news/3102/nimitz-strike-group-concludes-arabian-gulf-operations",
+   "source_date": "2005-09-26",
+   "excerpt": "The squadrons of CVW-11 include the Black Aces of Strike Fighter Squadron (VFA) 41",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Same release lists the strike group as including 'Carrier Air Wing 11, Destroyer Squadron 23, the guided-missile cruiser USS Princeton (CG 59)'.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-visual-tic-tac",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-never-investigated",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2023-standard-debrief-only",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2009-stratton-atip-elizondo",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo PDF)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "In coordination with the Office of the Under Secretary of Defense for Intelligence, DIA established AAWSAP in 2009, which was also known AATIP.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Same report (p. 23): 'AARO has yet to uncover any other substantive UAP case work conducted by AAWSAP/AATIP.' Supports a 2009 program start; conflicts with the description of 'ATIP' as a Pentagon program led by Elizondo (p. 22: 'Unlike AAWSAP, AATIP was never an official DoD program.').",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2023-standard-debrief-only",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "Pilots reported the incident through Intelligence Personnel,",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. Matches his account of an intel-center debrief. Slide adds 'Reporting terminated at 3rd Fleet, there was no process to share the reporting.' Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-never-investigated",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "debriefs of aircrew and other personnel within the Strike Group validated the event",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. Mixed: the Navy record shows strike-group debriefs of aircrew and other personnel (in tension with 'none of my crew were ever questioned') but also that reporting stopped at 3rd Fleet with no process to share it. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-visual-tic-tac",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "It was uniformly colored with no nacelles, pylons, or wings.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac report/slide text as quoted in article. Navy record of the aircrew reports (also: 'It was solid white, smooth, with no edges'; 'approximately 46 feet in length'). It records what aircrew reported, validated by strike-group debriefs; it does not identify the object. Rates the report, not the object's nature. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-accelerated-and-disappeared",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "there was very limited data to support technical analysis.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. Navy's own record says little data exists to test performance claims. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-cap-60-miles",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "there was very limited data to support technical analysis.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. No released radar track supports or refutes the 60-mile relocation; the Navy record itself notes limited data. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-diverted-to-real-world-tasking",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Nimitz Completes TSTA and FEP, Prepares for COMPTUEX (Navy News Service NNS041129-03)",
+   "source_url": "https://www.globalsecurity.org/military/library/news/2004/11/mil-041129-nns02.htm",
+   "source_date": "2004-11-29",
+   "excerpt": "after an arduous 23 days at sea completing Tailored Ship's Training Availability (TSTA) phases I, II and III",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). body. Nimitz returned to North Island Nov 20 2004 after 23 days of training at sea, so it was at sea in a training period on Nov 14 2004, consistent with a scheduled training sortie. Companion NNS041130-10 (https://www.globalsecurity.org/military/library/news/2004/11/mil-041130-nns02.htm) names Princeton, Chafee, Higgins and CVW-11 in group training. Seen on GlobalSecurity mirror; original navy.mil URL not located. Does not mention the tasking change.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

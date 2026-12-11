@@ -83,6 +83,39 @@
    "source_date": "2020-04-27",
    "excerpt": "the aerial phenomena observed in the videos remain characterized as 'unidentified'",
    "notes": "DoD's own characterization matches hers, but covers the videos, not her visual sighting."
+  },
+  {
+   "claim_id": "alex-dietrich-2021-unidentified-unsettling",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident remains unresolved.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-no-official-investigation",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Shows the government holds data on the incident by 2022; does not say whether an investigation was opened in 2004.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-no-official-investigation",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "Reporting terminated at 3rd Fleet, there was no process to share the reporting.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. Navy record says reporting went no further than 3rd Fleet. Same slide says 'debriefs of aircrew and other personnel within the Strike Group validated the event', so a strike-group debrief happened but no wider investigation is recorded. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": []

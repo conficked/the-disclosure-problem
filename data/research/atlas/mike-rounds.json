@@ -105,6 +105,28 @@
    "excerpt": "UAP records received by NARA from federal agencies in accordance with the 2024 NDAA will be accessioned into Record Group 615: Unidentified Anomalous Phenomena Records Collection",
    "notes": "NARA collects UAP records from multiple federal agencies, which fits the claim that agencies beyond DoD hold such data.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-review-board-rejected",
+   "relationship": "supports",
+   "source_kind": "statute",
+   "source_title": "Congressional Record, July 13, 2023, S2953 to S2958: text of SA 797 (Schumer, Rounds et al.) to S. 2226, UAP Disclosure Act of 2023",
+   "source_url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf",
+   "source_date": "2023-07-13",
+   "excerpt": "ESTABLISHMENT AND POWERS OF THE UNIDENTIFIED ANOMALOUS PHENOMENA RECORDS REVIEW BOARD.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Section heading in SA 797 as printed in the Congressional Record (page S2956). Shows the review board was in the Senate amendment; the enacted sections 1841 to 1843 contain none.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-recovered-material-private-entities",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "Congressional Record, July 13, 2023, S2953 to S2958: text of SA 797 (Schumer, Rounds et al.) to S. 2226, UAP Disclosure Act of 2023",
+   "source_url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf",
+   "source_date": "2023-07-13",
+   "excerpt": "The Federal Government shall exercise eminent domain over any and all recovered technologies of unknown origin",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). SA 797 section 10 (page S2958). Confirms the provision he describes existed in the Senate amendment; it does not test whether any material was ever given to private entities.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

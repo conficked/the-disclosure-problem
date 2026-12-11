@@ -147,6 +147,61 @@
    "excerpt": "our military, through the North American Aerospace Defense Command — so-called NOR- — NORAD — closely scrutinized the — our airspace, including enhancing our radar to pick up more slow-moving objects above our country and around the world.",
    "notes": "NORAD adjusted its radar to detect slower objects before finding these three, which bears on the claim they were hard to detect.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-radars-not-adjusted",
+   "relationship": "supports",
+   "source_kind": "white_house_statement",
+   "source_title": "White House, Remarks by President Biden on the United States response to recent aerial objects (Feb 16, 2023)",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/16/remarks-by-president-biden-on-the-united-states-response-to-recent-aerial-objects/",
+   "source_date": "2023-02-16",
+   "excerpt": "We're now just seeing more of them, partially because the steps we've taken to increase our radars",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official presidential remarks; read through a summarizing fetch, only the quoted fragment is exact. Biden adds there is no evidence of a sudden increase in objects.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-chinese-balloon-altitude",
+   "relationship": "supports",
+   "source_kind": "white_house_statement",
+   "source_title": "White House press briefing by Karine Jean-Pierre and NSC coordinator John Kirby, Feb. 13, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2023/02/13/press-briefing-by-press-secretary-karine-jean-pierre-and-national-security-council-coordinator-for-strategic-communications-john-kirby-february-13-2023",
+   "source_date": "2023-02-13",
+   "excerpt": "The Chinese spy balloon was at 60,000-plus — well outside commercial air traffic concerns.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Kirby remarks on the Feb. 4 balloon vs. the Feb. 10-12 objects. Kirby is NSC spokesman, independent of Crenshaw. Page on bidenwhitehouse.archives.gov (NARA-managed archived White House site); no licence stated, US government work. The quote contains the transcript's own dash. Matches both parts of the paraphrase (above 60,000 ft, no threat to commercial aircraft). defense.gov Feb. 2 DoD statement and SDO briefing refused (see j1e_refused.txt).",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-chinese-balloon-altitude",
+   "relationship": "supports",
+   "source_kind": "white_house_statement",
+   "source_title": "White House press briefing by Karine Jean-Pierre and NSC coordinator John Kirby, Feb. 10, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2023/02/10/press-briefing-by-press-secretary-karine-jean-pierre-and-national-security-council-coordinator-for-strategic-communications-john-kirby-february-10-2023",
+   "source_date": "2023-02-10",
+   "excerpt": "And, remember, the one that was shot down last Saturday was at 65-plus thousand feet.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Kirby Q&A on the object shot down over Alaska. Kirby is NSC spokesman, independent of Crenshaw. Page on bidenwhitehouse.archives.gov (NARA-managed archived White House site); no licence stated, US government work. Kirby follows with 'So, no threat to civilian aircraft.'",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-first-two-atv-sized",
+   "relationship": "supports",
+   "source_kind": "white_house_statement",
+   "source_title": "White House press briefing by Karine Jean-Pierre and NSC coordinator John Kirby, Feb. 10, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2023/02/10/press-briefing-by-press-secretary-karine-jean-pierre-and-national-security-council-coordinator-for-strategic-communications-john-kirby-february-10-2023",
+   "source_date": "2023-02-10",
+   "excerpt": "The way it was described to me was roughly the size of a small car",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Kirby on the object shot down over Alaska on Feb. 10, 2023. Kirby is NSC spokesman, independent of Crenshaw. Page on bidenwhitehouse.archives.gov (NARA-managed archived White House site); no licence stated, US government work. Covers the first object only (Alaska); a small car is close to ATV size. No official size for the Yukon object was read. Kirby also said it was 'much, much smaller' than the Chinese balloon.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-first-two-atv-sized",
+   "relationship": "contextual",
+   "source_kind": "white_house_statement",
+   "source_title": "White House press briefing by Karine Jean-Pierre and NSC coordinator John Kirby, Feb. 13, 2023",
+   "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2023/02/13/press-briefing-by-press-secretary-karine-jean-pierre-and-national-security-council-coordinator-for-strategic-communications-john-kirby-february-13-2023",
+   "source_date": "2023-02-13",
+   "excerpt": "Slow-moving objects at high altitude with a small radar cross section are difficult to detect on radar.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Kirby on radar adjustments after the balloon. Kirby is NSC spokesman, independent of Crenshaw. Page on bidenwhitehouse.archives.gov (NARA-managed archived White House site); no licence stated, US government work. General statement on detection difficulty; it does not single out the first two objects.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

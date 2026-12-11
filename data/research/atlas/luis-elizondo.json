@@ -846,6 +846,138 @@
    "excerpt": "UAP clearly pose a safety of flight issue and may pose a challenge to U.S. national security.",
    "notes": "The ODNI also called UAP a possible national security challenge, but did not attribute them to visitors of any kind.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record \"Update on Media Reporting\" (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "To the best of my knowledge, he had no job responsibilities related to the AATIP.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.98 character match). Contemporaneous OUSD(I) record by Garry Reid, Director for Defense Intelligence. The same memo says that in an Oct 5 2017 call Elizondo said he had been secretly tasked by the Secretary of Defense as program manager for investigating UFOs, and that Reid was unable to substantiate this. An interested-party record; the Sept 25 2017 Elizondo to Tipton email chain (21-FR-0964) cuts the other way. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Pentagon spokesperson Susan Gough statement of June 13 2019, relayed by The Black Vault (June 14 2019)",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing/",
+   "source_date": "2019-06-13",
+   "excerpt": "Elizondo did interact with the DIA office managing the program while the program was still ongoing, but he did not lead it.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official spokesperson statement quoted by The Black Vault. It concedes contact with the DIA office and denies leadership.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (govinfo copy), p. 22",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "This effort was not a recognized, official program, and had no dedicated personnel or budget.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Refers to the informal post-2012 use of the AATIP name. Leaves room for an informal effort he took part in; it excludes running a funded, staffed program after 2012.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-resigned-in-protest",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum to the Secretary of Defense \"Response to Your Questions\" (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "Mr. Elizondo has provided three different explanations for his sudden resignation.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Reid lists a job opportunity (told to his supervisor Oct 3), concern about inaction on anomalous aerospace threats (Oct 4 memo), and job stress on his family (Oct 6 call). He also wrote \"Given the uncertain provenance of the second letter,\" OUSDI kept the protest memo and did not forward it to the Secretary. Conflicts with protest as the sole motive; does not rule it out. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-director-national-programs-sms",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "He served as an action officer in Partner Engagement, and subsequently as a branch chief ... managing classified information to support the Office of Military Commissions.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.94 character match). OUSD(I)'s own description of his duties (assigned to OUSDI Sept 28 2008 to Oct 4 2017). Describes a branch-chief role supporting the Office of Military Commissions; it does not mention a White House or NSC special access program, and does not use the director title. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-managed-white-house-sap",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "He served as an action officer in Partner Engagement, and subsequently as a branch chief ... managing classified information to support the Office of Military Commissions.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.94 character match). OUSD(I)'s own description of his duties (assigned to OUSDI Sept 28 2008 to Oct 4 2017). Describes a branch-chief role supporting the Office of Military Commissions; it does not mention a White House or NSC special access program, and does not use the director title. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-victim-of-suppression",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "On December 21, I met with AFOSI agents to initiate a formal inquiry into Mr. Elizondo's possible mishandling of classified materials.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.99 character match). Documents that an investigative inquiry into him was opened in Dec 2017. The same file records that AFOSI's earlier informal assessment \"did not find any wrongdoing by Mr. Elizondo.\" Whether the inquiry was unwarranted is not settled by the record. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-victim-of-suppression",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "DoD OIG FOIA release DODOIG-2024-000130 / DODOIG-2023-000516: hotline case 20210505-071182 case file",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2024-000130-DODOIG-2023-000516.pdf",
+   "source_date": "2022-07-28",
+   "excerpt": "We recommend closing the case because we found no indication of misconduct.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). DoD OIG Investigations of Senior Officials recommendation (July 27 2022) on his May 2021 complaint against senior officials; Deputy IG approved \"to close without an investigation\" July 28 2022. The reprisal part was declined by Whistleblower Reprisal Investigations on Feb 16 2022. Closure without a full investigation, so it is a screening finding, not an adjudication.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Pentagon spokesperson Susan Gough statement, relayed by The Black Vault (Aug 23 2024)",
+   "source_url": "https://www.theblackvault.com/documentarchive/aatip-memo-unveiled-after-foia-battle-dod-inconsistencies-exposed/",
+   "source_date": "2024-08-23",
+   "excerpt": "was crafted by Mr. Elizondo and appears to have been unsolicited",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Gough on the draft DepSecDef AATIP memo attached to the Sept 25 2017 email; she also said \"Luis Elizondo had no assigned responsibilities for AATIP.\" Conflicts with the email's statement that the draft followed SECDEF Front Office guidance. Elizondo disputes it.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Pentagon spokesperson Susan Gough statement, relayed by The Black Vault (Dec 6 2019)",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-pentagon-corrects-record-on-secret-ufo-program/",
+   "source_date": "2019-12-06",
+   "excerpt": "Neither AATIP nor AAWSAP were UAP related.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Gough also said AATIP \"did not pursue research and investigation into unidentified aerial phenomena,\" reversing spokesperson Christopher Sherwood's May 2019 statement that it did. The DoD record is internally inconsistent.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (govinfo copy), p. 23",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AAWSAP/AATIP also investigated an alleged hotspot of UAP and paranormal activity at a property in Utah",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). AARO also records that AAWSAP/AATIP reviewed a large number of Project BLUE BOOK and private cases, while stating its primary purpose was next-generation aerospace technology. Partial support for a UAP-collection role; conflicts with Gough 2019.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-ig-testimony-and-threats-to-lives",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "DoD OIG FOIA release DODOIG-2023-000010 (letter Feb 9 2023): transcript of May 19 2021 interview of Luis Elizondo",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2023-000010.pdf",
+   "source_date": "2021-05-19",
+   "excerpt": "This telephonic recorded interview is being conducted on May 19th, 2021 from Stafford, Virginia.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). Confirms he gave a recorded interview to DoD OIG (Whistleblower Reprisal Investigations) in May 2021. The interview was stated on the record to be unclassified, so this is not the classified testimony he describes; it says nothing on threats.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

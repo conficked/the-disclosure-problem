@@ -217,6 +217,17 @@
    "excerpt": "The vast majority of reports almost certainly are the result of misidentification and a direct consequence of the lack of domain awareness",
    "notes": "AARO's historical review assesses most reports as misidentifications.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2018-gofast-parallax",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats subcommittee hearing on AARO, Nov 19, 2024, transcript (Dr. Jon Kosloski, AARO Director)",
+   "source_url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf",
+   "source_date": "2024-11-19",
+   "excerpt": "if it is closer to the platform at higher altitude a trick of the eye called parallax makes it look like the object is moving much faster.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). AARO Director, open Senate testimony; same parallax explanation West gave in 2018.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

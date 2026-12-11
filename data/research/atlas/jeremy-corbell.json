@@ -379,6 +379,50 @@
    "excerpt": null,
    "notes": "The principal's own account of how the still reached him, which is the claim's only source in any case. Contextual rather than supporting: a claimant restating his own provenance adds no independent weight.",
    "added_at": "2026-11-23T16:05:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2018-raid-element115",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Laingsburg (MI) Police Department records on the July 19, 2017 United Nuclear search (The Black Vault FOIA case file)",
+   "source_url": "https://www.theblackvault.com/casefiles/documents-on-2017-bob-lazar-united-nuclear-raid-laingsburg-police-department/",
+   "source_date": "2017-07-19",
+   "excerpt": "The scope of the search warrant pertained to “records and poisons that Lazar does sell.”",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Black Vault's text summarizing the police report obtained by public-records request: the search related to a homicide investigation out of Houghton, MI. The report images could not be fetched, so only the page text was read. No element 115 mention.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Office of Naval Intelligence, UAP Task Force 'Task Force Overview' briefing for the House Armed Services Committee (redacted)",
+   "source_url": "https://documents2.theblackvault.com/documents/ufos/HASCBriefRedacted.pdf",
+   "source_date": "2020-03-11",
+   "excerpt": "Attempts to search the water for wreckage were ineffective.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). example-case slide, approx. slide 9 (OCR page numbering garbled). Seen only as The Black Vault's copy of a Navy FOIA release (no agency-hosted URL found; Navy FOIA case number not stated on the copy). The slide describes an observed UAS 'spherical in shape moving towards the surface of the water and then disappearing', assessed to have sunk. Ship, date and location are redacted or absent, so it cannot be tied to USS Omaha / 15 July 2019 from the released text. Consistent with the 'no wreckage' part of the claim; says nothing about transmedium capability. Not held in records.csv. US Government work.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-onibriefing",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Office of Naval Intelligence, UAP Task Force 'Task Force Overview' briefing for the Deputy Director of Naval Intelligence (redacted)",
+   "source_url": "https://documents2.theblackvault.com/documents/ufos/DDNIBriefRedacted.pdf",
+   "source_date": "2020-02-27",
+   "excerpt": "Attempts to search the water for wreckage were ineffective.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). example-case slide, approx. slide 11 (between 'Task Force Overview 10' and '12' footers). Seen only as The Black Vault's copy (no agency-hosted URL found). Shows ONI/UAPTF briefings in Feb and Mar 2020 already carried an example of a spherical object descending to the sea surface and disappearing, with no wreckage found. It does not show a 1 May 2020 briefing, a still image, or the ship name, so it neither confirms nor rules out Corbell's provenance account. The same Black Vault post lists other ONI briefings (HASC 11 Mar 2020, USMC, HPSCI 17 May 2021, STRATCOM July 2020); none dated 1 May 2020. Not held. US Government work.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Naval Surface Force, U.S. Pacific Fleet FOIA response DON-NAVY-2021-005821 with USS Omaha deck logs, 19-31 July 2019",
+   "source_url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2021-005821.pdf",
+   "source_date": "2021-09-15",
+   "excerpt": "records for the specific dates did not exist in their archives.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). FOIA cover letter, p. 1. Seen only as The Black Vault's copy (released to that requester; no agency-hosted URL found). The letter says the ship's prior crew 'did not retain or create records' for 1-18 July 2019 and NHHC found logs only for 19-31 July. So no deck-log record exists for the 15 July 2019 event: the official record neither supports nor refutes water entry or a search. Official silence, not corroboration. Not held. US Government work.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

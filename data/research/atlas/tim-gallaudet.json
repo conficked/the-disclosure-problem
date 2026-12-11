@@ -333,6 +333,39 @@
       "excerpt": "The UAPTF has 11 reports of documented instances in which pilots reported near misses with a UAP.",
       "notes": "",
       "added_at": "2026-12-03T00:00:00Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-near-midair-collisions",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+      "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+      "source_date": "2022-05-17",
+      "excerpt": "We have not had a collision. We have had at least 11 near misses, though.",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official confirmation of near misses in general (2004-2021); not tied to Jan 2015 or the Theodore Roosevelt exercise.",
+      "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-near-midair-collisions",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (May 12, 2020; Naval Safety Center FOIA release)",
+      "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+      "source_date": "2020-05-12",
+      "excerpt": "I feel it may only be a matter of time before one of our F/A-18 aircraft has a mid-air collision with an unidentified UAS",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). VFA-106 hazard report dated 26 Mar 2014, W-72, as reproduced by TWZ. Predates the Jan 2015 exercise.",
+      "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-email-urgent-safety",
+      "relationship": "contextual",
+      "source_kind": "dod_statement",
+      "source_title": "DVIDS image: USS Theodore Roosevelt Carrier Strike Group COMPTUEX (USS Farragut, Jan 22 2015)",
+      "source_url": "https://dvidshub.net/image/1745117/uss-theodore-roosevelt-carrier-strike-group-comptuex",
+      "source_date": "2015-01-22",
+      "excerpt": "Farragut is underway conducting Composite Training Unit Exercise (COMPTUEX)",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). caption. Official caption places the TR strike group in COMPTUEX in late Jan 2015 (another DVIDS image 1756585 shows TR in COMPTUEX in the Atlantic on Feb 5 2015). Supports the existence and timing of the exercise only, not the email. DVIDS marks it public domain.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [

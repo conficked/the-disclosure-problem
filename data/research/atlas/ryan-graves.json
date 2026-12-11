@@ -569,6 +569,94 @@
    "excerpt": "much of the data collected by military sensors or intelligence satellites are classified\u2014often because of what the imagery could reveal about U.S. technical capabilities to our adversaries, and not because of what is actually in the images.",
    "notes": "NASA's panel describes military UAP imagery as largely classified because of sensor capabilities, the same reason Graves gave at the hearing.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-safety-report-no-acknowledgement",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (May 12, 2020; Naval Safety Center FOIA release)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "it is only a matter of time before this results in a midair [collision] in W-72",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). From a VFA-11 hazard report dated 23 Apr 2014 as reproduced by TWZ. Shows Graves's squadron filed safety (hazard) reports on unknown objects in W-72 in 2014; none of the eight reproduced reports describes a cube inside a sphere.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-safety-report-no-acknowledgement",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "In the early stages, the task force worked to standardize the reporting mechanisms and processes to make it as easy as possible for personnel to report any engagement",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Navy testimony that standardized UAP reporting came with the UAP Task Force (est. Aug 2020), consistent with the absence of a dedicated mechanism in 2014. Does not address the acknowledgement claim.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-cube-in-sphere",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (May 12, 2020; Naval Safety Center FOIA release)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "near mid-air collision with balloon like object",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). VFA-11 hazard report dated 27 Apr 2014, W-72, as reproduced by TWZ. A squadron near-miss with a 'balloon like object' in the same area and year; not shown to be the cube-in-sphere event.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-near-misses-faa-alert",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "We have not had a collision. We have had at least 11 near misses, though.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Deputy Director of Naval Intelligence, open hearing. Independent official confirmation of the 11 near-miss figure Graves cites.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-radar-upgrade-detections",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "We attribute this increase in reporting to a number of factors including our work to destigmatize reporting and increase in the number of new systems such as quadcopters ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Navy testimony lists improved sensors among causes of increased UAP reporting since the early 2000s, consistent with new radar producing new detections. Does not identify what the 2014-15 detections were.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-all-videos-classified",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats subcommittee hearing on AARO, Apr 19, 2023, transcript (AARO presentation)",
+   "source_url": "https://www.armed-services.senate.gov/imo/media/doc/23-31_04-19-2023.pdf",
+   "source_date": "2023-04-19",
+   "excerpt": "This particular event, South Asia MQ-9 looking at another MQ-9, and what is highlighted there in that red circle is an object that flies through the screen.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). AARO showed UAP sensor video in an open hearing three months before this testimony, so at least some post-2021 UAP video was cleared for public release. Does not show the original classification level.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-gallaudet-siprnet-email",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "USS Theodore Roosevelt Begins COMPTUEX (Navy News Service NNS150109-05)",
+   "source_url": "https://www.globalsecurity.org/military/library/news/2015/01/mil-150109-nns03.htm",
+   "source_date": "2015-01-09",
+   "excerpt": "departed Naval Station Norfolk to begin Composite Training Unit Exercise (COMPTUEX), Jan 8.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). body. Confirms a large East Coast exercise with Carrier Air Wing 1 (VFA-11's wing) began Jan 8 2015, matching the timing Gallaudet and Graves give. Does not confirm the email. Seen on GlobalSecurity mirror; original navy.mil URL not located.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-cube-in-sphere",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ (Jan 13 2023) reproducing U.S. Navy FOIA reading room 'UAP INFO' release: 2004 Tic Tac briefing slide and 72 redacted range fouler reports",
+   "source_url": "https://www.twz.com/tic-tac-uap-incident-included-in-72-newly-released-range-incursion-reports",
+   "source_date": "2023-01-12",
+   "excerpt": "a wingman of a three-plane formation, observed [Redacted] object, pass between [Redacted],",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.99 character match). 2014 range fouler report as quoted (redactions in original). A 2014 Navy range fouler report describes an object passing between aircraft of a formation. Area, unit and object description are redacted, so it cannot be tied to the W-72 cube-in-sphere event. Official file: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/RF%20Reports%20Redacted%20(202301).pdf (not opened; host blocked, listed in j1c_refused.txt).",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

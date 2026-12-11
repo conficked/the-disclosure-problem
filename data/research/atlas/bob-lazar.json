@@ -815,6 +815,61 @@
    "excerpt": "WHEREAS, on the 18th day of June, 1990, the defendant ROBERT LAZAR, appeared before the Court herein with his counsel and entered a plea of guilty to the crime of PANDERING - Felony",
    "notes": "The court's judgment, signed by District Judge Jack Lehman on September 20, 1990. The offence is dated April 12, 1990, in violation of NRS 201.300; defence counsel was William Smith. Plain copy sent by the Clark County Clerk on December 3, 2026 in reply to records request Ticket-166569.",
    "added_at": "2026-12-03T23:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-raid-to-seize-element-115",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "Laingsburg (MI) Police Department records on the July 19, 2017 United Nuclear search (The Black Vault FOIA case file)",
+   "source_url": "https://www.theblackvault.com/casefiles/documents-on-2017-bob-lazar-united-nuclear-raid-laingsburg-police-department/",
+   "source_date": "2017-07-19",
+   "excerpt": "The scope of the search warrant pertained to “records and poisons that Lazar does sell.”",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Black Vault's text summarizing the police report obtained by public-records request: the search related to a homicide investigation out of Houghton, MI. The report images could not be fetched, so only the page text was read. No element 115 mention.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1989-mit-masters",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Nevada Department of Parole and Probation pre-sentence report, State v. Lazar, July 27, 1990",
+   "source_url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report",
+   "source_date": "1990-07-27",
+   "excerpt": "However, he was unable to supply any documentation concerning his undergraduate degrees or subsequent masters degrees.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). State court pre-sentence report. It lists a claimed 1982 MIT physics master's from his own account and notes no supporting documents. It records no registrar contact.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1989-caltech-masters",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Nevada Department of Parole and Probation pre-sentence report, State v. Lazar, July 27, 1990",
+   "source_url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report",
+   "source_date": "1990-07-27",
+   "excerpt": "However, he was unable to supply any documentation concerning his undergraduate degrees or subsequent masters degrees.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). State court pre-sentence report; education history is self-reported and undocumented.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1989-worked-at-s4",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Nevada Department of Parole and Probation pre-sentence report, State v. Lazar, July 27, 1990",
+   "source_url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report",
+   "source_date": "1990-07-27",
+   "excerpt": "Additionally, the defendant reported that he was employed from December 1988 until April of 1989 by Naval Intelligence",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Same sentence places the employment within the Nevada Test Site. The report states its social history 'is as related by the defendant and is unverified unless otherwise noted.'",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1990-w2-naval-intelligence",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Nevada Department of Parole and Probation pre-sentence report, State v. Lazar, July 27, 1990",
+   "source_url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report",
+   "source_date": "1990-07-27",
+   "excerpt": "Additionally, the defendant reported that he was employed from December 1988 until April of 1989 by Naval Intelligence",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Self-reported to the probation officer in 1990; the report does not cite a W-2 or employer verification.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

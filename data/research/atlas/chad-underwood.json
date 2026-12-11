@@ -67,6 +67,17 @@
    "source_date": "2025-01-01",
    "excerpt": "The Vault Files: The 'Tic-Tac' Incident, November 14, 2004",
    "notes": "Collects the released FLIR1 video and accompanying records."
+  },
+  {
+   "claim_id": "chad-underwood-2019-did-not-see-object",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
+   "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
+   "source_date": "2022-05-17",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official testimony that the 2004 Nimitz incident remains unresolved; does not address what Underwood saw.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": []

@@ -120,6 +120,17 @@
       "excerpt": "It’s disheartening to note that several of them have been subjected to online abuse due to their decision to participate on this panel. A NASA security team is actively addressing this issue.",
       "notes": "NASA officials stated at the public meeting that panel members had been subjected to online abuse.",
       "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-team-harassed",
+      "relationship": "supports",
+      "source_kind": "nasa_statement",
+      "source_title": "NASA, UAP Independent Study Team Final Report (Sept 14, 2023)",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "Others were ridiculed and criticized on social media.",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). NASA's report records ridicule of team members; it also reports hate mail to at least one scientist. Gold was a team member, so the independent support for 'threatened' rests on NASA officials' May 31, 2023 remarks about online abuse and NASA security.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [

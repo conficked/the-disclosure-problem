@@ -224,6 +224,50 @@
       "excerpt": "an intelligence source or method which is currently utilized, or reasonably expected to be utilized, by the Federal Government and which has not been officially disclosed, the disclosure of which would interfere with the conduct of intelligence activities",
       "notes": "Section 1843 of the FY2024 NDAA names protection of intelligence sources and methods as a ground for postponing release of UAP records.",
       "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-gofast-resolved",
+      "relationship": "supports",
+      "source_kind": "nasa_statement",
+      "source_title": "NASA UAP Independent Study Team Final Report (Sept 2023), p. 28",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "the analysis reveals that the object need not be moving at an extraordinary velocity.",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). NASA report; source_kind is the nearest allowed value. Also: 'This further supports the conjecture that the object is most likely drifting with the wind.'",
+      "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-puerto-rico-resolved",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "SASC Emerging Threats and Capabilities Subcommittee, open hearing transcript, Nov 19, 2024 (AARO)",
+      "source_url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1",
+      "source_date": "2024-11-19",
+      "excerpt": "the object, likely a pair of balloons or sky lanterns, was floating at about 7 knots over the airport",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). Kosloski's oral account (p. 15); same speaker, so not independent.",
+      "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-etna-balloon",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "SASC Emerging Threats and Capabilities Subcommittee, open hearing transcript, Nov 19, 2024 (AARO)",
+      "source_url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1",
+      "source_date": "2024-11-19",
+      "excerpt": "they assessed that the object was actually 170 meters away from the plume and not flying through it.",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). Oral testimony (p. 16) says meters where the slide says kilometers; likely a misstatement or transcription error.",
+      "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-classified-because-method",
+      "relationship": "supports",
+      "source_kind": "nasa_statement",
+      "source_title": "UAP Independent Study Team Final Report",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "often because of what the imagery could reveal about U.S. technical capabilities to our adversaries and not because of what is actually in the images",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). p. 29. Independent body (NASA panel, not AARO) states the same reason for classification. Sentence begins 'In addition, much of the data collected by military sensors or intelligence satellites are classified'. Quote assembled from two contiguous fragments returned by the reader; check wording against the PDF. Not in records.csv; curl download refused by proxy (science.nasa.gov). NASA works generally not copyrighted.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [

@@ -328,6 +328,28 @@
    "excerpt": "NORAD also said that the incident did result in F-15s from Portland being scrambled to investigate, but by the time they got up and “looked around” the mystery aircraft couldn’t be found.",
    "notes": "News report citing NORAD confirms F-15s from Portland were scrambled after an unidentified aircraft over Oregon in October 2017 and did not find it; it does not confirm the object was high-speed or looping.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (letter Aug 17 2022): Garry Reid (OUSD(I)) memorandum for record, undated, late Dec 2017",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "To the best of my knowledge, he had no job responsibilities related to the AATIP.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.98 character match). Contemporaneous record from Elizondo's own chain of command, written days after the NYT story. Reid also wrote he was unable to substantiate Elizondo's account of being secretly tasked as UFO program manager. OCR text normalized.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2025-classification-guide",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Unidentified Aerial Phenomenon (UAP) Security Classification Guide, ID#04-030, Naval Intelligence Activity; released under FOIA DON-NAVY-2022-000883 (letter Dec 22 2021)",
+   "source_url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-000883.pdf",
+   "source_date": "2020-04-16",
+   "excerpt": "OD: 20200416",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Original-date field of the Navy's UAP security classification guide (Original Classification Authority: Director, Naval Intelligence Activity). A UAP-specific classification guide was created after the Dec 2017 video release, about 2.3 years later rather than 'shortly after.' It does not show why it was created.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

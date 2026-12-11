@@ -44,6 +44,17 @@
       "source_date": "2026-11-10",
       "excerpt": "As of 10 November, the public Oversight record still shows no such hearing.",
       "notes": "Outlet reliability not established; treat as pointer only."
+    },
+    {
+      "claim_id": "hearings-2026-comer-november-hearing",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Sentinel: Congress Eyes a New UAP Hearing (Oct 12 2026)",
+      "source_url": "https://www.sentinel-news.org/p/congress-eyes-a-new-uap-hearing",
+      "source_date": "2026-10-12",
+      "excerpt": "So we’ll, we’ll try to pick it back up in November.",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Secondary relay of the Ask a Pol interview; was the claim's primary_source_url before 2026-12-10.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [

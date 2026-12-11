@@ -1294,6 +1294,149 @@
    "excerpt": "None of the reports AARO received during the reporting period indicated that observers suffered any adverse health effects.",
    "notes": "AARO's FY2024 report found no reported health effects in its 2023-2024 reports; it does not address Flaherty's own undated encounters.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-aguadilla-entered-water",
+   "relationship": "contradicts",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats and Capabilities Subcommittee, open hearing transcript, Nov 19, 2024 (AARO)",
+   "source_url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1",
+   "source_date": "2024-11-19",
+   "excerpt": "the object, likely a pair of balloons or sky lanterns, was floating at about 7 knots over the airport",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). AARO director's sworn-hearing account (p. 15): the object stayed over the airport and descended to about 200 meters. Read 2026-12-10 because the aaro.mil case resolution could not be fetched.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-aguadilla-entered-water",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO open-hearing slides, SASC, Nov 19, 2024 (slide 3, Puerto Rico object, April 26, 2013)",
+   "source_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+   "source_date": "2024-11-19",
+   "excerpt": "assess with high confidence that the UAP did not demonstrate any anomalous speeds or flight characteristics.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact).",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Gerald K. Haines, CIA's Role in the Study of UFOs, 1947-90 (Studies in Intelligence, 1997)",
+   "source_url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+   "source_date": "1997",
+   "excerpt": "over half of all UFO reports from the late 1950s through the I 960s were accounted for by manned reconnaissance flights",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). CIA's own history (text layer reads 'I 960s'). Shows U.S. classified aircraft explained many historical sightings; says nothing about the film's cases.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2025-air-force-program-area-51",
+   "relationship": "contextual",
+   "source_kind": "principal_page",
+   "source_title": "National Archives: Project BLUE BOOK, Unidentified Flying Objects",
+   "source_url": "https://www.archives.gov/research/military/air-force/ufos",
+   "source_date": null,
+   "excerpt": "From 1947 to 1969, a total of 12, 618 sightings were reported to Project BLUE BOOK.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Confirms an Air Force UFO investigation program that overlapped Clapper's first six years of service (from 1963). The page also gives the Dec 17, 1969 termination. Does not tie it to Area 51.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2025-air-force-program-area-51",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Gerald K. Haines, CIA's Role in the Study of UFOs, 1947-90 (Studies in Intelligence, 1997)",
+   "source_url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+   "source_date": "1997",
+   "excerpt": "careful, however, not to reveal the true cause of the sighting to the public.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Haines: Blue Book investigators who knew of secret U-2 flights explained such sightings away with natural causes. Links many western sightings to U.S. reconnaissance aircraft, not to anomalous objects.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-cia-hollywood-ridicule",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Gerald K. Haines, CIA's Role in the Study of UFOs, 1947-90 (Studies in Intelligence, 1997)",
+   "source_url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+   "source_date": "1997",
+   "excerpt": "using the mass media, advertising, business clubs, schools, and even the Disney corporation",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.91 character match). CIA's own history of the 1953 Robertson Panel's public-education recommendation. A recommendation to use media, including Disney; no funding of films is described.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "Congressional Record, July 13, 2023: SA 797 (Unidentified Anomalous Phenomena Disclosure Act of 2023), Schumer and others, to S. 2226",
+   "source_url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf",
+   "source_date": "2023-07-13",
+   "excerpt": "Legislation is necessary because credible evidence and testimony indicates that",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Senate amendment findings continue: 'Federal Government unidentified anomalous phenomena records exist' that have not been declassified. A congressional finding about records, not evidence of non-human intelligence. source_kind is the nearest allowed value.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "Congressional Record, July 13, 2023: SA 797 (Unidentified Anomalous Phenomena Disclosure Act of 2023), Schumer and others, to S. 2226",
+   "source_url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf",
+   "source_date": "2023-07-13",
+   "excerpt": "to collect, exploit, or reverse engineer technologies of unknown origin or examine biological evidence of living or deceased non-human intelligence",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Part of the amendment's definition of 'legacy program' (sec. 103(10)). A definition in proposed text, not a finding that such a program exists. source_kind is the nearest allowed value.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats and Capabilities Subcommittee, open hearing transcript, Nov 19, 2024 (AARO)",
+   "source_url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1",
+   "source_date": "2024-11-19",
+   "excerpt": "of the potential historic or ongoing legacy programs.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). AARO's director (p. 29) asked senators to encourage witnesses so AARO could investigate potential legacy programs further: the question was still open to AARO in Nov 2024, after its Vol. I finding.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-legacy-program-withheld",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats and Capabilities Subcommittee, open hearing transcript, Nov 19, 2024 (AARO)",
+   "source_url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1",
+   "source_date": "2024-11-19",
+   "excerpt": "of the potential historic or ongoing legacy programs.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). AARO's director (p. 29) asked senators to encourage witnesses so AARO could investigate potential legacy programs further: the question was still open to AARO in Nov 2024, after its Vol. I finding.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "contextual",
+   "source_kind": "statute",
+   "source_title": "Statement of Gen. Gregory M. Guillot, Commander USNORTHCOM and NORAD, before the House Armed Services Committee",
+   "source_url": "https://armedservices.house.gov/UploadedFiles/Gen_Guillot_N-NC_2025_Posture_Statement.pdf",
+   "source_date": "2025-04-01",
+   "excerpt": "There have been multiple incursions by UAS over military installations in the United States over the past year.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). p. 15. Independent official record that unidentified small drones operate over sensitive DoD installations. p. 9 adds that much of this activity 'may be attributable to hobbyists' and that law enforcement found 'a foreign intelligence nexus in some of these incidents'. Does not mention nuclear facilities or UAP, and offers prosaic operators, so it neither confirms nor rules out Rubio's 'not ours'. Not a UAP record; not downloaded. No reuse statement seen.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-atomic-sites",
+   "relationship": "contextual",
+   "source_kind": "principal_page",
+   "source_title": "FOIA requests at the National Security Research Center (The Vault)",
+   "source_url": "https://www.lanl.gov/media/publications/the-vault/1124-foia-requests-at-the-national-security-research-center",
+   "source_date": "2024-11-18",
+   "excerpt": "witnesses reported green fireballs moving across the sky over Los Alamos.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). article body. Lab librarian confirms 1948 reports of unexplained lights over Los Alamos and a 1949 Lab conference on them; it also says attendees 'were skeptical of attributing unexplained aerial phenomena to extraterrestrial activity'. Supports early reports at an atomic site, not 'consistent' activity since the 1940s. Underlying 1949 minutes are held as doe-uap-d004 (war.gov copy refused to WebFetch). Reuse: page footer 'Copyright 2026 Triad National Security, LLC. All Rights Reserved.'",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-reid-denied-legacy-access",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Harry Reid says he sought UFO debris from Lockheed Martin, but Pentagon nixed 'classified approval'",
+   "source_url": "https://justthenews.com/government/harry-reid-says-he-sought-ufo-materials-lockheed-martin-they-wouldnt-give-me-clearance",
+   "source_date": "2021-05-01",
+   "excerpt": "And I tried to get, as I recall, a classified approval by the Pentagon to have me go look at the stuff.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). article body. Reid's own on-record words (a third party, not Elizondo), followed by 'They would not approve that.' Matches the 'denied access' element but concerns Lockheed-held material, not a named Legacy Program. Press relay of a 2021 New Yorker interview, which I did not open; not an official source, so context only. Official AAWSAP SAP-request records are held (dow-uap-d183, dow-uap-d185) but war.gov refused WebFetch.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

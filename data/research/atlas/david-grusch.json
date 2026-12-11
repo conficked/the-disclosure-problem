@@ -598,6 +598,94 @@
    "excerpt": "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.",
    "notes": "AARO's review found no evidence for the wider recovered-craft claims that Grusch relayed second-hand.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-icig-credible-and-urgent",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ICIG Semiannual Report to Congress, April to September 2022",
+   "source_url": "https://www.oversight.gov/sites/default/files/oig-sa-reports/April-Sept%202022%20ICIG%20SAR_UNCLASS_FINAL_10312022.pdf",
+   "source_date": "2022-10-31",
+   "excerpt": "One of the filings met the reporting threshold under the ICWPA.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Same report: 'The Center for Protected Disclosures received and processed seven “urgent concern” allegations.' The report does not name the complainant or the subject, so it neither confirms nor rules out that Grusch's complaint is the one.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-ppd19-filing",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ICIG Semiannual Report to Congress, April to September 2022",
+   "source_url": "https://www.oversight.gov/sites/default/files/oig-sa-reports/April-Sept%202022%20ICIG%20SAR_UNCLASS_FINAL_10312022.pdf",
+   "source_date": "2022-10-31",
+   "excerpt": "One of the filings met the reporting threshold under the ICWPA.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). ICIG counts seven urgent-concern allegations in April to September 2022 without naming any. No ICIG record naming Grusch is public.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-suffered-retaliation",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing transcript, September 9, 2025",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "source_date": "2025-09-09",
+   "excerpt": "I wrote the DOD on July 24, 2025, on behalf of Major Grusch, and I am still waiting for a reply.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Rep. Crane, same passage: 'he suffered reprisal like the removal of his clearance, denial of promotion, and loss of medical retirement.' A member's statement and letter, not an IG or DoD finding.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-us-possesses-uaps",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing transcript, November 13, 2024",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "source_date": "2024-11-13",
+   "excerpt": "none of them have been able to substantiate the claims made at this hearing last year by David Grusch",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Rep. Grothman, speaking of the agencies briefed by the subcommittee after the July 2023 hearing.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-interviewed-people-with-direct-knowledge",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "none of the interviewees had firsthand knowledge of these programs",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.9. AARO reports interviewing about 30 people as of September 17, 2023 (p.28). Does not show whether Grusch's interviewees are among them.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-kirkpatrick-not-accurate",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "has been able to disprove the majority of the interviewees’ claims.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.10, which also says 'None of the programs mentioned by interviewees are UAP reverse-engineering programs' and 'Some claims are still under evaluation.'",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-participants-in-re-programs",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "None of the programs mentioned by interviewees are UAP reverse-engineering programs",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.10. p.7: no empirical evidence that the USG and private companies 'have been reverse-engineering extraterrestrial technology.' p.9: 'AARO was granted full, unrestricted access by all organizations.'",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-nonhuman-biologics",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). HRR pp.36 to 37. The report's summary of the narrative it tested (p.6) includes 'recovered several off-world spacecraft and extraterrestrial biological remains'. Grusch says 'nonhuman', not extraterrestrial; the HRR finding addresses the recovered-remains claim itself.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

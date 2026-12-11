@@ -227,6 +227,17 @@
       "excerpt": "\"What is true, and I'm actually being serious here, is that there is footage and records of objects in the skies that we don't know exactly what they are,\" he said.",
       "notes": "Obama said footage and records exist, but in this quote he did not say they were being withheld, so it only partly matches the attribution.",
       "added_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-navy-sept-2022-denial",
+      "relationship": "supports",
+      "source_kind": "foia",
+      "source_title": "Department of the Navy FOIA response DON-NAVY-2022-010360, September 7, 2022",
+      "source_url": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2022/09/DON-NAVY-2022-010360.pdf",
+      "source_date": "2022-09-07",
+      "excerpt": "the requested videos contain sensitive information pertaining to Unidentified Aerial Phenomena (UAP)",
+      "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Navy letter signed by the Deputy Director, DON FOIA/PA: the videos 'are classified and are exempt from disclosure in their entirety under exemption 5 U.S.C. § 552 (b)(1)'. Confirms withholding, not content.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [
