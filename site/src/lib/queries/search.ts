@@ -169,9 +169,9 @@ export async function searchScans(bb: Db, db: Db, input: string, limit = 50) {
   if (!q) return none;
   try {
     const [rows, [count]] = await batchAll(bb, [
-      sql`SELECT naid, page, snippet(bluebook_fts, 2, '‹', '›', '…', 16) AS snippet
+      sql`SELECT rowid / 10000 AS naid, rowid % 10000 AS page, snippet(bluebook_fts, 0, '‹', '›', '…', 16) AS snippet
         FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${limit * 6}`,
-      sql`SELECT count(*) AS pages, count(DISTINCT naid) AS files FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`,
+      sql`SELECT count(*) AS pages, count(DISTINCT rowid / 10000) AS files FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`,
     ]) as [{ naid: number; page: number; snippet: string }[], { pages: number; files: number }[]];
     const seen = new Set<number>();
     const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(0, limit);

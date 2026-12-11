@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Build the Blue Book scan-text database from the OCR in uap-media-staging/bluebook-ocr.
 
-One row per page with readable text (pages under 20 characters are blank backs, photos and covers,
-and are left out). The text lives in its own D1 database, apart from the main site database, so the
-main deploys never reload it. Writes build/bluebook.db for local checks and build/bluebook-sql/*.sql
-for loading, each INSERT kept under D1's 100 KB statement limit.
+One row per page with readable text, its rowid naid * 10000 + page (pages under 20 characters are blank backs,
+photos and covers, and are left out). The text lives in its own D1 database, apart from the main site
+database, so the main deploys never reload it. Writes build/bluebook.db for local checks and
+build/bluebook-sql/*.sql for loading, each INSERT kept under D1's 100 KB statement limit.
 usage: prepare_bluebook_text.py
 """
 import gzip, json, re, sqlite3
@@ -39,7 +39,7 @@ def main():
     con = sqlite3.connect(DB)
     con.executescript(SCHEMA.read_text())
     rows = list(pages())
-    con.executemany("INSERT INTO bluebook_fts (naid, page, body) VALUES (?, ?, ?)", rows)
+    con.executemany("INSERT INTO bluebook_fts (rowid, body) VALUES (?, ?)", [(naid * 10000 + n, t) for naid, n, t in rows])
     con.commit()
     con.execute("INSERT INTO bluebook_fts (bluebook_fts) VALUES ('optimize')")
     con.commit()
@@ -52,7 +52,7 @@ def main():
     def flush_stmt():
         nonlocal size
         if stmt:
-            s = "INSERT INTO bluebook_fts (naid, page, body) VALUES " + ",".join(stmt) + ";\n"
+            s = "INSERT INTO bluebook_fts (rowid, body) VALUES " + ",".join(stmt) + ";\n"
             out.append(s)
             size += len(s.encode())
             stmt.clear()
@@ -68,7 +68,7 @@ def main():
 
     stmt_bytes = 0
     for naid, n, text in rows:
-        v = f"({naid},{n},{lit(text)})"
+        v = f"({naid * 10000 + n},{lit(text)})"
         if stmt and stmt_bytes + len(v.encode()) > STATEMENT_BYTES:
             flush_stmt()
             stmt_bytes = 0
