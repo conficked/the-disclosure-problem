@@ -36,6 +36,7 @@ PARLIAMENTS_MEDIA = ROOT / "data" / "site" / "parliaments_media.json"
 NARA_UAP = ROOT / "data" / "site" / "nara_uap_records.json"
 FOREIGN_GOV_MEDIA = ROOT / "data" / "site" / "foreign_gov_media.json"
 REPORTS_MEDIA = ROOT / "data" / "site" / "reports_media.json"
+DUET_LEADS_MEDIA = ROOT / "data" / "site" / "duet_leads_media.json"
 NSA_MEDIA = ROOT / "data" / "site" / "nsa_media.json"
 AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
 AARO_VIDEOS = ROOT / "data" / "site" / "aaro_videos.json"
@@ -740,6 +741,31 @@ def build_official_reports(template):
                         "incident_date": f["date"], "incident_year": int(f["date"][:4]), "incident_date_status": "ok",
                         "description": f"{f['description']} {f['pages']} pages.",
                         "official_url": f["page_url"], "collection": "official-reports"})
+        media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": f["source_kind"], "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Duet research pass lead files: FAA, NASA, OSD/JS FOIA, DOE FOIA, 1966 hearing, etc. (scripts/ingest_duet_leads.py).
+def build_duet_leads(template):
+    if not DUET_LEADS_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 0, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(DUET_LEADS_MEDIA.read_text())):
+        rid = 375000 + i
+        date = f.get("date")
+        rel_date = f.get("release_date") or date
+        pages = f["pages"]
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["key"], "title": f["title"],
+                        "type": "PDF", "agency": f["agency"], "release_date": rel_date,
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
+                        "description": f"{f['description']} {pages} page{'s' if pages != 1 else ''}.",
+                        "official_url": f["page_url"], "collection": f["collection"]})
         media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None, "kind": "pdf",
                       "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
@@ -1456,6 +1482,7 @@ def main():
     hearings = rows(src, "SELECT * FROM hearings ORDER BY hearing_date")
     h_records, h_media, h_links = build_hearing_transcripts(records[0], hearings)
     o_records, o_media, o_links = build_official_reports(records[0])
+    dl_records, dl_media, dl_links = build_duet_leads(records[0])
     n_records, n_media, n_links = build_nsa_ufo(records[0])
     z_records, z_media, z_links = build_archives_nz(records[0])
     a_records, a_media, a_links = build_aaro(records[0])
@@ -1470,10 +1497,10 @@ def main():
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + kc_records + p_records + q_records
+    records += h_records + o_records + dl_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + kc_records + p_records + q_records
     apply_dates(records)
-    media += h_media + o_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + kc_media + p_media + q_media
-    record_media += h_links + o_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + kc_links + p_links + q_links
+    media += h_media + o_media + dl_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + kc_media + p_media + q_media
+    record_media += h_links + o_links + dl_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + kc_links + p_links + q_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:

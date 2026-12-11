@@ -584,6 +584,17 @@
    "excerpt": "Writer, Reporter: George Knapp.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Peabody Awards' own winner page credits Knapp on KLAS-TV's 2008 Peabody. The Emmy count still rests on his employer's bio.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2014-lanl-phonebook",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "Los Alamos National Laboratory reply to Robert Lazar, 1990 (Information Practices)",
+   "source_url": "https://papooselake.org/media/pdfs/los-alamos-reply.pdf",
+   "source_date": "1990-04-06",
+   "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
+   "notes": "Found by Duet research; quote verified by OCR against the live PDF 2026-12-11. LANL's letter acknowledges page 21 from the 1982 Laboratory Alphabetical Telephone Directory listing Lazar as a Kirk-Mayer contractor employee.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

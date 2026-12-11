@@ -194,6 +194,17 @@
    "excerpt": "designed an underground facility to be located in North Las Vegas at the Bigelow Aerospace facility",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.9.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "leslie-kean-2019-radar-upgrade",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Naval Air Systems Command (NAVAIR), F/A-18 AESA: New Technology Revolutionizes Radar Benefits",
+   "source_url": "https://www.navair.navy.mil/node/6236",
+   "source_date": "2002-07-08",
+   "excerpt": "Detection ranges will be significantly better than the current APG-73 radar, giving the pilot a tactical range advantage.",
+   "notes": "Found by Duet research; quote checked against the live NAVAIR page 2026-12-11. Confirms the APG-79 AESA replaced the APG-73 with improved detection range; does not state VFA-11's upgrade timing or link it to UAP reports.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

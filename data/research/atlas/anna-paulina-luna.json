@@ -122,6 +122,17 @@
    "excerpt": "Although the effects of these stigmas have lessened as senior members of the scientific, policy, military, and intelligence communities engage on the topic seriously in public, reputational risk may keep many observers silent, complicating scientific pursuit of the topic.",
    "notes": "ODNI noted that stigma had discouraged reporting, but it does not show that submitted reports were brushed aside or slow-walked.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-34-officials-broke-silence",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Guardian, The Age of Disclosure and its skeptics (Dec 15, 2025)",
+   "source_url": "https://www.theguardian.com/film/2025/dec/15/the-age-of-disclosure-ufo-documentary",
+   "source_date": "2025-12-15",
+   "excerpt": "It features interviews with 34 individuals from US government, military and intelligence backgrounds.",
+   "notes": "Found by Duet research; quote checked against the live Guardian article 2026-12-11. Matches the count of 34 interviewees in the film; does not verify that each broke silence.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

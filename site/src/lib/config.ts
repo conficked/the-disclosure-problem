@@ -38,14 +38,17 @@ export const NAV = [
 // `held`: catalogue-only collections, whose files stay with that archive. `dated`: the date is the document's, not an incident's.
 export const COLLECTIONS: Record<string, { label: string; short: string; held?: string; heldLink?: string; dated?: boolean }> = {
   "navy-2020": { label: "2020 Navy videos (Department of Defense, April 27, 2020)", short: "navy 2020" },
-  foia: { label: "FOIA releases (Defense Department records released to requesters)", short: "foia" },
+  foia: { label: "FOIA releases (Defense Department and Department of Energy records released to requesters)", short: "foia" },
+  "osd-js-foia": { label: "OSD/JS FOIA reading room: DoD UFO and UAP records", short: "osd/js foia", dated: true },
+  "faa-uap": { label: "FAA: UAP reporting notices, air traffic orders and AIM updates", short: "faa uap", dated: true },
+  "nasa-uap": { label: "NASA: UAP Independent Study Team records and historical UFO information sheet", short: "nasa uap", dated: true },
   "outside-official": { label: "Footage published outside official channels (not a government release)", short: "unofficial" },
   "nara-rg615": { label: "National Archives UAP Records Collection (Record Group 615)", short: "nara rg 615", dated: true },
   "cia-ufo": { label: "CIA FOIA reading room: UFOs: Fact or Fiction?", short: "cia ufo", dated: true },
   "dia-aawsap": { label: "DIA FOIA reading room: AAWSAP and AATIP records", short: "dia aawsap", dated: true },
-  "fbi-vault": { label: "FBI Vault: the FBI's UFO file (16 parts)", short: "fbi vault" },
+  "fbi-vault": { label: "FBI Vault: the FBI's UFO file and Project Blue Book file", short: "fbi vault" },
   "congress-hearings": { label: "U.S. congressional hearings on UAP: full transcripts", short: "hearings", dated: true },
-  "official-reports": { label: "Official reports: the Condon study (U.S. Air Force, 1968) and the DoD Inspector General's UAP evaluation (2024)", short: "reports", dated: true },
+  "official-reports": { label: "Official reports: Condon study, NAS review, Roswell report, ONR/Halt documents and DoD IG evaluation", short: "reports", dated: true },
   "nsa-ufo": { label: "NSA declassified UFO documents not in the National Archives' copy", short: "nsa ufo", dated: true },
   "aaro": { label: "AARO: documents and videos published by the All-domain Anomaly Resolution Office", short: "aaro", dated: true },
   "archives-nz": {
