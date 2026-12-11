@@ -657,6 +657,28 @@
    "excerpt": "a wingman of a three-plane formation, observed [Redacted] object, pass between [Redacted],",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.99 character match). 2014 range fouler report as quoted (redactions in original). A 2014 Navy range fouler report describes an object passing between aircraft of a formation. Area, unit and object description are redacted, so it cannot be tied to the W-72 cube-in-sphere event. Official file: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/RF%20Reports%20Redacted%20(202301).pdf (not opened; host blocked, listed in j1c_refused.txt).",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-safety-report-no-acknowledgement",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25 2021)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "No standardized reporting mechanism existed until the Navy established one in March 2019.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.4.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-gallaudet-siprnet-email",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (May 12, 2020; Naval Safety Center FOIA release)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "near mid-air collision with balloon like object",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

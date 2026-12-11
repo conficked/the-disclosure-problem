@@ -91,6 +91,17 @@
    "excerpt": "It is critical to note that no extraterrestrial craft or bodies were ever collected",
    "notes": "AARO's Vol. I (p. 35) on the KONA BLUE proposal. This sentence is the official finding that conflicts with the premise of reverse-engineering downed craft.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2023-aliens-on-earth-long-time",
+   "relationship": "contradicts",
+   "source_kind": "aaro_report",
+   "source_title": "AARO FY2024 Consolidated Annual Report on UAP, p. 2",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

@@ -111,6 +111,17 @@
    "excerpt": "the selected private sector organization conducted UFO research with the support of the DIA program manager.",
    "notes": "AARO dates the program (AAWSAP, also called AATIP) to 2009-2012 and says UFO research was not in the contract's statement of work.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 2024), section F, p. 11",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "F. UAS Observations Reported Near U.S. Nuclear Infrastructure, Weapons, and Launch Sites",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.2.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

@@ -129,6 +129,17 @@
    "excerpt": "SA 4281. Mrs. GILLIBRAND submitted an amendment intended to be proposed to amendment SA 3867",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). p. S7814 (text through S7815). Confirms a Gillibrand amendment titled 'Establishment of Structure and Authorities to Address Unidentified Aerial Phenomena' (an 'Anomaly Surveillance and Resolution Office') was filed. On this page Gillibrand is sole sponsor; no Rubio cosponsorship appears. Enacted sec. 1683 of Pub. L. 117-81 has a similar title but the record read does not show how much of SA 4281 survived conference. GPO: public domain.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-pilots-encounters",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 2024), p. 9",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "During this reporting period, 81 reports originated from U.S. military operating areas.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.10.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

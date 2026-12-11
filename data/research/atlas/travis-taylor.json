@@ -133,6 +133,17 @@
    "excerpt": "144 reports originated from USG sources.",
    "notes": "Confirms the 144 count only. The 'very best cases' wording is not tested.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-task-force-report-to-congress",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25 2021)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAPTF and the ODNI National Intelligence Manager for Aviation drafted this report",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.2.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

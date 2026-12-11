@@ -978,6 +978,105 @@
    "excerpt": "This telephonic recorded interview is being conducted on May 19th, 2021 from Stafford, Virginia.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). Confirms he gave a recorded interview to DoD OIG (Whistleblower Reprisal Investigations) in May 2021. The interview was stated on the record to be unclassified, so this is not the classified testimony he describes; it says nothing on threats.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-resigned-in-protest",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Tab B resignation letter dated Oct 3 2017",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2017-10-03",
+   "excerpt": "Effective 4 October 2017, I humbly submit my resignation as Director, National Programs Special Management Staff",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-director-national-programs-sms",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Tab B resignation letter dated Oct 3 2017",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2017-10-03",
+   "excerpt": "Effective 4 October 2017, I humbly submit my resignation as Director, National Programs Special Management Staff",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-managed-white-house-sap",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Tab B resignation letter dated Oct 3 2017",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2017-10-03",
+   "excerpt": "Effective 4 October 2017, I humbly submit my resignation as Director, National Programs Special Management Staff",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2021-ig-complaint",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD OIG FOIA release DODOIG-2024-000130 / DODOIG-2023-000516: hotline case 20210505-071182 case file",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2024-000130-DODOIG-2023-000516.pdf",
+   "source_date": "2022-07-28",
+   "excerpt": "We recommend closing the case because we found no indication of misconduct. ... Approved to close without an investigation.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.36 and p.32.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 25-F-2554, Elizondo OIG docs 2017-2019: OSD Public Affairs internal email of June 5 2019, 11:15 AM",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/25-F-2554_Elizondo_OIG_Docs_2017-2019.pdf",
+   "source_date": "2019-06-05",
+   "excerpt": "was briefly supporting the DIA office that managed the AATIP program",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.8.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-resigned-in-protest",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 25-F-2554: reply email of June 5 2019, 8:04 PM, signature block 'DONCAPCO' (sender redacted)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/25-F-2554_Elizondo_OIG_Docs_2017-2019.pdf",
+   "source_date": "2019-06-05",
+   "excerpt": "maintained a solid reputation up until he made a sudden, shocking departure in October 2017",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "Mr. Elizondo was assigned to OUSDI from September 28, 2008 to October 4, 2017.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-existed-and-ended-2012",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (govinfo copy), p. 22",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "This effort was not a recognized, official program, and had no dedicated personnel or budget.",
+   "notes": "Found by Duet research; quote checked against the source 2026-12-11.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 25-F-2554, Elizondo OIG docs 2017-2019: OSD Public Affairs internal email of June 5 2019, 11:15 AM",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/25-F-2554_Elizondo_OIG_Docs_2017-2019.pdf",
+   "source_date": "2019-06-05",
+   "excerpt": "was briefly supporting the DIA office that managed the AATIP program",
+   "notes": "Found by Duet research; quote checked against an Internet Archive copy 2026-12-11. OSD PA email, June 5 2019 11:15 AM (packet pages not mapped).",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

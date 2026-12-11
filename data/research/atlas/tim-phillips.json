@@ -160,6 +160,17 @@
    "excerpt": "AARO assesses that the inaccurate claim that the USG is reverse-engineering extraterrestrial technology and is hiding it from Congress is, in large part, the result of circular reporting from a group of individuals who believe this to be the case, despite the lack of any evidence.",
    "notes": "The report contains the circular-reporting assessment Phillips described; the interview material it rests on is not public.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-no-verifiable-et",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Consolidated Annual Report on UAP, FY2024 (Nov 2024)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

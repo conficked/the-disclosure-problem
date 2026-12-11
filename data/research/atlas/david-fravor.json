@@ -627,6 +627,17 @@
    "excerpt": "after an arduous 23 days at sea completing Tailored Ship's Training Availability (TSTA) phases I, II and III",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). body. Nimitz returned to North Island Nov 20 2004 after 23 days of training at sea, so it was at sea in a training period on Nov 14 2004, consistent with a scheduled training sortie. Companion NNS041130-10 (https://www.globalsecurity.org/military/library/news/2004/11/mil-041130-nns02.htm) names Princeton, Chafee, Higgins and CVW-11 in group training. Seen on GlobalSecurity mirror; original navy.mil URL not located. Does not mention the tasking change.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-vfa41-co",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "Strike Fighter Squadron (VFA) 41 'Black Aces' official history, Commander Naval Air Forces Pacific (airpac.navy.mil)",
+   "source_url": "https://www.airpac.navy.mil/Organization/Strike-Fighter-Squadron-VFA-41/About-Us/History/",
+   "source_date": null,
+   "excerpt": "CDR David M. Fravor 15 Oct 04 - 6 Jan 06",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. web page.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

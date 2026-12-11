@@ -137,6 +137,50 @@
    "excerpt": "Narratives from aviators in the operational community and analysts from the military and IC describe disparagement associated with observing UAP, reporting it, or attempting to discuss it with colleagues.",
    "notes": "The ODNI documented stigma around UAP reporting in the military; it does not speak to officials' motives.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-uaps-real",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "The others remain unexplained.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.4.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-pilots-avoided-reporting",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Narratives from aviators in the operational community and analysts from the military and IC describe disparagement",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.4.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-pilots-avoided-reporting",
+   "relationship": "supports",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "reputational risk may keep many observers silent, complicating scientific pursuit of the topic.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.4.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "andre-carson-2022-aoimsg-congress-rewrote-charter",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Deputy Secretary of Defense memorandum, Establishment of the Airborne Object Identification and Management Synchronization Group, Nov 23, 2021 (DoD FOIA reading room release 22-F-0249)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/22-F-0249_PA_EST_AOI_Mgmt_Sync_Group_05-16-23.pdf",
+   "source_date": "2021-11-23",
+   "excerpt": "Accordingly, I direct the Under Secretary of Defense for Intelligence and Security",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.1.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

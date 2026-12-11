@@ -686,6 +686,39 @@
    "excerpt": "has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (1.00 character match). HRR pp.36 to 37. The report's summary of the narrative it tested (p.6) includes 'recovered several off-world spacecraft and extraterrestrial biological remains'. Grusch says 'nonhuman', not extraterrestrial; the HRR finding addresses the recovered-remains claim itself.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-dopsr-cleared-statements",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 23-F-0946/0958/1317: David Grusch DOPSR requests (ESD reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/23-F-0946-0958-1317-David_Grusch_DOPSR_Request_09-15-23.pdf",
+   "source_date": "2023-04-06",
+   "excerpt": "The interview questions are APPROVED for public release.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.8.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-credentials-af-nga",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 23-F-0946/0958/1317: David Grusch DOPSR requests (ESD reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/23-F-0946-0958-1317-David_Grusch_DOPSR_Request_09-15-23.pdf",
+   "source_date": "2023-04-04",
+   "excerpt": "Senior GEOINT Capabilities Requirements Officer",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.9.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-suffered-retaliation",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "OSD letter from Mark D. Dupont (Principal Deputy and Senior Intelligence Oversight Official) to Rep. Tim Burchett, with OSD legislative-affairs emails, released under FOIA 26-F-2486 and 26-F-2570",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/26-F-2486%2626-F-2570_40PgsRel_1-26-cv-00607_05-18-26.pdf",
+   "source_date": "2023-11-01",
+   "excerpt": "At no point did anyone from the Air Force file a complaint with IOD",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.40.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

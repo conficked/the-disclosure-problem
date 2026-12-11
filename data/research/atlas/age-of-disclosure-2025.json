@@ -1437,6 +1437,94 @@
    "excerpt": "And I tried to get, as I recall, a classified approval by the Pentagon to have me go look at the stuff.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). article body. Reid's own on-record words (a third party, not Elizondo), followed by 'They would not approve that.' Matches the 'denied access' element but concerns Lockheed-held material, not a named Legacy Program. Press relay of a 2021 New Yorker interview, which I did not open; not an official source, so context only. Official AAWSAP SAP-request records are held (dow-uap-d183, dow-uap-d185) but war.gov refused WebFetch.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.intelligence.gov/assets/documents/702 Documents/declassified/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "We were unable to confirm, however, that these systems accounted for any of the UAP reports we collected.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.5.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "james-clapper-2025-air-force-program-area-51",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.intelligence.gov/assets/documents/702 Documents/declassified/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAP sightings also tended to cluster around U.S. training and testing grounds,",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.5.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jay-stratton-2025-pentagon-said-elizondo-not-employed",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "OSD FOIA 21-F-0938, Public Affairs emails on Luis Elizondo",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Public_Affairs/21-F-0938-PA-Elizondo-Emails.pdf",
+   "source_date": null,
+   "excerpt": "no assigned duties in the AATIP program",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.1.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2022-10",
+   "excerpt": "UAP events continue to occur in restricted or sensitive airspace",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-gallaudet-2025-underwater-tracking",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Fiscal Year 2023 Consolidated Annual Report on Unidentified Anomalous Phenomena",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/UNCLASSIFIED-FY23_Consolidated_Annual_Report_on_UAP-Oct_25_2023_1236.pdf",
+   "source_date": "2023-10",
+   "excerpt": "No transmedium or space domain UAP reports were submitted to AARO.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-flaherty-2025-biological-effects",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "Fiscal Year 2023 Consolidated Annual Report on Unidentified Anomalous Phenomena",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/UNCLASSIFIED-FY23_Consolidated_Annual_Report_on_UAP-Oct_25_2023_1236.pdf",
+   "source_date": "2023-10",
+   "excerpt": "AARO received no reports indicating UAP sightings have been associated with any adverse health effects.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-farah-2025-uap-mortality-25pct",
+   "relationship": "contradicts",
+   "source_kind": "foia",
+   "source_title": "2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2022-10",
+   "excerpt": "there have also been no encounters with UAP confirmed to contribute directly to adverse health-related effects",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.7.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2025-internal-scarring",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DIRD: Anomalous Acute and Subacute Field Effects on Human Biological Tissues",
+   "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237654/",
+   "source_date": "2010-03-11",
+   "excerpt": "evidence of unintended injury to human observers by anomalous advanced aerospace systems",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.5.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

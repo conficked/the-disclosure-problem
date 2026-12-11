@@ -241,6 +241,28 @@
    "excerpt": "In many cases, the interviewees named authentic USG classified programs well-known and understood to those appropriately accessed to them in the Executive Branch and Legislative Branch; however, the interviewees mistakenly associated these authentic USG programs with alien and extraterrestrial activity.",
    "notes": "AARO's report describes the kind of mistaken claims Kirkpatrick refers to, though it does not name which public claims he meant.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-foreign-capabilities",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Consolidated Annual Report on UAP, FY2024 (Nov 2024)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "None of these resolved cases substantiated advanced foreign adversarial capabilities or breakthrough aerospace technologies.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "sean-kirkpatrick-2023-majority-mundane",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Consolidated Annual Report on UAP, FY2024 (Nov 2024)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "AARO resolved 118 cases during the reporting period, all of which resolved to prosaic objects such as various types of balloons, birds, and unmanned aerial systems (UAS).",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

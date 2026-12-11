@@ -127,6 +127,17 @@
    "excerpt": "The Federal Government shall exercise eminent domain over any and all recovered technologies of unknown origin",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). SA 797 section 10 (page S2958). Confirms the provision he describes existed in the Senate amendment; it does not test whether any material was ever given to private entities.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-rounds-2023-other-agencies-hold-data",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "DoD/AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 2024), p. 5",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "Of the 757 reports 392 were from the FAA, which consisted of all of the FAA's UAP reports since 2021.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.6.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

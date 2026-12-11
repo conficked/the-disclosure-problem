@@ -148,6 +148,28 @@
    "excerpt": "After upgrades were made to our jet's radar systems, we began detecting unknown objects operating in our airspace.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Statement of Ryan Graves; Q&A with Rep. Garcia. Sworn testimony by Ryan Graves (VFA-11, NAS Oceana, 2014-2015), one of the pilots the 2019 NYT article drew on. A sworn statement is still a claim and Graves is the underlying source, so this is not independent corroboration. In Q&A he said 'anyone that had upgraded their radar systems were seeing these objects' in 'the 2014 to 2015 time period'. US Government work, public domain (17 USC 105).",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ralph-blumenthal-2017-aatip-22m",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DOW-UAP-D186: DIA Information Memorandum on AATIP/AAWSAP, December 2010",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+   "source_date": "2010-12-01",
+   "excerpt": "The FY 2010 Defense Appropriations Act included a $12 million add for the project.",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.1.",
+   "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ralph-blumenthal-2017-las-vegas-storage",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DOW-UAP-D172: BAASS Ten Month Report, July 2009",
+   "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf",
+   "source_date": "2009-07-01",
+   "excerpt": "designed an underground facility to be located in North Las Vegas at the Bigelow Aerospace facility",
+   "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.9.",
+   "added_at": "2026-12-11T00:00:00Z"
   }
  ],
  "gaps": [

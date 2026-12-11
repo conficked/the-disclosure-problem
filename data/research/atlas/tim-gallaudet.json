@@ -366,6 +366,17 @@
       "excerpt": "Farragut is underway conducting Composite Training Unit Exercise (COMPTUEX)",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). caption. Official caption places the TR strike group in COMPTUEX in late Jan 2015 (another DVIDS image 1756585 shows TR in COMPTUEX in the Atlantic on Feb 5 2015). Supports the existence and timing of the exercise only, not the email. DVIDS marks it public domain.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "relationship": "contradicts",
+      "source_kind": "hearing_transcript",
+      "source_title": "SASC Emerging Threats subcommittee hearing on AARO, Nov 19, 2024, transcript (Dr. Jon Kosloski, AARO Director)",
+      "source_url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf",
+      "source_date": "2024-11-19",
+      "excerpt": "Through a very careful geospatial intelligence analysis, using trigonometry, we assessed with high confidence that the object is not actually close to the water but is rather closer ...",
+      "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.16.",
+      "added_at": "2026-12-11T00:00:00Z"
     }
   ],
   "gaps": [
