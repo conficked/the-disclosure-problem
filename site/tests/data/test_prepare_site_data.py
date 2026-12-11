@@ -89,8 +89,8 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.one("SELECT count(*) FROM records WHERE slug IN ('dow-uap-pr057a', 'dow-uap-pr057b')"), 2)
 
     def test_dvids_join(self):
-        self.assertEqual(self.one("SELECT count(*) FROM records WHERE dvids_id IS NOT NULL"), 163)
-        self.assertEqual(self.one("SELECT count(DISTINCT dvids_id) FROM records"), 152)
+        self.assertEqual(self.one("SELECT count(*) FROM records WHERE dvids_id IS NOT NULL"), 166)
+        self.assertEqual(self.one("SELECT count(DISTINCT dvids_id) FROM records"), 155)
 
     def test_fts(self):
         n = self.one("SELECT count(*) FROM search_fts WHERE search_fts MATCH 'nimitz'")
@@ -98,7 +98,7 @@ class BuildTest(unittest.TestCase):
 
     def test_report(self):
         report = json.loads((self.build / "prepare_report.json").read_text())
-        self.assertEqual(report["incident_dates_corrected"], 78)
+        self.assertEqual(report["incident_dates_corrected"], 135)
         self.assertNotIn("none", report["media_resolution"])
 
     def test_idempotent_content(self):
