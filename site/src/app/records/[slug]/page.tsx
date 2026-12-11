@@ -20,6 +20,7 @@ import { mediaBaseUrl } from "@/lib/env";
 import { formatBytes, formatDuration, formatIncidentDate, pad2, sameWords } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
 import { getRecord } from "@/lib/queries/records";
+import { RECORD_NOTES } from "@/lib/recordNotes";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -88,6 +89,13 @@ export default async function RecordPage({ params }: Params) {
       </div>
       <h1>{r.title}</h1>
       {videoFirst ? null : description}
+      {RECORD_NOTES[r.slug] ? (
+        <div className="analysis research-note">
+          <h3>context from our research · {RECORD_NOTES[r.slug].date}</h3>
+          {RECORD_NOTES[r.slug].body}
+          <p className="dim">written by the editor of this archive, not part of the released record.</p>
+        </div>
+      ) : null}
 
       <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
         {!media.length ? (
