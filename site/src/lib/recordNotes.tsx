@@ -9,10 +9,10 @@ export const RECORD_NOTES: Record<string, RecordNote> = {
     body: (
       <>
         <p>
-          <strong>Who wrote it.</strong> The record doesn&apos;t say. The sender is very likely Robert Biby (1944 to 2015) of
-          Troy, Illinois, a retired Illinois State Police investigator whose{" "}
+          <strong>Who Biby and Schmid were.</strong> The release names them but doesn&apos;t say who they were. Robert Biby is
+          very likely the Robert Biby (1944 to 2015) of Troy, Illinois, a retired Illinois State Police investigator whose{" "}
           <a href="https://www.nordikefuneralhome.com/obituaries/robert-biby">obituary</a> calls him &quot;an avid
-          extra-terrestrial investigator.&quot; The recipient is very likely Kurt F. Schmid (1948 to 2015), a retired Illinois
+          extra-terrestrial investigator.&quot; Kurt F. Schmid is very likely the Kurt F. Schmid (1948 to 2015) who was a retired Illinois
           State Police captain who worked in the White House drug policy office&apos;s HIDTA program and later led the{" "}
           <a href="https://obamawhitehouse.archives.gov/sites/default/files/ondcp/policy-and-research/hidta_2010.pdf">Chicago
           HIDTA</a>. The friend who says he guarded a body is not named in any source we found.

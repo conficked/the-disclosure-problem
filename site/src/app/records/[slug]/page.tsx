@@ -52,8 +52,21 @@ export default async function RecordPage({ params }: Params) {
   // On a video record the player comes first and the description sits under it, where a viewer looks next.
   const isVideo = (m: (typeof media)[number]) => m.kind === "video" || m.kind === "audio_video" || (m.status === "external" && !!youtubeId(m.officialUrl));
   const firstVideo = media.find(isVideo);
-  const videoFirst = !!firstVideo;
-  const description = r.description ? <p className={videoFirst ? "lede after-media" : "lede"}>{r.description}{r.releaseTranche != null ? <span className="lede-src">description from the war.gov release listing</span> : null}</p> : null;
+  // The description and any editor's note sit under the first file, so the record itself comes first.
+  const anchor = firstVideo ?? media.find((m) => m.path);
+  const note = RECORD_NOTES[r.slug];
+  const description = (
+    <>
+      {r.description ? <p className={anchor ? "lede after-media" : "lede"}>{r.description}{r.releaseTranche != null ? <span className="lede-src">description from the war.gov release listing</span> : null}</p> : null}
+      {note ? (
+        <div className="analysis research-note">
+          <h3>context from our research · {note.date}</h3>
+          {note.body}
+          <p className="dim">written by the editor of this archive, not part of the released record.</p>
+        </div>
+      ) : null}
+    </>
+  );
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
@@ -88,14 +101,7 @@ export default async function RecordPage({ params }: Params) {
         <a href="/records">records</a> / {releaseLink} / {r.recordKey ?? r.slug}
       </div>
       <h1>{r.title}</h1>
-      {videoFirst ? null : description}
-      {RECORD_NOTES[r.slug] ? (
-        <div className="analysis research-note">
-          <h3>context from our research · {RECORD_NOTES[r.slug].date}</h3>
-          {RECORD_NOTES[r.slug].body}
-          <p className="dim">written by the editor of this archive, not part of the released record.</p>
-        </div>
-      ) : null}
+      {anchor ? null : description}
 
       <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
         {!media.length ? (
@@ -125,7 +131,7 @@ export default async function RecordPage({ params }: Params) {
               ) : (
                 <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
               )}
-              {m === firstVideo ? description : null}
+              {m === anchor ? description : null}
               <ProvenanceLine media={m} />
               <PageSources pages={pages.filter((p) => p.mediaId === m.id)} source={m.sourceKind === "archives-nz" ? "archives-nz" : "nara"} />
             </div>
