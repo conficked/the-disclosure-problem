@@ -1,11 +1,20 @@
 import { getBlueBookDb, getDb } from "@/db/client";
-import { apiError, apiJson, intParam, parseSearchKind } from "@/lib/api";
+import { apiError, apiJson, apiOptions, parseSearchKind } from "@/lib/api";
 import { cached } from "@/lib/cached";
 import { SITE_URL } from "@/lib/config";
 import { hrefFor, search, searchScans } from "@/lib/queries/search";
 
+export const OPTIONS = apiOptions;
+
+const SEARCH_PARAMS = new Set(["q", "kind", "limit"]);
+
 export async function GET(request: Request) {
   const sp = new URL(request.url).searchParams;
+  for (const k of sp.keys()) {
+    if (!SEARCH_PARAMS.has(k)) {
+      return apiError(`unknown parameter: ${k}. allowed: q, kind, limit`, 400);
+    }
+  }
   const q = (sp.get("q") ?? "").trim();
   if (!q) return apiError("missing q parameter", 400);
   if (q.length > 200) return apiError("q parameter too long (max 200 characters)", 400);
@@ -15,7 +24,13 @@ export async function GET(request: Request) {
   if (rawKind && !kind) {
     return apiError("invalid kind parameter", 400);
   }
-  const limit = intParam(sp, "limit", 1, 50) ?? 25;
+  const rawLimit = sp.get("limit")?.trim();
+  let limit = 25;
+  if (rawLimit) {
+    if (!/^\d+$/.test(rawLimit)) return apiError("invalid limit: expected integer between 1 and 50", 400);
+    limit = Number(rawLimit);
+    if (limit < 1 || limit > 50) return apiError("invalid limit: must be between 1 and 50", 400);
+  }
 
   const key = `api:v1:search:${kind ?? "all"}:${limit}:${q.toLowerCase()}`;
   const data = await cached(key, async () => {
@@ -25,10 +40,16 @@ export async function GET(request: Request) {
       return {
         query: q,
         kind: "scan",
+        counts: { scan: res.files },
         files: res.files,
         pages: res.pages,
         hits: res.hits.map((h) => ({
-          ...h,
+          kind: "scan",
+          ref: h.slug,
+          slug: h.slug,
+          page: h.page,
+          title: h.title,
+          snippet: h.snippet,
           url: `${SITE_URL}/records/${encodeURIComponent(h.slug)}#page=${h.page}`,
         })),
       };
@@ -44,5 +65,5 @@ export async function GET(request: Request) {
       })),
     };
   });
-  return apiJson(data, 200, 300);
+  return apiJson(data, 200, 300, request);
 }

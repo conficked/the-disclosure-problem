@@ -55,7 +55,7 @@ function where(f: RecordFilters): SQL | undefined {
   const parts: SQL[] = [];
   if (f.tranche != null) parts.push(eq(records.releaseTranche, f.tranche));
   if (f.collection) parts.push(eq(records.collection, f.collection));
-  if (f.agency) parts.push(eq(records.agency, f.agency));
+  if (f.agency) parts.push(sql`lower(${records.agency}) = lower(${f.agency})`);
   if (f.type) parts.push(eq(records.type, f.type));
   if (f.year != null) parts.push(eq(records.incidentYear, f.year));
   // decade 0 stands for "undated": no record's incident falls in the years 0–9.

@@ -43,11 +43,11 @@ export default function ApiDocsPage() {
               </tr>
               <tr>
                 <td><code>GET /api/v1/people</code></td>
-                <td>all tracked officials, witnesses and journalists with claim counts and verdict mix.</td>
+                <td>all tracked officials, witnesses and journalists with claim counts.</td>
               </tr>
               <tr>
                 <td><code>GET /api/v1/people/{"{personId}"}</code></td>
-                <td>single person with claims, congressional hearing appearances and archived X posts.</td>
+                <td>single person with verdict mix, claims, congressional hearing appearances, cited records and archived X posts.</td>
               </tr>
               <tr>
                 <td><code>GET /api/v1/search?q=...</code></td>
@@ -90,10 +90,22 @@ curl -s "${SITE_URL}/api/v1/search?q=socorro&kind=scan&limit=10" | jq '.hits[] |
       </section>
 
       <section className="block">
-        <h2 data-n="03">limits and caching</h2>
+        <h2 data-n="03">data conventions</h2>
         <div className="method">
           <p>
-            API responses are cached for 5 minutes at the edge (<code>Cache-Control: public, max-age=300</code>) and allow cross-origin reads (<code>Access-Control-Allow-Origin: *</code>). the RSS feed is cached for 1 hour.
+            <strong>corrected vs. published dates:</strong> always cite <code>incidentDate</code> (and <code>incidentYear</code>), never <code>incidentDatePublished</code>, as the event date. some war.gov PURSUE CSV rows were published with century-pivot typos (for example, 1952 records published as <code>2052-*</code>). TDP preserves the raw published string in <code>incidentDatePublished</code> for provenance, stores the corrected date in <code>incidentDate</code>, and sets <code>incidentDateStatus</code> to <code>&quot;pivot_fixed&quot;</code>.
+          </p>
+          <p>
+            <strong>strict filter validation:</strong> unknown query parameters or invalid values (such as <code>status=maybe</code>, <code>year=abc</code>, or <code>page=0</code>) return HTTP <code>400</code> with a JSON <code>error</code> message instead of silently falling back. list responses echo the applied <code>filters</code> object. <code>agency</code> matching is case-insensitive.
+          </p>
+        </div>
+      </section>
+
+      <section className="block">
+        <h2 data-n="04">limits and caching</h2>
+        <div className="method">
+          <p>
+            API responses are cached for 5 minutes at the edge (<code>Cache-Control: public, max-age=300</code>), include weak <code>ETag</code> headers supporting conditional <code>If-None-Match</code> polling (<code>304 Not Modified</code>), and allow cross-origin reads and <code>OPTIONS</code> preflights (<code>Access-Control-Allow-Origin: *</code>). the RSS feed is cached for 1 hour.
           </p>
           <p>
             requests are rate-limited to 30 per 10 seconds per IP. please identify your script with a descriptive <code>User-Agent</code> and avoid hammering uncached search combinations.

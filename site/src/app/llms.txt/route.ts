@@ -22,10 +22,12 @@ const LLMS_TXT = `# ${SITE_NAME}
 - Full-text search: ${SITE_URL}/api/v1/search?q={query}&kind={record|video|document|scan|claim|finding|person|hearing}&limit={1..50}
   - Use kind=scan to search 110,000+ OCR'd Project Blue Book pages.
 
-## Editorial Rules
+## Editorial & Data Rules
 - Released government records and OCR text are never altered or redacted.
 - Claim verdicts change only on independent primary sources checked word for word.
-- Rate limit: 30 requests per 10 seconds per IP. API responses are cached 5 minutes at the edge.
+- Date fields: always cite incidentDate (not incidentDatePublished). Some war.gov rows were published with 2052-* century typos for 1952-* events; those carry incidentDateStatus="pivot_fixed" with the corrected date in incidentDate and the raw typo preserved in incidentDatePublished.
+- Strict query validation: invalid or unknown query parameters return HTTP 400 JSON errors. agency filtering is case-insensitive.
+- Rate limit: 30 requests per 10 seconds per IP. API responses are cached 5 minutes at the edge with ETag / If-None-Match (304) support.
 `;
 
 export function GET() {

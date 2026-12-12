@@ -1,5 +1,5 @@
 import { getDb } from "@/db/client";
-import { renderRssFeed, type RssItem } from "@/lib/api";
+import { renderRssFeed, stripOuterQuotes, type RssItem } from "@/lib/api";
 import { cached } from "@/lib/cached";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
 import { recentClaims } from "@/lib/queries/claims";
@@ -36,14 +36,18 @@ export async function GET() {
         pubDate: f.documentDate,
         description: `${f.issuingBody ? `${f.issuingBody}: ` : ""}${f.title}`,
       })),
-      ...claims.map((c) => ({
-        title: `Claim [${c.verificationStatus}]: ${c.personName}: ${c.quoteText.slice(0, 110)}${c.quoteText.length > 110 ? "..." : ""}`,
-        link: `${SITE_URL}/claims/${encodeURIComponent(c.claimId)}`,
-        guid: `tdp:claim:${c.claimId}`,
-        category: "claim",
-        pubDate: c.claimDate,
-        description: `${c.personName} (${c.verificationStatus}, ${c.nTotal} evidence rows): "${c.quoteText}"`,
-      })),
+      ...claims.map((c) => {
+        const cleanQuote = stripOuterQuotes(c.quoteText);
+        const evLabel = c.nTotal === 1 ? "1 evidence row" : `${c.nTotal} evidence rows`;
+        return {
+          title: `Claim [${c.verificationStatus}]: ${c.personName}: ${cleanQuote.slice(0, 110)}${cleanQuote.length > 110 ? "..." : ""}`,
+          link: `${SITE_URL}/claims/${encodeURIComponent(c.claimId)}`,
+          guid: `tdp:claim:${c.claimId}`,
+          category: "claim",
+          pubDate: c.claimDate,
+          description: `${c.personName} (${c.verificationStatus}, ${evLabel}): "${cleanQuote}"`,
+        };
+      }),
     ];
 
     items.sort((a, b) => (b.pubDate ?? "").localeCompare(a.pubDate ?? ""));

@@ -3,16 +3,20 @@ import { extractPageRef } from "@/lib/queries/claims";
 import {
   apiError,
   apiJson,
+  apiOptions,
   boolParam,
   intParam,
-  parseClaimFilters,
-  parseRecordFilters,
+  parseClaimFiltersStrict,
+  parseRecordFiltersStrict,
   parseSearchKind,
   renderRssFeed,
+  resolveThumbnail,
+  splitRoles,
+  stripOuterQuotes,
   xmlEscape,
 } from "@/lib/api";
 
-describe("api parameter parsing", () => {
+describe("api parameter parsing & strict validation", () => {
   it("parses and clamps integer parameters", () => {
     const sp = new URLSearchParams("a=5&b=0&c=999&d=abc&e=");
     expect(intParam(sp, "a", 1, 50)).toBe(5);
@@ -32,31 +36,42 @@ describe("api parameter parsing", () => {
     expect(boolParam(sp, "bad")).toBeUndefined();
   });
 
-  it("parses record filters safely", () => {
-    const f = parseRecordFilters(new URLSearchParams("collection=faa-uap&year=2025&hosted=1&sort=incident&page=2"));
-    expect(f).toEqual({
-      tranche: undefined,
-      collection: "faa-uap",
-      agency: undefined,
-      type: undefined,
-      year: 2025,
-      decade: undefined,
-      redacted: undefined,
-      featured: undefined,
-      hostedMedia: true,
-      sort: "incident",
-      page: 2,
+  it("validates record filters strictly and rejects bad/unknown params", () => {
+    const ok = parseRecordFiltersStrict(new URLSearchParams("collection=faa-uap&year=2025&hosted=1&sort=incident&page=2"));
+    expect(ok).toEqual({
+      ok: true,
+      value: {
+        tranche: undefined,
+        collection: "faa-uap",
+        agency: undefined,
+        type: undefined,
+        year: 2025,
+        decade: undefined,
+        redacted: undefined,
+        featured: undefined,
+        hostedMedia: true,
+        sort: "incident",
+        page: 2,
+      },
     });
-    expect(parseRecordFilters(new URLSearchParams("sort=bogus")).sort).toBeUndefined();
+    expect(parseRecordFiltersStrict(new URLSearchParams("year=abc")).ok).toBe(false);
+    expect(parseRecordFiltersStrict(new URLSearchParams("sort=bogus")).ok).toBe(false);
+    expect(parseRecordFiltersStrict(new URLSearchParams("page=0")).ok).toBe(false);
+    expect(parseRecordFiltersStrict(new URLSearchParams("limit=5")).ok).toBe(false);
   });
 
-  it("parses claim filters and ignores unknown verdicts", () => {
-    const f = parseClaimFilters(new URLSearchParams("status=contradicted&person=david-grusch&evidenceState=has_evidence&page=3"));
-    expect(f.status).toBe("contradicted");
-    expect(f.person).toBe("david-grusch");
-    expect(f.evidenceState).toBe("has_evidence");
-    expect(f.page).toBe(3);
-    expect(parseClaimFilters(new URLSearchParams("status=bogus")).status).toBeUndefined();
+  it("validates claim filters strictly and rejects unknown statuses", () => {
+    const ok = parseClaimFiltersStrict(new URLSearchParams("status=contradicted&person=david-grusch&evidenceState=has_evidence&page=3"));
+    expect(ok.ok).toBe(true);
+    if (ok.ok) {
+      expect(ok.value.status).toBe("contradicted");
+      expect(ok.value.person).toBe("david-grusch");
+      expect(ok.value.evidenceState).toBe("has_evidence");
+      expect(ok.value.page).toBe(3);
+    }
+    expect(parseClaimFiltersStrict(new URLSearchParams("status=maybe")).ok).toBe(false);
+    expect(parseClaimFiltersStrict(new URLSearchParams("page=0")).ok).toBe(false);
+    expect(parseClaimFiltersStrict(new URLSearchParams("bogus=1")).ok).toBe(false);
   });
 
   it("validates search kinds", () => {
@@ -65,16 +80,36 @@ describe("api parameter parsing", () => {
     expect(parseSearchKind("invalid")).toBeUndefined();
     expect(parseSearchKind(null)).toBeUndefined();
   });
+
+  it("normalizes roles, thumbnails, and outer quotes", () => {
+    expect(splitRoles("military,congressional_witness, claimant")).toEqual(["military", "congressional_witness", "claimant"]);
+    expect(splitRoles(null)).toEqual([]);
+    expect(resolveThumbnail("https://media.thedisclosureproblem.com", "previews/abc.jpg")).toBe("https://media.thedisclosureproblem.com/previews/abc.jpg");
+    expect(resolveThumbnail("https://media.thedisclosureproblem.com", "https://cdn.example/x.jpg")).toBe("https://cdn.example/x.jpg");
+    expect(stripOuterQuotes('""Hello world""')).toBe("Hello world");
+    expect(stripOuterQuotes("“Quoted text”")).toBe("Quoted text");
+  });
 });
 
-describe("api responses and RSS rendering", () => {
-  it("sets cache and CORS headers on JSON responses", async () => {
+describe("api responses, ETag, CORS and RSS rendering", () => {
+  it("sets ETag, supports 304 If-None-Match, and handles OPTIONS preflight", async () => {
     const ok = apiJson({ ok: true }, 200, 300);
     expect(ok.status).toBe(200);
     expect(ok.headers.get("content-type")).toContain("application/json");
     expect(ok.headers.get("cache-control")).toBe("public, max-age=300, s-maxage=300");
     expect(ok.headers.get("access-control-allow-origin")).toBe("*");
+    const etag = ok.headers.get("etag");
+    expect(etag).toMatch(/^W\/"/);
     expect(await ok.json()).toEqual({ ok: true });
+
+    const condReq = new Request("https://thedisclosureproblem.com/api/v1", { headers: { "if-none-match": etag! } });
+    const notMod = apiJson({ ok: true }, 200, 300, condReq);
+    expect(notMod.status).toBe(304);
+
+    const opt = apiOptions();
+    expect(opt.status).toBe(204);
+    expect(opt.headers.get("access-control-allow-origin")).toBe("*");
+    expect(opt.headers.get("access-control-allow-methods")).toContain("OPTIONS");
 
     const err = apiError("not found", 404);
     expect(err.status).toBe(404);

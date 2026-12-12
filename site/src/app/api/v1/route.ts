@@ -1,10 +1,12 @@
 import { getDb } from "@/db/client";
-import { apiJson } from "@/lib/api";
+import { apiJson, apiOptions } from "@/lib/api";
 import { cached } from "@/lib/cached";
 import { COLLECTIONS, SITE_NAME, SITE_URL } from "@/lib/config";
 import { getSiteMeta } from "@/lib/queries/releases";
 
-export async function GET() {
+export const OPTIONS = apiOptions;
+
+export async function GET(request: Request) {
   const data = await cached("api:v1:index", async () => {
     const meta = await getSiteMeta(getDb());
     return {
@@ -31,5 +33,5 @@ export async function GET() {
       },
     };
   });
-  return apiJson(data, 200, 300);
+  return apiJson(data, 200, 300, request);
 }

@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/config";
 // Search results, the random redirect and filtered listings are left out: their URL combinations are endless.
 const ROBOTS = `User-agent: *
 Allow: /
-Disallow: /api/
+Allow: /api/v1
 Disallow: /search
 Disallow: /random
 Disallow: /*?
