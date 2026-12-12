@@ -25,6 +25,7 @@ export async function GET(request: Request) {
       endpoints: {
         records: `${SITE_URL}/api/v1/records`,
         recordDetail: `${SITE_URL}/api/v1/records/{slug}`,
+        recordText: `${SITE_URL}/api/v1/records/{slug}/text`,
         claims: `${SITE_URL}/api/v1/claims`,
         claimDetail: `${SITE_URL}/api/v1/claims/{claimId}`,
         people: `${SITE_URL}/api/v1/people`,

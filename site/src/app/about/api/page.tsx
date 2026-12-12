@@ -34,6 +34,10 @@ export default function ApiDocsPage() {
                 <td>single record with hosted media URLs, SHA-256 hashes, byte sizes, DVIDS metadata, linked claims and related records.</td>
               </tr>
               <tr>
+                <td><code>GET /api/v1/records/{"{slug}"}/text</code></td>
+                <td>indexed full text or OCR pages for a record. for Blue Book scans, pass <code>page=N</code> or <code>from=1&amp;to=20</code> (max 25 pages per call). for other documents, returns paginated text chunks (<code>page=1..N</code>).</td>
+              </tr>
+              <tr>
                 <td><code>GET /api/v1/claims</code></td>
                 <td>paginated claims scoreboard (50 per page). filters: <code>status</code> (<code>corroborated</code>, <code>contradicted</code>, <code>unverified</code>, <code>unfalsifiable</code>), <code>person</code>, <code>venue</code>, <code>claimType</code>, <code>year</code>, <code>evidenceState</code>, <code>page</code>.</td>
               </tr>
@@ -51,7 +55,7 @@ export default function ApiDocsPage() {
               </tr>
               <tr>
                 <td><code>GET /api/v1/search?q=...</code></td>
-                <td>full-text search across records, OCR text, claims, findings, people and hearings. optional: <code>kind</code> (<code>record</code>, <code>video</code>, <code>document</code>, <code>scan</code>, <code>claim</code>, <code>finding</code>, <code>person</code>, <code>hearing</code>) and <code>limit</code> (1 to 50, default 25). use <code>kind=scan</code> to search Project Blue Book OCR pages.</td>
+                <td>paginated full-text search across records, OCR text, claims, findings, people and hearings. optional: <code>kind</code> (<code>record</code>, <code>video</code>, <code>document</code>, <code>scan</code>, <code>claim</code>, <code>finding</code>, <code>person</code>, <code>hearing</code>), <code>limit</code> (1 to 50, default 25) and <code>page</code> (1 to 20). returns <code>total</code> for the active filter plus global <code>counts</code> by kind. use <code>kind=scan</code> to search Project Blue Book OCR pages.</td>
               </tr>
               <tr>
                 <td><code>GET /rss.xml</code></td>

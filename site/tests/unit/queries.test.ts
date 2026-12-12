@@ -6,7 +6,7 @@ import { getHearing, listHearings } from "@/lib/queries/hearings";
 import { getPerson, listPeople } from "@/lib/queries/people";
 import { getRecord, listRecords, recordFacets } from "@/lib/queries/records";
 import { listReleases } from "@/lib/queries/releases";
-import { search, searchScans } from "@/lib/queries/search";
+import { getRecordText, search, searchScans } from "@/lib/queries/search";
 import { listVideos, videoFacets } from "@/lib/queries/videos";
 import { REGION_KEYS } from "@/lib/regions";
 import { testDb } from "./d1-shim";
@@ -151,5 +151,21 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     const id = await search(db, "DOW-UAP-PR019", "record");
     expect(id.hits[0]?.ref).toBe("dow-uap-pr019");
     expect((await search(db, 'x" OR')).hits).toBeDefined();
+
+    // Paginated search offset returns distinct second page
+    const p1 = await search(db, "radar", "document", 5, 0);
+    const p2 = await search(db, "radar", "document", 5, 5);
+    expect(p1.hits).toHaveLength(5);
+    expect(p2.hits).toHaveLength(5);
+    expect(p1.hits[0].title).not.toBe(p2.hits[0].title);
+
+    // Full-text lookup for a hosted document
+    const txt = await getRecordText(db, null, "nasa-uap-independent-study-team-final-report", { page: 1 });
+    expect(txt?.source).toBe("document_text");
+    if (txt && txt.source === "document_text") {
+      expect(txt.totalChunks).toBeGreaterThan(0);
+      expect(txt.chunks[0].text.length).toBeGreaterThan(50);
+    }
+    expect(await getRecordText(db, null, "nope")).toBeNull();
   });
 });

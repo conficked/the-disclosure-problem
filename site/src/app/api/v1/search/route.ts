@@ -6,13 +6,13 @@ import { hrefFor, search, searchScans } from "@/lib/queries/search";
 
 export const OPTIONS = apiOptions;
 
-const SEARCH_PARAMS = new Set(["q", "kind", "limit"]);
+const SEARCH_PARAMS = new Set(["q", "kind", "limit", "page"]);
 
 export async function GET(request: Request) {
   const sp = new URL(request.url).searchParams;
   for (const k of sp.keys()) {
     if (!SEARCH_PARAMS.has(k)) {
-      return apiError(`unknown parameter: ${k}. allowed: q, kind, limit`, 400);
+      return apiError(`unknown parameter: ${k}. allowed: q, kind, limit, page`, 400);
     }
   }
   const q = (sp.get("q") ?? "").trim();
@@ -24,6 +24,7 @@ export async function GET(request: Request) {
   if (rawKind && !kind) {
     return apiError("invalid kind parameter", 400);
   }
+
   const rawLimit = sp.get("limit")?.trim();
   let limit = 25;
   if (rawLimit) {
@@ -32,17 +33,30 @@ export async function GET(request: Request) {
     if (limit < 1 || limit > 50) return apiError("invalid limit: must be between 1 and 50", 400);
   }
 
-  const key = `api:v1:search:${kind ?? "all"}:${limit}:${q.toLowerCase()}`;
+  const rawPage = sp.get("page")?.trim();
+  let page = 1;
+  if (rawPage) {
+    if (!/^\d+$/.test(rawPage)) return apiError("invalid page: expected integer between 1 and 20", 400);
+    page = Number(rawPage);
+    if (page < 1 || page > 20) return apiError("invalid page: must be between 1 and 20", 400);
+  }
+  const offset = (page - 1) * limit;
+
+  const key = `api:v1:search:${kind ?? "all"}:${limit}:${page}:${q.toLowerCase()}`;
   const data = await cached(key, async () => {
     const db = getDb();
     if (kind === "scan") {
-      const res = await searchScans(getBlueBookDb(), db, q, limit);
+      const res = await searchScans(getBlueBookDb(), db, q, limit, offset);
       return {
         query: q,
         kind: "scan",
+        total: res.files,
+        page,
+        limit,
+        pages: Math.max(1, Math.ceil(res.files / limit)),
         counts: { scan: res.files },
         files: res.files,
-        pages: res.pages,
+        matchingPages: res.pages,
         hits: res.hits.map((h) => ({
           kind: "scan",
           ref: h.slug,
@@ -54,10 +68,17 @@ export async function GET(request: Request) {
         })),
       };
     }
-    const res = await search(db, q, kind, limit);
+    const res = await search(db, q, kind, limit, offset);
+    const total = kind
+      ? (res.counts[kind] ?? 0)
+      : Object.entries(res.counts).filter(([k]) => k !== "video").reduce((s, [, n]) => s + n, 0);
     return {
       query: q,
       kind: kind ?? "all",
+      total,
+      page,
+      limit,
+      pages: Math.max(1, Math.ceil(total / limit)),
       counts: res.counts,
       hits: res.hits.map((h) => ({
         ...h,

@@ -116,12 +116,12 @@ type HitRow = SearchHit & { recordTitle: string | null; thumbnail: string | null
 
 // With the weights given through rank, FTS5 orders the matches itself, so snippet() and the record
 // lookup run only on the rows kept rather than on every match.
-function rankedHits(q: string, weights: string, filter: SQL, limit: number, tokens: number) {
+function rankedHits(q: string, weights: string, filter: SQL, limit: number, tokens: number, offset = 0) {
   return sql`SELECT h.kind, h.ref, h.title, h.snippet, records.type AS recordType, records.title AS recordTitle,
       COALESCE(dvids.thumbnail, records.thumbnail_url) AS thumbnail,
       COALESCE(dvids.duration, ${primaryMedia("duration_s")}) AS duration, ${primaryMedia("path")} AS mediaPath
     FROM (SELECT rowid AS id, rank AS score, kind, ref, title, snippet(search_fts, 3, '‹', '›', '…', ${tokens}) AS snippet
-      FROM search_fts WHERE search_fts MATCH ${q} AND rank MATCH ${weights} ${filter} ORDER BY rank LIMIT ${limit}) h
+      FROM search_fts WHERE search_fts MATCH ${q} AND rank MATCH ${weights} ${filter} ORDER BY rank LIMIT ${limit} OFFSET ${offset}) h
     LEFT JOIN records ON h.kind IN ('record', 'document') AND records.slug = h.ref
     LEFT JOIN dvids ON dvids.id = records.dvids_id
     ORDER BY h.score, h.id`;
@@ -136,7 +136,7 @@ function toHit({ recordTitle, thumbnail, duration, mediaPath, ...h }: HitRow): S
   return hit;
 }
 
-export async function search(db: Db, input: string, kind?: SearchKind, limit = 50) {
+export async function search(db: Db, input: string, kind?: SearchKind, limit = 50, offset = 0) {
   const q = toFtsQuery(input);
   if (!q) return { hits: [] as SearchHit[], textHits: [] as SearchHit[], counts: {} as Record<string, number> };
   const kindFilter =
@@ -146,10 +146,10 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
   // Title matches outrank body matches, so on an unfiltered search the documents' own text gets its
   // own short list: the best chunk from each of the top few records.
   const [hitRows, counts, textRows = []] = await batchAll(db, [
-    rankedHits(q, "bm25(0, 0, 4, 1)", kindFilter, limit, 12),
+    rankedHits(q, "bm25(0, 0, 4, 1)", kindFilter, limit, 12, offset),
     sql`SELECT kind, count(*) AS n, sum(kind = 'record' AND ref IN ${playableRefs}) AS videos
       FROM search_fts WHERE search_fts MATCH ${q} GROUP BY kind`,
-    ...(kind ? [] : [rankedHits(q, "bm25(0, 0, 0, 1)", sql`AND kind = 'document'`, 40, 16)]),
+    ...(kind || offset > 0 ? [] : [rankedHits(q, "bm25(0, 0, 0, 1)", sql`AND kind = 'document'`, 40, 16)]),
   ]) as [HitRow[], { kind: string; n: number; videos: number }[], HitRow[]?];
   const seen = new Set<string>();
   const textHits = textRows.filter((h) => !seen.has(h.ref) && seen.add(h.ref)).slice(0, 5)
@@ -163,18 +163,19 @@ export type ScanHit = { slug: string; page: number; snippet: string; title: stri
 
 // The Blue Book scans' machine-read text, one row per page in its own database. Results are the best
 // page from each matching file. A failure there leaves the rest of the search page working.
-export async function searchScans(bb: Db, db: Db, input: string, limit = 50) {
+export async function searchScans(bb: Db, db: Db, input: string, limit = 50, offset = 0) {
   const q = toFtsQuery(input);
   const none = { hits: [] as ScanHit[], pages: 0, files: 0 };
   if (!q) return none;
   try {
+    const fetchCap = Math.min((offset + limit) * 6, 6000);
     const [rows, [count]] = await batchAll(bb, [
       sql`SELECT rowid / 10000 AS naid, rowid % 10000 AS page, snippet(bluebook_fts, 0, '‹', '›', '…', 16) AS snippet
-        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${limit * 6}`,
+        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${fetchCap}`,
       sql`SELECT count(*) AS pages, count(DISTINCT rowid / 10000) AS files FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`,
     ]) as [{ naid: number; page: number; snippet: string }[], { pages: number; files: number }[]];
     const seen = new Set<number>();
-    const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(0, limit);
+    const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(offset, offset + limit);
     const slugs = best.map((r) => `bluebook-${r.naid}`);
     const titles = slugs.length
       ? new Map((await db.select({ slug: records.slug, title: records.title }).from(records).where(inArray(records.slug, slugs))).map((r) => [r.slug, r.title]))
@@ -185,4 +186,72 @@ export async function searchScans(bb: Db, db: Db, input: string, limit = 50) {
     console.error("blue book search failed", e);
     return none;
   }
+}
+
+export async function getRecordText(
+  db: Db,
+  bb: Db | null,
+  slug: string,
+  opts: { page?: number; from?: number; to?: number } = {},
+) {
+  const [rec] = await db.select({ slug: records.slug, title: records.title, collection: records.collection })
+    .from(records).where(sql`${records.slug} = ${slug}`);
+  if (!rec) return null;
+
+  const bbMatch = /^bluebook-(\d+)$/.exec(slug);
+  if (bbMatch && bb) {
+    const naid = Number(bbMatch[1]);
+    const baseRow = naid * 10000;
+    const [[countRow]] = await batchAll(bb, [
+      sql`SELECT count(*) AS n, max(rowid % 10000) AS maxPage FROM bluebook_fts WHERE rowid BETWEEN ${baseRow} AND ${baseRow + 9999}`,
+    ]) as [{ n: number; maxPage: number | null }[]];
+    const totalIndexedPages = countRow?.n ?? 0;
+    const maxPage = countRow?.maxPage ?? 0;
+
+    let rows: { page: number; text: string }[] = [];
+    if (opts.page != null) {
+      const [r] = await batchAll(bb, [
+        sql`SELECT rowid % 10000 AS page, body AS text FROM bluebook_fts WHERE rowid = ${baseRow + opts.page}`,
+      ]) as [{ page: number; text: string }[]];
+      rows = r;
+    } else {
+      const from = opts.from ?? 1;
+      const to = opts.to ?? (from + 19);
+      const [r] = await batchAll(bb, [
+        sql`SELECT rowid % 10000 AS page, body AS text FROM bluebook_fts
+          WHERE rowid BETWEEN ${baseRow + from} AND ${baseRow + to} ORDER BY rowid`,
+      ]) as [{ page: number; text: string }[]];
+      rows = r;
+    }
+    return {
+      slug: rec.slug,
+      title: rec.title,
+      source: "bluebook_ocr" as const,
+      totalIndexedPages,
+      maxPage,
+      pages: rows,
+    };
+  }
+
+  const allChunks = await db.all<{ title: string; text: string }>(sql`
+    SELECT title, body AS text FROM search_fts WHERE kind = 'document' AND ref = ${slug} ORDER BY rowid
+  `);
+  const perPage = 20;
+  const page = opts.page ?? 1;
+  const totalChunks = allChunks.length;
+  const totalPages = Math.max(1, Math.ceil(totalChunks / perPage));
+  const slice = allChunks.slice((page - 1) * perPage, page * perPage).map((c, i) => ({
+    index: (page - 1) * perPage + i + 1,
+    title: c.title,
+    text: c.text,
+  }));
+  return {
+    slug: rec.slug,
+    title: rec.title,
+    source: "document_text" as const,
+    totalChunks,
+    page,
+    pages: totalPages,
+    chunks: slice,
+  };
 }

@@ -29,8 +29,23 @@ TOOLS = [
                     "description": "Optional result type filter",
                 },
                 "limit": {"type": "integer", "minimum": 1, "maximum": 50, "default": 15},
+                "page": {"type": "integer", "minimum": 1, "maximum": 20, "default": 1},
             },
             "required": ["q"],
+        },
+    },
+    {
+        "name": "tdp_get_record_text",
+        "description": "Fetch indexed full text or OCR pages for a record without downloading the PDF. For Blue Book scans (bluebook-<naid>), pass page or from/to (max 25 pages). For other records, pass page (1..N) for text chunks.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "slug": {"type": "string", "description": "Record slug"},
+                "page": {"type": "integer", "minimum": 1},
+                "from": {"type": "integer", "minimum": 1},
+                "to": {"type": "integer", "minimum": 1},
+            },
+            "required": ["slug"],
         },
     },
     {
@@ -104,7 +119,10 @@ def api_get(path: str, params: dict | None = None):
 
 def call_tool(name: str, args: dict):
     if name == "tdp_search":
-        return api_get("/search", {"q": args.get("q"), "kind": args.get("kind"), "limit": args.get("limit", 15)})
+        return api_get("/search", {"q": args.get("q"), "kind": args.get("kind"), "limit": args.get("limit", 15), "page": args.get("page", 1)})
+    if name == "tdp_get_record_text":
+        params = {k: args[k] for k in ("page", "from", "to") if k in args and args[k] is not None}
+        return api_get(f"/records/{urllib.parse.quote(args['slug'], safe='')}/text", params)
     if name == "tdp_list_records":
         return api_get("/records", args)
     if name == "tdp_get_record":
