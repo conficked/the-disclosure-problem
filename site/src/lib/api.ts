@@ -10,7 +10,7 @@ const CORS_HEADERS = {
   "access-control-max-age": "86400",
 } as const;
 
-function weakEtag(body: string): string {
+export function weakEtag(body: string): string {
   // Fast deterministic 64-bit-ish FNV-1a pair for weak ETag conditional polling (304).
   let h1 = 0x811c9dc5;
   let h2 = 0x01000193;

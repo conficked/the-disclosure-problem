@@ -1,13 +1,13 @@
 import { getDb } from "@/db/client";
-import { renderRssFeed, stripOuterQuotes, type RssItem } from "@/lib/api";
+import { renderRssFeed, stripOuterQuotes, weakEtag, type RssItem } from "@/lib/api";
 import { cached } from "@/lib/cached";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
 import { recentClaims } from "@/lib/queries/claims";
 import { recentFindings } from "@/lib/queries/findings";
 import { getSiteMeta, listReleases } from "@/lib/queries/releases";
 
-export async function GET() {
-  const xml = await cached("rss:v1", async () => {
+export async function GET(request: Request) {
+  const { xml, lastModified } = await cached("rss:v2", async () => {
     const db = getDb();
     const [meta, releases, findings, claims] = await Promise.all([
       getSiteMeta(db),
@@ -52,19 +52,34 @@ export async function GET() {
 
     items.sort((a, b) => (b.pubDate ?? "").localeCompare(a.pubDate ?? ""));
 
-    return renderRssFeed({
+    const builtDate = meta.built_at ? new Date(meta.built_at) : new Date();
+    const lastModified = Number.isNaN(builtDate.getTime()) ? new Date().toUTCString() : builtDate.toUTCString();
+    const xml = renderRssFeed({
       title: SITE_NAME,
       description: SITE_DESCRIPTION,
       builtAt: meta.built_at,
       items: items.slice(0, 40),
     });
+    return { xml, lastModified };
   });
 
-  return new Response(xml, {
-    headers: {
-      "content-type": "application/rss+xml; charset=utf-8",
-      "cache-control": "public, max-age=3600, s-maxage=3600",
-      "x-content-type-options": "nosniff",
-    },
-  });
+  const etag = weakEtag(xml);
+  const headers: Record<string, string> = {
+    "content-type": "application/rss+xml; charset=utf-8",
+    "cache-control": "public, max-age=3600, s-maxage=3600",
+    "etag": etag,
+    "last-modified": lastModified,
+    "x-content-type-options": "nosniff",
+  };
+
+  const inm = request.headers.get("if-none-match");
+  if (inm && inm.split(",").map((s) => s.trim()).includes(etag)) {
+    return new Response(null, { status: 304, headers });
+  }
+  const ims = request.headers.get("if-modified-since");
+  if (ims && !Number.isNaN(Date.parse(ims)) && Date.parse(lastModified) <= Date.parse(ims)) {
+    return new Response(null, { status: 304, headers });
+  }
+
+  return new Response(xml, { headers });
 }
