@@ -7,6 +7,8 @@ export function SiteFooter() {
       <div className="foot-links">
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         <a href="/about/method">method and disclosures</a>
+        <a href="/about/api">api</a>
+        <a href="/rss.xml">rss</a>
         <a href="/about/privacy">privacy</a>
       </div>
     </footer>

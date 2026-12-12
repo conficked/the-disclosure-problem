@@ -24,6 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <head>
         <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href="/rss.xml" />
       </head>
       <body>
         <a className="skip" href="#content">skip to content</a>
