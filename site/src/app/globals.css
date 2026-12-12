@@ -264,8 +264,10 @@ details summary h2 { margin: 0; }
 details[open] summary h2 { margin-bottom: 22px; }
 details summary h2::after { content: "+"; color: var(--dim); margin-left: 4px; }
 details[open] summary h2::after { content: "-"; }
-.method { display: grid; gap: 14px; font-size: 13px; color: var(--mid); max-width: 86ch; }
-.method p { margin: 0; }
+.method { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; font-size: 13px; color: var(--mid); max-width: 86ch; }
+.method p { margin: 0; overflow-wrap: anywhere; }
+.method pre { max-width: 100%; overflow-x: auto; padding: 12px; border: 1px solid var(--faint); background: #050505; color: var(--ink); font-size: 12px; line-height: 1.5; }
+.method code { overflow-wrap: anywhere; }
 .dvids-desc { margin-top: 14px; font-size: 13px; }
 .dvids-desc > p { margin: 10px 0 0; max-width: 86ch; }
 .fates { border-collapse: collapse; }
@@ -347,6 +349,10 @@ details[open] summary h2::after { content: "-"; }
   .score-people { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
   .score-people .sbar, .score-people .mix { grid-column: 1 / -1; }
   .score-people .mix { margin-bottom: 12px; }
+  .method .fates, .method .fates tbody, .method .fates tr, .method .fates td { display: block; width: 100%; }
+  .method .fates tr { padding: 8px 0; border-bottom: 1px solid var(--faint); }
+  .method .fates td { padding: 2px 0; }
+  .method .fates td:first-child { white-space: normal; overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
