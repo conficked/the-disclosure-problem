@@ -3,17 +3,17 @@ import { pageMeta } from "@/lib/meta";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 
 export const metadata: Metadata = pageMeta(
-  "public api and rss",
+  "public api, mcp and rss",
   "/about/api",
-  "read-only JSON API and RSS feed for querying official UAP records, claims, evidence and full-text search on the disclosure problem.",
+  "read-only JSON API, zero-dependency MCP server, and RSS feed for querying official UAP records, OCR text, claims, and evidence on the disclosure problem.",
 );
 
 export default function ApiDocsPage() {
   return (
     <main>
-      <h1 className="page-h">public api and rss</h1>
+      <h1 className="page-h">public api, mcp and rss</h1>
       <p className="lede">
-        read-only JSON endpoints and an RSS feed over the same database that powers {SITE_NAME}. no key required; all responses are CC0 public domain where not otherwise credited.
+        read-only JSON endpoints, a zero-dependency MCP server, and an RSS feed over the same database that powers {SITE_NAME}. no key required; all responses are CC0 public domain where not otherwise credited.
       </p>
 
       <section className="block">
@@ -67,14 +67,28 @@ export default function ApiDocsPage() {
               </tr>
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section className="block" id="mcp">
+        <h2 data-n="02">mcp server</h2>
+        <div className="method">
           <p>
-            a zero-dependency read-only MCP server (<code>mcp/tdp_mcp.py</code>) is included in the <a href="https://github.com/conficked/the-disclosure-problem/tree/master/mcp" rel="noreferrer">public repository</a> for connecting AI assistants directly to these endpoints.
+            a zero-dependency, read-only Model Context Protocol (MCP) stdio server (<a href="https://github.com/conficked/the-disclosure-problem/tree/master/mcp" rel="noreferrer"><code>mcp/tdp_mcp.py</code></a>) is included in the public repository. it uses only the Python 3.10+ standard library (no install or API key needed) and exposes 7 tools: <code>tdp_search</code>, <code>tdp_list_records</code>, <code>tdp_get_record</code>, <code>tdp_get_record_text</code>, <code>tdp_list_claims</code>, <code>tdp_get_claim</code>, and <code>tdp_get_person</code>.
           </p>
+          <pre><code>{`{
+  "mcpServers": {
+    "the-disclosure-problem": {
+      "command": "python3",
+      "args": ["/path/to/the-disclosure-problem/mcp/tdp_mcp.py"]
+    }
+  }
+}`}</code></pre>
         </div>
       </section>
 
       <section className="block">
-        <h2 data-n="02">examples</h2>
+        <h2 data-n="03">examples</h2>
         <div className="method">
           <pre><code>{`# site counts and endpoint discovery
 curl -s "${SITE_URL}/api/v1" | jq .
@@ -94,7 +108,7 @@ curl -s "${SITE_URL}/api/v1/search?q=socorro&kind=scan&limit=10" | jq '.hits[] |
       </section>
 
       <section className="block">
-        <h2 data-n="03">data conventions</h2>
+        <h2 data-n="04">data conventions</h2>
         <div className="method">
           <p>
             <strong>corrected vs. published dates:</strong> always cite <code>incidentDate</code> (and <code>incidentYear</code>), never <code>incidentDatePublished</code>, as the event date. some war.gov PURSUE CSV rows were published with century-pivot typos (for example, 1952 records published as <code>2052-*</code>). TDP preserves the raw published string in <code>incidentDatePublished</code> for provenance, stores the corrected date in <code>incidentDate</code>, and sets <code>incidentDateStatus</code> to <code>&quot;pivot_fixed&quot;</code>.
@@ -106,7 +120,7 @@ curl -s "${SITE_URL}/api/v1/search?q=socorro&kind=scan&limit=10" | jq '.hits[] |
       </section>
 
       <section className="block">
-        <h2 data-n="04">limits and caching</h2>
+        <h2 data-n="05">limits and caching</h2>
         <div className="method">
           <p>
             API responses are cached for 5 minutes at the edge (<code>Cache-Control: public, max-age=300</code>), include weak <code>ETag</code> headers supporting conditional <code>If-None-Match</code> polling (<code>304 Not Modified</code>), and allow cross-origin reads and <code>OPTIONS</code> preflights (<code>Access-Control-Allow-Origin: *</code>). the RSS feed is cached for 1 hour.
