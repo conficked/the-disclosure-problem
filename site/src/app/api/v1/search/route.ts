@@ -29,7 +29,7 @@ export async function GET(request: Request) {
         pages: res.pages,
         hits: res.hits.map((h) => ({
           ...h,
-          url: `${SITE_URL}/records/${encodeURIComponent(h.slug)}#p=${h.page}`,
+          url: `${SITE_URL}/records/${encodeURIComponent(h.slug)}#page=${h.page}`,
         })),
       };
     }

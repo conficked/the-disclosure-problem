@@ -93,6 +93,9 @@ export default async function ClaimPage({ params }: Params) {
                 <li key={e.id}>
                   <a href={e.sourceUrl} rel="noreferrer">{e.sourceTitle ?? host(e.sourceUrl)}</a>
                   <span className="dim"> · {e.sourceKind ? label(e.sourceKind) : "source"}{e.sourceDate ? ` · ${e.sourceDate}` : ""}</span>
+                  {e.archivedRecord ? (
+                    <> · <a href={`/records/${e.archivedRecord.slug}${e.archivedRecord.page ? `#page=${e.archivedRecord.page}` : ""}`}>archived copy{e.archivedRecord.page ? ` · p. ${e.archivedRecord.page}` : ""}</a></>
+                  ) : null}
                   {e.finding ? <> · <a href={`/findings/${e.finding.findingId}`}>finding on file</a></> : null}
                   {e.excerpt ? <p className="excerpt">“{e.excerpt}”</p> : null}
                   {e.notes ? <p className="dim">{e.notes}</p> : null}

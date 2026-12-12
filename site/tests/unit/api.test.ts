@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { extractPageRef } from "@/lib/queries/claims";
 import {
   apiError,
   apiJson,
@@ -102,5 +103,13 @@ describe("api responses and RSS rendering", () => {
     expect(xml).toContain("<title>Release 09 &lt;test&gt;</title>");
     expect(xml).toContain("<description>81 records &amp; audio</description>");
     expect(xml).toContain("<pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>");
+  });
+
+  it("extracts page numbers from evidence notes", () => {
+    expect(extractPageRef("Checked against IA copy 2026-12-11. p.16.")).toBe(16);
+    expect(extractPageRef("See page 42 of the report.")).toBe(42);
+    expect(extractPageRef("p. 7, section 2")).toBe(7);
+    expect(extractPageRef("No page number here")).toBeNull();
+    expect(extractPageRef(null)).toBeNull();
   });
 });

@@ -5,6 +5,13 @@ import { formatBytes } from "@/lib/format";
 
 type State = "idle" | "loading" | "ready" | "error";
 
+function parseHashPage(hash: string): number | null {
+  const m = /^#(?:page|p)=(\d+)$/.exec(hash);
+  if (!m) return null;
+  const n = Number(m[1]);
+  return Number.isInteger(n) && n >= 1 ? n : null;
+}
+
 async function openPdf(src: string) {
   const [pdfjs, worker] = await Promise.all([
     import("pdfjs-dist"),
@@ -22,6 +29,16 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
   const [doc, setDoc] = useState<PDFDocumentProxy | null>(null);
   const [page, setPage] = useState(1);
   const [rendering, setRendering] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  const goToPage = (next: number) => {
+    const clamped = doc ? Math.max(1, Math.min(next, doc.numPages)) : Math.max(1, next);
+    setPage(clamped);
+    setCopiedLink(false);
+    const base = window.location.pathname + window.location.search;
+    window.history.replaceState(null, "", clamped > 1 ? `${base}#page=${clamped}` : base);
+    window.dispatchEvent(new CustomEvent("tdp:pagechange", { detail: { page: clamped } }));
+  };
 
   useEffect(() => {
     const el = frame.current;
@@ -56,13 +73,19 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
     };
   }, [src]);
 
-  // A link ending #page=N (search results point into Blue Book scans this way) opens that page.
+  // A link ending #page=N or #p=N opens that page and scrolls the viewer into view.
   useEffect(() => {
-    const n = Number(/^#page=(\d+)$/.exec(window.location.hash)?.[1]);
-    if (n > 1) {
-      setPage(n);
-      frame.current?.scrollIntoView({ block: "start" });
-    }
+    const syncFromHash = () => {
+      const n = parseHashPage(window.location.hash);
+      if (n && n >= 1) {
+        setPage(n);
+        if (n > 1) frame.current?.scrollIntoView({ block: "start" });
+        window.dispatchEvent(new CustomEvent("tdp:pagechange", { detail: { page: n } }));
+      }
+    };
+    syncFromHash();
+    window.addEventListener("hashchange", syncFromHash);
+    return () => window.removeEventListener("hashchange", syncFromHash);
   }, []);
 
   useEffect(() => {
@@ -95,15 +118,21 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
   }, [doc, page]);
 
   const total = doc?.numPages ?? pages ?? null;
+  const copyPageLink = () => {
+    const url = `${window.location.origin}${window.location.pathname}#page=${page}`;
+    navigator.clipboard.writeText(url).then(() => setCopiedLink(true), () => setCopiedLink(false));
+  };
 
   return (
     <figure className="doc">
       <figcaption>
         {doc && doc.numPages > 1 ? (
           <span className="pager-inline">
-            <button className="btn" onClick={() => setPage(page - 1)} disabled={page <= 1}>[ prev ]</button>
+            <button type="button" className="btn" onClick={() => goToPage(page - 1)} disabled={page <= 1}>[ prev ]</button>
             {" "}page {page} of {doc.numPages}{" "}
-            <button className="btn" onClick={() => setPage(page + 1)} disabled={page >= doc.numPages}>[ next ]</button>
+            <button type="button" className="btn" onClick={() => goToPage(page + 1)} disabled={page >= doc.numPages}>[ next ]</button>
+            {" "}
+            <button type="button" className="btn" onClick={copyPageLink}>{copiedLink ? "[ link copied ]" : "[ copy page link ]"}</button>
             {" · "}
           </span>
         ) : total ? <>{total} {total === 1 ? "page" : "pages"} · </> : null}

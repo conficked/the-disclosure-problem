@@ -85,13 +85,16 @@ export default async function RecordPage({ params }: Params) {
     ["video pairing", r.videoPairing],
     ["virin", r.virin],
   ];
+  const primarySha = media.find((m) => m.status === "hosted" && m.sha256)?.sha256 ?? null;
+  const recordUrl = `${SITE_URL}/records/${r.slug}`;
   const citation = [
     r.agency ? `${r.agency}.` : null,
     `"${r.title.replace(/[.\s]+$/, "")}."`,
     r.recordKey ? `${r.recordKey}.` : null,
     r.releaseDate ? `Released ${r.releaseDate}.` : null,
     r.officialUrl ? `Official copy: ${r.officialUrl}.` : null,
-    `Archived by ${SITE_NAME}: ${SITE_URL}/records/${r.slug}.`,
+    `Archived by ${SITE_NAME}: ${recordUrl}.`,
+    primarySha ? `SHA-256: ${primarySha}.` : null,
     `Accessed ${new Date().toISOString().slice(0, 10)}.`,
   ].filter(Boolean).join(" ");
 
@@ -226,7 +229,7 @@ export default async function RecordPage({ params }: Params) {
       ) : null}
 
       <Section n={7} title="cite this record" id="cite">
-        <CiteBox text={citation} />
+        <CiteBox text={citation} title={r.title} recordUrl={recordUrl} />
       </Section>
 
       <nav className="pager" aria-label="Tranche neighbours">

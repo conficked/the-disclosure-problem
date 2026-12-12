@@ -1,6 +1,6 @@
 import { and, asc, count, desc, eq, inArray, like, sql, type SQL } from "drizzle-orm";
 import type { Db } from "@/db/client";
-import { claimEvidence, claimRecords, claims, claimStats, hearingAppearances, hearings, officialFindings, people } from "@/db/schema";
+import { claimEvidence, claimRecords, claims, claimStats, hearingAppearances, hearings, media, officialFindings, people, recordMedia, records } from "@/db/schema";
 import type { Verdict } from "@/lib/config";
 import { recordsBySlugs } from "./records";
 
@@ -96,6 +96,14 @@ export async function recentClaims(db: Db, limit = 10) {
 
 export const RELATIONSHIPS = ["supports", "contradicts", "official_finding", "contextual"] as const;
 
+export function extractPageRef(notes: string | null | undefined): number | null {
+  if (!notes) return null;
+  const m = /\b(?:p\.?\s*|page\s+)(\d{1,4})\b/i.exec(notes);
+  if (!m) return null;
+  const n = Number(m[1]);
+  return Number.isInteger(n) && n >= 1 ? n : null;
+}
+
 export async function getClaim(db: Db, claimId: string) {
   const [row] = await db.select({ claim: claims, person: people, stats: claimStats }).from(claims)
     .innerJoin(people, eq(people.personId, claims.personId))
@@ -103,7 +111,7 @@ export async function getClaim(db: Db, claimId: string) {
     .where(eq(claims.claimId, claimId));
   if (!row) return null;
 
-  const [evidence, recordLinks, findings, appearances] = await Promise.all([
+  const [evidence, recordLinks, findings, appearances, mediaMatches, recordMatches] = await Promise.all([
     db.select().from(claimEvidence).where(eq(claimEvidence.claimId, claimId))
       .orderBy(asc(claimEvidence.relationship), asc(claimEvidence.sourceDate)),
     db.select({ slug: claimRecords.recordSlug }).from(claimRecords).where(eq(claimRecords.claimId, claimId)),
@@ -116,14 +124,33 @@ export async function getClaim(db: Db, claimId: string) {
         .where(and(eq(hearingAppearances.personId, row.claim.personId),
           row.claim.claimDate ? eq(hearings.hearingDate, row.claim.claimDate) : undefined))
       : Promise.resolve([]),
+    db.select({ sourceUrl: media.officialUrl, slug: records.slug, title: records.title })
+      .from(media)
+      .innerJoin(recordMedia, eq(recordMedia.mediaId, media.id))
+      .innerJoin(records, eq(records.id, recordMedia.recordId))
+      .where(and(eq(media.status, "hosted"), sql`${media.officialUrl} IN (SELECT source_url FROM claim_evidence WHERE claim_id = ${claimId})`)),
+    db.select({ sourceUrl: records.officialUrl, slug: records.slug, title: records.title })
+      .from(records)
+      .where(sql`${records.officialUrl} IN (SELECT source_url FROM claim_evidence WHERE claim_id = ${claimId})`),
   ]);
 
   const findingByUrl = new Map(findings.map((f) => [f.sourceUrl, f]));
+  const archiveByUrl = new Map<string, { slug: string; title: string }>();
+  for (const r of recordMatches) {
+    if (r.sourceUrl) archiveByUrl.set(r.sourceUrl, { slug: r.slug, title: r.title });
+  }
+  for (const m of mediaMatches) {
+    if (m.sourceUrl) archiveByUrl.set(m.sourceUrl, { slug: m.slug, title: m.title });
+  }
+
   const grouped = Object.fromEntries(RELATIONSHIPS.map((r) => [r, [] as (typeof evidence[number] & {
     finding: (typeof findings)[number] | null;
+    archivedRecord: { slug: string; title: string; page: number | null } | null;
   })[]]));
   for (const e of evidence) {
-    (grouped[e.relationship] ??= []).push({ ...e, finding: findingByUrl.get(e.sourceUrl) ?? null });
+    const hit = archiveByUrl.get(e.sourceUrl) ?? null;
+    const archivedRecord = hit ? { ...hit, page: extractPageRef(e.notes) } : null;
+    (grouped[e.relationship] ??= []).push({ ...e, finding: findingByUrl.get(e.sourceUrl) ?? null, archivedRecord });
   }
 
   return {
