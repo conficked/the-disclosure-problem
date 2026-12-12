@@ -979,8 +979,15 @@ def apply_dates(records):
         r.update(incident_date=d["date"], incident_year=int(d["date"][:4]), incident_date_status=d["status"])
 
 
+XREF_RE = re.compile(
+    r"\b([A-Z]{2,8}-UAP-[A-Z0-9]+|DODIG-\d{4}-\d+|AD\d{7}|FIA-\d{2}-\d{4}|CHRG-[A-Za-z0-9]+|DEFE\s+\d+/\d+|AIR\s+\d+/\d+|\d{2}-F-\d{4})\b",
+    re.I,
+)
+
+
 # record_links.csv is hand-checked; the Blue Book administrative series also lists 52 files twice, once
 # without scans, so each unscanned listing points at the scanned one with the same title.
+# We also extract exact cross-document ID references from OCR text and record descriptions.
 def build_record_links(records, media, record_media):
     slugs = {r["slug"] for r in records}
     out = {}
@@ -1001,6 +1008,44 @@ def build_record_links(records, media, record_media):
                 s = scanned[0]["slug"]
                 out[(r["slug"], s)] = ("the same administrative file, listed twice by the National Archives; that listing has the page scans", None)
                 out[(s, r["slug"])] = ("the same administrative file's other National Archives listing, without scans", None)
+
+    key_to_slug = {}
+    for r in records:
+        rk = r.get("record_key")
+        if not rk:
+            continue
+        for m in XREF_RE.finditer(rk):
+            key_to_slug.setdefault(re.sub(r"\s+", " ", m.group(1).upper()), r["slug"])
+
+    def add_xref(src_slug, tgt_slug, key):
+        if tgt_slug and tgt_slug != src_slug:
+            out.setdefault((src_slug, tgt_slug), (f"references {key}", None))
+            out.setdefault((tgt_slug, src_slug), (f"referenced by this record ({key})", None))
+
+    for r in records:
+        blob = f"{r.get('title') or ''} {r.get('description') or ''}"
+        for m in XREF_RE.finditer(blob):
+            k = re.sub(r"\s+", " ", m.group(1).upper())
+            add_xref(r["slug"], key_to_slug.get(k), k)
+
+    if OCR_TEXT.exists():
+        slug_by_id = {r["id"]: r["slug"] for r in records}
+        rec_by_media = {}
+        for l in sorted(record_media, key=lambda x: x["role"] != "primary"):
+            rec_by_media.setdefault(l["media_id"], slug_by_id[l["record_id"]])
+        sha_to_slug = {}
+        for m in media:
+            if m["sha256"] and m["id"] in rec_by_media:
+                sha_to_slug.setdefault(m["sha256"], rec_by_media[m["id"]])
+        for line in OCR_TEXT.read_text().splitlines():
+            d = json.loads(line)
+            src = sha_to_slug.get(d["sha256"])
+            if not src:
+                continue
+            for m in XREF_RE.finditer(d["text"]):
+                k = re.sub(r"\s+", " ", m.group(1).upper())
+                add_xref(src, key_to_slug.get(k), k)
+
     return [{"from_slug": a, "to_slug": b, "relation": rel, "assessment": why} for (a, b), (rel, why) in sorted(out.items())]
 
 

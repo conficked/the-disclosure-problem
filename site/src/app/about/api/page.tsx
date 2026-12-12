@@ -57,8 +57,15 @@ export default function ApiDocsPage() {
                 <td><code>GET /rss.xml</code></td>
                 <td>RSS 2.0 feed of PURSUE tranches, recent official findings and recent claims.</td>
               </tr>
+              <tr>
+                <td><code>GET /llms.txt</code></td>
+                <td>concise plain-text index of the archive, API endpoints and editorial rules for AI tools.</td>
+              </tr>
             </tbody>
           </table>
+          <p>
+            a zero-dependency read-only MCP server (<code>mcp/tdp_mcp.py</code>) is included in the <a href="https://github.com/conficked/the-disclosure-problem/tree/master/mcp" rel="noreferrer">public repository</a> for connecting AI assistants directly to these endpoints.
+          </p>
         </div>
       </section>
 
