@@ -2,9 +2,8 @@ import { DatabaseSync } from "node:sqlite";
 import { drizzle } from "drizzle-orm/d1";
 import * as schema from "../../src/db/schema";
 
-// Minimal D1Database over node:sqlite so query modules run against build/site.db in tests.
-function d1(path: string) {
-  const db = new DatabaseSync(path, { readOnly: true });
+// Minimal D1Database over node:sqlite so query modules run against build/site.db or in-memory DBs in tests.
+function wrapSqlite(db: DatabaseSync) {
   const prepare = (query: string) => {
     let params: unknown[] = [];
     const stmt = {
@@ -35,5 +34,11 @@ function d1(path: string) {
 }
 
 export function testDb(path = new URL("../../build/site.db", import.meta.url).pathname) {
-  return drizzle(d1(path) as unknown as D1Database, { schema });
+  return drizzle(wrapSqlite(new DatabaseSync(path, { readOnly: true })) as unknown as D1Database, { schema });
+}
+
+export function memoryDb(setup: (db: DatabaseSync) => void) {
+  const raw = new DatabaseSync(":memory:");
+  setup(raw);
+  return drizzle(wrapSqlite(raw) as unknown as D1Database, { schema });
 }

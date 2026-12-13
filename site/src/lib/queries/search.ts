@@ -162,20 +162,28 @@ export async function search(db: Db, input: string, kind?: SearchKind, limit = 5
 export type ScanHit = { slug: string; page: number; snippet: string; title: string | null };
 
 // The Blue Book scans' machine-read text, one row per page in its own database. Results are the best
-// page from each matching file. A failure there leaves the rest of the search page working.
+// page from each matching file, grouped in SQL before LIMIT/OFFSET so pagination never skips files
+// or returns empty middle pages. A failure there leaves the rest of the search page working.
 export async function searchScans(bb: Db, db: Db, input: string, limit = 50, offset = 0) {
   const q = toFtsQuery(input);
   const none = { hits: [] as ScanHit[], pages: 0, files: 0 };
   if (!q) return none;
   try {
-    const fetchCap = Math.min((offset + limit) * 6, 6000);
-    const [rows, [count]] = await batchAll(bb, [
-      sql`SELECT rowid / 10000 AS naid, rowid % 10000 AS page, snippet(bluebook_fts, 0, '‹', '›', '…', 16) AS snippet
-        FROM bluebook_fts WHERE bluebook_fts MATCH ${q} ORDER BY rank LIMIT ${fetchCap}`,
+    const [best, [count]] = await batchAll(bb, [
+      sql`SELECT b.rowid / 10000 AS naid, b.rowid % 10000 AS page, snippet(bluebook_fts, 0, '‹', '›', '…', 16) AS snippet
+        FROM (
+          SELECT rowid, min(rank) AS best_rank
+          FROM bluebook_fts
+          WHERE bluebook_fts MATCH ${q}
+          GROUP BY rowid / 10000
+          ORDER BY best_rank, rowid
+          LIMIT ${limit} OFFSET ${offset}
+        ) best
+        JOIN bluebook_fts b ON b.rowid = best.rowid
+        WHERE b.bluebook_fts MATCH ${q}
+        ORDER BY best.best_rank, best.rowid`,
       sql`SELECT count(*) AS pages, count(DISTINCT rowid / 10000) AS files FROM bluebook_fts WHERE bluebook_fts MATCH ${q}`,
     ]) as [{ naid: number; page: number; snippet: string }[], { pages: number; files: number }[]];
-    const seen = new Set<number>();
-    const best = rows.filter((r) => !seen.has(r.naid) && seen.add(r.naid)).slice(offset, offset + limit);
     const slugs = best.map((r) => `bluebook-${r.naid}`);
     const titles = slugs.length
       ? new Map((await db.select({ slug: records.slug, title: records.title }).from(records).where(inArray(records.slug, slugs))).map((r) => [r.slug, r.title]))

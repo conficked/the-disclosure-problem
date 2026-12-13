@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { extractPageRef } from "@/lib/queries/claims";
+import { searchScans } from "@/lib/queries/search";
+import { memoryDb } from "./d1-shim";
 import {
   apiError,
   apiJson,
@@ -146,5 +148,32 @@ describe("api responses, ETag, CORS and RSS rendering", () => {
     expect(extractPageRef("p. 7, section 2")).toBe(7);
     expect(extractPageRef("No page number here")).toBeNull();
     expect(extractPageRef(null)).toBeNull();
+  });
+
+  it("paginates Blue Book scans by distinct file without empty middle pages", async () => {
+    // Regression test: file 1 has 20 high-ranking matching pages, files 2-4 have 1 page each.
+    // Grouping in SQL before LIMIT/OFFSET guarantees pages 1..4 return all 4 files with no gaps.
+    const bb = memoryDb((raw) => {
+      raw.exec("CREATE VIRTUAL TABLE bluebook_fts USING fts5(body, tokenize='porter unicode61')");
+      const ins = raw.prepare("INSERT INTO bluebook_fts(rowid, body) VALUES (?, ?)");
+      for (let p = 1; p <= 20; p++) ins.run(1 * 10000 + p, "orange light orange light orange light");
+      for (const f of [2, 3, 4]) ins.run(f * 10000 + 1, "orange light");
+    });
+    const site = memoryDb((raw) => {
+      raw.exec("CREATE TABLE records (slug TEXT PRIMARY KEY, title TEXT NOT NULL)");
+      const ins = raw.prepare("INSERT INTO records(slug, title) VALUES (?, ?)");
+      for (const f of [1, 2, 3, 4]) ins.run(`bluebook-${f}`, `Blue Book File ${f}`);
+    });
+
+    const seen: string[] = [];
+    for (let page = 1; page <= 4; page++) {
+      const res = await searchScans(bb, site, "orange light", 1, page - 1);
+      expect(res.files).toBe(4);
+      expect(res.pages).toBe(23);
+      expect(res.hits).toHaveLength(1);
+      seen.push(res.hits[0].slug);
+    }
+    expect(new Set(seen).size).toBe(4);
+    expect((await searchScans(bb, site, "orange light", 1, 4)).hits).toEqual([]);
   });
 });
