@@ -7,6 +7,7 @@ import { hrefFor, search, searchScans } from "@/lib/queries/search";
 export const OPTIONS = apiOptions;
 
 const SEARCH_PARAMS = new Set(["q", "kind", "limit", "page"]);
+const MAX_SEARCH_PAGE = 20;
 
 export async function GET(request: Request) {
   const sp = new URL(request.url).searchParams;
@@ -36,9 +37,9 @@ export async function GET(request: Request) {
   const rawPage = sp.get("page")?.trim();
   let page = 1;
   if (rawPage) {
-    if (!/^\d+$/.test(rawPage)) return apiError("invalid page: expected integer between 1 and 20", 400);
+    if (!/^\d+$/.test(rawPage)) return apiError(`invalid page: expected integer between 1 and ${MAX_SEARCH_PAGE}`, 400);
     page = Number(rawPage);
-    if (page < 1 || page > 20) return apiError("invalid page: must be between 1 and 20", 400);
+    if (page < 1 || page > MAX_SEARCH_PAGE) return apiError(`invalid page: must be between 1 and ${MAX_SEARCH_PAGE}`, 400);
   }
   const offset = (page - 1) * limit;
 
@@ -47,13 +48,17 @@ export async function GET(request: Request) {
     const db = getDb();
     if (kind === "scan") {
       const res = await searchScans(getBlueBookDb(), db, q, limit, offset);
+      const rawPages = Math.max(1, Math.ceil(res.files / limit));
+      const pages = Math.min(MAX_SEARCH_PAGE, rawPages);
       return {
         query: q,
         kind: "scan",
         total: res.files,
         page,
         limit,
-        pages: Math.max(1, Math.ceil(res.files / limit)),
+        pages,
+        maxPage: MAX_SEARCH_PAGE,
+        truncated: rawPages > MAX_SEARCH_PAGE,
         counts: { scan: res.files },
         files: res.files,
         matchingPages: res.pages,
@@ -72,13 +77,17 @@ export async function GET(request: Request) {
     const total = kind
       ? (res.counts[kind] ?? 0)
       : Object.entries(res.counts).filter(([k]) => k !== "video").reduce((s, [, n]) => s + n, 0);
+    const rawPages = Math.max(1, Math.ceil(total / limit));
+    const pages = Math.min(MAX_SEARCH_PAGE, rawPages);
     return {
       query: q,
       kind: kind ?? "all",
       total,
       page,
       limit,
-      pages: Math.max(1, Math.ceil(total / limit)),
+      pages,
+      maxPage: MAX_SEARCH_PAGE,
+      truncated: rawPages > MAX_SEARCH_PAGE,
       counts: res.counts,
       hits: res.hits.map((h) => ({
         ...h,
