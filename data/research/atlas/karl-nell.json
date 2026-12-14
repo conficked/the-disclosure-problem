@@ -140,6 +140,36 @@
    "source_date": "2025-11-01",
    "excerpt": "None of the cases AARO resolved indicate advanced foreign adversarial capabilities or breakthrough technologies in any domain.",
    "notes": "Addresses the class of claim he makes about a recovered-technology arms race; AARO does not name Nell or say no unreported program could exist."
+  },
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "Could this be the basis for the persistent belief that the U.S. has an alien program",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025: a fake antigravity-craft briefing given to incoming commanders of secret Air Force programs for decades, stopped by a 2023 memo, is a documented source of insider belief in a hidden alien-technology program. Notes: Mirror of WSJ article; Nell not named. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Attribute the excerpt to Haines (secondhand). Nell not named in WSJ. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "karl-nell-2023-arms-race-correct",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Scientific American op-ed: Here's What I Learned as the U.S. Government's UFO Hunter",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024",
+   "excerpt": "a textbook example of circular reporting, with each person relaying what they heard",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Former AARO leadership op-ed: the reverse-engineering narrative is circular reporting by a small group of interconnected believers without firsthand accounts. Notes: Page byline as fetched read \"Scott Brundage\"; widely reported as Sean Kirkpatrick's op-ed. Verify byline before citing by name."
+  },
+  {
+   "claim_id": "karl-nell-2023-uaptf-liaison",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Black Vault: AOIMSG replaces UAP Task Force (DepSecDef memo, Nov 23 2021)",
+   "source_url": "https://www.theblackvault.com/documentarchive/airborne-object-identification-and-management-synchronization-group-aoimsg-replaces-uap-task-force/",
+   "source_date": "2021-11-23",
+   "excerpt": "as the successor to the U.S. Navy's Unidentified Aerial Phenomena Task Force",
+   "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). Testable date problem: DoD made AOIMSG the successor to the UAPTF on Nov 23 2021, so a UAPTF role \"from 2021 to 2022\" outlasts the task force unless it continued under AOIMSG. Notes: The Debrief wording may be loose; ask for Army orders or DoD confirmation."
   }
  ],
  "gaps": [

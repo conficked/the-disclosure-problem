@@ -171,6 +171,36 @@
    "excerpt": "It is important to underscore that, to date, AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "tim-phillips-2024-hidden-programs",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Christopher Mellon, The Pentagon's New UAP Report Is Seriously Flawed (The Debrief)",
+   "source_url": "https://thedebrief.org/uap/the-pentagons-new-uap-report-is-seriously-flawed",
+   "source_date": "2024-04-12",
+   "excerpt": "this is the most error-ridden and unsatisfactory government report I can recall reading",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mellon critique: AARO attributes sightings to secret programs without tying any specific sighting to one; omits NORAD/NSA; calls the report error-ridden. Notes: Advocate-side critique; no primary evidence of a hidden program offered."
+  },
+  {
+   "claim_id": "tim-phillips-2024-circular-reporting",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "FOX 5 Atlanta, Pentagon planted UFO myths to hide secret weapons programs, report finds",
+   "source_url": "https://www.fox5atlanta.com/news/ufo-disinfo-cold-war-stealth-coverup",
+   "source_date": "2025-06-09",
+   "excerpt": "introduced to a fictional alien-investigation program called \"Yankee Blue\" as part of a hazing ritual",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). WSJ 2025 found specific sources of insider UFO stories: fake alien-program briefings to officers ('Yankee Blue') and Air Force-planted Area 51 saucer photos, consistent with AARO's circular-reporting assessment. Notes: Partly AARO-sourced, so supporting rather than independent corroboration."
+  },
+  {
+   "claim_id": "tim-phillips-2024-no-withholding-congress",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ (Schectman, Viswanatha), The Pentagon Disinformation That Fueled America's UFO Mythology (mirror copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "The Pentagon omitted key facts in the public version of the 2024 report.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports the Pentagon omitted key facts (the hazing finding) from the public 2024 report after Air Force pushback. About the public version, not Congress, but undercuts completeness of the HRR. Notes: Also see Mellon 2024 critique (thedebrief.org) arguing withheld sensor data; advocate-side. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Official response is inside the article: Gough says investigation incomplete; DoD committed to HRR Vol II (Wikipedia). No Department of the Air Force public statement found. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
   }
  ],
  "gaps": [

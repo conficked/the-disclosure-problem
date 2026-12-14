@@ -113,7 +113,18 @@
    "ingested_at": "2026-12-03T00:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "jim-semivan-2022-kit-green-weird-desk",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "CIA Studies in Intelligence: Haines, CIA's Role in the Study of UFOs, 1947-90",
+   "source_url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+   "source_date": "1997",
+   "excerpt": "Some in the Agency and in the Intelligence Community shifted their interest to studying parapsychology and psychic phenomena associated with UFO sightings.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). CIA history: OSI Life Science Division and OSWR analysts officially spent a small amount of time on UFOs in the late 1970s-80s, and some shifted to parapsychology tied to UFO sightings. Partly consistent with a UFO-plus-paranormal desk. Notes: Does not name Kit Green or a \"weird desk\"; supports the general remit only. Green's OSI affiliation not verified here."
+  }
+ ],
  "gaps": [
   "Searched for direct, dated Semivan quotes from Coast to Coast AM (2022), The US Sun interview, and UAP Studies Episode 94. Only the Liberation Times article reproduced his words, and it is a secondary outlet; the Coast to Coast transcript was not retrieved.",
   "Military.com (7 Mar 2022) could not be fetched (certificate expired); its Semivan content is unverified.",

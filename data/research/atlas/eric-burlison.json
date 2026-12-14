@@ -95,6 +95,26 @@
    "excerpt": "Authorizes the President of the United States to award the Medal of Honor to Gregory McManus",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Burlison's only solely sponsored amendment made in order (#26); he is also a cosponsor of #806 (AUMF repeal). No UAP amendment is in the list, so his UAP Disclosure Act amendment (BURLIS_052) was not made in order.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-uapda-stripped-out",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Liberation Times: UFO transparency legislation fails in Congress for second consecutive year",
+   "source_url": "https://liberationtimes.squarespace.com/home/paradigm-changing-ufo-transparency-legislation-fails-in-congress-for-second-consecutive-year",
+   "source_date": "2024-09-20",
+   "excerpt": "excluded from the Senate's National Defense Authorization Act for Fiscal Year 2025 (NDAA FY 2025) Manager's Package",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). In 2024 the UAPDA was excluded from the Senate's own FY2025 NDAA manager's package and never entered House negotiations; it was not in a House-passed bill to be stripped. Imprecise as stated. Notes: House side: H.Rept 118-551 made in order no UAP amendment (Garcia's UAPDA amendment was filed, not made in order). So the House did decline it, but 'stripped out' overstates."
+  },
+  {
+   "claim_id": "eric-burlison-2025-uapda-stripped-out",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Debrief (J.P. Hague): Where the second UAP Disclosure Act failure may now steer",
+   "source_url": "https://thedebrief.org/where-the-second-uap-disclosure-act-failure-may-now-steer-the-ark-of-human-history/",
+   "source_date": "2024-12-19",
+   "excerpt": "failed to be included in the omnibus 'managers package,' and ran aground.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The Debrief: the 2024 UAPDA failed by not being included in the omnibus manager's package, attributed to weak bipartisan support; no House stripping described."
   }
  ],
  "gaps": [

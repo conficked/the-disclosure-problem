@@ -144,6 +144,36 @@
    "excerpt": "It carried a critical national security payload for the National Reconnaissance Office.",
    "notes": "Found by Duet research; quote checked against an Internet Archive copy (2021-01-29) of the archived Air Force release 2026-12-11 (live URL now returns an unavailable error). Confirms the Oct 2005 Vandenberg NRO launch; does not test the 'most important in 25 years' phrasing.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jeffrey-nuccetelli-2025-red-square",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Stars and Stripes: UFO sightings, Congress, Vandenberg (Graves July 2023 testimony)",
+   "source_url": "https://www.stripes.com/theaters/us/2023-08-04/ufo-sightings-congress-vandenberg-10944302.html",
+   "source_date": "2023-08-04",
+   "excerpt": "the square hovered for about 45 seconds before taking off.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Duration and location differ across tellings: Graves (July 2023, relaying the same source) said the square hovered ~45 seconds; Nuccetelli 2025 says it drifted after several minutes. 2023 podcast placed it over one launch facility (LF-21); 2025 says two missile defense sites. Notes: 2025 wording from transcript: \"After several minutes, it drifted further east onto the base and vanished over the hills.\" 2023 podcast: https://www.nationalworld.com/news/science/ufo-sighting-us-air-force-officer-recalls-gigantic-floating-red-square-almost-20-years-ago-4407840"
+  },
+  {
+   "claim_id": "jeffrey-nuccetelli-2025-records-held",
+   "relationship": "contradicts",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight Task Force hearing transcript, Sept 9 2025 (CHRG-119hhrg61718)",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "source_date": "2025-09-09",
+   "excerpt": "They let me know that they were unable to locate any records, that the records had been destroyed by the Air Force.",
+   "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, high). Same hearing: after saying official Air Force records are held by AARO and the FBI (opening, and written testimony), Nuccetelli told Rep. Boebert that AARO informed him at least twice it could not locate any records and that the Air Force had destroyed them; to Rep. Biggs he said the records are unclassified and could be provided. Notes: Read from repo copy of the govinfo HTML. Written testimony (fetched): Official Air Force records documenting it are now held by AARO and the FBI. Consider contradicted if the AARO account is accepted; it is his own report of AARO's answer."
+  },
+  {
+   "claim_id": "jeffrey-nuccetelli-2025-red-square",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing transcript, July 26 2023 (Graves answer to Rep. Luna)",
+   "source_url": "https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-Transcript-20230726.pdf",
+   "source_date": "2023-07-26",
+   "excerpt": "This object remained for about 45 seconds or so before darting off over the mountains.",
+   "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, high). Mirror row: Graves's 2023 account of the same event gives 45 seconds over one launch facility and darting departure, versus Nuccetelli's several minutes over two sites and drifting departure. Notes: Printed p.24. Both are second-hand for the red square itself."
   }
  ],
  "gaps": [

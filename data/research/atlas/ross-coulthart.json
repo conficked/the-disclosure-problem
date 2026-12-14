@@ -84,6 +84,26 @@
    "excerpt": "The aggregate findings of all USG investigations to date have not found even one case of UAP representing off-world technology.",
    "notes": "Report executive summary, p. 10 (approximate). The excerpt is from the bullet list; line break removed. Russia and China are not covered.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "ross-coulthart-2021-insiders-reckoning",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Sean Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024-04-01",
+   "excerpt": "the information often ultimately being sourced to the same small group of individuals",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Kirkpatrick: the insider narrative is circular reporting from the same small group; WSJ ties many insider accounts to the Yankee Blue hazing briefing."
+  },
+  {
+   "claim_id": "ross-coulthart-2021-non-human-tech-recovered-by-us",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "It turned out the witnesses had been victims of a bizarre hazing ritual.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ: AARO traced many recovered-tech insider claims to a fake reverse-engineering briefing (hazing). Adds a mechanism to the AARO finding already cited. Notes: Also: the quote source is Colavito's review, which is not itself linked as evidence; consider linking it. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Coulthart called the article 'deliberate disinformation' (Sentinel News substack, https://sentinelnews.substack.com/p/backlash-against-the-wall-street). | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
   }
  ],
  "gaps": [

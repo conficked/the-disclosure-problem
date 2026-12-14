@@ -122,6 +122,56 @@
    "excerpt": "F. UAS Observations Reported Near U.S. Nuclear Infrastructure, Weapons, and Launch Sites",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.2.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "mike-gallagher-2022-aatip-more-recent-projects",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (Feb 2024), FAS copy",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-02",
+   "excerpt": "Unlike AAWSAP, AATIP was never an official DoD program.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO HRR Vol I: AATIP was never an official DoD program, had no dedicated personnel or budget; AAWSAP was the official DIA program and its purpose was next-generation aerospace technology. Notes: Cited HRR page (p.23) is on the record already but its finding on AATIP is not reflected."
+  },
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842: The Day the UFO Deactivated the Nukes (Brian Dunning)",
+   "source_url": "https://skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "Oscar flight NEVER had any problems.",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Malmstrom Echo Flight 1967: skeptic analysis attributes the shutdown to a power fault (utility transformer short), not UFOs; Salas's Oscar/Echo account conflicts with records; a launch officer said Oscar flight never had problems. Notes: Quote is Walter Figel as cited by Dunning. Also notes Boeing/Air Force called it 'some type of adverse power effect'."
+  },
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Wikipedia: Malmstrom UFO incident (quotes 341st SMW command history)",
+   "source_url": "https://en.wikipedia.org/wiki/Malmstrom_UFO_incident",
+   "source_date": "2026",
+   "excerpt": "Rumors of Unidentified Flying Objects (UFO) around the area of Echo Flight during the time of the fault were disproven.",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). 341st Strategic Missile Wing command history (as quoted) says UFO rumors around Echo Flight at the time of the fault were disproven. Notes: Secondary page quoting the unit history; locate a primary copy of the command history if possible."
+  },
+  {
+   "claim_id": "mike-gallagher-2022-malmstrom-uap-over-nuclear-facilities",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "To test this vulnerability, the Air Force developed an exotic electromagnetic generator",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ (June 2025), reporting AARO findings, links the 1967 Montana missile shutdown story to Air Force electromagnetic-pulse vulnerability testing. Notes: Read via gwern.net archived copy (https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html). Not an official public AARO document. Round 2: relabeled contextual; WSJ does not show a test that night or a formal AARO finding."
+  },
+  {
+   "claim_id": "mike-gallagher-2022-wilson-memo",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "The Black Vault: The Admiral Wilson Leak, an analysis",
+   "source_url": "https://www.theblackvault.com/casefiles/the-admiral-wilson-leak-an-analysis/",
+   "source_date": "2020",
+   "excerpt": "It's all fiction. I wouldn't know Eric Davis if he walked in right now.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Adm. Thomas Wilson denied the meeting described in the Davis notes (to reporter Billy Cox, 2020) and called the notes inaccurate; the document has no provenance. Gallagher also garbled the name ('Dr. Eric Wilson' for Eric Davis/Adm. Wilson). Notes: Davis has not commented. Name error is in Gallagher's spoken question, not a misattribution by the site."
   }
  ],
  "gaps": [

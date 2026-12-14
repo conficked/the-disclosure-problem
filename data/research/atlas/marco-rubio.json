@@ -166,6 +166,16 @@
    "excerpt": "We are conducting further analysis to determine if breakthrough technologies were demonstrated.",
    "notes": "Leaves the question open; neither confirms nor rules out advanced technology.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2021-technological-advancement",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Statement for the Record, Dr. Sean Kirkpatrick, AARO Director, SASC Emerging Threats and Capabilities, Apr 19 2023",
+   "source_url": "https://www.armed-services.senate.gov/download/kirkpatrick-statement",
+   "source_date": "2023-04-19",
+   "excerpt": "objects that defy the known laws of physics",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO director's sworn statement: no credible evidence of objects defying known physics; only a very small percentage of reports look anomalous. Rubio himself later said he lacked independent knowledge. Notes: Kirkpatrick: AARO 'has found no credible evidence thus far of ... objects that defy the known laws of physics.'"
   }
  ],
  "gaps": [

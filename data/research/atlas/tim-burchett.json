@@ -45,6 +45,17 @@
    "ingested_at": "2026-11-22T20:00:00Z"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "claim_id": "hearing-2025-09-09-burchett-government-has-something",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (Feb 2024), FAS copy",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-02",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Agree with round6 unfalsifiable. No evidence linked; HRR Vol I official finding of no reverse-engineering programs is the relevant counter. Notes: Quote verified verbatim in hearing record CHRG-119hhrg61718."
+  }
+ ],
  "gaps": []
 }

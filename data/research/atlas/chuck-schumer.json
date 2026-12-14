@@ -206,6 +206,36 @@
    "excerpt": "The agreement does not include the provisions that would establish an independent Review Board,",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Secs. 1841-1843, Unidentified Anomalous Phenomena. Statement also says 'The House bill contained no similar provisions' and 'The House recedes with an amendment.' Shows the House had no UAPDA text and the review board was dropped; it does not show the House refused to negotiate. Passage read in The Black Vault's excerpt (theblackvault.com/documentarchive/wp-content/uploads/2023/12/Pages-from-FY24-NDAA-Conference-Report-FINAL-2.pdf); official docs.house.gov PDF opened but its extracted text was truncated before this section.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "chuck-schumer-2023-records-findings",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (Feb 2024), FAS copy",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-02",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO HRR Vol I found no empirical evidence of USG/private reverse-engineering and that authentic programs were notified to Congress; undercuts the premise behind 'credible evidence and testimony'. Records that are merely classified clearly exist, so the literal finding is weak to test. Notes: p.7. AARO is the subject of the allegations; treat as official finding, not independent proof."
+  },
+  {
+   "claim_id": "chuck-schumer-2023-house-refused-to-work",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Liberation Times: U.S. Senators express frustration over weakened UFO disclosure language",
+   "source_url": "https://liberationtimes.squarespace.com/home/us-senators-express-frustration-over-weakened-ufo-disclosure-language",
+   "source_date": "2023-12-14",
+   "excerpt": "I'm not holding up his provision at all",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Reporting at the time could not pin which House members blocked it; Rep. Turner, widely blamed, denied holding up the provision. Notes: Article lists conflicting attributions (Rogers, Turner, Speaker Johnson's staff). No House-side stated reason found."
+  },
+  {
+   "claim_id": "chuck-schumer-2023-told-withheld-from-congress",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (Feb 2024), FAS copy",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-02",
+   "excerpt": "all the authentic programs have been properly notified and reported to Congress",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Evidence list is empty though notes cite AARO. HRR Vol I p.10 states authentic programs were properly notified to Congress. Link it. Notes: Keep unfalsifiable (sources unnamed), but the official finding should be on the record."
   }
  ],
  "gaps": [

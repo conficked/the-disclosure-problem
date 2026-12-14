@@ -719,6 +719,166 @@
    "excerpt": "At no point did anyone from the Air Force file a complaint with IOD",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.40.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-grusch-2023-uaptf-nro-nga-colead",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "The Debrief: Director of Pentagon's UAP investigations challenges claims made in recent UAP hearing",
+   "source_url": "https://thedebrief.org/director-of-pentagons-uap-investigations-challenges-claims-made-in-recent-uap-hearing/",
+   "source_date": "2023-07-28",
+   "excerpt": "none of the whistleblowers from yesterday's hearing ever worked for AARO or was ever a representative to AARO",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO director Kirkpatrick said none of the hearing whistleblowers ever worked for AARO or was ever a representative to AARO, conflicting with the reporting-to-AARO part. A Debrief source said Grusch was NGA UAP co-lead with inclusion in AARO tasking. Notes: Kirkpatrick spoke in a personal capacity (LinkedIn). Disputes only the AARO-reporting element, not UAPTF membership."
+  },
+  {
+   "claim_id": "david-grusch-2023-informed-of-crash-retrievals",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AARO Memorandum for Record on attempts to interview David Grusch, FOIA 24-F-0250 (ESD reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/24-F-0250_Final_Product.pdf",
+   "source_date": "2024-01-08",
+   "excerpt": "With due respect, I will need answers to my questions before I will be comfortable meeting.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). AARO memo documents repeated AARO invitations and Grusch declining to give AARO his information; relevant to why the claim stays untested. Notes: AARO account; Grusch disputes when official contact began (NewsNation, May 2024)."
+  },
+  {
+   "claim_id": "david-grusch-2023-informed-of-crash-retrievals",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "Many never learned it was fake.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ: fake reverse-engineering program briefings (Yankee Blue) were given to personnel for decades; a documented mechanism by which officials could be informed of a nonexistent program. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Grusch not named in WSJ. Part 2 (2025-06-21, 'Was It Scrap Metal or an Alien Spacecraft? The Army Asked an Elite Defense Lab to Investigate', mirror https://gwern.net/doc/www/www.wsj.com/9c50364a40ee3cbeb3463a6068c4884ff0f637cc.html; canonical not found) covers Kirkpatrick asking the six largest contractors about alien tech, Lockheed testing alleged Roswell metal, Eric Davis claims, Puthoff panel; relevant to crash-retrieval rows. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "david-grusch-2023-suffered-retaliation",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "DoD OIG whistleblower reprisal report, FOIA DODOIG-2025-000932 (hosted by The Black Vault)",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2025-000932.pdf",
+   "source_date": "2025",
+   "excerpt": "Clear and convincing evidence establishes that CAF personnel would have revoked the Complainant's eligibility",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). DoD OIG final reprisal report on a UAP whistleblower (likely Grusch per chronology) found protected disclosures were not a contributing factor and the clearance action would have occurred anyway. Not substantiated. Notes: Complainant name redacted; The Black Vault calls the Grusch link highly likely but unconfirmed. Covers one reprisal allegation, not all retaliation claims. Upgrade to contradicted only if identity is confirmed."
+  },
+  {
+   "claim_id": "david-grusch-2023-suffered-retaliation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Black Vault: DoD IG Releases Final UAP Whistleblower Reprisal Report",
+   "source_url": "https://theblackvault.com/documentarchive/dod-ig-releases-final-uap-whistleblower-reprisal-report",
+   "source_date": "2026-01-08",
+   "excerpt": "with the dates and information publicly available, the connection seems highly likely",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Black Vault article summarizing the OIG finding and identity caveat."
+  },
+  {
+   "claim_id": "david-grusch-2023-locations-to-ig",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AARO Memorandum for Record on attempts to interview David Grusch, FOIA 24-F-0250 (ESD reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/24-F-0250_Final_Product.pdf",
+   "source_date": "2024-01-08",
+   "excerpt": "With due respect, I will need answers to my questions before I will be comfortable meeting.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO memo: Grusch repeatedly declined to provide information to AARO, the office created by law to receive it, while saying he gave locations to the IG."
+  },
+  {
+   "claim_id": "david-grusch-2023-kirkpatrick-not-accurate",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AARO Memorandum for Record on attempts to interview David Grusch, FOIA 24-F-0250 (ESD reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/24-F-0250_Final_Product.pdf",
+   "source_date": "2024-01-08",
+   "excerpt": "With due respect, I will need answers to my questions before I will be comfortable meeting.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO memo shows Grusch himself declined AARO interviews, so his assessment of what witnesses gave AARO was made without engaging AARO."
+  },
+  {
+   "claim_id": "david-grusch-2023-awareness-since-1930s",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptoid #900: Mussolini's Aliens (Dunning)",
+   "source_url": "https://skeptoid.com/episodes/900",
+   "source_date": "2023-09-05",
+   "excerpt": "without a shred of evidence, credibility, or corroboration",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Grusch has publicly tied the 1930s to the 1933 Magenta, Italy crash; the source Fascist UFO Files are widely judged a hoax and later details trace to unsupported Brophy stories. Notes: Status unfalsifiable as framed (no case named in this answer); link the Magenta debunk."
+  },
+  {
+   "claim_id": "david-grusch-2023-us-possesses-uaps",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Guardian via Yahoo News UK: Ufologists tried to break into my home for telling truth, says ex-Pentagon investigator (Kirkpatrick interview)",
+   "source_url": "https://uk.news.yahoo.com/ufologists-tried-break-home-telling-090032937.html",
+   "source_date": "2024-03-22",
+   "excerpt": "There's no evidence to support any of the allegations or any extraterrestrial reverse engineering",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Kirkpatrick interview: no evidence for any of the allegations; claims originate from a group tied to AAWSAP/AATIP; recovered material examined was likely a missile case."
+  },
+  {
+   "claim_id": "david-grusch-2023-us-possesses-uaps",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "found allegations of a government coverup to be baseless",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). WSJ: AARO-era investigation uncovered fake classified program materials on extraterrestrials and found coverup allegations baseless. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Note misframes the excerpt as a WSJ/AARO-era finding about fake materials; it is WSJ restating AARO HRR Vol I. Cite HRR Vol I directly for this point; keep WSJ for the hazing finding. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "david-grusch-2023-icig-credible-and-urgent",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DOJ OLC opinion, Urgent Concern Determination by the IC Inspector General (2019)",
+   "source_url": "https://www.justice.gov/olc/opinion/file/1205711/download",
+   "source_date": "2019-09-03",
+   "excerpt": "determine whether the complaint or information appears credible",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Statute: ICIG makes a threshold determination whether a complaint appears credible; it is a process step, not a finding on the merits. Clarifies the claim. Notes: Cites 50 U.S.C. 3033(k)(5)(B)."
+  },
+  {
+   "claim_id": "david-grusch-2023-icig-credible-and-urgent",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "CBS News: Lawmakers investigating UAPs remain frustrated after closed-door briefing with government watchdog",
+   "source_url": "https://www.cbsnews.com/news/uap-ufo-briefing-house-inspector-general-intelligence-community",
+   "source_date": "2024-01-12",
+   "excerpt": "haven't gotten the answers that we need",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). After the Jan 2024 ICIG classified briefing, members were split; Krishnamoorthi said lawmakers had not established whether the claims were true."
+  },
+  {
+   "claim_id": "david-grusch-2023-uaptf-nro-nga-colead",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), p. 24",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Deputy Secretary of Defense David L. Norquist approved the establishment of the UAPTF in August 2020.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). He testified he was a UAP Task Force member 'from 2019 to 2021', but AARO says DepSecDef approved the UAPTF in August 2020. Notes: conflicts_with: jay-stratton-2025-grusch-all-true. Could reflect the Navy-led precursor effort before formal approval. Stratton's 'I handpicked Dave Grusch' (jay-stratton-2025-grusch-all-true) is relevant context on membership, not dates."
+  },
+  {
+   "claim_id": "david-grusch-2023-unsanctioned-programs-above-oversight",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (FAS copy), p.10",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-03",
+   "excerpt": "properly notified and reported to Congress through the congressional defense and/or intelligence committees.",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). AARO HRR Vol I: programs named by interviewees were properly reported to Congress. Addresses the testable core (programs above oversight), though Grusch's own list is not public. Notes: Testable via congressional notification records; suggest unverified with official finding against. Same HRR also notes an IC CAP scope expanded \"without sufficient justification\" (p.9), later disestablished."
+  },
+  {
+   "claim_id": "david-grusch-2023-misappropriation-ird",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing transcript, Jul 26 2023, PDF p.36",
+   "source_url": "https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-Transcript-20230726.pdf",
+   "source_date": "2023-07-26",
+   "excerpt": "For certain IR&D activities, I can only think of ones conventional in nature.",
+   "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). Same hearing qualifier: asked about IR&D notification, Grusch said he could only think of conventional IR&D activities, and that IR&D is contractor-internal money. HRR Vol I contains no IR&D or misappropriation finding. Notes: PDF p.37: \"IR&D is literally internal to the contractors.\" Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
+  },
+  {
+   "claim_id": "david-grusch-2023-people-harmed-in-coverup",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (FAS copy), p.8 and p.30",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-03",
+   "excerpt": "no evidence of any authentic UAP-related NDA or other evidence threatening death or violence",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). AARO HRR Vol I found no authentic UAP NDA or other evidence threatening death or violence; NDA \"punishment by death\" stories were second or third hand. Notes: Does not address specific harmed persons, who are unnamed."
   }
  ],
  "gaps": [

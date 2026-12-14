@@ -116,6 +116,36 @@
    "excerpt": "Reporting terminated at 3rd Fleet, there was no process to share the reporting.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). 2004 Tic Tac slide text as quoted in article. Navy record says reporting went no further than 3rd Fleet. Same slide says 'debriefs of aircrew and other personnel within the Strike Group validated the event', so a strike-group debrief happened but no wider investigation is recorded. Official copy: https://www.secnav.navy.mil/foia/readingroom/CaseFiles/UAP%20INFO/UAP%20DOCUMENTS/2004%20TIC%20TAC%20Slide.pdf (WebFetch got WAF 'Request Rejected'; proxy refuses host for curl; listed in j1c_refused.txt). Quote taken from TWZ's reproduction, not verified against the Navy PDF.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "alex-dietrich-2021-unidentified-unsettling",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "CBS 60 Minutes transcript: UFOs regularly spotted in restricted U.S. airspace",
+   "source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "source_date": "2021-05-16",
+   "excerpt": "I'm gonna categorize this as maybe a helicopter or maybe a drone.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). In the 60 Minutes broadcast she says her mind first categorized it as a helicopter or drone; later she says it could have been natural or human activity. Not a contradiction of \"unidentified\", but context that she does not claim anomalous origin. Notes: Reuters 2021-06-25: \"We don't know what it was, but it could have been a natural phenomenon in human activity.\""
+  },
+  {
+   "claim_id": "alex-dietrich-2021-no-official-investigation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Detailed report on F/A-18s and UFO off Baja surfaces (2009 AATIP Tic Tac report via KLAS I-Team)",
+   "source_url": "https://twz.com/21000/highly-detailed-report-on-harrowing-encounter-between-f-a-18s-and-ufo-off-baja-surfaces",
+   "source_date": "2018-05-22",
+   "excerpt": "the objects likely never went below the water's surface",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). A 2009 AATIP report on the event (leaked 2018) shows a later Pentagon-funded inquiry with pilot statements, so \"no official investigation\" holds at most for 2004. Also quote source is the CBS web article. Notes: TWZ says report was compiled in 2009 out of AATIP and came via KLAS I-Team. CBS article sentence: \"While they debriefed the encounter, as far as they know, there was no official investigation, the pilots said.\""
+  },
+  {
+   "claim_id": "alex-dietrich-2021-unarmed-vulnerability",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight hearing transcript, Jul 26 2023 (Fravor Q&A), PDF p.46",
+   "source_url": "https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-Transcript-20230726.pdf",
+   "source_date": "2023-07-26",
+   "excerpt": "Now, was the aircraft that you were flying was it armed? Commander FRAVOR. No, and never felt threatened at all.",
+   "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, high). Testable premise (aircraft unarmed) is confirmed by Fravor under oath; his feeling differed (\"never felt threatened\"). Feeling itself stays unfalsifiable. Notes: Factual part corroborated by co-witness; emotional part unfalsifiable. Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
   }
  ],
  "gaps": []

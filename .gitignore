@@ -13,3 +13,6 @@ node_modules/
 build/
 dist/
 .claude/
+
+# Local database backups made before a load
+/data/uap.db.bak-*

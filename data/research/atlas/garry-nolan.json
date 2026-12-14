@@ -102,6 +102,26 @@
    "excerpt": "AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.3.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "garry-nolan-2023-aliens-on-earth-long-time",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "Sean Kirkpatrick, statement to SASC",
+   "source_url": "https://www.armed-services.senate.gov/download/kirkpatrick-statement",
+   "source_date": "2023-04-19",
+   "excerpt": "has found no credible evidence thus far of extraterrestrial activity",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Official finding: AARO director 2023 statement of no credible evidence of extraterrestrial activity. Supports round6 change to contradicted, though it is an absence-of-evidence finding. Notes: Agree with round6 (contradicted); defensible under site rule that an official finding conflicting with the claim counts."
+  },
+  {
+   "claim_id": "garry-nolan-2023-people-know-hidden",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Gallup: Americans skeptical of UFOs, say government knows more",
+   "source_url": "https://news.gallup.com/poll/266441/americans-skeptical-ufos-say-government-knows.aspx",
+   "source_date": "2019-09-06",
+   "excerpt": "a recent Gallup poll finds two-thirds of Americans believe the government knows more about the subject than it has conveyed.",
+   "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, medium). If read as a claim about public belief, it is testable and supported: Gallup 2019 found 68% of Americans think the government knows more about UFOs than it says. Whether something is actually hidden remains untested. Notes: Belief, not knowledge. Suggest keep unfalsifiable but link the poll as context."
   }
  ],
  "gaps": [

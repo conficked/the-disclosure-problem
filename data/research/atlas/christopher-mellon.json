@@ -350,6 +350,86 @@
    "excerpt": "OD: 20200416",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Original-date field of the Navy's UAP security classification guide (Original Classification Authority: Director, Naval Intelligence Activity). A UAP-specific classification guide was created after the Dec 2017 video release, about 2.3 years later rather than 'shortly after.' It does not show why it was created.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "christopher-mellon-2018-videos-declassified",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "The Black Vault: U.S. Navy confirms videos depict UAP, not cleared for public release (Gradisher statement)",
+   "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-confirms-videos-depict-unidentified-aerial-phenomena-not-cleared-for-public-release/",
+   "source_date": "2019-09-10",
+   "excerpt": "The Navy has not released the videos to the general public.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Navy spokesperson Gradisher said in Sept 2019 the Navy had not released the videos to the public, a second official statement against the Dec 2017 declassification claim. Notes: Quote is Navy spokesperson Joseph Gradisher as reported by The Black Vault. Strengthens existing contradicted rating."
+  },
+  {
+   "claim_id": "christopher-mellon-2018-princeton-60k",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Nimitz 2004 incident executive report (unsigned, undated; hosted by The Black Vault)",
+   "source_url": "https://www.theblackvault.com/casefiles/wp-content/uploads/2018/01/tictac.pdf",
+   "source_date": "",
+   "excerpt": "The top of the scan volume would put the AAVs at higher than 60,000 feet.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The leaked Nimitz executive report that is the likely source of the 60,000 ft figure says it was inferred from the top of the radar scan volume, and that the SPY-1 never got an accurate track (contacts dropped as clutter). Pilot and E-2 estimates differ (15,000-20,000 ft). Notes: Document has no author, date or issuing body in its text; OCR quality is poor. It undercuts \"descended from higher than 60,000 ft at supersonic speeds\" as a measured fact."
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "The Intercept (Keith Kloor), June 1 2019",
+   "source_url": "https://theintercept.com/2019/06/01/ufo-unidentified-history-channel-luis-elizondo-pentagon/",
+   "source_date": "2019-06-01",
+   "excerpt": "Mr. Elizondo had no responsibilities with regard to the AATIP program while he worked in OUSDI.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). A second Pentagon spokesperson (Christopher Sherwood, 2019) on record that Elizondo had no AATIP responsibilities; not currently cited."
+  },
+  {
+   "claim_id": "christopher-mellon-2018-elizondo-ran-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Black Vault: The Pentagon corrects record on secret UFO program",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-pentagon-corrects-record-on-secret-ufo-program-2019/amp",
+   "source_date": "2019-12-06",
+   "excerpt": "did not pursue research and investigation into unidentified aerial phenomena",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Context on DoD reliability: Pentagon statements on AATIP were inconsistent (Sherwood 2019 said AATIP researched UAP; Gough later retracted). Worth noting so the contradiction is not overweighted. Notes: Quote is Gough correcting Sherwood. Elizondo-role denial itself was consistent across spokespeople."
+  },
+  {
+   "claim_id": "christopher-mellon-2018-f15-pnw",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "The War Zone: FAA recordings deepen mystery surrounding UFO over Oregon that sent F-15s scrambling",
+   "source_url": "https://www.twz.com/18473/faa-recordings-deepen-mystery-surrounding-ufo-over-oregon-that-sent-f-15s-scrambling?iid=sr-link4",
+   "source_date": "2018-02-15",
+   "excerpt": "already been confirmed to have occurred by both the FAA and the USAF",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). FAA ATC recordings (released to TWZ) and FAA/USAF confirmation that the Oct 25 2017 event occurred; fast target at 37,000 ft. Does not confirm a failed intercept or \"looping\". Notes: Partial support for the event, not the characterization. No NORAD statement located."
+  },
+  {
+   "claim_id": "christopher-mellon-2024-satellite-imagery",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Debrief: Closing UAP information gaps (op-ed by Christopher Mellon)",
+   "source_url": "https://thedebrief.org/uap/closing-uap-information-gaps-to-advance-national-security-some-suggestions-for-congress-and-the-new-administration",
+   "source_date": "2025-02-05",
+   "excerpt": "did not receive any UAP reports collected through national GEOINT, SIGINT, or MASINT platforms.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mellon's own published wording (Feb 2025) is that AARO received no UAP reports from national GEOINT/SIGINT/MASINT platforms and that zero detections is implausible; it does not state that specific satellite imagery of UAP exists and was withheld from Congress. Notes: Possible drift between Mellon own claim and Gallaudet relay. Mellon may have said it more directly elsewhere (press reports in 2025 on satellite images); not checked, search budget exhausted."
+  },
+  {
+   "claim_id": "christopher-mellon-2025-classification-guide",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "The Black Vault timeline: UAP Security Classification Guide is approved",
+   "source_url": "https://www.theblackvault.com/documentarchive/timeline-post/unidentified-aerial-phenomenon-uap-security-classification-guide-scg-is-approved/",
+   "source_date": "2020-04-16",
+   "excerpt": "Scott Bray, Director of the Naval Intelligence Activity, who approved the final copy.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Confirms round6 corroborated (narrow): a Navy UAP Security Classification Guide was approved Apr 16 2020, after the 2017 NYT release. The implied causal link to his release is not established. Notes: Agree with round6 change to corroborated for the bare existence claim."
+  },
+  {
+   "claim_id": "christopher-mellon-2018-us-possesses-nothing",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Keith Kloor, UFOs Won't Go Away (Issues in Science and Technology)",
+   "source_url": "https://issues.org/ufos-wont-go-away/",
+   "source_date": "2019",
+   "excerpt": "Merely real, intelligently controlled and not ours",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Kloor (Issues in S&T, 2019) reviews the Mellon op-ed: online analysts judged the Nimitz/videos more likely a classified missile, aircraft or drone test; Mellon himself framed it as real, controlled and \"not ours\". The \"feats\" the claim rests on are contested. Notes: Excerpt is Mellon quoted by Kloor. TESTABLE DETAIL: the claim refers to specific reported feats (Nimitz/Tic Tac, East Coast videos); those performance claims are disputed in public analyses, so the claim is not fully unfalsifiable. Suggest unverified. Author mirror of op-ed also surfaced: https://www.christophermellon.net/post/the-military-keeps-encountering-ufos-why-doesn-t-the-pentagon-care (search result, not fetched)."
   }
  ],
  "gaps": [

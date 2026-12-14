@@ -200,6 +200,46 @@
    "excerpt": "We currently lack data to indicate any UAP are part of a foreign collection program or indicative of a major technological advancement by a potential adversary.",
    "notes": "ODNI's 2021 assessment found no data tying UAP to a foreign program at that time.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "brett-feddersen-2025-extreme-capabilities",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Sean Kirkpatrick, statement to SASC Emerging Threats subcommittee",
+   "source_url": "https://www.armed-services.senate.gov/download/kirkpatrick-statement",
+   "source_date": "2023-04-19",
+   "excerpt": "off-world technology, or objects that defy the known laws of physics",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO director 2023 sworn statement: no credible evidence of objects that defy the known laws of physics. Opinion claim, so contextual only. Notes: Full sentence: AARO \"has found no credible evidence thus far of extraterrestrial activity, off-world technology, or objects that defy the known laws of physics.\""
+  },
+  {
+   "claim_id": "brett-feddersen-2025-extreme-capabilities",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, p. 6",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01",
+   "excerpt": "appear to have demonstrated unusual flight characteristics or performance capabilities",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). ODNI 2022 annual report: of 366 new reports, 163 balloon-like, 26 UAS, 6 clutter; only some of the remaining 171 'appear to have demonstrated unusual flight characteristics or performance capabilities, and require further analysis'. Not cited for his capability claims. Notes: Apply also to brett-feddersen-2025-defy-aviation-capabilities."
+  },
+  {
+   "claim_id": "brett-feddersen-2025-defy-aviation-capabilities",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, p. 6",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01",
+   "excerpt": "6 attributed to clutter.",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Same ODNI 2022 report: most newly characterized reports were balloons, UAS or clutter; the anomalous remainder is unanalyzed, not shown to exceed US or adversary capability. Notes: See extreme-capabilities row."
+  },
+  {
+   "claim_id": "brett-feddersen-2025-uap-real-global",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DoD/ODNI FY2023 Consolidated Annual Report on UAP (NARA copy)",
+   "source_url": "https://catalog.archives.gov/medialz/electronic-records/rg-615/493468579/576UAP0021.pdf",
+   "source_date": "2023-10",
+   "excerpt": "these reports mostly cover observations over U.S. airspace and littoral waters",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). AARO FY2023 report says its data is US-centric (US airspace and littoral waters), so US government reporting cannot test a global claim either way. Notes: Read in the site's OCR text of the NARA copy (576UAP0021.pdf), same text as the aaro.mil FY2023 PDF."
   }
  ],
  "gaps": [

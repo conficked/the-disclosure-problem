@@ -268,6 +268,46 @@
       "excerpt": "often because of what the imagery could reveal about U.S. technical capabilities to our adversaries and not because of what is actually in the images",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). p. 29. Independent body (NASA panel, not AARO) states the same reason for classification. Sentence begins 'In addition, much of the data collected by military sensors or intelligence satellites are classified'. Quote assembled from two contiguous fragments returned by the reader; check wording against the PDF. Not in records.csv; curl download refused by proxy (science.nasa.gov). NASA works generally not copyrighted.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-no-verifiable-et",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Christopher Mellon, The Pentagon's New UAP Report Is Seriously Flawed (The Debrief)",
+      "source_url": "https://thedebrief.org/uap/the-pentagons-new-uap-report-is-seriously-flawed",
+      "source_date": "2024-04-12",
+      "excerpt": "this is the most error-ridden and unsatisfactory government report I can recall reading",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Critique of AARO's reach: Mellon argues AARO's historical review omitted agencies (NORAD, NSA) and is error-ridden, the core argument that AARO's absence-of-evidence findings depend on what it saw. Supports the unfalsifiable framing rather than refuting the statement. Notes: Advocate-side critique (former DoD official). Same day Kosloski also said 'We do have some very anomalous objects' (transcript), which is not a contradiction."
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-most-resolve-prosaic",
+      "relationship": "contextual",
+      "source_kind": "aaro_report",
+      "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+      "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "source_date": "2024-11-14",
+      "excerpt": "AARO determined 21 cases merit further analysis by its IC and science and technology (S&T) partners.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, high). FY2024 report context the claim omits: 444 cases lacked data and went to the Active Archive, 21 cases merit further analysis, many remain unresolved. Report is internally inconsistent on resolved counts (118 in exec summary vs 49 in Section III.A; 174 vs 243 pending closure). Slide percentages apply to closed cases only. Notes: Claim says 'many reports resolve' and 'others lack data', so it stays corroborated; add this so the closed-case percentages are not read as shares of all reports."
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-puerto-rico-resolved",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Black Vault, DoD Report Says Aguadilla UFO Was Just Sky Lanterns; Previous Scientific Studies Claim Otherwise",
+      "source_url": "https://www.theblackvault.com/documentarchive/dod-report-says-aguadilla-ufo-was-just-sky-lanterns-previous-scientific-studies-claim-otherwise/",
+      "source_date": "2025-03-20",
+      "excerpt": "The objects did not exhibit anomalous speeds or other behavior exceeding known state-of-the-art performance characteristics.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The Scientific Coalition for UAP Studies' earlier frame-by-frame analysis of the Aguadilla video concluded the object exceeded 100 mph and was transmedium; this dissent is not cited. AARO's final report (Mar 2025) says sky lanterns, moderate confidence. Notes: Excerpt is AARO text quoted in the article. Supports round-6 view: rate unverified unless an independent analysis is linked (see Metabunk row)."
+    },
+    {
+      "claim_id": "hearing-2024-11-19-sasc-aaro-classified-because-method",
+      "relationship": "supports",
+      "source_kind": "foia",
+      "source_title": "The Black Vault, U.S. Navy Says ALL UAP/UFO Videos Are Classified And Exempt From Release",
+      "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-says-all-uap-ufo-videos-are-classified-and-exempt-from-release/",
+      "source_date": "2022-09-08",
+      "excerpt": "The release of this information will harm national security as it may provide adversaries valuable information",
+      "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Navy FOIA denial of UAP videos gives the same rationale: release would reveal information useful to adversaries, i.e. sensitivity is about sensors/operations. Notes: Already cited on michael-shellenberger-2024-navy-sept-2022-denial; cross-link. Supports the policy rationale, not that it is applied consistently."
     }
   ],
   "gaps": [

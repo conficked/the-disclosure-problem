@@ -160,6 +160,66 @@
    "excerpt": "No other Wing configuration lost strategic alert at that time.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (0.98 character match). Refers to 16 March 1967. The released Jan-Mar 1967 history text (both parts checked 2026-12-10) records no other flight losing alert in late March 1967 and does not mention UFOs outside the Echo Flight passage. Absence in a unit history is not a finding on the claim.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-salas-1967-object-hovered-over-site",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NY Post (via AOL): Former Air Force missile officer claims UFOs disabled nuclear arsenal at Montana base",
+   "source_url": "https://www.aol.com/articles/former-air-force-missile-officer-075729519.html",
+   "source_date": "2026-03-17",
+   "excerpt": "They had no idea how this signal could have been injected into each of the missiles",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). In this 2010 interview the event is tied to 16 Mar 1967 (Echo), but Salas's settled account places him at Oscar Flight on 24 Mar 1967 (e.g. NY Post 2026). The Echo crew were Figel and Eric Carlson, not Salas. Notes: March 16 tie may be Fox reporter framing; Fox print page shows it as narration. Either way the claim as rated is tested against Echo, where Salas was not on duty by his own later account."
+  },
+  {
+   "claim_id": "robert-salas-1967-object-hovered-over-site",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842: The Day the UFO Deactivated the Nukes",
+   "source_url": "https://skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "Oscar flight NEVER had any problems.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Skeptoid summary: unit history says UFO rumors disproven and Mobile Strike Team saw nothing; Figel says Oscar never had problems. Notes: Figel quote as carried by Skeptoid."
+  },
+  {
+   "claim_id": "robert-salas-1967-second-site-week-later",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Tim Hebert: The Oscar Flight Mystery, the Other Malmstrom Incident",
+   "source_url": "https://timhebert.blogspot.com/2012/02/oscar-flight-mystery-other-malmstrom.html",
+   "source_date": "2012-02-16",
+   "excerpt": "This defies common logic by omitting Oscar from official scrutiny by the Air Force, SAC, and Blue Book.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Former missileer Hebert notes the 341st SMW unit history, Blue Book and Nalty's ICBM history are silent on Oscar Flight; Skeptoid says all AF records describe one incident. Notes: Record silence, not contradiction; keep unverified."
+  },
+  {
+   "claim_id": "robert-salas-2010-air-force-lying",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "Kirkpatrick's team dug into the story and discovered a terrestrial explanation.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports AARO concluded the Air Force concealed EMP vulnerability tests, not UFOs, which reframes any secrecy; disputed by skeptics (Metabunk EMP thread). Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Salas disputed the article (https://sentinelnews.substack.com/p/backlash-against-the-wall-street); Rep. Luna: 'I think that's bullshit' (same source). | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "robert-salas-2010-not-from-earth",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842, The Day the UFO Deactivated the Nukes (Brian Dunning)",
+   "source_url": "https://Skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "Rumors of Unidentified Flying Objects (UFO) around the area of Echo Flight during the time of fault were disproven.",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). The checkable part (\"strong interest [in our missiles] by these objects\") is addressed by the Echo Flight unit history, which says UFO rumors were disproven; fellow officers deny any Oscar Flight event; prosaic cause was a power-line transient. Notes: Origin opinion stays unfalsifiable, but the missile-interest premise is testable and contradicted for Echo Flight. Figel: \"Oscar flight NEVER had any problems.\" Consider splitting the claim."
+  },
+  {
+   "claim_id": "robert-salas-1967-missiles-shut-down",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842: The Day the UFO Deactivated the Nukes (Brian Dunning)",
+   "source_url": "https://Skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "Rumors of Unidentified Flying Objects (UFO) around the area of Echo Flight during the time of fault were disproven.",
+   "notes": "Counter-research round 2 2026-12-14 (debunked_not_shown, medium). Skeptoid #842 sets out the documentary record: Air Force records cover only Echo Flight (16 Mar 1967), cause a power transient after a commercial power fault; the wing history says UFO rumors were disproven; Salas later tied his memory to Oscar Flight; fellow officers deny an Oscar incident. Corroboration covers the Echo shutdown count only. Notes: The quoted sentence is from the 341st SMW history already cited as supports; make sure the record shows it. James Carlson's Echo Flights of Fantasy (Scribd/Metabunk attachment) seen in search, not fetched."
   }
  ],
  "gaps": [

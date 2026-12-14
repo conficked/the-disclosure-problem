@@ -1525,6 +1525,366 @@
    "excerpt": "evidence of unintended injury to human observers by anomalous advanced aerospace systems",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.5.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-air-force-retrieval-contractors",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "would be handed a piece of paper with a photo of what looked like a flying saucer.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025: for decades incoming commanders of secret Air Force programs were briefed on a fake antigravity craft photo (\"Yankee Blue\" practice), a documented prosaic origin for insider beliefs in retrieval/exploitation programs. Notes: Mirror of WSJ article (wsj.com original URL not seen). Article does not name Elizondo; it offers an alternative explanation for the belief. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Swap mirror for canonical URL (site note says wsj.com URL not seen). OSD FOIA 25-F-3514 (Sept 2025) found no records of the spring 2023 memo; DoD 25-F-3515 found no Haines briefing materials; AFOSI 2025-06002-F no records. A FOIA no-records reply is not a denial of the practice; the 25-F-3514 search covered only the WHS Correspondence Management Division (letter PDF https://www.theblackvault.com/documentarchive/wp-content/uploads/2025/09/25-F-3514-Final.pdf). WSJ does not name Elizondo. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "luis-elizondo-2025-atomic-sites",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "Kirkpatrick's team dug into the story and discovered a terrestrial explanation.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025 reports AARO traced the 1967 Montana (Malmstrom) missile-disabling story, a cornerstone of the nuclear-UFO narrative, to a classified Air Force EMP test. Notes: Undercuts the best-known case behind \"consistent UAP activity at nuclear sites\", not the whole claim. Mirror of WSJ article. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: No public AARO document (HRR Vol II) states the EMP finding as of this check. Salas publicly disputed the article ('false representations', per Sentinel News substack, https://sentinelnews.substack.com/p/backlash-against-the-wall-street). Keep relationship contextual rather than contradicts unless Vol II appears. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "eric-davis-2025-bush-holloman-1964",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Wikipedia: UFOs: Past, Present, and Future",
+   "source_url": "https://en.wikipedia.org/wiki/UFOs:_Past,_Present,_and_Future",
+   "source_date": "",
+   "excerpt": "a dramatized scenario of what may have occurred at Holloman Air Force Base",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). The Holloman 1964 landing story traces to the 1974 film UFOs: Past, Present and Future, where the landing was a dramatized reenactment and the promised real footage never appeared. Notes: Secondary source; cites the film. Shows the story predates and does not depend on Bush."
+  },
+  {
+   "claim_id": "eric-davis-2025-bush-holloman-1964",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Black Vault: The \"Admiral Wilson Leak\" document, an analysis",
+   "source_url": "https://www.theblackvault.com/casefiles/the-admiral-wilson-leak-an-analysis/",
+   "source_date": "2020-12-13",
+   "excerpt": "It's all fiction. I wouldn't know Eric Davis if he walked in right now.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Pattern: the earlier Davis account of a private 2002 talk with DIA director Adm. Wilson (the Wilson/Davis notes) has no provenance and Wilson called it fiction; Davis never confirmed authorship. Notes: Not about Holloman; credibility context for Davis accounts of private talks with senior officials who cannot or did not confirm."
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "They were told never to mention it again. Many never learned it was fake.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). WSJ documents a decades-long Pentagon practice of fake alien-program briefings (Yankee Blue) and planted UFO stories to cover real programs; a documented prosaic source for insider belief in a cover-up. Not cited. Notes: Applies to the cover-up thesis generally; does not show any of the 34 were misled. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Memo and Haines briefing not located by FOIA (Black Vault, Sept 2025). Rep. Burlison said Grusch (now on his staff) had never heard of 'Yankee Blue' (Sentinel News substack, https://sentinelnews.substack.com/p/backlash-against-the-wall-street). | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "dan-farah-2025-34-insiders-80yr-coverup",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024 (adapted for Apr 2024 issue)",
+   "excerpt": "In many respects, the narrative is a textbook example of circular reporting, with each person relaying what they heard",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Former AARO director Kirkpatrick: the alien cover-up narrative is circular reporting from a small group of interconnected believers. Not cited. Notes: Former official opinion piece; complements AARO Vol I already cited."
+  },
+  {
+   "claim_id": "dan-farah-2025-reverse-engineering",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "dubbed Yankee Blue, was part of an effort to reverse-engineer the technology on the craft",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). WSJ: the reverse-engineering story was itself part of fake Yankee Blue briefings given to officers; AARO-era investigation found fake program materials. Adds a documented origin for the claim. Notes: Supports existing contradicted rating with a mechanism. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Correct the note framing: the excerpt is the content of the fake briefing. 'AARO-era investigation found fake program materials' is consistent with the article. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024 (adapted for Apr 2024 issue)",
+   "excerpt": "has found no evidence of aliens, only allegations circulated repeatedly by UFO claim advocates",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Kirkpatrick, who had access to classified holdings as AARO director, says AARO found no evidence of aliens, only allegations circulated by advocates. Conflicts with a claim of seen NHI craft and beings in USG holdings. Notes: Unfalsifiable stays reasonable: no date, place or program given."
+  },
+  {
+   "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Kevin Randle, Age of Disclosure: A Personal Review",
+   "source_url": "https://kevinrandle.blogspot.com/2025/11/age-of-disclosure-personal-review.html",
+   "source_date": "2025-11-26",
+   "excerpt": "Do we get any sort of evidence from him in the form of documents and photographs? No.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). UFO researcher Kevin Randle (sympathetic to Roswell) notes Stratton offers no documents or photographs for his claims. Notes: Critique from inside the UFO research community."
+  },
+  {
+   "claim_id": "jay-stratton-2025-best-evidence-nhi",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024 (adapted for Apr 2024 issue)",
+   "excerpt": "has found no evidence of aliens, only allegations circulated repeatedly by UFO claim advocates",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). No evidence row at all. Kirkpatrick, who reviewed classified UAP holdings as AARO director, reports no evidence of aliens; directly conflicts with the claim that the best NHI evidence sits in classified holdings. Notes: Stays unfalsifiable as framed (unspecified videos), but the record should show the official counterclaim."
+  },
+  {
+   "claim_id": "jay-stratton-2025-best-evidence-nhi",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (archive copy)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "Limited data and inconsistency in reporting are key challenges to evaluating UAP.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The UAPTF assessment produced under Stratton (ODNI 2021) attributes unexplained cases to limited data and identifies none as non-human. Notes: Unclassified summary; a classified annex existed."
+  },
+  {
+   "claim_id": "dan-farah-2025-no-us-program-explanation",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "The whole exercise was a ruse to protect what was really going on at Area 51:",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports the Air Force deliberately fed flying-saucer stories near Area 51 to protect secret aircraft programs: a documented case of US programs explaining UFO lore. Notes: Undercuts the general contention; does not address the specific film cases. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: No official response specific to the Area 51 photo episode found. WSJ gives no names of the colonel, bar owner or bar. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "dan-farah-2025-legacy-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "dubbed Yankee Blue, was part of an effort to reverse-engineer the technology on the craft",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). WSJ: a fictitious reverse-engineering program (Yankee Blue) was briefed to officers for decades and ordered stopped by a 2023 SecDef office memo. Direct prosaic origin for Legacy Program stories. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Site note says 'ordered stopped by a 2023 SecDef office memo': matches WSJ, but OSD FOIA 25-F-3514 found no records of that memo. Add the Black Vault FOIA as a contextual counterpoint. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "jay-stratton-2025-legacy-program-withheld",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ, The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha), archived copy",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "The defense secretary's office sent a memo out across the service in the spring of 2023",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). WSJ Yankee Blue reporting: fake reverse-engineering program briefings; the 2023 memo ordering the practice stopped. Undercuts a since-1947 RE program narrative. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Same memo FOIA caveat. Stratton not named in WSJ. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "jay-stratton-2025-legacy-program-withheld",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Guardian via Yahoo News UK: Ufologists tried to break into my home for telling truth, says ex-Pentagon investigator (Kirkpatrick interview)",
+   "source_url": "https://uk.news.yahoo.com/ufologists-tried-break-home-telling-090032937.html",
+   "source_date": "2024-03-22",
+   "excerpt": "There's no evidence to support any of the allegations or any extraterrestrial reverse engineering",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Kirkpatrick: AARO found no evidence; claims come from the same group tied to AAWSAP/AATIP (the circle Stratton belonged to)."
+  },
+  {
+   "claim_id": "jay-stratton-2025-stephenville-osi-ndas",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NPR: Air Force Alters Texas UFO Explanation",
+   "source_url": "https://www.npr.org/2008/01/24/18375952/air-force-alters-texas-ufo-explanation",
+   "source_date": "2008-01-24",
+   "excerpt": "There was an error that was reported and we corrected that error as soon as possible",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). The 2008 Stephenville sightings have a documented prosaic candidate: the Air Force corrected its denial and acknowledged about a dozen F-16s training over the area that night. Not shown. Notes: Does not test the OSI NDA anecdote, but gives the known context."
+  },
+  {
+   "claim_id": "jay-stratton-2025-grusch-all-true",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024 (adapted for Apr 2024 issue)",
+   "excerpt": "told and retold by a small group of interconnected believers and others with possibly less than honest intentions",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Kirkpatrick: the narrative is circular reporting among a small interconnected group; AARO memo records Grusch declining to give AARO his claims. Vouching inside the same group is not independent support."
+  },
+  {
+   "claim_id": "dan-farah-2025-roswell-four-bodies",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Historical Record Report Vol. I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03",
+   "excerpt": "materials recovered near Roswell were consistent with a balloon",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). AARO Vol I (2024) independently re-examines Roswell and finds the debris consistent with a balloon. Newer official finding not cited. Notes: pp. 21-22."
+  },
+  {
+   "claim_id": "dan-farah-2025-nuclear-weapons-activated",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842: The Day the UFO Deactivated the Nukes (Dunning)",
+   "source_url": "https://skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "Ten missiles of Echo Flight restarted normally following a commonplace commercial power failure on March 16, 1967.",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). The usual deactivation case (Echo Flight, Malmstrom 1967) has a documented prosaic cause: a commercial power failure; no UFO in official records. Notes: No activation case is identified by the film."
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Skeptoid #842: The Day the UFO Deactivated the Nukes (Brian Dunning)",
+   "source_url": "https://skeptoid.com/episodes/4842",
+   "source_date": "2022-07-26",
+   "excerpt": "All existing Air Force records say no, there was just one incident, at Echo, on the 16th, and no UFOs were involved.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Only the Echo Flight loss of 10 missiles on 16 Mar 1967 is in Air Force records; no record of a second (Oscar) loss exists, so the 20-missile total rests on Salas alone. Skeptoid summarizes the record and witness Figel denying Oscar had problems. Notes: Absence of an Oscar record is not proof it did not happen; keep unverified but link as counter."
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha) [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "Kirkpatrick's team dug into the story and discovered a terrestrial explanation.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports AARO (Kirkpatrick team) interviewed Salas and found a terrestrial explanation: Air Force EMP simulator tests coupling into launch-facility cables. Skeptics (Metabunk) dispute the EMP-test explanation, so treat as contextual, not settled. Notes: Mirror of WSJ 2025-06-06. AARO Vol II (expected to document this) not located in this pass. See Metabunk EMP thread for counterargument. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Site note correct that WSJ reports AARO interviewed Salas. WSJ does not say AARO formally confirmed the EMP test caused the 1967 event. Salas disputed the article (https://sentinelnews.substack.com/p/backlash-against-the-wall-street). | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Tim Hebert: The Oscar Flight Mystery, the Other Malmstrom Incident",
+   "source_url": "https://timhebert.blogspot.com/2012/02/oscar-flight-mystery-other-malmstrom.html",
+   "source_date": "2012-02-16",
+   "excerpt": "Since this is a 40 plus year old case, there is bound to be confusion and changing accounts as the years have passed.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Salas has placed himself at Echo, then November, then Oscar Flight (per Hebert); Carlson argues his commander recalled only some Oscar missiles failing while Salas claims all ten. The count and location have shifted. Notes: Hebert (former missileer) states Salas first believed Echo, then November, then Oscar. Missile-count dispute is from Carlson as quoted on Metabunk post id 94615 (secondhand)."
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk: Malmstrom & Eagle Flight - Was this an EMP Test?",
+   "source_url": "https://www.metabunk.org/threads/malmstrom-eagle-flight-was-this-an-emp-test.14272/",
+   "source_date": "2025-06-06",
+   "excerpt": "It doesn't make sense that the March 17th event was part of a test.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Skeptics dispute the WSJ/AARO EMP-test explanation: the TEMPS simulator entered service in 1973, and no primary record of an EMP test at Malmstrom in March 1967 has been produced. Notes: Included so the WSJ row is not overweighted. Quote is by forum member Mendel."
+  },
+  {
+   "claim_id": "robert-jacobs-2025-big-sur-beam",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Kingston A. George, 'The Big Sur UFO': An Identified Flying Object, Skeptical Inquirer (Winter 1993)",
+   "source_url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1993/01/22165151/p77.pdf",
+   "source_date": "1993-01-01",
+   "excerpt": "Nothing \"circled\" any of the images.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Kingston George, project engineer on the 1964 test who viewed the film, says it showed reentry-vehicle and decoy separation with packing debris; nothing circled or beamed the warhead. Named in notes but not linked as evidence for this claim. Notes: George is an interested insider with access to the film; his account conflicts directly with Jacobs. Film destroyed, so unverified remains appropriate."
+  },
+  {
+   "claim_id": "james-clapper-2025-air-force-program-area-51",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ (Schectman, Viswanatha), The Pentagon Disinformation That Fueled America's UFO Mythology (mirror copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "The photos were doctored, the now-retired officer confessed to the Pentagon investigators in 2023.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025 investigation (AARO-sourced) found Area 51 UFO lore was partly fostered by the Air Force itself, e.g. a colonel handing doctored saucer photos to a bar owner near Area 51 to cover stealth testing. Bears on what an Area 51 'anomalous activity' program would have been tracking. Notes: URL is a gwern.net mirror of the WSJ article; swap for the wsj.com URL if one is on file. Haines (CIA 1997) already cited makes the same U-2/OXCART point for the 1950s-60s. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Swap mirror for canonical URL. No official response specific to this episode found. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "james-clapper-2025-air-force-program-area-51",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "FOX 5 Atlanta, Pentagon planted UFO myths to hide secret weapons programs, report finds",
+   "source_url": "https://www.fox5atlanta.com/news/ufo-disinfo-cold-war-stealth-coverup",
+   "source_date": "2025-06-09",
+   "excerpt": "handed fake photos of flying saucers to a bar owner near the top-secret Area 51 base",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Syndicated report of the WSJ findings: Air Force colonel distributed fake saucer photos near Area 51 on orders to divert attention from the F-117; Kirkpatrick quoted that myths trace back to efforts to conceal real capabilities. Notes: Open-access alternative to the WSJ link. Does not test whether Clapper's described tracking program existed."
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "DoD/AARO FY2024 Consolidated Annual Report on UAP (DOE public domain copy)",
+   "source_url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC DOMAIN - FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508- PUBLIC DOMAIN.pdf",
+   "source_date": "2024-11",
+   "excerpt": "AARO received a total of 18 reports ... categorized all of these incidents as UAS",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024 report: 18 reports at nuclear/sensitive sites in the period, all categorized as UAS (drones). Identity unknown, but the prosaic category is not shown on the claim. Notes: Report already cited for the claim but the specific p.11 nuclear-site finding is not surfaced. Does not identify operators, consistent with 'we don't know whose it is'."
+  },
+  {
+   "claim_id": "tim-gallaudet-2025-underwater-tracking",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The War Zone: Pentagon new UFO office, no alien or transmedium craft yet (Moultrie briefing)",
+   "source_url": "https://www.twz.com/pentagon-ufo-office-no-alien-or-transmedium-craft-yet-but-many-threat-concerns",
+   "source_date": "2022-12-16",
+   "excerpt": "we have not seen…any indications that there have been transmedium activities.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). USD(I&S) Moultrie (Dec 2022): DoD had not seen any indication of transmedium activity. His Nov 2024 written testimony contains no underwater-speed claim; the specific several-hundred-mph figure appears only in the 2025 film. Notes: Kirkpatrick Apr 2023 (no objects defying physics) is also relevant: https://www.armed-services.senate.gov/download/kirkpatrick-statement"
+  },
+  {
+   "claim_id": "robert-salas-2025-malmstrom-20-missiles",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "341st Strategic Missile Wing History, 1 Jan to 31 Mar 1967 (Air Force FOIA, via The Black Vault)",
+   "source_url": "https://documents.theblackvault.com/documents/ufos/malmstromufo.pdf",
+   "source_date": "1967",
+   "excerpt": "Rumors of Unidentified Flying Objects (UFO) around the area of Echo Flight during the time of fault were disproven.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Wing history for Jan to Mar 1967 records one flight shutdown in March (Echo, 16 March) and no second flight losing missiles, which bears on '20 missiles in eight days' and on the 'another site a week later' row; it is not linked to either. Notes: conflicts_with: robert-salas-1967-object-hovered-over-site. Absence in a unit history is not proof; link as context to this row and robert-salas-1967-second-site-week-later."
+  },
+  {
+   "claim_id": "chris-miller-2025-no-need-to-know",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DoD FOIA release 21-F-0299: UAP / The Debrief emails, Dec 2020 (WHS reading room)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/21-F-0299%20_UAP_The_Debrief_Emails_12-2020.pdf",
+   "source_date": "2020-12",
+   "excerpt": "under the cognizance of the Office of the Under Secretary of Defense for Intelligence and Security",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). During his tenure the UAP topic had an official DoD home: the UAP Task Force, approved by the Deputy SecDef Aug 4, 2020, Navy-led under OUSD(I&S). The claim implies withholding outside that chain; no official or program is named. Notes: Doc 2 (Aug 2020 announcement). Dec 2020 PA emails do not mention the acting SecDef. Shows a channel existed; does not show what he was or was not told."
+  },
+  {
+   "claim_id": "brett-feddersen-2025-faa-stopped-radar",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DoD press briefing, ASD Melissa Dalton and Gen. Glen VanHerck, Feb 13, 2023 (GlobalSecurity transcript copy)",
+   "source_url": "https://www.globalsecurity.org/military/library/news/2023/02/mil-230213-dod04.htm",
+   "source_date": "2023-02-13",
+   "excerpt": "We call them velocity gates that allow us to filter out low-speed clutter.",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, high). NORAD commander VanHerck (Feb 2023): radars use velocity gates that filter low-speed clutter, so slow, small objects were filtered out until gates were adjusted; FAA was not tracking the balloon. Supports the narrower point (filtering), not 'stopped using radar'. Notes: Also: 'And the FAA was never tracking the radar.' Rating contradicted stays; add as the best evidence for the partly valid narrower point."
+  },
+  {
+   "claim_id": "mike-flaherty-2025-biological-effects",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, p. 7",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01",
+   "excerpt": "no encounters with UAP confirmed to contribute directly to adverse health-related effects to the observer(s)",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). ODNI 2022 annual report: no UAP encounter confirmed to have directly caused adverse health effects; AARO will track any that emerge. Not cited (FY2023 and FY2024 AARO reports are). Notes: Film segment continues with an unattributed claim: 'The population had about a 25% mortality rate within seven years of having an interaction.' Not on the site; speaker unclear. Shermer (Skeptic review, https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/) notes the film lists 'Biological effects' as one of six observables."
+  },
+  {
+   "claim_id": "christopher-mellon-2025-biggest-discovery",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Variety review: The Age of Disclosure (SXSW)",
+   "source_url": "https://variety.com/2025/film/reviews/the-age-of-disclosure-review-sxsw-1236332637",
+   "source_date": "2025-03",
+   "excerpt": "This is the biggest discovery in human history,” says Christopher Mellon",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Attribution confirmed by Variety (film transcript is unlabeled). Skeptic review notes the film shows no physical evidence behind such statements. Notes: Counter: Skeptic review https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/ : \"Wow, can we see these aliens and their spaceships? Nope.\" Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
+  },
+  {
+   "claim_id": "luis-elizondo-2025-paradigm-shift",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Hollywood Reporter review: The Age of Disclosure",
+   "source_url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-age-of-disclosure-review-ufos-aliens-dan-farah-1236158783",
+   "source_date": "2025-03",
+   "excerpt": "The Age of Disclosure is more interested in nebulous phraseology like “the greatest paradigm shift in human history.”",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Attribution confirmed (Guardian; transcript closing line, unlabeled). Hollywood Reporter review criticizes the phrase as nebulous and the film for skipping concrete specifics. Notes: Guardian 2025-03-12 attributes to Elizondo: https://www.theguardian.com/film/2025/mar/12/age-of-disclosure-ufo-documentary . Transcript: \"we are still only just beginning the greatest paradigm shift in human history, the age of disclosure.\" Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
+  },
+  {
+   "claim_id": "hal-puthoff-2025-operating-long-time",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Age of Disclosure (2025) transcript (Scraps from the Loft)",
+   "source_url": "https://scrapsfromtheloft.com/movies/age-of-disclosure-transcript/",
+   "source_date": "2025",
+   "excerpt": "Whoever it is, they're here and they're operating here, and they have been operating here for a long time.",
+   "notes": "Counter-research round 2 2026-12-14 (misattribution, medium). The film transcript does not contain \"for a very long time\"; it reads \"they have been operating here for a long time\", unlabeled, and follows a segment by a former Navy oceanographer (possibly Gallaudet). The Puthoff attribution and wording come from the Skeptic review. Notes: Skeptic review wording: \"They’ve been operating here for a very long time.\" (https://www.skeptic.com/article/the-aliens-are-here-again-a-review-of-the-age-of-disclosure/). Verify speaker on screen before keeping Puthoff as speaker."
+  },
+  {
+   "claim_id": "luis-elizondo-2025-vatican-evidence",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptoid #900, Mussolini's Aliens (Brian Dunning)",
+   "source_url": "https://skeptoid.com/episodes/900",
+   "source_date": "2023-09-05",
+   "excerpt": "nearly all other Italian UFOlogists dismiss them as a hoax",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). The main public Vatican-UFO thread (1933 Magenta crash, Pius XII back-channel, repeated by Grusch) traces to anonymous 1996 documents most Italian ufologists dismiss and a papal element first added in 2010. Notes: Elizondo names no evidence; this addresses the best-known Vatican claim chain, not his private knowledge. Line confirmed in film transcript (unlabeled)."
   }
  ],
  "gaps": [

@@ -423,6 +423,86 @@
    "excerpt": "records for the specific dates did not exist in their archives.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). FOIA cover letter, p. 1. Seen only as The Black Vault's copy (released to that requester; no agency-hosted URL found). The letter says the ship's prior crew 'did not retain or create records' for 1-18 July 2019 and NHHC found logs only for 19-31 July. So no deck-log record exists for the 15 July 2019 event: the official record neither supports nor refutes water entry or a search. Official silence, not corroboration. Not held. US Government work.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "jeremy-corbell-2024-jellyfish-uap",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Case Resolution: The Al Taqaddum Object",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Al_Taqaddam_Case_Resolution_Final.pdf",
+   "source_date": "2025-09-08",
+   "excerpt": "AARO assesses with high confidence that the Al Taqaddum object did not exhibit anomalous behavior or capabilities.",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, high). AARO resolved the case (Sept 2025): Al Taqaddum Air Base, Iraq, recorded 23 Oct 2017; high confidence the object was a cluster of balloons with no anomalous behavior. Confirms military origin and location, contradicts anomaly; date was 2017 not 2018. Notes: Quote as worded is a provenance claim, which AARO now supports (military footage over Iraqi base). Recommend splitting an anomaly claim rated contradicted."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Metabunk: Green \"Pyramid\" UFOs in Night Vision Footage are Bokeh",
+   "source_url": "https://www.metabunk.org/goto/post?id=247846",
+   "source_date": "2021-04-08",
+   "excerpt": "Zooming in does not make the triangles, it just lets you see them at the terrible resolution and quality we have.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Mick West showed in April 2021, a year before Bray, that the triangles are bokeh from a triangular aperture in the night-vision camera setup. Notes: Thread start date per page."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Liberation Times: Case Not Closed: DoD To Review 2019 West Coast UFOs",
+   "source_url": "https://liberationtimes.squarespace.com/home/case-not-closed-dod-to-review-2019-west-coast-ufos-which-harassed-us-warships",
+   "source_date": "2023-05-08",
+   "excerpt": "the UAPTF was reasonably confident that the triangles correlated to UAS [Unmanned Aerial Systems) in the area,",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). DoD (Gough, 2023) restated that the triangular shape is an optical artifact but said AARO had not formally closed the case and sources may be a combination including UAS. Notes: Shape artifact confirmed; source ID not formally closed. Contradicted still fair for \"unexplained UAP\" framing."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-pyramids-anomalous",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "The War Zone: Congress's Big Hearing On UFOs Was Remarkably Down To Earth",
+   "source_url": "https://www.twz.com/congresss-ufo-hearing-was-very-down-to-earth",
+   "source_date": "2022-05-17",
+   "excerpt": "The triangular appearance is a result of light passing through the night vision goggles.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Secondary record of Bray testimony with full quote. Notes: Bray quote; primary transcript already linked."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Metabunk: USS Omaha \"Transmedium\" Sphere Descending To the Sea",
+   "source_url": "https://www.metabunk.org/threads/uss-omaha-transmedium-sphere-descending-to-the-sea.11711/",
+   "source_date": "2021-04-21",
+   "excerpt": "After studying this, I think I'll flip to my #2. flare.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mick West: likely a balloon with payload, later leaning to a flare; the IR blob is not resolved and the waterline event is consistent with mundane objects. Notes: Not an official resolution."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-omaha-sphere-transmedium",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The War Zone: Navy Releases Timeline For 2019 UAS Swarm Involving Warships Off California",
+   "source_url": "https://www.twz.com/44231/navy-releases-timeline-for-2019-uas-swarm-involving-warships-off-california.md",
+   "source_date": "2022-02-10",
+   "excerpt": "this is the only publicly available Navy document to directly describe the event as a \"UAS swarm.\"",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Only public Navy document on the 2019 events (USS Paul Hamilton timeline) calls them a UAS swarm; CNO Gilday said the Navy had not determined what they were."
+  },
+  {
+   "claim_id": "jeremy-corbell-2021-navy-imagery-authentic",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "The Black Vault: Pentagon Refuses To Comment On Newest Leaked UFO Video",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-refuses-to-comment-on-newest-leaked-ufo-video-despite-past-actions",
+   "source_date": "2021-07-02",
+   "excerpt": "I can't confirm anything about that video, including any claims about it.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Not every Corbell leak was confirmed: for a June 29 2021 clip tied to the Omaha encounter, the Pentagon said it could not confirm anything about it. Keep the rating scoped to the April-May 2021 imagery."
+  },
+  {
+   "claim_id": "jeremy-corbell-2023-supports-grusch-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "It turned out the witnesses had been victims of a bizarre hazing ritual.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ: many insider reverse-engineering accounts traced to a fake briefing used as hazing; Kirkpatrick: circular reporting. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: ERROR in site note: 'Kirkpatrick: circular reporting' is not in the WSJ article. Re-source. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
   }
  ],
  "gaps": [

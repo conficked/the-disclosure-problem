@@ -25,7 +25,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
 
   it("records ledger filters and pages", async () => {
     const all = await listRecords(db);
-    expect(all.total).toBe(16490);
+    expect(all.total).toBe(16555);
     expect(all.rows).toHaveLength(50);
     const t8 = await listRecords(db, { tranche: 8, type: "PDF" });
     expect(t8.rows.every((r) => r.releaseTranche === 8 && r.type === "PDF")).toBe(true);
@@ -36,7 +36,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     expect(f.agencies).toContainEqual({ value: "Department of War", n: 387 });
     expect(f.agencies).toContainEqual({ value: "CIA", n: 272 });
     expect(f.collections).toEqual(expect.arrayContaining([
-      { value: "cia-ufo", n: 244 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 15 }, { value: "congress-record", n: 46 }, { value: "japan-diet", n: 33 }, { value: "fbi-vault", n: 17 }, { value: "chile-sefaa", n: 1361 }, { value: "argentina-ciae", n: 13 }, { value: "italy-am", n: 31 }, { value: "denmark-flyvevaabnet", n: 4 }, { value: "spain-ea", n: 14 }, { value: "nrc-uas", n: 4 }, { value: "uk-hansard", n: 99 }, { value: "ca-hansard", n: 4 }, { value: "eu-parliament", n: 17 }, { value: "germany-bundestag", n: 7 }, { value: "ireland-oireachtas", n: 5 }, { value: "nara-uap", n: 1510 }, { value: "faa-uap", n: 5 }, { value: "nasa-uap", n: 5 }, { value: "osd-js-foia", n: 7 },
+      { value: "cia-ufo", n: 244 }, { value: "uk-mod", n: 727 }, { value: "ca-lac", n: 25 }, { value: "dia-aawsap", n: 55 }, { value: "us-law", n: 15 }, { value: "congress-record", n: 46 }, { value: "japan-diet", n: 33 }, { value: "fbi-vault", n: 17 }, { value: "chile-sefaa", n: 1382 }, { value: "argentina-ciae", n: 13 }, { value: "italy-am", n: 31 }, { value: "denmark-flyvevaabnet", n: 4 }, { value: "spain-ea", n: 14 }, { value: "nzdf-ufo", n: 9 }, { value: "nrc-uas", n: 4 }, { value: "uk-hansard", n: 99 }, { value: "ca-hansard", n: 4 }, { value: "eu-parliament", n: 17 }, { value: "germany-bundestag", n: 7 }, { value: "ireland-oireachtas", n: 5 }, { value: "nara-uap", n: 1510 }, { value: "faa-uap", n: 5 }, { value: "nasa-uap", n: 5 }, { value: "osd-js-foia", n: 24 }, { value: "congress-uap", n: 6 }, { value: "other-gov-uap", n: 7 },
     ]));
   });
 
@@ -139,7 +139,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
     const hd = await getHearing(db, "house-oversight-2023-07-26");
     expect(hd?.appearances.length).toBeGreaterThan(0);
     const f = await listFindings(db);
-    expect(f).toHaveLength(31);
+    expect(f).toHaveLength(33);
     const fd = await getFinding(db, "aaro-gofast-resolution");
     expect(fd?.relatedDocument?.table).toBe("aaro_documents");
   });

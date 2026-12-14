@@ -48,6 +48,8 @@ BLUEBOOK_SOURCES = ROOT / "data" / "site" / "bluebook_sources.jsonl"
 ARCHIVES_NZ_MEDIA = ROOT / "data" / "site" / "archives_nz_media.json"
 ARCHIVES_NZ_SOURCES = ROOT / "data" / "site" / "archives_nz_sources.jsonl"
 ARCHIVES_NZ_HELD = ROOT / "data" / "site" / "archives_nz_held.json"
+NZDF_UFO_MEDIA = ROOT / "data" / "site" / "nzdf_ufo_media.json"
+ROUND6_MEDIA = ROOT / "data" / "site" / "round6_media.json"
 RECORD_LINKS = ROOT / "data" / "site" / "record_links.csv"
 DATES = ROOT / "data" / "site" / "dates.csv"
 ROUND5 = ROOT.parent / "data" / "research" / "intake-round5" / "candidates.jsonl"
@@ -724,6 +726,63 @@ def build_foreign_gov(template):
                       "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
                       "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
                       "source_kind": f["source_kind"], "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# The New Zealand Defence Force's 2010 redacted release of its UFO files, from the Internet Archive item NewZealandUFO
+# (nzdf_ufo_media.json, scripts/nzdf_ufo.py). Ids 515000 upward. The description is kept as written: it records provenance and Crown copyright.
+NZDF_UFO_ID = 515000
+
+
+def build_nzdf_ufo(template):
+    if not NZDF_UFO_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "redacted": 1, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(NZDF_UFO_MEDIA.read_text())):
+        rid, date = NZDF_UFO_ID + i, f["date"]
+        if f["collection"] != "nzdf-ufo" or f["path"] != f"nzdf-ufo/{f['file']}":
+            raise SystemExit(f"{f['file']}: unexpected collection or media path")
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["key"], "title": f["title"],
+                        "type": "PDF", "agency": f["agency"], "release_date": f["release_date"],
+                        "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
+                        "location": f["location"], "description": f["description"],
+                        "official_url": f["page_url"], "collection": "nzdf-ufo"})
+        media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None, "kind": "pdf",
+                      "mime": "application/pdf", "bytes": f["bytes"], "sha256": f["sha256"], "path": f["path"],
+                      "github_release_url": None, "official_url": f["file_url"], "status": "hosted",
+                      "source_kind": f["source_kind"], "notes": None, "duration_s": None})
+        record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
+    return records, media, record_media
+
+
+# Round 6 intake (scripts/intake_round6.py): SEFAA cases, OSD/JS FOIA and NSA files, members' UAP letters and
+# releases, and other governments' UAP documents. Ids 530000 upward, in round6_media.json order, so adding to the
+# end leaves earlier ids alone. Each entry names its own collection.
+ROUND6_ID = 530000
+
+
+def build_round6(template):
+    if not ROUND6_MEDIA.exists():
+        return [], [], []
+    base = {**{k: None for k in template}, "release_tranche": None, "featured": 0}
+    records, media, record_media = [], [], []
+    for i, f in enumerate(json.loads(ROUND6_MEDIA.read_text())):
+        rid, date, pages = ROUND6_ID + i, f["date"], f["pages"]
+        text = f["kind"] == "text"
+        records.append({**base, "id": rid, "slug": f["slug"], "record_key": f["key"], "title": f["title"],
+                        "type": "PAGE" if text else "PDF", "agency": f["agency"], "release_date": f["release_date"],
+                        "redacted": f["redacted"], "incident_date": date, "incident_year": int(date[:4]) if date else None,
+                        "incident_date_status": "none" if not date else "ok" if len(date) == 10 else "partial",
+                        "location": f.get("location"),
+                        "description": f["description"] + ("" if text else f" {pages} page{'s' if pages != 1 else ''}."),
+                        "official_url": f["page_url"], "collection": f["collection"]})
+        media.append({"id": rid, "media_key": f["key"], "filename": f["file"], "tranche": None,
+                      "kind": f["kind"], "mime": "text/plain" if text else "application/pdf", "bytes": f["bytes"],
+                      "sha256": f["sha256"], "path": f["path"], "github_release_url": None, "official_url": f["file_url"],
+                      "status": "hosted", "source_kind": f["source_kind"], "notes": None, "duration_s": None})
         record_media.append({"record_id": rid, "media_id": rid, "role": "primary"})
     return records, media, record_media
 
@@ -1534,6 +1593,8 @@ def main():
     c_records, c_media, c_links = build_congress_record(records[0])
     j_records, j_media, j_links = build_japan_diet(records[0])
     g_records, g_media, g_links = build_foreign_gov(records[0])
+    nz_records, nz_media, nz_links = build_nzdf_ufo(records[0])
+    r6_records, r6_media, r6_links = build_round6(records[0])
     u_records, u_media, u_links = build_uk_hansard(records[0])
     k_records, k_media, k_links = build_ca_hansard(records[0])
     kc_records, kc_media, kc_links = build_ca_committees(records[0])
@@ -1542,10 +1603,10 @@ def main():
     for r in records:
         if r["collection"] is None:
             r["title"] = filename_title(r["title"])
-    records += h_records + o_records + dl_records + n_records + z_records + a_records + c_records + j_records + g_records + u_records + k_records + kc_records + p_records + q_records
+    records += h_records + o_records + dl_records + n_records + z_records + a_records + c_records + j_records + g_records + nz_records + r6_records + u_records + k_records + kc_records + p_records + q_records
     apply_dates(records)
-    media += h_media + o_media + dl_media + n_media + z_media + a_media + c_media + j_media + g_media + u_media + k_media + kc_media + p_media + q_media
-    record_media += h_links + o_links + dl_links + n_links + z_links + a_links + c_links + j_links + g_links + u_links + k_links + kc_links + p_links + q_links
+    media += h_media + o_media + dl_media + n_media + z_media + a_media + c_media + j_media + g_media + nz_media + r6_media + u_media + k_media + kc_media + p_media + q_media
+    record_media += h_links + o_links + dl_links + n_links + z_links + a_links + c_links + j_links + g_links + nz_links + r6_links + u_links + k_links + kc_links + p_links + q_links
     appearances = rows(src, "SELECT * FROM hearing_appearances ORDER BY id")
     findings = rows(src, "SELECT * FROM official_findings ORDER BY document_date")
     for f in findings:
@@ -1606,7 +1667,7 @@ def main():
         "latest_tranche": str(latest["tranche"]),
         "latest_release_date": latest["release_date"],
         "incident_dates_corrected": str(incident_fixes),
-        **{f"dates_{s}": str(sum(1 for r in records if r["incident_date_status"] == s)) for s in ("stated", "document", "estimated")},
+        **{f"dates_{s}": str(sum(1 for r in records if r["incident_date_status"] == s)) for s in ("stated", "document", "estimated", "corrected")},
         "records_without_source_id": str(sum(1 for r in records if not r["record_id_raw"])),
     }
     for name, items in tables.items():

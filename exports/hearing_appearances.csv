@@ -2,8 +2,8 @@ id,hearing_id,person_id,sworn,role,opening_statement_url,truth_in_testimony_url,
 1,house-intel-2022-05-17,ronald-moultrie,,witness,,,USD(I&S). Opened the official presentation of the Department's UAP effort.
 2,house-intel-2022-05-17,scott-bray,,witness,,,DDNI. Discussed Navy range incursions and the UAPTF.
 3,house-intel-2022-05-17,andre-carson,0,member,https://docs.house.gov/meetings/IG/IG05/20220517/114761/HHRG-117-IG05-MState-C001072-20220517.pdf,,"Subcommittee chairman, presiding."
-4,sasc-etc-2023-04-19,sean-kirkpatrick,,witness,,,Then Director of AARO. Sole public witness.
-5,sasc-etc-2023-04-19,kirsten-gillibrand,0,member,,,Confirm presiding/attendance from the transcript.
+4,sasc-etc-2023-04-19,sean-kirkpatrick,0,witness,,,Then Director of AARO. Sole public witness. Transcript (https://www.armed-services.senate.gov/imo/media/doc/23-31_04-19-2023.pdf) shows no oath.
+5,sasc-etc-2023-04-19,kirsten-gillibrand,0,member,,,"Subcommittee chairwoman, presiding, per transcript (""Hon. Kirsten E. Gillibrand, chairwoman of the subcommittee, presiding"")."
 6,house-oversight-2023-07-26,ryan-graves,1,witness,,,Sworn. Written statement and Truth in Testimony are linked from https://www.congress.gov/event/118th-congress/house-event/116282
 7,house-oversight-2023-07-26,david-grusch,1,witness,,,Sworn. Former NRO representative to UAPTF. Written statement and Truth in Testimony on the event page.
 8,house-oversight-2023-07-26,david-fravor,1,witness,,,Sworn. Written statement and Truth in Testimony on the event page.
@@ -11,10 +11,10 @@ id,hearing_id,person_id,sworn,role,opening_statement_url,truth_in_testimony_url,
 10,house-oversight-2024-11-13,luis-elizondo,1,witness,,,"Sworn. Statement, addendum, and Truth in Testimony on the event page."
 11,house-oversight-2024-11-13,michael-shellenberger,1,witness,,,Sworn. Entered a document into the hearing record. Statement and Truth in Testimony on the event page.
 12,house-oversight-2024-11-13,mike-gold,1,witness,,,Sworn. Statement and Truth in Testimony on the event page.
-13,sasc-etc-2024-11-19,jon-kosloski,,witness,,,Director of AARO. Sole public witness. Statement for the record is listed on AARO's Congressional/Press Products page.
+13,sasc-etc-2024-11-19,jon-kosloski,0,witness,,,Director of AARO. Sole public witness. Statement for the record is listed on AARO's Congressional/Press Products page. Transcript shows no oath; statement follows the Gillibrand and Ernst openings. Committee download: https://www.armed-services.senate.gov/download/aaro-statement-112224
 14,sasc-etc-2024-11-19,kirsten-gillibrand,0,member,,,"Subcommittee chair, presiding, per transcript."
-15,house-oversight-2025-09-09,jeffrey-nuccetelli,1,witness,,,Vandenberg 2003-2005 account. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
-16,house-oversight-2025-09-09,alexandro-wiggins,1,witness,,,"USS Jackson, Feb 15, 2023, W-291. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."
-17,house-oversight-2025-09-09,george-knapp,1,witness,,,Identified in the hearing record as UAP journalist. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
-18,house-oversight-2025-09-09,dylan-borland,1,witness,,,Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
-19,house-oversight-2025-09-09,joe-spielberger,1,minority_witness,,,"Minority witness, Project on Government Oversight. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."
+15,house-oversight-2025-09-09,jeffrey-nuccetelli,1,witness,https://oversight.house.gov/wp-content/uploads/2025/09/Nuccetelli-Written-Testimony.pdf,,Vandenberg 2003-2005 account. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+16,house-oversight-2025-09-09,alexandro-wiggins,1,witness,https://oversight.house.gov/wp-content/uploads/2025/09/Wiggins-Written-Statement.pdf,,"USS Jackson, Feb 15, 2023, W-291. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."
+17,house-oversight-2025-09-09,george-knapp,1,witness,https://oversight.house.gov/wp-content/uploads/2025/09/George-Knapp-Written-Testimony.pdf,,Identified in the hearing record as UAP journalist. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+18,house-oversight-2025-09-09,dylan-borland,1,witness,https://oversight.house.gov/wp-content/uploads/2025/09/Borland-Written-Testimony.pdf,,Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718).
+19,house-oversight-2025-09-09,joe-spielberger,1,minority_witness,https://oversight.house.gov/wp-content/uploads/2025/09/Spielberger-Written-Testimony.pdf,,"Minority witness, Project on Government Oversight. Sworn with the other witnesses (hearing transcript CHRG-119hhrg61718)."

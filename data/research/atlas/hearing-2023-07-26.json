@@ -101,6 +101,16 @@
       "excerpt": null,
       "notes": "DIA hosts this DIRD in its own reading room, so the document read into the hearing record is an agency product that exists independently of the hearing. Establishes the artifact, not the physics.",
       "added_at": "2026-11-23T17:41:16Z"
+    },
+    {
+      "claim_id": "hearing-2023-07-26-burchett-coverup",
+      "relationship": "official_finding",
+      "source_kind": "news",
+      "source_title": "AARO Historical Record Report Vol. I (Feb 2024), FAS copy",
+      "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+      "source_date": "2024-02",
+      "excerpt": "none of these programs have been involved with capturing, recovering, or reverse-engineering",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). No counter-evidence linked. AARO HRR Vol I is the official finding against a hidden-program cover-up; WSJ 2025 adds that some insider stories trace to Pentagon-made myths and hazing. Notes: Keep unfalsifiable; link official finding for balance."
     }
   ],
   "gaps": [

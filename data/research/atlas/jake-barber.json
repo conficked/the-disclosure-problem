@@ -96,6 +96,46 @@
    "excerpt": "AARO found no empirical evidence that any UAP investigatory effort since 1945—foreign, domestic, government, private, or academic—has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings or crafts.",
    "notes": "Report p. 35-36. Line break after 'uncovered verifiable information' is removed in this excerpt. Says nothing specific about the 2025 retrieval account.",
    "added_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "jake-barber-2025-object-not-human",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NewsNation: UAP whistleblower says UFO retrieval program exists",
+   "source_url": "https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/amp",
+   "source_date": "2025-01-15",
+   "excerpt": "has not discovered any verifiable information to substantiate claims",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The NewsNation report itself carries DoD (Gough) saying no verifiable information substantiates reverse-engineering claims; AARO later said it is investigating Barber's claims. Neither cited. Notes: General denial, not specific to his night."
+  },
+  {
+   "claim_id": "jake-barber-2025-object-not-human",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Liberation Times: Pentagon Confirms Investigation into UFO Whistleblower Jake Barber's Allegations",
+   "source_url": "https://liberationtimes.squarespace.com/home/pentagon-confirms-investigation-into-ufo-whistleblower-jake-barbers-allegations",
+   "source_date": "2025-02-22",
+   "excerpt": "AARO is aware of Barber's claims and is investigating them.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). DoD confirms AARO is investigating Barber's claims (no result published)."
+  },
+  {
+   "claim_id": "jake-barber-2025-egg-white-object",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NewsNation: UAP recovery video shows egg-shaped object (Coulthart)",
+   "source_url": "https://www.newsnationnow.com/space/ufo/hfr-uap-recovery-video-egg-shaped-object-exclusive/amp/",
+   "source_date": "2025-01-19",
+   "excerpt": "NewsNation has independently obtained video recorded during one of those UAP retrieval operations",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). NewsNation's footage article does not say who filmed it, how it was authenticated, or that it shows Barber's operation. The site should not imply the video corroborates his account."
+  },
+  {
+   "claim_id": "jake-barber-2025-egg-white-object",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk: Jake Barber tells Ross Coulthart about non-human technology, The Egg (Mick West post 333712, Jan 18 2025)",
+   "source_url": "https://www.metabunk.org/goto/post?id=333712",
+   "source_date": "2025-01-18",
+   "excerpt": "If this is 20 feet long, then the ridges are 10 inches apart. (23 ridges is the length of the egg)",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Mick West's own posts on the egg footage: suggests it could be an actual egg on fishing line (post 333707), shows ridge spacing implies 10 in ridges if 20 ft long (333712), and after stabilizing notes the sling releases after landing, so not tape (333724). No firm identification; scale unresolved. Notes: Thread is 16 pages; page 3 and 13 (fetched) show posters raising provenance (no HUD, filmed off a monitor, no chain of custody) and scale doubts; no consensus. West did not publish a full analysis that r2 found."
   }
  ],
  "gaps": [

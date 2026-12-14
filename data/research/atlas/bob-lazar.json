@@ -870,6 +870,136 @@
    "excerpt": "Additionally, the defendant reported that he was employed from December 1988 until April of 1989 by Naval Intelligence",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Self-reported to the probation officer in 1990; the report does not cite a W-2 or employer verification.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "bob-lazar-1989-mit-masters",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): Lazar flaws, education",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education/",
+   "source_date": "",
+   "excerpt": "This exhaustive searching... leads to the inevitable conclusion that Lazar did not attend MIT as he claims.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Mahood (otherhand.org) documents searches of MIT student directories, faculty phone books, degree lists, alumni register and the 1982 commencement list with no trace of Lazar. More detailed than the cited journalism. Notes: Page undated. Also notes high school rank 261 of 369 (contextual)."
+  },
+  {
+   "claim_id": "bob-lazar-1989-caltech-masters",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): Lazar flaws, education",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education/",
+   "source_date": "",
+   "excerpt": "Lazar \"never attended CalTech\"",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Mahood notes Caltech has no graduate degree in electronics, and Pierce College instructor William Duxler, whom Lazar named as a Caltech professor, said he never taught at Caltech. Notes: Caveat on page: many Caltech masters need no thesis; yearbook search inconclusive. Duxler point via Friedman."
+  },
+  {
+   "claim_id": "bob-lazar-records-were-erased",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): Lazar flaws, education",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education/",
+   "source_date": "",
+   "excerpt": "This exhaustive searching... leads to the inevitable conclusion that Lazar did not attend MIT as he claims.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The erasure claim is partly testable: non-government records (commencement lists, alumni registers, yearbooks, classmates, professors) were searched and none place Lazar at MIT or Caltech; erasure would have to reach private institutions. Notes: Keep unfalsifiable, but link as context so the rating does not read as a dead end."
+  },
+  {
+   "claim_id": "bob-lazar-1982-los-alamos-physicist",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "otherhand.org: Los Alamos interview (Mark Farmer, 1996)",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/los-alamos-interview/",
+   "source_date": "1996-05-25",
+   "excerpt": "I would certainly consider him to be more of a technician than a physicist.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). A 1996 interview with a Los Alamos acquaintance says Lazar was a contractor and more technician than physicist. Context for the newspaper description. Notes: Anonymous interviewee; low weight alone. Rating is about the newspaper, which is correct."
+  },
+  {
+   "claim_id": "bob-lazar-1990-kirk-mayer-contractor",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): The Robert Lazar Timeline",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/the-lazar-timeline/",
+   "source_date": "",
+   "excerpt": "clearly shows K/M which means Kirk Meier and proves he did NOT work for LANL",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Independent support for contractor status: Friedman (via Mahood timeline) says the phone-book listing is marked K/M (Kirk-Mayer); the 1996 acquaintance interview also recalls him as a contractor. Notes: Quote is Friedman as carried on the page. The claim is the content of LANL's own letter; a second independent source now exists."
+  },
+  {
+   "claim_id": "bob-lazar-1989-worked-at-s4",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): The Robert Lazar Timeline",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/the-lazar-timeline/",
+   "source_date": "",
+   "excerpt": "I was never officially fired and my clearance was never officially taken away.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Per Gene Huff as carried in Mahood's timeline, Lazar worked only 6 or 7 days at S-4 between Dec 1988 and Apr 1989 (49 hours or less). Thin basis for the detailed claims. Notes: Excerpt is Lazar as quoted on the page."
+  },
+  {
+   "claim_id": "bob-lazar-1989-element-115-fuel",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Los Alamos National Laboratory, Periodic Table: Moscovium",
+   "source_url": "https://www.lanl.gov/science-engineering/periodic-table/element/moscovium",
+   "source_date": "",
+   "excerpt": "Their half-lives range from 20 milliseconds to 650 milliseconds, with moscovium-290 being the most stable.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Only contradicting source is Knapp (interested party). Primary scientific source missing: LANL periodic table gives moscovium half-lives of 20 to 650 ms and about 100 atoms ever made."
+  },
+  {
+   "claim_id": "bob-lazar-1989-element-115-fuel",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Physics Today: Dubna-Livermore collaboration forms two new superheavy elements",
+   "source_url": "https://physicstoday.aip.org/news/dubna-livermore-collaboration-forms-two-new-superheavy-elements",
+   "source_date": "2004-04-01",
+   "excerpt": "With lifetimes of 19-280 ms, the nuclei lasted longer than predicted",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Discovery report: Dubna-Livermore element 115 nuclei lasted tens to hundreds of milliseconds. Notes: Excerpt hyphen normalized from en dash."
+  },
+  {
+   "claim_id": "bob-lazar-element-115-stockpile",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "CERN Courier: Superheavies extend periodic table to 115",
+   "source_url": "https://cerncourier.com/a/superheavies-extend-periodic-table-to-115/",
+   "source_date": "2004-03-31",
+   "excerpt": "five consecutive alpha decays that together took less than 30 seconds",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). 2004 discovery report: element 115 decay chains (five alpha decays) completed in under 30 seconds; incompatible with a stored 500 lb supply of the known isotopes. Notes: Lazar position is a different, stable isotope; that remains untestable rather than refuted."
+  },
+  {
+   "claim_id": "bob-lazar-1989-gravity-wave-propulsion",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Los Alamos National Laboratory, Periodic Table: Moscovium",
+   "source_url": "https://www.lanl.gov/science-engineering/periodic-table/element/moscovium",
+   "source_date": "",
+   "excerpt": "So far, only about 100 atoms of moscovium have been produced, so no chemical properties have been confirmed.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). No evidence linked. Known element 115 isotopes decay in under a second and only about 100 atoms exist, undercutting the proposed fuel mechanism."
+  },
+  {
+   "claim_id": "bob-lazar-took-element-115",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Vice: Bob Lazar Says the FBI Raided Him to Seize Area 51's Alien Fuel. The Truth Is Weirder",
+   "source_url": "https://www.vice.com/en/article/bob-lazar-says-the-fbi-raided-him-to-seize-area-51s-alien-fuel-the-truth-is-weirder/",
+   "source_date": "2019-11-13",
+   "excerpt": "None of the agents [or] offices were the least bit interested in the thallium.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). No evidence linked. Vice reports Lazar declined to say whether he has a sample and would not produce one; 2017 police records make no mention of element 115. Notes: Excerpt is Lazar quoted in Vice. Vice: no sample has ever been produced."
+  },
+  {
+   "claim_id": "bob-lazar-s4-saucers-at-area-51",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "The photos were doctored, the now-retired officer confessed to the Pentagon investigators in 2023.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports an Air Force colonel gave doctored flying-saucer photos to a bar owner near Area 51 in the 1980s to cover stealth testing, and a fake reverse-engineering briefing (hazing) was given to program commanders. Context for Area 51 saucer lore of Lazar's era. Notes: WSJ does not mention Lazar. Context only. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: WSJ does not mention Lazar (confirmed). Context only. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "bob-lazar-1989-zeta-reticuli",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic: The Strange Case of Bob Lazar (Kinley-Gauthier)",
+   "source_url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/",
+   "source_date": "2026-04-23",
+   "excerpt": "Skeptics reported finding no record of him at either institution.",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Credibility context for an uncheckable briefing claim: no record of Lazar at MIT or Caltech; pro side: a 1982 Los Alamos Monitor article called him a physicist at LAMPF. No briefing document ever produced. Notes: Article does not cover Zeta Reticuli or the 10,000-year line."
   }
  ],
  "gaps": [

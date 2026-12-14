@@ -200,6 +200,36 @@
    "excerpt": "AARO received the FAA’s civil and commercial aviation UAP reporting logs during this reporting period. These logs contained information on all UAP incidents reported to the FAA since June 2021.",
    "notes": "Civil and commercial pilots can report UAP through the FAA, and AARO receives those logs, so some channel exists even if it is little known.",
    "added_at": "2026-12-04T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "DoD/AARO FY2024 Consolidated Annual Report on UAP (DOE public domain copy)",
+   "source_url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC DOMAIN - FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508- PUBLIC DOMAIN.pdf",
+   "source_date": "2024-11",
+   "excerpt": "AARO consistently receives UAP reports from the FAA on a weekly basis",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). A civil reporting path did exist: AARO's FY2024 report says it receives FAA civil/commercial UAP reports weekly, and the FAA AIM directs reporters to AARO. Undercuts 'we do not have a system'. Notes: Disputes round6 upgrade to corroborated: stigma part is supported by NASA/AIAA, but 'no system' part is contradicted. Keep unverified."
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "FAA Aeronautical Information Manual, Chapter 7 Section 7, para 7-7-4 UAP reports",
+   "source_url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+   "source_date": "current (read 2026-12)",
+   "excerpt": "Persons wanting to report UAP/unexplained phenomena activity should visit the All-Domain Anomaly Resolution Office",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). FAA AIM para 7-7-4 tells persons reporting UAP to use AARO's website. Notes: Current AIM text read Dec 2026; wording at Nov 2024 not checked. FAA Notice N7210.970 (Sept 2025) later formalized ATC UAP reporting."
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "AIAA UAPIOC opinion paper: Addressing the Unknown, Guidance on Effective UAP Reporting to Improve Aviation Safety",
+   "source_url": "https://aiaa.org/wp-content/uploads/2025/08/AIAA-UAPIOC-Opinion-Paper-UAP-Occupational-Safety-Reporting_ForPublication_kb.pdf",
+   "source_date": "2025-04-02",
+   "excerpt": "Currently, data collection is challenged by inadequate detection technologies and inadequate reporting mechanisms.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). AIAA committee paper says civil UAP reporting mechanisms are inadequate and stigma deters reports, supporting Garcia's stigma point. Notes: Expert opinion paper."
   }
  ],
  "gaps": [

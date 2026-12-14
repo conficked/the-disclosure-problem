@@ -131,6 +131,16 @@
       "excerpt": "Others were ridiculed and criticized on social media.",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). NASA's report records ridicule of team members; it also reports hate mail to at least one scientist. Gold was a team member, so the independent support for 'threatened' rests on NASA officials' May 31, 2023 remarks about online abuse and NASA security.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "mike-gold-2024-faa-guidance-unknown",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "FAA Notice N7210.970, Unidentified Anomalous Phenomena (UAP) Activity",
+      "source_url": "https://www.faa.gov/documentLibrary/media/Notice/2025-09-25_Notice_N7210.970_Unidentied_Anomalous_Phenomena_(UAP)_Activity_FINAL.pdf",
+      "source_date": "2025-09-25",
+      "excerpt": "will require air traffic control (ATC) to notify the National Tactical Security Operations (NTSO)",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). FAA guidance did exist and was revised after his testimony: Notice N7210.970 (effective Oct 26 2025) replaced \"UFO\" with \"UAP\" in JO 7210.3 and requires ATC to notify NTSO. Current AIM 7-7-4 points reporters to AARO. Shows guidance was dated and changing; awareness level itself unmeasured. Notes: AIM 7-7-4 (https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html): \"Persons wanting to report UAP/unexplained phenomena activity should visit the All-Domain Anomaly Resolution Office\". No survey of pilot awareness found. Quote verified in 2024 transcript PDF p.21."
     }
   ],
   "gaps": [

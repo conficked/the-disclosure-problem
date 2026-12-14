@@ -144,6 +144,16 @@
    "excerpt": "UAPTF and the ODNI National Intelligence Manager for Aviation drafted this report",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.2.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "travis-taylor-2022-144-best-cases",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "ODNI Preliminary Assessment: Unidentified Aerial Phenomena (archive copy)",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "the majority of which are a result of this new tailored process",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). ODNI 2021: the 144 reports were the available USG reports, mostly from the new 2019-onward reporting process, with limited data; not described as a whittled-down best-case set. Notes: Undercuts the best-cases framing; status unverified is fine."
   }
  ],
  "gaps": [

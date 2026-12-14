@@ -148,6 +148,46 @@
       "excerpt": "Calls Away the SNOOPIE team for 2 UAVs",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). USS Kidd deck log, Jul 14 2019, as quoted. Navy deck logs of USS Kidd, Russell, Rafael Peralta, John Finn and others record unidentified UAVs and lights over several nights in the SOCAL OPAREA in July 2019, an earlier instance of unidentified objects recurring there. Seen only on Black Vault mirror; no official government URL or FOIA case number given. Does not bear on Wiggins's 2023 event or on anomalous nature.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-jackson-tictac",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Metabunk: The USS Jackson Tic-tac UAP (page 2)",
+      "source_url": "https://www.metabunk.org/threads/the-uss-jackson-tic-tac-uap.14130/page-2",
+      "source_date": "2025-04-16",
+      "excerpt": "If you combine them, it puts the \"clearly\" plane at 11-16 miles away.",
+      "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Metabunk analysis (Mick West et al., Apr-May 2025) proposes a distant airliner (candidate Southwest 1822 near FL220); Wiggins himself reportedly said his superior thought it was an aircraft, and a radar operator called it a plane. Not a confirmed resolution. Notes: Analysis is unfinished; ship-track and range unresolved. Keep unverified but show the prosaic hypothesis."
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-jackson-tictac",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "New York Post via AOL: Active duty Navy chief who witnessed UFO convinced doubtful colleagues",
+      "source_url": "https://www.aol.com/articles/active-duty-navy-chief-witnessed-230306195.html",
+      "source_date": "2025-09-11",
+      "excerpt": "we had some skeptics in ICC-1",
+      "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). NY Post interview: skeptics in ICC-1 and at least one radar operator judged the contact a plane; testimony omits this. Notes: Not a contradiction of his account so much as an omitted dissenting assessment."
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-recorded-multisensor",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Metabunk: The USS Jackson Tic-tac UAP (page 2)",
+      "source_url": "https://www.metabunk.org/threads/the-uss-jackson-tic-tac-uap.14130/page-2",
+      "source_date": "2025-04-16",
+      "excerpt": "Which means the compass graticule is showing magnetic.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Metabunk: released versions are stabilized and cropped differently (source footage unreleased); the compass graticule shows camera heading in magnetic; NOAA AIS has no Jackson data for the 17th. Provenance and geometry remain unverified."
+    },
+    {
+      "claim_id": "alexandro-wiggins-2025-synchronized-departure",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "Task Force on Declassification hearing, Sept 9 2025, Wiggins Q&A (govinfo HTML, no page numbers)",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "source_date": "2025-09-09",
+      "excerpt": "I did not notice visually with my own eyes the other three objects until I went back to my radar and also utilized SAFIRE to see that, in fact, there were four total.",
+      "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). In Q&A Wiggins said he did not see the other three objects with his own eyes; the four-object departure is a radar/SAFIRE screen observation, and his speed figure is a visual guess. Notes: Same Q&A: \"I am not an expert at ... knowing specific speeds of aircraft just by visual eye, but I would say probably 1, 2 Mach\". Opening statement gives date Feb 15 2023, ~19:15 PST, W-291. Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
     }
   ],
   "gaps": [

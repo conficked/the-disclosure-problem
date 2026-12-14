@@ -239,6 +239,36 @@
    "excerpt": "Through a very careful geospatial intelligence analysis, using trigonometry, we assessed with high confidence that the object is not actually close to the water but is rather closer ...",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.16.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "relationship": "contradicts",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "Some of these uncharacterized UAP appear to have demonstrated unusual flight characteristics or performance capabilities",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). ODNI 2022 report, which West cites, also says some uncharacterized UAP 'appear to have demonstrated unusual flight characteristics' and that events continue in restricted airspace (possibly collection bias). Partly cuts against 'not backed up by the data'. Notes: Already cited as contextual; this specific passage should be shown as a counterpoint."
+  },
+  {
+   "claim_id": "mick-west-2023-graves-advanced-objects-not-in-data",
+   "relationship": "supports",
+   "source_kind": "aaro_report",
+   "source_title": "AARO, FY2023 Consolidated Annual Report on UAP",
+   "source_url": "https://www.aaro.mil/Portals/136/PDFs/UNCLASSIFIED-FY23_Consolidated_Annual_Report_on_UAP-Oct_25_2023_1236.pdf",
+   "source_date": "2023-10",
+   "excerpt": "Most reports still reflect a bias towards restricted military airspace.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). AARO FY2023 and FY2024 reports attribute the clustering of reports near military areas to collection bias, supporting West's reading. Notes: FY2024 report: 'AARO notes a continued geographic collection bias based on locations near U.S. military assets'."
+  },
+  {
+   "claim_id": "mick-west-2022-brazil-flap-starlink",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Correio Braziliense, Ovnis vistos no Sul sao reflexo de satelite, cravam especialistas",
+   "source_url": "https://www.correiobraziliense.com.br/brasil/2022/11/5051364-ovnis-vistos-no-sul-sao-reflexo-de-satelite-cravam-especialistas.html",
+   "source_date": "2022-11-11",
+   "excerpt": "São satélites chamados Starlinks da nova geração, lançados há pouco tempo.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Brazilian astronomers (Heller & Jung observatory, Brazilian Astronomical Society, BRAMON meteor network members) independently attributed the Nov 2022 lights to new-generation Starlink satellites. Notes: Independent of West; not an official finding, so unverified can stand or move to corroborated at editor's discretion."
   }
  ],
  "gaps": [

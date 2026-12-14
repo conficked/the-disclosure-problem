@@ -595,6 +595,56 @@
    "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
    "notes": "Found by Duet research; quote verified by OCR against the live PDF 2026-12-11. LANL's letter acknowledges page 21 from the 1982 Laboratory Alphabetical Telephone Directory listing Lazar as a Kirk-Mayer contractor employee.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "george-knapp-2014-los-alamos-newspaper",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Lazar / Los Alamos correspondence, March-April 1990 (papooselake.org)",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "We were unsuccessful in locating any Laboratory personnel or medical records pertaining to you.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Knapp says LANL \"still denied having any records\", but LANL's 1990 reply to Lazar reports security records (Z number for Kirk-Mayer) and the directory listing; it denied personnel/medical records only. Notes: Rating covers the newspaper part, which is fine; flag the \"any records\" wording."
+  },
+  {
+   "claim_id": "george-knapp-2014-headhunter-lanl",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Lazar / Los Alamos correspondence, March-April 1990 (papooselake.org)",
+   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
+   "source_date": "1990-04-06",
+   "excerpt": "Our search through Laboratory security records indicate you were issued a Z Number of 094729",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). LANL's 1990 reply names Kirk-Mayer, Inc. (Albuquerque) as the firm his badge was issued for, consistent with an outside staffing company placing him at the lab. Does not confirm the company's statement to Knapp."
+  },
+  {
+   "claim_id": "george-knapp-1989-lazar-credible",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "otherhand.org (Tom Mahood): Lazar flaws, education",
+   "source_url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/lazar-flaws-education/",
+   "source_date": "",
+   "excerpt": "This exhaustive searching... leads to the inevitable conclusion that Lazar did not attend MIT as he claims.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mahood education record checks (MIT, Caltech) undercut the credentials Knapp's series presented."
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology [mirror]",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "It turned out the witnesses had been victims of a bizarre hazing ritual.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ reports many insider crash-retrieval accounts traced to a fake reverse-engineering briefing used as hazing (Yankee Blue); Kirkpatrick calls the narrative circular reporting from a small group. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: ERROR in site note: 'Kirkpatrick calls the narrative circular reporting from a small group' is NOT in the WSJ article (checked: absent). That wording is Kirkpatrick's from elsewhere (e.g., his 2024 Scientific American op-ed / HRR); re-source it. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "george-knapp-2023-reverse-engineering-program",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Sean Kirkpatrick, Here's What I Learned as the U.S. Government's UFO Hunter (Scientific American)",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024-04-01",
+   "excerpt": "the narrative is a textbook example of circular reporting",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Former AARO director: crash-retrieval narrative is circular reporting sourced to the same small group. Notes: Print issue April 2024; web date not shown."
   }
  ],
  "gaps": [

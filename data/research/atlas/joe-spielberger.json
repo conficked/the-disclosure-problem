@@ -87,6 +87,16 @@
       "excerpt": "recent decision to dismiss Inspectors General (IGs) from 18 offices",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official committee release and letter; read through a summarizing fetch, only the quoted fragment is exact.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "joe-spielberger-2025-whistleblowers-risk-jobs",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Spielberger written testimony (POGO), p.2 and note 8",
+      "source_url": "https://oversight.house.gov:443/wp-content/uploads/2025/09/Spielberger-Written-Testimony.pdf",
+      "source_date": "2025-09-09",
+      "excerpt": "Whistleblowers risk losing their jobs, careers, livelihoods, and reputations.",
+      "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, medium). Quote confirmed in written testimony p.2. His footnotes cite an article on MSPB judges rejecting 98 percent of whistleblower appeals, general support for the risk claim (not UAP-specific). Notes: Same-speaker source; the cited MSPB article is the independent piece (not fetched). General claim; suggest keep."
     }
   ],
   "gaps": [

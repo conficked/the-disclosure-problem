@@ -268,6 +268,66 @@
    "excerpt": "Therefore, the claim of an interstellar origin for the fireball recorded over Papua New Guinea in 2014 remains unsubstantiated.",
    "notes": "Found by Duet research; quote checked against an Internet Archive copy (2025-09-19) of the Astronomy & Astrophysics abstract 2026-12-11. Peer-reviewed analysis independent of Brown & Borovicka finding CNEOS velocity and radiant uncertainties can produce spurious hyperbolic orbits.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "avi-loeb-2018-oumuamua-lightsail",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AGU press release: Oumuamua is likely a piece of a Pluto-like planet (Jackson & Desch, JGR Planets)",
+   "source_url": "https://news.agu.org/press-release/interstellar-object-oumuamua-is-likely-a-piece-of-a-pluto-like-planet",
+   "source_date": "2021-03-16",
+   "excerpt": "provided an exact match to all the object’s features",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Peer-reviewed natural explanation not cited: N2-ice fragment of an exo-Pluto (Jackson & Desch, JGR Planets 2021) matches the non-gravitational acceleration. Notes: Paper: https://ui.adsabs.harvard.edu/abs/2021JGRE..12606807D/abstract (not fetched)."
+  },
+  {
+   "claim_id": "avi-loeb-2018-oumuamua-lightsail",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Could 1I/Oumuamua be an Icy Fractal Aggregate? ApJL 872, L32 (2019)",
+   "source_url": "https://ui.adsabs.harvard.edu/abs/2019ApJ...872L..32M/abstract",
+   "source_date": "2019-02",
+   "excerpt": "rather than its geometry, could support a radiation-pressure-driven scenario",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Natural radiation-pressure alternative to a lightsail: icy fractal aggregate (Moro-Martin, ApJL 872 L32, 2019). Notes: Author name inferred from bibcode and prior knowledge; ADS page text did not show it."
+  },
+  {
+   "claim_id": "avi-loeb-2023-im1-spherules",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Desch & Jackson, critique of arXiv:2308.15623 (arXiv:2311.07699)",
+   "source_url": "https://arxiv.org/abs/2311.07699",
+   "source_date": "2023-11-13",
+   "excerpt": "with a Solar System origin and compositions modified by tens of thousands of years residence at the ocean bottom.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Desch & Jackson critique of Loeb et al.: spherules have Solar System origin with compositions altered by long seafloor residence."
+  },
+  {
+   "claim_id": "avi-loeb-2023-im1-spherules",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Be,La,U-rich spherules as microtektites of terrestrial laterites: What goes up must come down (arXiv:2403.05161)",
+   "source_url": "https://arxiv.org/pdf/2403.05161",
+   "source_date": "2024-03-08",
+   "excerpt": "we identify them as microtektites of terrestrial lateritic sandstone",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Alternative terrestrial origin: BeLaU spherules as microtektites of terrestrial lateritic sandstone. Notes: Fetched PDF named S. Desch (ASU); co-authors and journal status not confirmed."
+  },
+  {
+   "claim_id": "avi-loeb-2025-3i-atlas-technology",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "ScienceAlert (Michelle Starr): 3I/ATLAS isn’t an alien death probe",
+   "source_url": "https://www.sciencealert.com/dont-panic-3i-atlas-isnt-an-alien-death-probe-but-it-is-wildly-unusual",
+   "source_date": "2025-11-13",
+   "excerpt": "All of these are the sorts of anomalies one expects from a new kind of comet.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Astronomers (Jason Wright, Qicheng Zhang) rebut the anomaly list: features fit a new kind of comet; OH radio lines from water photolysis are expected cometary signals. Notes: Quote is Jason Wright (Penn State)."
+  },
+  {
+   "claim_id": "avi-loeb-2026-science-advisory-council",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "PBS NewsHour/AP: White House picks Harvard professor to lead new UFO council",
+   "source_url": "https://www.pbs.org/newshour/politics/white-house-picks-harvard-professor-with-polarizing-alien-theories-to-lead-new-ufo-council",
+   "source_date": "2026-06-30",
+   "excerpt": "supported by Loeb's team and several other advisory groups",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). AP/PBS: ODNI on record said the UAP Governance Board is supported by Loeb team and other advisory groups. Stronger than the unnamed DefenseScoop official, but still a press-reported statement. Notes: No official ODNI/White House release found. Same article quotes Desch and Kirkpatrick criticizing the pick."
   }
  ],
  "gaps": [

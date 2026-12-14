@@ -679,6 +679,96 @@
    "excerpt": "near mid-air collision with balloon like object",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-first-hand-experience",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (Naval Safety Center FOIA)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "near mid-air collision with balloon like object",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The FOIA hazard reports from W-72 (including VFA-11, 2013-2014) describe drone-or-missile-sized, suitcase-sized silver, and balloon-like objects, which does not support \"advanced\"."
+  },
+  {
+   "claim_id": "ryan-graves-2023-radar-upgrade-detections",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic (Robert Sheaffer): The Pentagon's UFOs: How a Multimedia Entertainment Company Created a UFO News Story",
+   "source_url": "https://old.skeptic.com/?p=36954",
+   "source_date": "2019-06-05",
+   "excerpt": "are apparently no longer detecting anomalous objects",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Skeptic analysis: newly upgraded radars may simply have begun detecting ordinary atmospheric targets."
+  },
+  {
+   "claim_id": "ryan-graves-2023-multi-sensor-correlation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "SBS reprint of NYT (Cooper, Blumenthal, Kean): Wow, what is that? US Navy pilots report unexplained flying objects",
+   "source_url": "https://www.sbs.com.au/news/wow-what-is-that-us-navy-pilots-report-unexplained-flying-objects",
+   "source_date": "2019-05-27",
+   "excerpt": "I could not pick it up visually.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Squadron mate Accoin told NYT he had radar tracks but could not see the object; the one IR video from that unit, Gimbal, is explained by Mick West as glare from a distant jet. Notes: Gimbal: Metabunk 2022-03-13, \"It's probably an infrared glare, hiding the hot object behind it\"."
+  },
+  {
+   "claim_id": "ryan-graves-2023-multi-sensor-correlation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk (Mick West): Gimbal UFO, A New Analysis",
+   "source_url": "https://www.metabunk.org/threads/gimbal-ufo-a-new-analysis.12333/",
+   "source_date": "2022-03-13",
+   "excerpt": "a distant small jet, just flying away",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Gimbal (VFA-11, Jan 2015) prosaic analysis not shown: rotation explained by camera gimbal rotation, object a distant small jet. Notes: Contested by some analysts (Metabunk Marik thread); AARO has not issued a Gimbal resolution."
+  },
+  {
+   "claim_id": "ryan-graves-2023-w72-cube-in-sphere",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "SBS reprint of NYT (Cooper, Blumenthal, Kean): Wow, what is that? US Navy pilots report unexplained flying objects",
+   "source_url": "https://www.sbs.com.au/news/wow-what-is-that-us-navy-pilots-report-unexplained-flying-objects",
+   "source_date": "2019-05-27",
+   "excerpt": "like a sphere encasing a cube.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). 2019 NYT version: a squadron mate said \"I almost hit one of those things\" with no distance, size or \"split\"; the 2023 version adds 50 ft (oral) or 100 ft (written) and 5 to 15 ft size. Navy could not locate the report; none of the FOIA hazard reports mention a sphere or cube. Notes: Black Vault NYT FOIA and TWZ hazard reports already cited."
+  },
+  {
+   "claim_id": "ryan-graves-2023-routine-preflight-briefs",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "CBS 60 Minutes transcript: UFOs regularly spotted in restricted U.S. airspace",
+   "source_url": "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-05-16/",
+   "source_date": "2021-05-16",
+   "excerpt": "Every day. Every day for at least a couple years.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Frequency and duration drift: NYT 2019 says almost daily from summer 2014 to March 2015 (about 9 months); on 60 Minutes 2021 Graves said every day for at least a couple years. Notes: NYT via SBS: \"from the summer of 2014 to March 2015\"."
+  },
+  {
+   "claim_id": "ryan-graves-2023-no-visible-propulsion",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (Naval Safety Center FOIA)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "approximately the size of a suitcase, and silver in color",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). FOIA hazard reports from the same area describe balloon-like and suitcase-sized silver objects, which also lack visible propulsion."
+  },
+  {
+   "claim_id": "ryan-graves-2023-vandenberg-2003-secondhand",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Oversight Task Force hearing transcript, Sept 9 2025 (Nuccetelli opening)",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "source_date": "2025-09-09",
+   "excerpt": "Boeing contractors reported a massive glowing red square silently hovering over two missile defense sites. After several minutes, it drifted further east onto the base and vanished over the hills.",
+   "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, high). Cross-person conflict on the Oct 2003 Vandenberg red square: Graves (2023, second-hand) says about 100 yards, approached from the ocean, hovered over one launch facility about 45 seconds, then darted off over the mountains; Nuccetelli (2025, sworn) says it hovered over two missile defense sites for several minutes, then drifted east and vanished over the hills. Notes: Graves, July 26 2023 transcript printed p.24 (repo copy): This object remained for about 45 seconds or so before darting off over the mountains ... 8:45 in the morning."
+  },
+  {
+   "claim_id": "ryan-graves-2023-gallaudet-siprnet-email",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "SASC Emerging Threats subcommittee transcript, Nov 19 2024 (Kosloski)",
+   "source_url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf",
+   "source_date": "2024-11-19",
+   "excerpt": "we assessed with high confidence that the object is not actually close to the water but is rather closer to 13,000 feet",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, high). AARO director under oath: GoFast object assessed with high confidence near 13,000 ft, apparent speed a parallax effect. Substitute for the AARO GoFast card, which could not be fetched in r2. Notes: Printed p.15, repo copy. Gallaudet's written testimony (fetched) independently describes the Jan 2015 email with GoFast attached."
   }
  ],
  "gaps": [

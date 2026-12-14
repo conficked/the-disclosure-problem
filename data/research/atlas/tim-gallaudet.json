@@ -377,6 +377,76 @@
       "excerpt": "Through a very careful geospatial intelligence analysis, using trigonometry, we assessed with high confidence that the object is not actually close to the water but is rather closer ...",
       "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.16.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-uso-in-ocean",
+      "relationship": "contradicts",
+      "source_kind": "news",
+      "source_title": "The War Zone: Pentagon new UFO office, no alien or transmedium craft yet",
+      "source_url": "https://www.twz.com/pentagon-ufo-office-no-alien-or-transmedium-craft-yet-but-many-threat-concerns",
+      "source_date": "2022-12-16",
+      "excerpt": "we have not seen\u2026any indications that there have been transmedium activities.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). His written testimony asserts UAP \"are known to exhibit transmedium travel\"; Moultrie (Dec 2022) said no indication of transmedium activity had been seen, though he flagged underwater objects near restricted areas as a concern. Notes: Contradicts the transmedium part; existence of unidentified submerged contacts is not ruled out by Moultrie."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-email-urgent-safety",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Black Vault: What Timothy Gallaudet NOAA emails reveal about his interest in UAPs",
+      "source_url": "https://theblackvault.com/documentarchive/what-timothy-gallaudets-noaa-emails-reveal-about-his-interest-in-uaps",
+      "source_date": "2026-06-22",
+      "excerpt": "That absence does not disprove his testimony",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Black Vault FOIA of his NOAA emails (2017-2021) shows no follow-up discussion of GoFast or the Roosevelt encounters; the 2015 email is out of range and a Navy FOIA is still open. Neither confirms nor refutes."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "relationship": "contradicts",
+      "source_kind": "news",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "the object moved about 390 meters during this 22-second interval, which corresponds to an average speed of 40 mph",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, high). NASA UAP Independent Study Team independently computed GoFast at ~13,000 ft moving ~40 mph, typical wind speed, most likely drifting with the wind. Not currently cited. Notes: Independent of AARO; strengthens the contradiction of flight characteristics."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-gofast-unlike-arsenal",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Black Vault: Navy withheld nearly 500 pages about UAP video release decision",
+      "source_url": "https://www.theblackvault.com/documentarchive/navy-withheld-nearly-500-pages-about-uap-video-release-decision-records-show-foia-pressure-drove-disclosure/",
+      "source_date": "2025-07-09",
+      "excerpt": "unclassified",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). \"Now declassified\" framing: DoD described the 2020 release as of unclassified videos; Navy said in 2019 it had not released them. Notes: Same declassification issue as christopher-mellon-2018-videos-declassified."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-not-classified-tech-demo",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "This is a typical wind speed at 13,000 feet.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). NASA analysis gives a mundane slow object drifting with wind, so no classified demo is needed to explain GoFast; makes his deconfliction argument moot rather than wrong."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-confirmation-real",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "NASA UAP Independent Study Team Final Report",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "source_date": "2023-09-14",
+      "excerpt": "most likely drifting with the wind",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Corroborated on a narrow reading only; NASA and AARO both found GoFast non-anomalous. Add NASA so the record shows the narrow scope. Notes: If the site reads \"UAPs are real\" as anomalous craft, rating outruns evidence."
+    },
+    {
+      "claim_id": "tim-gallaudet-2024-mellon-satellite-imagery",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Debrief: Closing UAP information gaps (Mellon op-ed)",
+      "source_url": "https://thedebrief.org/uap/closing-uap-information-gaps-to-advance-national-security-some-suggestions-for-congress-and-the-new-administration",
+      "source_date": "2025-02-05",
+      "excerpt": "did not receive any UAP reports collected through national GEOINT, SIGINT, or MASINT platforms.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mellon's own Feb 2025 wording concerns AARO receiving no reports from national GEOINT platforms, not withheld imagery; see christopher-mellon-2024-satellite-imagery."
     }
   ],
   "gaps": [

@@ -133,6 +133,56 @@
    "excerpt": "It features interviews with 34 individuals from US government, military and intelligence backgrounds.",
    "notes": "Found by Duet research; quote checked against the live Guardian article 2026-12-11. Matches the count of 34 interviewees in the film; does not verify that each broke silence.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-eglin-cover-up",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO, Case Resolution of Eglin UAP 2 (Black Vault copy of AARO PDF)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+   "source_date": "2023-10-14",
+   "excerpt": "AARO assesses the reported UAP very likely was an ordinary object",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, high). AARO resolved the Jan 26 2023 Eglin incident (the one Gaetz raised) as very likely a large commercial lighting balloon, no anomalous behavior; released Apr 24 2024, 17 months before Luna's statement. Readable copy exists; claim record treats it as unread. Notes: AARO had moderate confidence due to limited data. Does not directly address whether the Air Force hid anything, so keep unverified but link as official_finding (currently only contextual and marked 403)."
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-eglin-cover-up",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Eglin AFB pilot likely saw a lighting balloon, not a UFO, Pentagon concludes",
+   "source_url": "https://www.twz.com/air/eglin-afb-pilot-likely-saw-a-lighting-balloon-not-a-ufo-pentagon-concludes.md",
+   "source_date": "2024-04-24",
+   "excerpt": "very likely was an ordinary object and was not exhibiting anomalous or exceptional characteristics or flight behaviors.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). TWZ summary of the AARO Eglin resolution, incl. pilot radar issue traced to a tripped circuit breaker unrelated to the object. Notes: Secondary confirmation of release date and conclusion."
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-34-officials-broke-silence",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Reason: review of The Age of Disclosure (Matthew Petti)",
+   "source_url": "https://reason.com/2026/03/13/the-age-of-disclosure/",
+   "source_date": "2026-03-13",
+   "excerpt": "The eagerness of so many government insiders and national security hawks to talk about UFOs is itself somewhat suspicious.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The '34' figure matches the Age of Disclosure film's on-camera roster (officials and advisers), not an independent count; reviews call the film thin on specifics. Notes: Reason credits Farah with 34 officials and advisers on the record. Source of Luna's number appears to be the film."
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-34-officials-broke-silence",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "State Dept transcript: Secretary Rubio with Sean Hannity, Fox News",
+   "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/12/secretary-of-state-marco-rubio-with-sean-hannity-of-fox-news-hannity",
+   "source_date": "2025-12-02",
+   "excerpt": "So I was describing what people had said to me, not things that I had firsthand knowledge of in that regard.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, high). Luna lists Rubio first among officials who 'broke their silence', but Rubio later said he was relaying what others told him and had no independent knowledge it was true. Notes: Cross-person tension: listed official disclaims firsthand knowledge."
+  },
+  {
+   "claim_id": "anna-paulina-luna-2025-reports-brushed-aside",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DoD/AARO FY2024 Consolidated Annual Report on UAP (DOE public domain copy)",
+   "source_url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC DOMAIN - FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508- PUBLIC DOMAIN.pdf",
+   "source_date": "2024-11",
+   "excerpt": "An additional 243 cases were recommended for closure as of June 1, 2024, pending peer review",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024 report shows volume and processing: 757 reports received, cases resolved to prosaic objects, others queued for closure, 444 lacking data. Partly cuts both ways (backlog supports slow-walk; resolutions undercut brushed aside). Notes: Report's own figures are internally inconsistent (118 vs 49 resolved; 174 vs 243 pending)."
   }
  ],
  "gaps": [

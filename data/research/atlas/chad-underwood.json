@@ -78,6 +78,46 @@
    "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official testimony that the 2004 Nimitz incident remains unresolved; does not address what Underwood saw.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "chad-underwood-2019-bolo-task",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Business Insider: Navy pilot who recorded Tic Tac video does not want to be associated with aliens",
+   "source_url": "https://businessinsider.in/science/news/the-navy-pilot-who-recorded-video-of-a-tic-tac-shaped-ufo-says-he-doesnt-want-to-be-associated-with-aliens/amp_articleshow/72916886.cms",
+   "source_date": "2019-12-21",
+   "excerpt": "Dave Fravor was like, 'Hey, dude. BOLO.' Like, be on the lookout for just something weird.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, high). Original interview is NYMag Intelligencer (Matthew Phelan, 2019-12-19); The Independent is secondary. Quote verified verbatim in Business Insider coverage. Corroborates that he said it, not the tasking. Notes: nymag.com blocked to fetcher; Gizmodo links the NYMag Q&A URL."
+  },
+  {
+   "claim_id": "chad-underwood-2019-did-not-see-object",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Gizmodo: Navy pilot who filmed UFO describes moment it stopped (summarizing NYMag Intelligencer Q&A)",
+   "source_url": "https://gizmodo.com/navy-pilot-who-filmed-ufo-describes-moment-it-stopped-b-1840532119",
+   "source_date": "2019-12-19",
+   "excerpt": "It was going from like 50,000 feet to, you know, a hundred feet in like seconds, which is not possible.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Despite not seeing it, Underwood describes kinematics (\"50,000 feet to a hundred feet in like seconds\"), which must come from radar or others; he also said he cannot confirm the FLIR jump was real acceleration. Notes: BI: \"I can't confirm that the object aggressively accelerated that way.\""
+  },
+  {
+   "claim_id": "chad-underwood-2019-did-not-see-object",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk (Mick West): 2004 USS Nimitz Tic Tac UFO FLIR footage (FLIR1)",
+   "source_url": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-ufo-flir-footage-flir1.9190/page-4",
+   "source_date": "2017-10-23",
+   "excerpt": "The camera is *physically* changing zoom level at that point - from NAR (1.5\u00b0) to MFOV (3\u00b0).",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Mick West: FLIR1 sudden left jump is the pod switching zoom (NAR to MFOV) and losing track, not object acceleration; motion consistent with a distant aircraft. Notes: Black Vault case file (already cited) quotes West: \"perfectly consistent with something like a distant aircraft just flying along quite normally.\""
+  },
+  {
+   "claim_id": "chad-underwood-2019-little-green-men",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "GV Wire republishing NYMag Intelligencer Q&A (Matthew Phelan): Navy Pilot Who Filmed the Tic Tac UFO Speaks",
+   "source_url": "https://gvwire.com/2019/12/20/navy-pilot-who-filmed-the-tic-tac-ufo-speaks-it-wasnt-behaving-by-the-normal-laws-of-physics/",
+   "source_date": "2019-12-20",
+   "excerpt": "attached to the 'little green men' crazies that are out there",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, high). Quote verified at NYMag republication; cite original NYMag Q&A rather than The Independent. Status fine."
   }
  ],
  "gaps": []

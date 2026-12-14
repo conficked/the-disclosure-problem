@@ -7,11 +7,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "data", "uap.db")
 OUT = os.path.join(ROOT, "exports")
 
+# Some records were published with two-digit years pivoted into the future (2057 for 1957); the site
+# build corrects them the same way (site/scripts/prepare_site_data.py, parse_incident).
 def year_of(s):
     if not s:
         return None
     m = re.search(r"(19|20)\d{2}", s)
-    return int(m.group(0)) if m else None
+    if not m:
+        return None
+    y = int(m.group(0))
+    return y - 100 if y >= 2027 else y
 
 def dump(con, table, path, cols=None):
     cur = con.execute(f"SELECT * FROM {table}")

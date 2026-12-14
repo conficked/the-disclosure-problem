@@ -202,6 +202,16 @@
    "excerpt": "Slow-moving objects at high altitude with a small radar cross section are difficult to detect on radar.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Kirby on radar adjustments after the balloon. Kirby is NSC spokesman, independent of Crenshaw. Page on bidenwhitehouse.archives.gov (NARA-managed archived White House site); no licence stated, US government work. General statement on detection difficulty; it does not single out the first two objects.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "dan-crenshaw-2023-radars-not-adjusted",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "DoD background briefing, Dalton and Gen. VanHerck on airborne objects (GlobalSecurity copy)",
+   "source_url": "https://www.globalsecurity.org/military/library/news/2023/02/mil-230213-dod04.htm",
+   "source_date": "2023-02-12",
+   "excerpt": "We have adjusted some of those gates to give us better fidelity on seeing smaller objects.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, high). Gen. VanHerck (NORAD) said on Feb 12 2023 that radars filter by speed and that gates were adjusted to see smaller objects. Independent official source for the claim. Notes: Round6 corroborated is better supported by this than by ODNI 2021 or Biden remarks."
   }
  ],
  "gaps": [

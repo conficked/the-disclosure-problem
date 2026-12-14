@@ -1077,6 +1077,216 @@
    "excerpt": "was briefly supporting the DIA office that managed the AATIP program",
    "notes": "Found by Duet research; quote checked against an Internet Archive copy 2026-12-11. OSD PA email, June 5 2019 11:15 AM (packet pages not mapped).",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-non-government-tech-monitoring-bases",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024 finds no evidence of extraterrestrial technology and attributes base-area clustering partly to collection bias near military sensors; addresses the \"not made by any government\" half. Notes: Bundled claim; monitoring half untested. Report is cited on related Nell claim but not here."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-us-and-adversaries-possess-uap-tech",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "These men signed NDAs. They thought it was real.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025 Yankee Blue fake-briefing practice offers a documented origin for insider belief in held alien technology. Notes: Mirror of WSJ article. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Attribute to an unnamed official, secondhand. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-us-and-adversaries-possess-uap-tech",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Scientific American op-ed: Here's What I Learned as the U.S. Government's UFO Hunter",
+   "source_url": "https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/",
+   "source_date": "2024",
+   "excerpt": "a textbook example of circular reporting, with each person relaying what they heard",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Former AARO leadership op-ed: possession narrative is circular reporting by interconnected believers. Notes: Byline as fetched read \"Scott Brundage\"; verify."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-director-national-programs-sms",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Black Vault: From AATIP to NPSMS, the mystery continues to deepen",
+   "source_url": "https://www.theblackvault.com/documentarchive/from-aatip-to-npsms-the-mystery-continues-to-deepen/",
+   "source_date": "2025-05-07",
+   "excerpt": "it is confirmed that he was the director of the National Programs Special Management Staff (NPSMS).",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Black Vault (FOIA-based) states it is confirmed he was NPSMS director when he resigned; successor Col. Evelyn Laptook identified via records. Notes: Title only, independent of his own resignation letter. White House/NSC sponsorship remains unverified; consider splitting."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-not-alone-in-the-cosmos",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024: no evidence of extraterrestrial beings, activity, or technology. Notes: Universal claim stays unfalsifiable; link the finding as context."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-ig-testimony-and-threats-to-lives",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "DoD OIG FOIA release DODOIG-2024-000130 / 2023-000516: hotline case 20210505-071182 file",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2024-000130-DODOIG-2023-000516.pdf",
+   "source_date": "2022-08-01",
+   "excerpt": "We recommend closing the case because we found no indication of misconduct.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). DoD OIG closed his hotline complaint: senior-official case closed with no indication of misconduct (Jul 2022); reprisal allegations declined (Feb 2022). Notes: Addresses career/clearance reprisal part; \"threats to lives\" untested. Already cited on victim-of-suppression claim, not here."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-government-ran-crash-retrievals",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "We are talking about hundreds and hundreds of people.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025: decades of fake antigravity-craft briefings to incoming program commanders (\"hundreds and hundreds of people\") explain some insider testimony about alien programs. Notes: Mirror of WSJ article. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Site note presents 'hundreds and hundreds of people' as WSJ's figure; it is an unnamed official's estimate. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-re-alien-craft",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (archived copy)",
+   "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+   "source_date": "2025-06-06",
+   "excerpt": "We are talking about hundreds and hundreds of people.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). WSJ 2025: decades of fake antigravity-craft briefings to incoming program commanders (\"hundreds and hundreds of people\") explain some insider testimony about alien programs. Notes: Mirror of WSJ article. Source check 2026-12-14 (round 2): text read via mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html; canonical WSJ URL is https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e (web 2025-06-06, print 2025-06-07, first of two parts). Correction: Same attribution fix. | Web headline 'The Pentagon Disinformation That Fueled America's UFO Mythology', Joel Schectman and Aruna Viswanatha, web 2025-06-06 9:00 pm ET; print 2025-06-07 'Pentagon Fueled UFO Mythology, Then Tried Coverup'. Article says it is the first of two parts. Canonical URL seen as the WSJ citation on Wikipedia's Yankee Blue page (wsj.com blocked to this session); MSN syndication also cited there. Phrase checked against the gwern mirror via WebFetch (EXACT); verbatim full text not reproducible by the fetch tool. No correction notice seen on the mirror."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-aawsap-material-of-unknown-origin",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (FAS copy of aaro.mil PDF)",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO found no empirical evidence for claims that the USG and private companies",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO HRR Vol I: KONA BLUE, the proposed AAWSAP successor to reverse-engineer recovered craft, was rejected by DHS for lacking merit and proponents never provided empirical evidence. Notes: Excerpt from p.7; KONA BLUE pp.34-35. Not cited on this claim yet."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-ran-aatip",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Black Vault: \"How did you get this so wrong?\" Emails reveal journalist struggle with contradictory Pentagon UFO statements",
+   "source_url": "https://www.theblackvault.com/documentarchive/how-did-you-get-this-so-wrong-emails-reveal-journalists-struggle-with-contradictory-pentagon-ufo-statements/amp",
+   "source_date": "2022-01-27",
+   "excerpt": "the Pentagon later revealed that he was detailed there",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Balance: Pentagon statements on Elizondo were inconsistent; a spokesperson denied he was detailed to DIA, but the Pentagon later revealed he was. Gough 2019 (\"never assigned to DIA\") is cited as contradicts. Notes: Weakens reliance on spokesperson denials; AARO HRR (\"never an official program, no dedicated personnel\") still supports contradicted. Excerpt is the fetch summary wording, confirm on page."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-existed-and-ended-2012",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "DoD FOIA release 25-F-2554 (OSD emails 2017-2019)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/25-F-2554.pdf",
+   "source_date": "2019-06-05",
+   "excerpt": "AATIP was an official program that was never shut down, when the funding dried-up I continued to lead",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, high). Elizondo wrote in a June 5, 2019 email that AATIP was an official program that was never shut down, contradicting the DoD 2012 end date and AARO (AATIP never official). Notes: The corroborated rating is fine for the DoD acknowledgment; flag the speaker conflict on the person page."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "House Oversight hearing transcript, Nov 13, 2024 (GovInfo CHRG-118hhrg57440)",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "source_date": "2024-11-13",
+   "excerpt": "I quickly became part of a program that was originally called AAWSAP.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, high). Same hearing: he called AAWSAP \"my predecessor program\" but also said he \"quickly became part of a program that was originally called AAWSAP\". Notes: Predecessor vs. member of the same program."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-predecessor-program-aawsap",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Black Vault: Pentagon reinforces Elizondo had no responsibilities on AATIP (Gough statement June 13, 2019)",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing",
+   "source_date": "2019-06-14",
+   "excerpt": "DIA administered AATIP, and Elizondo was never assigned to DIA.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Gough (June 2019): DIA administered AATIP and Elizondo was never assigned to DIA; he interacted with the DIA office but did not lead it. Notes: Later Pentagon disclosure that he was detailed to DIA (Black Vault 2022) cuts the other way."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "WHS FOIA 25-F-3120: Gough to Greenstreet emails (May 22, 2021)",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Public_Affairs/25-F-3120_Emails_Gough-to-Greenstreet.pdf",
+   "source_date": "2021-05-22",
+   "excerpt": "However, the examination of UAP observations was not the purpose of AATIP.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Gough email (May 22, 2021, WHS FOIA 25-F-3120): examination of UAP observations was not the purpose of AATIP; purpose was foreign advanced aerospace weapon threats. Notes: Directly opposes the quote."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-aatip-mission",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "AARO Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (FAS copy of aaro.mil PDF)",
+   "source_url": "https://man.fas.org/eprint/dod-uap-v1.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "Although investigating UFO/UAP was not specifically outlined in the contract's statement of work,",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Balance: AARO HRR says UFO/UAP investigation was not in the AAWSAP statement of work, yet AAWSAP/AATIP did investigate UAP and paranormal claims, and the AATIP name was later used by an informal group researching military UAP sightings. Notes: pp.22-23. Mixed: undercuts \"chartered mission\", supports that UAP work occurred. Also Black Vault 2022 reports a May 2019 Pentagon statement that AATIP \"did pursue research and investigation into unidentified aerial phenomena\"."
+  },
+  {
+   "claim_id": "luis-elizondo-imminent-visitors-security-issue",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "DoD/AARO Consolidated Annual Report on UAP, FY2024",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11",
+   "excerpt": "AARO has discovered no evidence of extraterrestrial beings, activity, or technology.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024: no evidence of extraterrestrial beings, activity, or technology; undercuts the \"visitors\" premise."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-aawsap-material-of-unknown-origin",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. I (2024), pp. 29-31",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "stated that he had no knowledge of any extraterrestrial material",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Same subject as george-knapp-2021-kona-blue-context (AAWSAP seeking contractor-held material; transfer blocked), which is contradicted on AARO HRR Vol. I, but this row links only D186 and has no AARO link. Notes: conflicts_with: george-knapp-2021-kona-blue-context. AARO records the former senior CIA official said to have quashed the transfer denying knowledge of any such material (signed MFR). Knapp's sap-protection row (DIA denied SAP, Nov 2009) documents a mundane obstacle. Keep unverified for 'was blocked' but add the AARO link."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-employees-injured-by-uap",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Live Science: UFOs left radiation burns ... new Pentagon report claims",
+   "source_url": "https://www.livescience.com/ufo-report-human-biological-injuries",
+   "source_date": "2022-04",
+   "excerpt": "It is unclear what kind of vetting process, if any",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Closest public record: a March 2010 AAWSAP report on field effects on human tissues (released by DIA via FOIA, Apr 5 2022) compiling 42 medical-file cases and 300 unpublished cases. It does not show government employees placed on leave or compensated; vetting unclear. Notes: Transcript PDF p.22 confirms Q&A (https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf). Compensation claim remains unverified."
+  },
+  {
+   "claim_id": "luis-elizondo-2021-observables",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "NASA UAP Independent Study Team Final Report (2023), p.28",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "the object need not be moving at an extraordinary velocity",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). NASA UAP study team analysed GoFast (one of the three 2017 Navy videos Elizondo promoted): object about 13,000 ft, average 40 mph, apparent speed from sensor motion and parallax. Undercuts extraordinary-speed reading of that video; does not address the Nimitz radar figures behind 13,000 mph and 600-700 g. Notes: NASA report does not use the phrase five observables. Pairs with AARO GoFast resolution and SASC Nov 2024 testimony."
+  },
+  {
+   "claim_id": "luis-elizondo-2024-employees-injured-by-uap",
+   "relationship": "official_finding",
+   "source_kind": "news",
+   "source_title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena, p.6",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "source_date": "2023-01-12",
+   "excerpt": "there have also been no encounters with UAP confirmed to contribute directly to adverse health-related effects",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). ODNI's 2022 annual report (AARO input) states no UAP encounter had been confirmed to contribute directly to adverse health effects, while committing to track reports. Conflicts with the premise of documented UAP injuries with compensation; Elizondo says he has seen documentation, none public. Notes: Transcript printed p.18 (repo copy): That is correct ... I have seen the documentation by the U.S. Government for several of these individuals."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-resigned-in-protest",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "DoD FOIA release 18-F-0324 (ESD reading room): Elizondo resignation letters and Reid memoranda",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/18-F-0324_Docs.pdf",
+   "source_date": "2017-10-04",
+   "excerpt": "certain individuals in the Department remain staunchly opposed to further research on what could be a tactical threat",
+   "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, medium). Elizondo's Memorandum for Record resigning effective 4 Oct 2017 gives his reasons: bureaucratic challenges, inflexible mindsets, and individuals staunchly opposed to further research on anomalous aerospace threats. Matches the NYT internal opposition part; excessive secrecy is not in the letter. The same release has Garry Reid's memo that he had no AATIP job responsibilities. Notes: Corroborates his contemporaneous characterization (which is what the NYT sentence reports), not that the opposition existed. The site cites the Black Vault copy of 18-F-0324 for the 3 Oct letter, which gives no reasons; link the 4 Oct memo. Page numbers not mapped by the fetch."
   }
  ],
  "gaps": [

@@ -31,11 +31,23 @@ const SOURCE: Record<string, string> = {
   "aeronautica-difesa": "downloaded from the Italian Air Force's site, aeronautica.difesa.it, unchanged",
   "forsvaret-dk": "downloaded from the Danish Defence site, forsvaret.dk, unchanged",
   "defensa-bvd-wayback": "fetched from an Internet Archive capture of the Spanish Defence Ministry's virtual library's own download, while the library is offline; the library marks these files Public Domain",
+  "internet-archive-nzdf": "a redacted copy from the New Zealand Defence Force's 2010 release to public libraries, scanned by a third party and posted on the Internet Archive (item NewZealandUFO); matched to the item's size and MD5. Crown copyright",
+  "osd-js-foia-wayback": "fetched from an Internet Archive capture of the OSD and Joint Staff FOIA reading room's own file, unchanged, because esd.whs.mil blocks automated downloads",
+  "nsa-wayback": "fetched from an Internet Archive capture of NSA's own file (on nsa.gov or media.defense.gov), unchanged, because those sites refuse automated downloads",
+  "dgac-sefaa-download": "downloaded from SEFAA's site (Chile's DGAC), unchanged. DGAC allows reuse with credit: Fuente: Dirección General de Aeronáutica Civil, www.dgac.gob.cl",
+  "house-gov": "downloaded from the House of Representatives' own site (oversight.house.gov or burlison.house.gov), unchanged; a U.S. government work",
+  "house-gov-text": "the text of the member's press release on burlison.house.gov, kept as plain text; a U.S. government work",
+  "ised-canada": "downloaded from ised-isde.canada.ca, unchanged. A copy of an official work published by the Government of Canada, reproduced for non-commercial use and not produced in affiliation with, or with the endorsement of, the Government of Canada",
+  "ca-committee-minutes": "the minutes of a House of Commons committee meeting on ourcommons.ca, kept as plain text, reproduced under the Speaker's permission for accurate, non-commercial reproduction; this is not the official version",
+  "onr-uk-text": "the text of the Office for Nuclear Regulation's FOI release page on onr.org.uk, kept as plain text. Contains public sector information licensed under the Open Government Licence v3.0",
+  "gov-scot": "downloaded from gov.scot, unchanged. Contains public sector information licensed under the Open Government Licence v3.0",
+  "uk-caselaw-text": "the text of the tribunal's decision from The National Archives' Find Case Law, kept as plain text; Open Justice Licence",
+  "defence-au-wayback": "fetched from an Internet Archive capture of the Australian Department of Defence's own file on defence.gov.au, unchanged. © Commonwealth of Australia, Department of Defence; reproduced unaltered for non-commercial use",
   "youtube-publisher": "embedded from the publisher's own YouTube upload; not a government release, and not copied to this site",
 };
 
 // What the outside link is: the government's own posting, or wherever a non-official copy came from.
-const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "youtube-publisher": "original" };
+const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "youtube-publisher": "original", "internet-archive-nzdf": "copied from" };
 
 export function ProvenanceLine({ media }: {
   media: { filename: string; sourceKind: string | null; officialUrl: string | null; bytes: number | null; sha256: string | null; status: string };

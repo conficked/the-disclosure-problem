@@ -181,6 +181,36 @@
    "excerpt": "Detection ranges will be significantly better than the current APG-73 radar, giving the pilot a tactical range advantage.",
    "notes": "Found by Duet research; quote checked against the live NAVAIR page 2026-12-11. Confirms the APG-79 AESA replaced the APG-73 with improved detection range; does not state VFA-11's upgrade timing or link it to UAP reports.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "ralph-blumenthal-2017-las-vegas-storage",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "The Black Vault, The UFO Legend of Unknown Metal Alloys Housed in a Secret Las Vegas Warehouse",
+   "source_url": "https://www.theblackvault.com/documentarchive/the-ufo-legend-of-unknown-metal-alloys-housed-in-a-secret-las-vegas-warehouse/",
+   "source_date": "2021-02-19",
+   "excerpt": "We did not write that Bigelow had collected material through AAWSAP or that Bigelow ever had material at all.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, high). The named sources deny it: Bigelow told George Knapp 'We never had any'; Elizondo denies Bigelow collected material for the program; Puthoff says both are correct. Kean now says the article never claimed Bigelow had material. Notes: Excerpt is Kean's own response quoted in the article. Remains unverified (interviews, not documents), but should carry a contradicts link."
+  },
+  {
+   "claim_id": "ralph-blumenthal-2017-las-vegas-storage",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Live Science, The Truth About Those 'Alien Alloys' in The NY Times UFO Story",
+   "source_url": "https://www.scientificamerican.com/article/the-truth-about-those-alien-alloys-in-the-new-york-times-ufo-story/",
+   "source_date": "2017-12",
+   "excerpt": "I don't think it's plausible that there's any alloys that we can't identify.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Contemporaneous expert critique: materials scientists said any alloy can be identified quickly (e.g. X-ray diffraction); notes the written story did not call the metals unusual and Blumenthal's TV remarks went further. Notes: Page served under scientificamerican.com but is a Live Science piece; date inferred from text (Dec 2017)."
+  },
+  {
+   "claim_id": "ralph-blumenthal-2017-bigelow-sighting-documents",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "The War Zone, Highly Detailed Report On Harrowing Encounter Between F/A-18s And UFO Off Baja Surfaces",
+   "source_url": "https://www.twz.com/21000/highly-detailed-report-on-harrowing-encounter-between-f-a-18s-and-ufo-off-baja-surfaces",
+   "source_date": "2018-05-22",
+   "excerpt": "did not have lifting structures or control surfaces required for traditional flight",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). A 13-page analysis of the 2004 Nimitz encounters, reported as an AATIP product compiled ~2009, describes objects lacking lifting structures or control surfaces and showing advanced propulsion; matches the claim's description of program documents. Notes: Report is undated, unsigned, no cover sheet; provenance from KLAS I-Team via Harry Reid debrief, not an official release. Not enough to corroborate alone."
   }
  ],
  "gaps": [

@@ -140,6 +140,26 @@
    "excerpt": "During this reporting period, 81 reports originated from U.S. military operating areas.",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.10.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-strong-evidence-advanced-tech",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Statement for the Record, Dr. Sean Kirkpatrick, AARO Director, SASC Emerging Threats and Capabilities, Apr 19 2023",
+   "source_url": "https://www.armed-services.senate.gov/download/kirkpatrick-statement",
+   "source_date": "2023-04-19",
+   "excerpt": "Only a very small percentage of UAP reports display signatures that could reasonably be described as 'anomalous.'",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, high). Same hearing, AARO director Kirkpatrick testified only a very small percentage of reports show anomalous signatures and no credible evidence of objects defying known physics. Cross-person contradiction not shown. Notes: Also: AARO 'has found no credible evidence thus far of extraterrestrial activity, off-world technology'. Keep unverified; she cites classified briefings."
+  },
+  {
+   "claim_id": "kirsten-gillibrand-2023-aaro-funding-request",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Military Times: Congress requests more funds for Pentagon UFO office in budget request",
+   "source_url": "https://www.militarytimes.com/news/your-military/2023/03/31/congress-requests-more-funds-for-pentagon-ufo-office-in-budget-request/",
+   "source_date": "2023-03-31",
+   "excerpt": "They just put a placeholder number on it.",
+   "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, medium). Military Times: Pentagon requested $11 million for AARO research in FY2024 (figure disputed; Gough later said FY2024 AARO figures are classified). Rubio, letter co-author, called the request a placeholder. Comptroller McCord said he understood AARO had adequate funding. Notes: Support is from her co-signer (Rubio), not independent; McCord statement cuts the other way. Exact budget lines classified, so the claim cannot be fully tested publicly."
   }
  ],
  "gaps": [

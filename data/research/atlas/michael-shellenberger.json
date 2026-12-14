@@ -238,6 +238,96 @@
       "excerpt": "the requested videos contain sensitive information pertaining to Unidentified Aerial Phenomena (UAP)",
       "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Navy letter signed by the Deputy Director, DON FOIA/PA: the videos 'are classified and are exempt from disclosure in their entirety under exemption 5 U.S.C. § 552 (b)(1)'. Confirms withholding, not content.",
       "added_at": "2026-12-11T00:00:00Z"
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-usap-exists",
+      "relationship": "official_finding",
+      "source_kind": "foia",
+      "source_title": "The Black Vault, Pentagon Refuses to Search for 'Immaculate Constellation' Emails",
+      "source_url": "https://www.theblackvault.com/documentarchive/pentagon-refuses-to-search-for-immaculate-constellation-emails/",
+      "source_date": "2026-01-27",
+      "excerpt": "a search was not conducted as they confirmed the subject matter itself does not exist",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, high). Department of War FOIA response (Jan 2026) declined to search for 'Immaculate Constellation' emails because it 'confirmed the subject matter itself does not exist'; a later search after appeal found no records. NSA gave a Glomar response to a similar request. Notes: Second official denial after the 2024 Gough statement. NSA Glomar is a contextual point proponents cite."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-usap-exists",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "House Oversight joint subcommittees hearing transcript, Nov 13 2024",
+      "source_url": "https://docs.house.gov/meetings/GO/GO12/20241113/117721/HHRG-118-GO12-Transcript-20241113.pdf",
+      "source_date": "2024-11-13",
+      "excerpt": "I will not say.",
+      "notes": "Counter-research 2026-12-14 (missing_counter_source, high). At the hearing Shellenberger declined to say who wrote the report; it carries no author name and he did not know where the non-public version is held. Provenance is single anonymous document. Notes: Exchange with Rep. Higgins. Supports noting the claim rests on one unverified document."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-ic-imagery-types",
+      "relationship": "contextual",
+      "source_kind": "foia",
+      "source_title": "The Black Vault, U.S. Navy Says ALL UAP/UFO Videos Are Classified And Exempt From Release",
+      "source_url": "https://www.theblackvault.com/documentarchive/u-s-navy-says-all-uap-ufo-videos-are-classified-and-exempt-from-release/",
+      "source_date": "2022-09-08",
+      "excerpt": "The release of this information will harm national security as it may provide adversaries valuable information",
+      "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Navy FOIA denial confirms classified UAP videos exist and are withheld; supports that DoD holds UAP imagery, not the database/USAP framing."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-f22-orbs",
+      "relationship": "official_finding",
+      "source_kind": "news",
+      "source_title": "ODNI FOIA DF-2025-00021: Immaculate Constellation description (press summary, 22 Oct 2024)",
+      "source_url": "https://archive.dni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf",
+      "source_date": "2024-10-22",
+      "excerpt": "The Department of Defense has no record, present or historical, of any type of SAP called 'IMMACULATE CONSTELLATION'.",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, high). The F-22 incident comes from the anonymous \"Immaculate Constellation\" report. DoD spokesperson Sue Gough denied any SAP of that name; ODNI released the denial under FOIA. Notes: Approved for release by ODNI 6 Nov 2024. Denial of the program, not of the specific incident; incident remains unverified."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-f22-orbs",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Black Vault: Pentagon refuses to search for Immaculate Constellation emails",
+      "source_url": "https://www.theblackvault.com/documentarchive/pentagon-refuses-to-search-for-immaculate-constellation-emails/",
+      "source_date": "2026-11-10",
+      "excerpt": "a search was not conducted as they confirmed the subject matter itself does not exist",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Black Vault FOIA 25-F-3827 for SAPCO director emails naming Immaculate Constellation: DoW first refused to search (\"subject matter itself does not exist\"); appeal granted May 26 2026; new search Nov 10 2026 found no records. NSA gave a Glomar response to a parallel request (pro-anomaly reading possible). Notes: Excerpt is the DoW FOIA response as quoted by Black Vault. No-records result is not proof of absence of a USAP."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-carrier-orange-sphere",
+      "relationship": "official_finding",
+      "source_kind": "news",
+      "source_title": "ODNI FOIA DF-2025-00021: Immaculate Constellation description (press summary, 22 Oct 2024)",
+      "source_url": "https://archive.dni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf",
+      "source_date": "2024-10-22",
+      "excerpt": "The Department of Defense has no record, present or historical, of any type of SAP called 'IMMACULATE CONSTELLATION'.",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, high). The carrier sphere incident comes from the anonymous \"Immaculate Constellation\" report. DoD spokesperson Sue Gough denied any SAP of that name; ODNI released the denial under FOIA. Notes: Approved for release by ODNI 6 Nov 2024. Denial of the program, not of the specific incident; incident remains unverified."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-carrier-orange-sphere",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "The Black Vault: Pentagon refuses to search for Immaculate Constellation emails",
+      "source_url": "https://www.theblackvault.com/documentarchive/pentagon-refuses-to-search-for-immaculate-constellation-emails/",
+      "source_date": "2026-11-10",
+      "excerpt": "a search was not conducted as they confirmed the subject matter itself does not exist",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Black Vault FOIA 25-F-3827 for SAPCO director emails naming Immaculate Constellation: DoW first refused to search (\"subject matter itself does not exist\"); appeal granted May 26 2026; new search Nov 10 2026 found no records. NSA gave a Glomar response to a parallel request (pro-anomaly reading possible). Notes: Excerpt is the DoW FOIA response as quoted by Black Vault. No-records result is not proof of absence of a USAP."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-f22-orbs",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight hearing transcript, Nov 13 2024 (Shellenberger opening), PDF p.18",
+      "source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
+      "source_date": "2024-11-13",
+      "excerpt": "The report describes various incidents found in the human intelligence data bases.",
+      "notes": "Counter-research round 2 2026-12-14 (misattribution, high). Transcript shows Shellenberger was reading out incidents from the anonymous whistleblower report, not asserting them on his own knowledge. Record should attribute the content to the report (second-hand). Notes: Attribution/framing fix. Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
+    },
+    {
+      "claim_id": "michael-shellenberger-2024-carrier-orange-sphere",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight hearing transcript, Nov 13 2024 (Shellenberger opening), PDF p.18",
+      "source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
+      "source_date": "2024-11-13",
+      "excerpt": "In another incident, the crew of a Navy aircraft carrier watched a small orange/red sphere rapidly descend from a high al- titude of 100 to 200 yards directly above the flight deck",
+      "notes": "Counter-research round 2 2026-12-14 (misattribution, high). Same framing issue: the carrier incident is quoted from the anonymous report (\"In another incident ...\"), not Shellenberger's own claim. Notes: Round 1 already noted the oral vs written wording. Read from local repo copy of this page (data/raw, fetched 2026-11-22)."
     }
   ],
   "gaps": [

@@ -638,6 +638,136 @@
    "excerpt": "CDR David M. Fravor 15 Oct 04 - 6 Jan 06",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. web page.",
    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-controller-80k-tracks",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "TWZ: Detailed report on F/A-18s and UFO off Baja surfaces (2009 AATIP Tic Tac report via KLAS I-Team)",
+   "source_url": "https://twz.com/21000/highly-detailed-report-on-harrowing-encounter-between-f-a-18s-and-ufo-off-baja-surfaces",
+   "source_date": "2018-05-22",
+   "excerpt": "They dropped from 60,000 feet down to just above the water in a number of seconds and hovered there before zooming off",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Altitude and duration vary across accounts: 2009 AATIP report says objects dropped from 60,000 ft; Black Vault quotes Kevin Day \"above 50,000 feet\"; History.com quotes Day \"greater than 80,000 feet\"; Underwood says 50,000 ft. TWZ also summarizes the detections as Nov 10 to 16 (about six days), not \"over 2 weeks\". Notes: Six-day window is TWZ paraphrase, not verbatim. History.com (2019-05-16) and Black Vault give the other Day figures."
+  },
+  {
+   "claim_id": "david-fravor-2004-controller-80k-tracks",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic (Robert Sheaffer): The Pentagon's UFOs: How a Multimedia Entertainment Company Created a UFO News Story",
+   "source_url": "https://old.skeptic.com/?p=36954",
+   "source_date": "2019-06-05",
+   "excerpt": "seemed to be singling out the account of the radar operator, Kevin Day, as being non-factual",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Sheaffer reports Fravor himself singled out radar operator Kevin Day's account as non-factual, which undercuts reliance on Princeton anecdotes for track altitudes."
+  },
+  {
+   "claim_id": "david-fravor-2004-visual-tic-tac",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic (Robert Sheaffer): The Pentagon's UFOs: How a Multimedia Entertainment Company Created a UFO News Story",
+   "source_url": "https://old.skeptic.com/?p=36954",
+   "source_date": "2019-06-05",
+   "excerpt": "it is a big assumption that the two must necessarily be the same",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Skeptic analysis: Fravor first saw a water disturbance and presumed it was caused by the object; linking radar tracks, water and the visual object is an assumption."
+  },
+  {
+   "claim_id": "david-fravor-2004-object-aligned-and-climbed",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "CBC As It Happens: U.S. navy pilot who saw something weird welcomes U.S. report on UFOs",
+   "source_url": "https://www.cbc.ca/1.6041264",
+   "source_date": "2021-06 (page undated)",
+   "excerpt": "It mirrored his movement. It responded and I don't know how else to describe it.",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Dietrich, an independent eyewitness, says the object mirrored his movement. Notes: Eyewitness corroboration only; no sensor record."
+  },
+  {
+   "claim_id": "david-fravor-2004-later-crew-video",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "TWZ: Detailed report on F/A-18s and UFO off Baja surfaces (2009 AATIP Tic Tac report via KLAS I-Team)",
+   "source_url": "https://twz.com/21000/highly-detailed-report-on-harrowing-encounter-between-f-a-18s-and-ufo-off-baja-surfaces",
+   "source_date": "2018-05-22",
+   "excerpt": "Eventually, the crew was able to spot the target on with their ATFLIR targeting pod.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). 2009 AATIP report (via TWZ): the second crew never got a visual and could not confirm the ATFLIR target was the same object Fravor saw. Undercuts linking FLIR1 to the Tic Tac. Notes: Same-object caveat is TWZ paraphrase of the report."
+  },
+  {
+   "claim_id": "david-fravor-2004-later-crew-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Business Insider: Navy pilot who recorded Tic Tac video does not want to be associated with aliens",
+   "source_url": "https://businessinsider.in/science/news/the-navy-pilot-who-recorded-video-of-a-tic-tac-shaped-ufo-says-he-doesnt-want-to-be-associated-with-aliens/amp_articleshow/72916886.cms",
+   "source_date": "2019-12-21",
+   "excerpt": "I can't confirm that the object aggressively accelerated that way.",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). FLIR1 prosaic analysis not shown: apparent sudden exit is a zoom change; Underwood says he cannot confirm aggressive acceleration. Released clip runs about 1 min 16 s vs \"90-second\". Notes: See also Metabunk FLIR1 thread and Sheaffer."
+  },
+  {
+   "claim_id": "david-fravor-2004-apg73-jamming",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Black Vault: The Tic Tac Incident case file",
+   "source_url": "https://www.theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004/",
+   "source_date": "n.d. (living case file)",
+   "excerpt": "jamming his AN/APG-73 radar",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Underwood, who flew the later sortie, is reported saying the object was jamming his APG-73. Same-unit witness, not instrument data. Notes: Black Vault also notes jamming, \"if true and not a system glitch\". 2009 AATIP summary (TWZ) does not mention jamming; says Fravor's APG-73 could not detect the object at close range."
+  },
+  {
+   "claim_id": "david-fravor-2004-never-investigated",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Live Science (republishing Popular Mechanics): Navy Officers Say Unknown Individuals Made Them Erase Evidence of 2004 UFO Encounter",
+   "source_url": "https://www.livescience.com/navy-witnesses-nimitz-encounter.html",
+   "source_date": "2019-11",
+   "excerpt": "two unknown men asked him to turn over the hard drives from the plane",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, high). Other tracked Nimitz/Princeton witnesses (Voorhis, Hughes) say chain of command and unknown men took data recordings and hard drives; Fravor in the same reporting says tapes were recorded over. Conflicts with both \"tapes were never taken\" and the others' confiscation story. Notes: Original reporting Popular Mechanics, Nov 2019. Sheaffer: Fravor \"dismissed claims of Air Force personnel coming on board the Nimitz and confiscating evidence as being untrue\"."
+  },
+  {
+   "claim_id": "david-fravor-2023-superior-to-inventory",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Skeptic (Robert Sheaffer): The Pentagon's UFOs: How a Multimedia Entertainment Company Created a UFO News Story",
+   "source_url": "https://old.skeptic.com/?p=36954",
+   "source_date": "2019-06-05",
+   "excerpt": "was, in fact, due to a change in the zoom factor of the camera at that point",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Skeptic analysis: pilots are relatively poor witnesses of distant objects and the \"instant acceleration\" in footage was a zoom change; no kinematic data support \"far superior\"."
+  },
+  {
+   "claim_id": "david-fravor-2023-superior-to-inventory",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Reuters via Yahoo: Normalizing UFOs, retired U.S. Navy pilot recalls Tic Tac encounter",
+   "source_url": "https://www.yahoo.com/news/normalizing-ufos-retired-u-navy-035430385.html",
+   "source_date": "2021-06-25",
+   "excerpt": "We don't know what it was, but it could have been a natural phenomenon in human activity.",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Fellow eyewitness Dietrich declines any such conclusion and allows a natural or human explanation. Notes: Audible 2023: \"I don't think we'll get closer to identifying what it was that day.\""
+  },
+  {
+   "claim_id": "david-fravor-2023-not-a-product-of-any-nation",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Black Vault: The Tic Tac Incident case file",
+   "source_url": "https://www.theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004/",
+   "source_date": "n.d. (living case file)",
+   "excerpt": "perfectly consistent with something like a distant aircraft just flying along quite normally",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Black Vault quotes Mick West that FLIR1 motion fits a distant aircraft, and Underwood cannot confirm acceleration; the only sensor product does not demonstrate extraordinary performance."
+  },
+  {
+   "claim_id": "david-fravor-2023-standard-debrief-only",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Live Science (republishing Popular Mechanics): Navy Officers Say Unknown Individuals Made Them Erase Evidence of 2004 UFO Encounter",
+   "source_url": "https://www.livescience.com/navy-witnesses-nimitz-encounter.html",
+   "source_date": "2019-11",
+   "excerpt": "told him to turn over the data recordings",
+   "notes": "Counter-research 2026-12-14 (internal_contradiction, medium). Voorhis and Hughes describe data being collected by chain of command after the event, which conflicts with \"No one came... Nothing was done\". Notes: Anecdotal on both sides."
+  },
+  {
+   "claim_id": "david-fravor-2019-navy-confirms-2004-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk (Mick West): 2004 USS Nimitz Tic Tac UFO FLIR footage (FLIR1)",
+   "source_url": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-ufo-flir-footage-flir1.9190/page-4",
+   "source_date": "2017-10-23",
+   "excerpt": "It cannot track the object while doing this",
+   "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Corroborated is correct for authenticity, but the record should show the prosaic FLIR1 analysis and the AATIP caveat that the filming crew could not confirm it was the same object."
   }
  ],
  "gaps": [

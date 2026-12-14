@@ -102,6 +102,46 @@
    "source_date": "2025-09-09",
    "excerpt": "the object, which continues but deforms and tumbles, and smaller objects (one of them very faint) come off the back.",
    "notes": ""
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-bounced-off",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Metabunk: UAP Hearing New Video - Yemen Orb",
+   "source_url": "https://www.metabunk.org/goto/post?id=352179",
+   "source_date": "2025-09-13",
+   "excerpt": "I think the initial impact is around frame 592, and the large object goes out of frame around frame 747.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Metabunk frame analysis of the Yemen video: missile strikes the object and fragments break off; Mick West calls the bounce an IR artifact of a soft target being hit; even Ryan Graves allowed a prosaic target. Notes: Object identity unresolved (balloon, drone, debris). Also see post id 351578 for West: debris drifting with wind."
+  },
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk: UAP Hearing New Video - Yemen Orb (thread)",
+   "source_url": "https://www.metabunk.org/threads/uap-hearing-new-video-yemen-orb.14427/",
+   "source_date": "2025-09-09",
+   "excerpt": "this is very much a GoFast situation",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Metabunk analysis (Mick West et al.): rangefinder data put target near 2 NM altitude; post-impact debris follows a ballistic path; no consensus on a 'bounce'; West doubts the weapon is a Hellfire; candidate identities include a balloon. Notes: Excerpt is Mick West's wording as quoted from the thread. Notes say frame analyses exist but none is cited."
+  },
+  {
+   "claim_id": "hearing-2025-09-09-burlison-yemen-video",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "Metabunk: 3D Analysis of the Yemen Orb (Mick West post)",
+   "source_url": "https://metabunk.org/goto/post?id=352538",
+   "source_date": "2025-09-18",
+   "excerpt": "All this seems very consistent with a near-static small object in light wind that descends relatively slowly after being hit.",
+   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Mick West 3D fit: small near-static object (rough size 70 cm by 25 cm) in light wind that descends after being hit. Notes: Preliminary amateur analysis, not official. Also: claim_date in record is 2024-10-30 (video date) while claim was made 2025-09-09; check field."
+  },
+  {
+   "claim_id": "hearing-2025-09-09-knapp-bounced-off",
+   "relationship": "contradicts",
+   "source_kind": "news",
+   "source_title": "Jason Colavito: Third Congressional UFO Hearing Bores with Same Old Stories, Little Evidence",
+   "source_url": "https://www.jasoncolavito.com/blog/third-congressional-ufo-hearing-bores-with-same-old-stories-little-evidence",
+   "source_date": "2025-09-09",
+   "excerpt": "the video shows no such thing",
+   "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Colavito: the witnesses imply the object deflected the missile; the video shows no such thing; possibly a drone or helicopter. Complements the cited Metabunk analysis (West: debris goes ballistic after impact, target about 2 NM away). Notes: Metabunk OP thread (fetched): West post 351451 the angular speed seems to increase after the collision; 351487/351501 target roughly 12,000 ft. https://www.metabunk.org/threads/uap-hearing-new-video-yemen-orb.14427/"
   }
  ],
  "gaps": [

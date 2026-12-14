@@ -89,6 +89,16 @@
    "excerpt": "These 366 additional reports, when combined with the 144 reports identified in the preliminary assessment, bring the total UAP reports catalogued to date to 510.",
    "notes": "The ODNI counted 510 reports as of 30 August 2022, three and a half months after Bray gave his figure of about 400 on 17 May 2022. The two counts are consistent with a database growing from 144 in 2021.",
    "added_at": "2026-11-26T18:00:00Z"
+  },
+  {
+   "claim_id": "scott-bray-2022-triangles-were-uas",
+   "relationship": "supports",
+   "source_kind": "news",
+   "source_title": "Metabunk, Green 'Pyramid' UFOs in Night Vision Footage are Bokeh",
+   "source_url": "https://www.metabunk.org/goto/post?id=247363",
+   "source_date": "2021-04-08",
+   "excerpt": "Could a triangular aperture be responsible?",
+   "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Mick West's April 2021 Metabunk analysis concluded the triangle shape is a camera artifact (bokeh through a triangular aperture), matching Bray's explanation of the shape. West suspected stars and a plane as light sources, not UAS, so it supports the shape artifact only. Notes: Independent of the Navy. Enough to back the optics part; the UAS identification still rests on Bray."
   }
  ],
  "gaps": []

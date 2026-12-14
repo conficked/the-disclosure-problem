@@ -134,6 +134,76 @@
       "source_date": "2024-11-14",
       "excerpt": "AARO Possesses No Data to Indicate the Capture or Exploitation of UAP (section IV.G heading)",
       "notes": ""
+    },
+    {
+      "claim_id": "dylan-borland-2025-langley-triangle",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight Task Force hearing, Sept 9, 2025 (Serial 119-44), Borland Q&A with Rep. Luna",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "source_date": "2025-09-09",
+      "excerpt": "I see a white light pop up and stop about 100 feet in the air. I thought it was a weather balloon. I have seen tests from there before",
+      "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). Under questioning his account differs from the opening statement: the object first appeared as a white light that stopped ~100 ft up, which he took for a weather balloon from tests he had seen there, then flew across the flightline and a triangle 'manifests around the light'. Written statement says it flew 'from near' the hangar. Notes: Read in full from a saved copy of this govinfo HTML; GPO HTML has no printed page numbers. Same answer: 'I cannot tell you if it is active camouflage'; under it '2 to 3 minutes'; whole event 'about 15 minutes'. Written statement (https://oversight.house.gov/wp-content/uploads/2025/09/Borland-Written-Testimony.pdf): '100-foot-long equilateral triangle fly from near the NASA hangar'. The base airfield is shared with NASA Langley, which also supports a prosaic test-platform reading; no record found."
+    },
+    {
+      "claim_id": "dylan-borland-2025-langley-triangle",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Metabunk thread: Luna announces hearing on transparency relating to UAP (Mick West posts #6, #18)",
+      "source_url": "https://www.metabunk.org/threads/luna-announces-hearing-on-transparency-relating-to-unidentified-anomalous-phenomena.14415/",
+      "source_date": "2025-09-08",
+      "excerpt": "No actual evidence is referenced in his statement.",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Mick West (Metabunk) on his pre-released statement: no evidence referenced; retaliation narrative reads like gang-stalking accounts. Notes: No dedicated skeptic analysis of the Langley sighting found (searched Metabunk, Colavito, Sheaffer, Printy). Only these two short West posts."
+    },
+    {
+      "claim_id": "dylan-borland-2025-instant-ascent",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight hearing, Sept 9, 2025, Borland answer to Rep. Luna",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "source_date": "2025-09-09",
+      "excerpt": "If I did not actually see it take off, I would have thought it was a star.",
+      "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). Q&A version: altitude is 'in my opinion'; after the climb the object was a single light he would have taken for a star, which hovered and then slowly moved east over the Atlantic. Undercuts 'commercial jet level in seconds' as a measurement; consistent with a distant light. Notes: Read in full from a saved copy of this govinfo HTML; GPO HTML has no printed page numbers. Same answer: 'immediately shoots up to commercial jet level minimum, in my opinion'; then 'it begins to slowly move due east out over the Atlantic Ocean.'"
+    },
+    {
+      "claim_id": "dylan-borland-2025-legacy-crash-retrieval",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "WSJ: The Pentagon Disinformation That Fueled America's UFO Mythology (Schectman, Viswanatha)",
+      "source_url": "https://www.wsj.com/politics/national-security/ufo-us-disinformation-45376f7e",
+      "source_date": "2025-06-06",
+      "excerpt": "Many never learned it was fake.",
+      "notes": "Counter-research round 2 2026-12-14 (rating_outruns_evidence, medium). AARO HRR Vol I contradicts the existence of a program, not his claim of exposure to information about one. WSJ documents decades of fake crash-retrieval/reverse-engineering briefings inside classified Air Force programs, so exposure to such 'classified information' does not establish the program. He declined all specifics publicly (SCIF only). Notes: Read via gwern mirror https://gwern.net/doc/www/www.wsj.com/99a6e0a8689cdb9707cf32c730c64ce22c6d1e8d.html (wsj.com blocked). Suggest unverified with AARO as official_finding, not contradicts. Hearing: to Biggs 'I can do that in a SCIF, sir'; to Burlison on NHI tech 'we are going to have to have a conversation in SCIF'. Later on Hannity podcast he said the government has recovered craft, 'for a fact' (IBTimes, https://www.ibtimes.co.uk/former-air-force-specialist-recovered-non-human-craft-claim-1822587), same speaker, not corroboration."
+    },
+    {
+      "claim_id": "dylan-borland-2025-not-ours",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight hearing, Sept 9, 2025, Borland answers to Reps. Perry and Mace",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "source_date": "2025-09-09",
+      "excerpt": "That is 100 percent my opinion then and now.",
+      "notes": "Counter-research round 2 2026-12-14 (internal_contradiction, medium). In the same hearing he says whatever he saw 'involves the U.S. Government', '100 percent my opinion then and now', and that he once thought it was US technology; he does not think it was foreign. Sits uneasily with 'craft and technologies that are not ours' unless read as US-held non-human tech, which he declined to explain publicly. Notes: Read in full from a saved copy of this govinfo HTML; GPO HTML has no printed page numbers. Perry's question: 'Whatever you saw involves the U.S. Government?' To Mace: 'I did once upon a time, but knowing what I know now, I will have to answer that question in a sensitive compartmented information facility'. To Boebert: has not seen classified UAP data 'in U.S. airspace'."
+    },
+    {
+      "claim_id": "dylan-borland-2025-icig-aaro-testified",
+      "relationship": "contextual",
+      "source_kind": "hearing_transcript",
+      "source_title": "House Oversight hearing, Sept 9, 2025, Borland opening and answer to Rep. Boebert",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+      "source_date": "2025-09-09",
+      "excerpt": "And the best of my understanding, I was determined credible, not urgent.",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Own testimony adds checkable details but also limits: AARO meeting end of March 2023 with an MFR; he withheld 'sources and methods' from AARO; IC IG intake Aug 2023; best of his understanding found 'credible, not urgent'; does not know if the complaint is active. Withholding from AARO bears on AARO's inability to verify. Notes: Read in full from a saved copy of this govinfo HTML; GPO HTML has no printed page numbers. Opening: 'I did not share sources and methods information in order to protect current and former Federal personnel'. No ICIG or AARO record public; an AARO MFR FOIA (Black Vault style) could test the meeting. A 'credible, not urgent' ICIG finding means no urgent-concern transmittal to Congress."
+    },
+    {
+      "claim_id": "dylan-borland-2025-langley-triangle",
+      "relationship": "contextual",
+      "source_kind": "news",
+      "source_title": "Jason Colavito: Third Congressional UFO Hearing Bores with Same Old Stories, Little Evidence",
+      "source_url": "https://www.jasoncolavito.com/blog/third-congressional-ufo-hearing-bores-with-same-old-stories-little-evidence",
+      "source_date": "2025-09-09",
+      "excerpt": "though no one else on the base saw it and it went unrecorded by any instruments",
+      "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Colavito notes Borland's 15-minute triangle sighting had no other witness and no instrument record. Transcript: asked by Rep. Mace if others saw it, Borland said Not to my knowledge. Notes: Transcript: Were there any other witnesses ... Mr. Borland. Not to my knowledge, ma'am. Also asked whether US technology: knowing what I know now, I will have to answer that question in a SCIF."
     }
   ],
   "gaps": [
