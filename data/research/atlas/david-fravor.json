@@ -1,6 +1,6 @@
 {
  "person_id": "david-fravor",
- "prepared_at": "2026-11-22T18:50:00Z",
+ "prepared_at": "2026-12-10T00:00:00Z",
  "sources_consulted": [
   {
    "title": "House Oversight hearing transcript, July 26, 2023 (local verified copy)",
@@ -45,6 +45,22 @@
   {
    "title": "Black Vault: U.S. Navy Denies Request To Release Key UFO Documents",
    "url": "https://theblackvault.com/documentarchive/u-s-navy-denies-request-to-release-key-ufo-documents"
+  },
+  {
+   "title": "VFA-41 official history (AIRPAC)",
+   "url": "https://www.airpac.navy.mil/Organization/Strike-Fighter-Squadron-VFA-41/About-Us/History/"
+  },
+  {
+   "title": "CVW-11 official history (AIRPAC)",
+   "url": "https://www.airpac.navy.mil/Organization/Carrier-Air-Wing-CVW-11/About-Us/History/"
+  },
+  {
+   "title": "DVIDS, Nimitz Strike Group Concludes Arabian Gulf Operations (Sept 26, 2005)",
+   "url": "https://www.dvidshub.net/news/3102/nimitz-strike-group-concludes-arabian-gulf-operations"
+  },
+  {
+   "title": "HPSCI UAP hearing transcript, May 17, 2022 (local copy)",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
   }
  ],
  "claims": [
@@ -59,8 +75,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "first_hand_witness,date_specific,location",
-   "verification_status": "unverified",
-   "verification_notes": "ANECDOTE/RECORD (partial): consistent in sworn oral testimony and his written statement (written statement dates the at-sea period early November to late December 2004). No Navy roster or official biography was in the local source set, so the command assignment is not independently documented here.",
+   "verification_status": "corroborated",
+   "verification_notes": "RECORD: the official VFA-41 history (AIRPAC) lists 'CDR David M. Fravor 15 Oct 04 - 6 Jan 06' as commanding officer, and the official CVW-11 history and a Sept 2005 Nimitz Public Affairs release (DVIDS) place VFA-41 in Carrier Air Wing 11 aboard Nimitz, with USS Princeton in the strike group and a May 2005 deployment. The '2-month workup cycle' detail is not separately documented. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -299,8 +315,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "first_hand_witness",
-   "verification_status": "unverified",
-   "verification_notes": "ANECDOTE: answer to whether a U.S. aircraft could have shot the Tic Tac down. Follows from the untested public performance claims. He also said he 'never felt threatened at all.'",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "Counterfactual judgment (whether a U.S. aircraft could have shot the object down), resting on performance claims that have no public sensor data; no record can test a hypothetical engagement. He also said he 'never felt threatened at all.' (status changed from unverified, 2026-12-10)",
    "related_record_ids": "FLIR1,DVIDS 955825",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -525,7 +541,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -536,7 +552,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -547,7 +563,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident occurred, that the government holds data on it, and that it remains unresolved. Does not confirm the visual details, and does not say whether or when the data were collected or reviewed.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -634,7 +650,7 @@
    "source_kind": "foia",
    "source_title": "Strike Fighter Squadron (VFA) 41 'Black Aces' official history, Commander Naval Air Forces Pacific (airpac.navy.mil)",
    "source_url": "https://www.airpac.navy.mil/Organization/Strike-Fighter-Squadron-VFA-41/About-Us/History/",
-   "source_date": null,
+   "source_date": "",
    "excerpt": "CDR David M. Fravor 15 Oct 04 - 6 Jan 06",
    "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. web page.",
    "added_at": "2026-12-11T00:00:00Z"
@@ -768,6 +784,39 @@
    "source_date": "2017-10-23",
    "excerpt": "It cannot track the object while doing this",
    "notes": "Counter-research 2026-12-14 (debunked_not_shown, medium). Corroborated is correct for authenticity, but the record should show the prosaic FLIR1 analysis and the AATIP caveat that the filming crew could not confirm it was the same object."
+  },
+  {
+   "claim_id": "david-fravor-2004-vfa41-co",
+   "relationship": "supports",
+   "source_kind": "dod_statement",
+   "source_title": "Carrier Air Wing (CVW) 11 official history, Commander Naval Air Forces Pacific (airpac.navy.mil)",
+   "source_url": "https://www.airpac.navy.mil/Organization/Carrier-Air-Wing-CVW-11/About-Us/History/",
+   "source_date": "",
+   "excerpt": "In May 2005 CVW-11, deployed onboard NIMITZ to the Western Pacific and Persian Gulf",
+   "notes": "Same history says the air wing's F-14s were 'replaced by F/A-18E/F Super Hornets from the Black Aces of VFA-41' in 2002 when the wing moved to USS Nimitz. Places VFA-41 in CVW-11 aboard Nimitz ahead of the May 2005 deployment.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2004-never-investigated",
+   "relationship": "contextual",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010 (table of contents, repo DB text)",
+   "source_url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf",
+   "source_date": "2010-11",
+   "excerpt": "4.1 \"TIC TAC\" INCIDENT",
+   "notes": "The AAWSAP contractor's Nov 2010 self-assessment contains a section analyzing the 'Tic Tac' incident, so the event was studied by a DoD-funded effort by 2010. Consistent with Fravor's own account of a 2009 contact; does not address a Navy investigation in 2004.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "david-fravor-2009-stratton-atip-elizondo",
+   "relationship": "contextual",
+   "source_kind": "dow_release",
+   "source_title": "DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010 (table of contents, repo DB text)",
+   "source_url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf",
+   "source_date": "2010-11",
+   "excerpt": "4.1 \"TIC TAC\" INCIDENT",
+   "notes": "Shows the AAWSAP contractor (BAASS) analyzed the Tic Tac incident by Nov 2010, consistent with a 2009-2010 inquiry. Does not name Stratton or Elizondo or show who contacted Fravor.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -777,6 +826,9 @@
   "Accounts from Alex Dietrich, Chad Underwood, and Kevin Day were not independently fetched from reliable journalism in this pass.",
   "No public AARO case-resolution paper on the 2004 Nimitz / FLIR1 event was found in the local AARO set (GoFast/Gimbal papers address 2015 East Coast videos, not this incident).",
   "DOW-UAP-D175 official PDF could not be downloaded from war.gov (access denied); only the DB text excerpt / table of contents was used.",
-  "Original Princeton Aegis tapes, APG-73 tapes, and the unreleased radar file Fravor described are not public."
+  "Original Princeton Aegis tapes, APG-73 tapes, and the unreleased radar file Fravor described are not public.",
+  "Navy FOIA reading room (secnav.navy.mil) '2004 TIC TAC Slide.pdf' and 'RF Reports Redacted (202301).pdf' returned 'Request Rejected' (blocked); not read, so the Navy's own description of the 2004 event (reported in press as solid white, ~46 ft) is not on file.",
+  "Navy NewsStand stories from Nov 2004 (Nimitz TSTA/COMPTUEX, CSG-11 sailing together) were found only on globalsecurity.org copies, not on navy.mil; not used.",
+  "The Independent (Underwood interview) blocked on 2026-12-10, so no row ties the FLIR1 recording to a crew Fravor briefed."
  ]
 }

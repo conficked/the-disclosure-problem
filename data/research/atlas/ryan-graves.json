@@ -1,6 +1,6 @@
 {
  "person_id": "ryan-graves",
- "prepared_at": "2026-11-22T00:00:00Z",
+ "prepared_at": "2026-12-10T00:00:00Z",
  "sources_consulted": [
   {
    "title": "HHRG hearing transcript July 26 2023 (local verified copy)",
@@ -41,6 +41,22 @@
   {
    "title": "NYT May 26 2019 (NOT fetched)",
    "url": "https://www.nytimes.com/2019/05/26/us/politics/unidentified-flying-objects-navy.html"
+  },
+  {
+   "title": "HPSCI UAP hearing transcript, May 17, 2022 (local copy)",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+  },
+  {
+   "title": "VFA-11 official history",
+   "url": "https://www.airlant.usff.navy.mil/Organization/COMSTRKFIGHTWINGLANT/Strike-Fighter-Squadron-VFA-11/Squadron-History/"
+  },
+  {
+   "title": "TWZ, Navy hazard reports via Naval Safety Center FOIA (May 12, 2020)",
+   "url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast"
+  },
+  {
+   "title": "SASC AARO hearing transcript, Apr 19, 2023 (local copy)",
+   "url": "https://www.armed-services.senate.gov/imo/media/doc/23-31_04-19-2023.pdf"
   }
  ],
  "claims": [
@@ -347,6 +363,22 @@
    "verification_notes": "ANECDOTE; contrasts with 2023 testimony that visual ID occurred (the W-72 sphere/cube was seen by another pilot). Radar-only objects fit ODNI 'airborne clutter'/sensor-artifact categories.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-vfa11-oceana-2014",
+   "person_id": "ryan-graves",
+   "claim_date": "2023-07-26",
+   "venue": "congressional_testimony",
+   "venue_detail": "House Oversight, July 26, 2023, oral testimony (opening)",
+   "quote_text": "In 2014, I was an F\u201318 Foxtrot pilot in the Navy Fighter Attack Squadron 11, the Red Rippers, and I was stationed at NAS Oceana in Virginia Beach.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+   "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
+   "claim_type": "credential,date_specific,location",
+   "verification_status": "unverified",
+   "verification_notes": "Service self-report. The official VFA-11 history confirms the squadron flew the F/A-18F from 2005 and deployed aboard USS Theodore Roosevelt in 2015, and Naval Safety Center hazard reports (released by FOIA, reproduced by TWZ) place VFA-11 F/A-18Fs in W-72 in 2013-2014. No official record located names Graves as a squadron member.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-10T00:00:00Z"
   }
  ],
  "evidence": [
@@ -621,7 +653,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "We attribute this increase in reporting to a number of factors including our work to destigmatize reporting and increase in the number of new systems such as quadcopters ...",
+   "excerpt": "We attribute this increase in reporting to a number of factors including our work to destigmatize reporting and increase in the number of new systems such as quadcopters and unmanned aerial systems that are in our airspace, identification of what we can classify as clutter, mylar balloons and other types of air trash, and improvements in the capabilities of our various sensors to detect things in our airspace.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Navy testimony lists improved sensors among causes of increased UAP reporting since the early 2000s, consistent with new radar producing new detections. Does not identify what the 2014-15 detections were.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -769,6 +801,28 @@
    "source_date": "2024-11-19",
    "excerpt": "we assessed with high confidence that the object is not actually close to the water but is rather closer to 13,000 feet",
    "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, high). AARO director under oath: GoFast object assessed with high confidence near 13,000 ft, apparent speed a parallax effect. Substitute for the AARO GoFast card, which could not be fetched in r2. Notes: Printed p.15, repo copy. Gallaudet's written testimony (fetched) independently describes the Jan 2015 email with GoFast attached."
+  },
+  {
+   "claim_id": "ryan-graves-2023-vfa11-oceana-2014",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Strike Fighter Squadron (VFA) 11 'Red Rippers' official history (airlant.usff.navy.mil)",
+   "source_url": "https://www.airlant.usff.navy.mil/Organization/COMSTRKFIGHTWINGLANT/Strike-Fighter-Squadron-VFA-11/Squadron-History/",
+   "source_date": "",
+   "excerpt": "In 2015, VFA-11 deployed aboard USS Theodore Roosevelt (CVN 71) in support of operation Inherent Resolve.",
+   "notes": "Confirms the squadron, aircraft type era and the 2015 Theodore Roosevelt deployment Graves describes; does not name him.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "ryan-graves-2023-vfa11-oceana-2014",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "TWZ: Here Are The Navy Pilot Reports From Encounters With Mysterious Aircraft Off The East Coast (May 12, 2020; Naval Safety Center FOIA release)",
+   "source_url": "https://www.twz.com/33371/here-are-the-detailed-ufo-incident-reports-from-navy-pilots-flying-off-the-east-coast",
+   "source_date": "2020-05-12",
+   "excerpt": "near mid-air collision with balloon like object",
+   "notes": "Reproduces Naval Safety Center hazard reports obtained by TWZ via FOIA. Reports dated 27 Jun 2013, 23, 24 and 27 Apr 2014 are from VFA-11 F/A-18Fs in W-72. Primary PDF not located on a Navy site.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -779,6 +833,8 @@
   "Navy confirmation of GoFast/Gimbal authenticity (Apr 2020) and AARO Gimbal analysis not fetched.",
   "Written-statement URL on docs.house.gov not confirmed by fetch; congress.gov event URL used as primary_source_url. FAA April 2022 alert not verified.",
   "No documented classified-program explanation for Graves's W-72 events was found; Gallaudet 'SAP' inference is speculative. Only Graves's own 2019 'potentially classified drone program' remark points that way.",
-  "Removed context-only rows: AARO Eglin UAP case (Jan 26 2023, resolved as likely lighting balloon, moderate confidence; DOW-UAP-PR070 Eglin IR video) and the Nov 2024 hearing remark about Graves's colleagues were not Graves's own claims. No Graves Eglin statement found."
+  "Removed context-only rows: AARO Eglin UAP case (Jan 26 2023, resolved as likely lighting balloon, moderate confidence; DOW-UAP-PR070 Eglin IR video) and the Nov 2024 hearing remark about Graves's colleagues were not Graves's own claims. No Graves Eglin statement found.",
+  "Black Vault-hosted Navy FOIA release DON-NAVY-2020-012170 (Naval Safety Center reply on the late-2014 cube/sphere report) failed to load; Navy's 'no record' position remains cited only through Black Vault's paraphrase.",
+  "Original Naval Safety Center hazard-report PDFs not found on a Navy site; the 2013-2014 W-72 reports are cited as reproduced by TWZ (news)."
  ]
 }

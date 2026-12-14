@@ -14,6 +14,10 @@
     {
       "title": "PBS NewsHour / AP: Trump fires more than a dozen independent inspectors general at government agencies (January 25, 2025)",
       "url": "https://www.pbs.org/newshour/politics/trump-fires-more-than-a-dozen-independent-inspectors-general-at-government-agencies"
+    },
+    {
+      "title": "Senate Judiciary Committee release, Jan 28, 2025",
+      "url": "https://www.judiciary.senate.gov/press/rep/releases/grassley-durbin-seek-presidential-explanation-for-ig-dismissals"
     }
   ],
   "claims": [
@@ -61,7 +65,7 @@
       "primary_source_title": "House Oversight hearing transcript, September 9, 2025 (CHRG-119hhrg61718)",
       "claim_type": "retaliation",
       "verification_status": "corroborated",
-      "verification_notes": "Independent AP reporting confirms that about 17 inspectors general were fired on January 24, 2025. The statement that this was a mass firing is supported; the broader characterization of undermining watchdogs is his judgment.",
+      "verification_notes": "Senate Judiciary Chairman Grassley and Ranking Member Durbin's Jan 28, 2025 letter to the President addresses the dismissal of inspectors general from 18 offices, an official record that supports a mass firing. The broader characterization of undermining watchdogs is his judgment. UPDATE (2026-12-10): primary basis added; the PBS row is press only.",
       "related_record_ids": "",
       "ingested_at": "2026-12-03T00:00:00Z"
     }
@@ -107,6 +111,7 @@
     "POGO's website (pogo.org/testimonies/pogo-to-congress-whistleblowers-protect-national-security) returned HTTP 403. Per the brief, that site was not retried. No POGO article written by Spielberger on UAP whistleblower protections was found.",
     "The DefenseScoop pre-hearing interview quote ('restart serious bipartisan conversations') was not used because the surrounding sentence could only be read in a split extraction.",
     "H.R. 5060 (UAP Whistleblower Protection Act) is a bill, not a claim by Spielberger, and was not used as evidence. No POGO statement on H.R. 5060 or its classified-information provisions was found.",
-    "The mikersays.github.io wiki and the anomalyarchives.org page were not used because they are not acceptable sources under the brief."
+    "The mikersays.github.io wiki and the anomalyarchives.org page were not used because they are not acceptable sources under the brief.",
+    "2026-12-10: both exact quotes re-checked against the repo copy of the Sept 9, 2025 govinfo transcript and match."
   ]
 }

@@ -29,6 +29,10 @@
   {
    "title": "NASA UAP Independent Study Team Final Report (Sept 2023)",
    "url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf"
+  },
+  {
+   "title": "H. Rept. 118-551, Rules Committee report on H. Res. 1287, rule for H.R. 8070 (FY2025 NDAA), list of amendments made in order",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt551/html/CRPT-118hrpt551.htm"
   }
  ],
  "claims": [
@@ -76,7 +80,7 @@
    "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440)",
    "claim_type": "government_coverup",
    "verification_status": "corroborated",
-   "verification_notes": "A House Rules Committee document shows Garcia offered an NDAA amendment with a UAP Disclosure subtitle creating a UAP Records Review Board, which matches the claim that he filed it. The later statement that the amendment was blocked is not verified here.",
+   "verification_notes": "A House Rules Committee document shows Garcia offered an NDAA amendment with a UAP Disclosure subtitle creating a UAP Records Review Board, which matches the claim that he filed it. The later statement that the amendment was blocked is not verified here. UPDATE (2026-12-10): The 'blocked' statement is now recorded as its own claim (robert-garcia-2024-amendment-blocked).",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -91,8 +95,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
    "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (CHRG-118hhrg57440)",
    "claim_type": "second_hand,government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "Garcia says he has talked with pilots who contacted his office, which is second-hand and unnamed. No public record was checked that would show whether a civilian UAP reporting system exists or how it works.",
+   "verification_status": "corroborated",
+   "verification_notes": "NASA's independent study team (Sept 2023) found no standardized system for civilian UAP reports and that negative perception of UAP reporting is an obstacle to data collection, which supports both parts of the statement. 'Enormous' is his own weighting. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -111,18 +115,34 @@
    "verification_notes": "NASA's independent study team report states that NASA announced an independent study of UAP on June 9, 2022. The report confirms the study and date; it does not test Garcia's characterization of the study's purpose.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-amendment-blocked",
+   "person_id": "robert-garcia",
+   "claim_date": "2024-11-13",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight joint subcommittee hearing, Nov 13, 2024, Garcia remarks in the questioning period",
+   "quote_text": "Now, the amendment was blocked",
+   "quote_type": "exact",
+   "primary_source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
+   "primary_source_title": "Joint subcommittee hearing transcript, Nov 13, 2024 (docs.house.gov HHRG-118-GO06-Transcript-20241113)",
+   "claim_type": "government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "Garcia's UAP Disclosure amendment (GARCRO_115) was filed to Rules Committee Print 118-36, and the Rules Committee's report on the rule for H.R. 8070 (H. Rept. 118-551) lists 350 made-in-order amendments, none on UAP disclosure. The record shows it was not made in order; it gives no reason.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-10T00:00:00Z"
   }
  ],
  "evidence": [
   {
    "claim_id": "hearing-2024-11-13-garcia-evidence-standard",
-   "relationship": "supports",
+   "relationship": "contextual",
    "source_kind": "hearing_transcript",
    "source_title": "House Oversight joint subcommittee transcript, Nov 13 2024",
    "source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
    "source_date": "2024-11-13",
    "excerpt": "We should always ground these conversations in facts, evidence, and the data in front of us.",
-   "notes": "Verbatim from the transcript that carries the claim."
+   "notes": "Verbatim from the transcript that carries the claim. Relationship changed from supports to contextual (2026-12-10): the speaker's own words in the same transcript cannot corroborate the claim."
   },
   {
    "claim_id": "robert-garcia-2024-aaro-uncharacterized-count",
@@ -230,6 +250,39 @@
    "source_date": "2025-04-02",
    "excerpt": "Currently, data collection is challenged by inadequate detection technologies and inadequate reporting mechanisms.",
    "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). AIAA committee paper says civil UAP reporting mechanisms are inadequate and stigma deters reports, supporting Garcia's stigma point. Notes: Expert opinion paper."
+  },
+  {
+   "claim_id": "robert-garcia-2024-civilian-reporting-stigma",
+   "relationship": "supports",
+   "source_kind": "academic",
+   "source_title": "NASA, UAP Independent Study Team Final Report (Sept 14, 2023)",
+   "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+   "source_date": "2023-09-14",
+   "excerpt": "The negative perception surrounding the reporting of UAP poses an obstacle to collecting data on these phenomena.",
+   "notes": "Independent of Garcia. Mike Gold, who testified at the same hearing, was a member of the study team.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-amendment-blocked",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "H. Rept. 118-551, Rules Committee report on H. Res. 1287, rule for H.R. 8070 (FY2025 NDAA), list of amendments made in order",
+   "source_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt551/html/CRPT-118hrpt551.htm",
+   "source_date": "2024-06-11",
+   "excerpt": "Authorizes the President to award the Medal of Honor to Chief Warrant Officer Gregory McManus.",
+   "notes": "Representative made-in-order entry (#229); the full list of 350 amendments contains none by Garcia (CA) and none on UAP. Report dated June 11, 2024.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "robert-garcia-2024-amendment-blocked",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "Amendment to Rules Committee Print 118-36 offered by Rep. Robert Garcia: Unidentified Anomalous Phenomena Disclosure",
+   "source_url": "https://amendments-rules.house.gov/amendments/GARCRO_115_xml240603100309110.pdf",
+   "source_date": "2024-06-03",
+   "excerpt": "OFFERED BY MR. ROBERT GARCIA OF CALIFORNIA",
+   "notes": "The submitted amendment (Subtitle D, sec. 1761 establishes a UAP Records Review Board). Date from the file timestamp.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -239,6 +292,8 @@
   "The Garcia prepared opening statement on Oversight Democrats was not retrieved (direct PDF download failed); the transcript text was used.",
   "The Safe Airspace for Americans Act and the bill-text descriptions in his remarks were not used, because the brief says describing a bill is not a claim.",
   "Garcia's 2024 questions asking witnesses whether the government conceals evidence were not used; the answers belong to the witnesses.",
-  "Garcia's 2025 Sept hearing: he does not appear in the transcript, so no 2025 claims were drawn."
+  "Garcia's 2025 Sept hearing: he does not appear in the transcript, so no 2025 claims were drawn.",
+  "2026-12-10: Garcia quotes re-checked against the repo copy of the docs.house.gov transcript (Nov 13, 2024) and the 2023 quote against the July 26, 2023 transcript; all match.",
+  "2026-12-10: 'the Senate included the amendment by Senators Rounds and Schumer' remains unverified; the Senate did not pass its own FY2025 NDAA text in the sources read."
  ]
 }

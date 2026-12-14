@@ -51,8 +51,8 @@
    "primary_source_url": "https://www.theblackvault.com/documentarchive/private-press-briefing-transcript-with-acting-aaro-director-tim-phillips-on-the-historical-record-report-volume-1-from-march-6-2024/",
    "primary_source_title": "The Black Vault reproduction of DoD transcript, Media Engagement With Acting AARO Director Tim Phillips (Mar 6, 2024)",
    "claim_type": "nhi_craft",
-   "verification_status": "corroborated",
-   "verification_notes": "This is AARO's own assessment in its Historical Record Report. No independent public record was found that tests it, so it is not rated corroborated. UPDATE (2026-12-03): NASA's independent study team reached the same conclusion from the peer-reviewed literature: no conclusive evidence of an extraterrestrial origin for UAP.",
+   "verification_status": "unverified",
+   "verification_notes": "This is AARO's own finding, stated by its acting director; AARO reports cannot corroborate their own office's statement. NASA's independent study team found no conclusive evidence of an extraterrestrial origin in the peer-reviewed literature, a related claim about a different body of evidence, kept as context. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -108,13 +108,13 @@
  "evidence": [
   {
    "claim_id": "tim-phillips-2024-no-verifiable-et",
-   "relationship": "supports",
-   "source_kind": "nasa_statement",
+   "relationship": "contextual",
+   "source_kind": "academic",
    "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 24",
    "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
    "source_date": "2023-09-14",
    "excerpt": "To date, in the peer-reviewed scientific literature, there is no conclusive evidence suggesting an extraterrestrial origin for UAP.",
-   "notes": "NASA's study team was independent of AARO.",
+   "notes": "NASA's study team was independent of AARO. Relationship changed from supports to contextual (2026-12-10): NASA's finding covers the peer-reviewed literature, not AARO's records review, so it is a related claim. source_kind changed from nasa_statement to academic (2026-12-10), matching other rows citing the NASA study report.",
    "added_at": "2026-12-03T00:00:00Z"
   },
   {
@@ -211,6 +211,7 @@
   "The Black Vault post is a reproduction of the transcript and was read through a summarizing fetch. Quotes were checked against that summary, not the official war.gov transcript.",
   "The March 6 briefing date comes from the Black Vault post. Other sources give March 8, 2024, which is the public release date.",
   "The defense.gov/war.gov transcript and the AARO Historical Record Report Vol. 1 PDF could not be read. No independent evidence on the Phillips claims was found, so all four are unverified.",
-  "No other Phillips public statements (interviews, testimony, or X posts) were found in the sources reached. Only the March 2024 briefing is covered."
+  "No other Phillips public statements (interviews, testimony, or X posts) were found in the sources reached. Only the March 2024 briefing is covered.",
+  "2026-12-10: the war.gov transcript of the March 2024 briefing was not retried (war.gov refuses this session). Quotes still rest on the Black Vault reproduction."
  ]
 }

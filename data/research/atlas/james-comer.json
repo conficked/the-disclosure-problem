@@ -47,8 +47,8 @@
    "primary_source_url": "https://abc7.com/ufo-crash-uap-ufos-house-oversight-committee/13359419/",
    "primary_source_title": "ABC News (ABC7): House Oversight plans UFO hearing after unconfirmed claims of crashed alien spacecraft (June 2023)",
    "claim_type": "government_coverup",
-   "verification_status": "corroborated",
-   "verification_notes": "The House Oversight subcommittee hearing on UAPs was held on July 26, 2023, which corroborates the announced hearing. It does not show what else Comer intended beyond that hearing.",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "A statement of intent, which the method page rates unfalsifiable. The House Oversight subcommittee did hold a UAP hearing on July 26, 2023, kept as context. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
@@ -56,13 +56,13 @@
  "evidence": [
   {
    "claim_id": "james-comer-2023-hearing-planned",
-   "relationship": "supports",
+   "relationship": "contextual",
    "source_kind": "hearing_transcript",
    "source_title": "House Oversight subcommittee hearing, July 26, 2023 (CHRG-118hhrg53022)",
    "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "source_date": "2023-07-26",
    "excerpt": "Hearing held on July 26, 2023",
-   "notes": "Hearing record table of contents. The hearing is confirmed; Comer's remark itself is not in this transcript.",
+   "notes": "Hearing record table of contents. The hearing is confirmed; Comer's remark itself is not in this transcript. Relationship changed from supports to contextual (2026-12-10): a statement of intent is rated unfalsifiable; the hearing record shows the plan was carried out.",
    "added_at": "2026-12-03T00:00:00Z"
   }
  ],
@@ -74,6 +74,7 @@
   "No Comer statement on the PURSUE file release (May 2026) or the July 2026 NDA directive was found.",
   "No Comer interview on UAP (Fox, Newsmax, NewsNation) was located beyond the June 2023 NewsNation exchange reported by ABC.",
   "The Nov 2026 UAP hearing claim already in the record (hearings-2026-comer-november-hearing) was not repeated.",
-  "The Feb 2025 letters from Comer and Luna requesting UAP records from Rubio, Hegseth and Ratcliffe were described in secondary coverage but not fetched; a request letter is not a factual claim anyway."
+  "The Feb 2025 letters from Comer and Luna requesting UAP records from Rubio, Hegseth and Ratcliffe were described in secondary coverage but not fetched; a request letter is not a factual claim anyway.",
+  "2026-12-10: ABC7 (June 8, 2023) re-checked: Comer's words were 'I've heard about it, I don't know anything about it. ... We plan on having a hearing.', said on a Tuesday to a NewsNation reporter."
  ]
 }

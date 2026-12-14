@@ -31,7 +31,7 @@
  "claims": [
   {
    "claim_id": "hearing-2025-09-09-burlison-yemen-video",
-   "claim_date": "2024-10-30",
+   "claim_date": "2025-09-09",
    "venue": "hearing_qa",
    "venue_detail": "Sept 9 2025 hearing, Rep. Burlison questioning",
    "quote_text": "This video is of an MQ-9 drone tracking an orb, or this object, off the coast of Yemen. You will see that another MQ-9 launched a hellfire missile.",
@@ -40,7 +40,7 @@
    "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
    "claim_type": "sensor_data,second_hand,date_specific,location",
    "verification_status": "unverified",
-   "verification_notes": "Video supplied by an unnamed whistleblower; DoD declined to authenticate ('We do not have anything to provide on this' to TWZ; no comment to CBS; 'we have nothing for you on that' to Washington Times). Not identified in PURSUE releases. Object identity unresolved; secondary frame analyses suggesting a slow balloon-like object are not official.",
+   "verification_notes": "Burlison dated the video 'October 30 of 2024' and said only that it was a video 'that I have been given' (govinfo transcript, re-read 2026-12-10); no source is named in the record. DoD declined to authenticate ('We do not have anything to provide on this' to TWZ; no comment to CBS; 'we have nothing for you on that' to Washington Times). Not identified in PURSUE releases or in any DoD statement found through 2026-12-10. Object identity unresolved; secondary frame analyses suggesting a slow balloon-like object are not official.",
    "related_record_ids": "",
    "person_id": "eric-burlison",
    "ingested_at": "2026-11-22T18:42:39Z"
@@ -56,7 +56,7 @@
    "primary_source_title": "Hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
    "claim_type": "sensor_data,nhi_craft",
    "verification_status": "unverified",
-   "verification_notes": "Interpretation of the video by a witness who said he had heard of the event but did not have the video. NBC describes the object as continuing but deforming and tumbling with fragments coming off, which is not obviously 'bounced right off'.",
+   "verification_notes": "Interpretation of the video by a witness who said 'I have heard about this event' but 'We did not have the video' (govinfo transcript, re-read 2026-12-10). NBC describes the object as continuing but deforming and tumbling with fragments coming off, which is not obviously 'bounced right off'. No official account of the engagement exists.",
    "related_record_ids": "",
    "person_id": "george-knapp",
    "ingested_at": "2026-11-22T18:42:39Z"

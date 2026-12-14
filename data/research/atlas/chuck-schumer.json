@@ -123,8 +123,8 @@
    "primary_source_url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-rounds-introduce-new-legislation-to-declassify-government-records-related-to-unidentified-anomalous-phenomena-and-ufos_modeled-after-jfk-assassination-records-collection-act--as-an-amendment-to-ndaa",
    "primary_source_title": "Schumer and Rounds introduce legislation to declassify UAP and UFO records as NDAA amendment (Senate Democrats, July 2023)",
    "claim_type": "government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "The sentence states a public right rather than a checkable fact. AARO's FY2024 report says it has found no evidence of extraterrestrial beings, activity, or technology, which bears on the premise but does not address 'unknown origin' generally.",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "The sentence asserts a public right, which is a normative position that public evidence cannot test. AARO's FY2024 report (no evidence of extraterrestrial beings, activity, or technology) is kept as context. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
@@ -245,6 +245,8 @@
   "The floor-remarks page (democrats.senate.gov, dated 12.04.2023 on the page) returned only a summary; no verbatim sentence from it was usable, so it is not cited as a claim source.",
   "AARO's Historical Record Report Vol. 1 (aaro.mil) returned 403 and was not retried. The DoD memo establishing AARO (media.defense.gov) also returned 403.",
   "No Schumer statement on crash retrieval, non-human biologics, or specific incidents was found in the sources reached.",
-  "No Schumer X post, interview, or op-ed on UAP was found in this pass."
+  "No Schumer X post, interview, or op-ed on UAP was found in this pass.",
+  "2026-12-10: the Dec 13, 2023 colloquy quotes were re-checked on democrats.senate.gov (page dated 12.13.2023) and match. The July 14, 2023 press release URL exceeds the fetch tool's length limit, so the 'right to learn' quote was not re-checked.",
+  "2026-12-10: SA 797 (CR July 13, 2023, S2953 to S2958) was read: it contained a Records Review Board (sec. 07) and an eminent domain section for recovered technologies (sec. 10). The enacted PL 118-31 sections 1841 to 1843 could not be re-read in full through the fetch tool (the govinfo page was cut off at its table of contents)."
  ]
 }

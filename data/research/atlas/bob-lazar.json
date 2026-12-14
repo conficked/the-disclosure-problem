@@ -61,6 +61,14 @@
   {
    "title": "CIA, The Central Intelligence Agency and Overhead Reconnaissance: The U-2 and OXCART Programs",
    "url": "https://www.cia.gov/readingroom/docs/2002-07-16.pdf"
+  },
+  {
+   "title": "Laingsburg (MI) Police Department records on the July 19, 2017 United Nuclear search (The Black Vault FOIA case file)",
+   "url": "https://www.theblackvault.com/casefiles/documents-on-2017-bob-lazar-united-nuclear-raid-laingsburg-police-department/"
+  },
+  {
+   "title": "Nevada Department of Parole and Probation pre-sentence report, State v. Lazar, July 27, 1990",
+   "url": "https://www.papooselake.org/documents/1990-07-27-pandering-pre-sentence-report"
   }
  ],
  "claims": [
@@ -1009,6 +1017,9 @@
   "The W-2 form image was not fetched.",
   "The official CPSC July 20, 2007 press release was listed in the source index (ok=False) and was not fetched; the DOJ case summary citing it was used.",
   "EG&G employment and a 'Naval Intelligence' badge claim were not documented from a primary file in this pass beyond the contested W-2.",
-  "AARO Vol. I does not mention Lazar or S-4 by name."
+  "AARO Vol. I does not mention Lazar or S-4 by name.",
+  "MIT and Caltech contradicted ratings rest on Stanton Friedman's first-hand school checks and journalism; no registrar letter was read. The 1990 pre-sentence report adds only that Lazar supplied no degree documentation.",
+  "Element 115 contradicted ratings: moscovium isotopes made to date are short-lived; that does not test a hypothetical stable isotope, so the rating rests on no observed stable 115.",
+  "Judgment of conviction PDFs (case 90C094922) are image scans with no text layer; the docket summary was read and supports the plea and probation ratings."
  ]
 }

@@ -9,6 +9,14 @@
   {
    "title": "50 U.S.C. 3373, Establishment of All-domain Anomaly Resolution Office (Cornell LII mirror of the U.S. Code)",
    "url": "https://www.law.cornell.edu/uscode/text/50/3373"
+  },
+  {
+   "title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "Deputy Secretary of Defense memorandum, Establishment of the Airborne Object Identification and Management Synchronization Group, Nov 23, 2021 (DoD FOIA reading room release 22-F-0249)",
+   "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/22-F-0249_PA_EST_AOI_Mgmt_Sync_Group_05-16-23.pdf"
   }
  ],
  "claims": [
@@ -23,8 +31,8 @@
    "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
    "claim_type": "sensor_data",
-   "verification_status": "unverified",
-   "verification_notes": "Carson's assertion that the phenomena are real is a framing statement and is not tested by any independent record in this pass. The hearing transcript itself records that most cases were unresolved but does not establish what the objects are.",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI's June 2021 assessment, the official record at the time of the hearing, found most reported UAP probably represent physical objects and could explain only one of 144 reports ('The others remain unexplained'). That supports both halves of the statement as of May 2022. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -72,7 +80,7 @@
    "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
    "claim_type": "program_name",
    "verification_status": "unverified",
-   "verification_notes": "The enacted provision (Pub. L. 117-81, sec. 1683) did direct creation of a UAP office, but the codified text fetched does not name AOIMSG. Secondary reporting says DoD announced the AOIMSG name in November 2021, before enactment, so the name was not Congress's.",
+   "verification_notes": "The enacted provision (Pub. L. 117-81, sec. 1683) did direct creation of a UAP office, but the codified text fetched does not name AOIMSG. Secondary reporting says DoD announced the AOIMSG name in November 2021, before enactment, so the name was not Congress's. UPDATE (2026-12-10): The AOIMSG establishing memo (Nov 23, 2021) predates enactment of PL 117-81 (Dec 27, 2021), confirming DoD chose the name.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -87,8 +95,8 @@
    "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "primary_source_title": "HHRG-117-IG05 Transcript 20220517 (House Intelligence C3 Subcommittee, May 17, 2022)",
    "claim_type": "second_hand",
-   "verification_status": "unfalsifiable",
-   "verification_notes": "The claim is a general statement about pilot behavior with no named cases, counts, or dates, so public records cannot test it as written. No specific incident is cited to check against.",
+   "verification_status": "corroborated",
+   "verification_notes": "ODNI's June 2021 assessment records aviators' accounts of disparagement for observing or reporting UAP and says reputational risk may keep many observers silent, which supports the statement as a description of the reporting climate. (status changed from unfalsifiable, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
@@ -199,6 +207,7 @@
   "Pub. L. 117-81 sec. 1683 was not read on congress.gov or govinfo.gov; the 50 U.S.C. 3373 text came from a third-party mirror (Cornell LII) via WebFetch extraction.",
   "No other Carson written statements, op-eds, or press releases were found or fetched in this pass.",
   "Quotes from the congress.gov transcript were taken from a pdftotext extraction of the fetched PDF; line-break hyphenation was not present in the quoted lines.",
-  "Carson's questioning of witnesses (e.g., on public release of encounter details) was not used as a claim because it is a question, not an assertion."
+  "Carson's questioning of witnesses (e.g., on public release of encounter details) was not used as a claim because it is a question, not an assertion.",
+  "2026-12-10: all five quotes re-checked against the repo copy of the May 17, 2022 transcript and match."
  ]
 }

@@ -25,6 +25,18 @@
   {
    "title": "Space.com, 'Pentagon UFO office finds no evidence of alien technology in new report' (Mar 8, 2024; quotes AARO Historical Record Report Vol. I)",
    "url": "https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology"
+  },
+  {
+   "title": "DOW-UAP-D186: DIA Information Memorandum on AATIP/AAWSAP, December 2010",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf"
+  },
+  {
+   "title": "DOW-UAP-D172: BAASS Ten Month Report, July 2009",
+   "url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
+  },
+  {
+   "title": "New York Times story reprinted by Boston.com, Dec. 16, 2017",
+   "url": "https://www.boston.com/news/national-news/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out"
   }
  ],
  "claims": [
@@ -221,6 +233,9 @@
   "The July 23, 2020 NYT article on the UAP Task Force, which the search identified as co-bylined by Blumenthal and Kean, was not fetched. No claims from it are included.",
   "The Blumenthal-specific 2020 Navy video reporting was not found in fetched text, so it is not included. The Navy video release (DoD statement, Apr 27, 2020) was not fetched in this pass.",
   "No first-person Blumenthal statement, op-ed, or congressional testimony was found in this pass. All his claims are from co-bylined articles.",
-  "nytimes.com could not be fetched; the 2017 and 2019 articles were read from syndicated copies. Rows that only relayed David Grusch's or officials' statements were left out; those belong to the original speakers."
+  "nytimes.com could not be fetched; the 2017 and 2019 articles were read from syndicated copies. Rows that only relayed David Grusch's or officials' statements were left out; those belong to the original speakers.",
+  "war.gov direct fetch of DOW-UAP-D172 and D186 failed or was blocked on 2026-12-10; the project's local copies of the released PDF text were read.",
+  "The NYT original was not read; the Boston.com reprint (byline Cooper, Blumenthal, Kean) confirms the quoted fragments. The ADN reprint was blocked by robots rules.",
+  "No primary record found for the sighting-documents claim; D172 (538 pages) was not read in full."
  ]
 }

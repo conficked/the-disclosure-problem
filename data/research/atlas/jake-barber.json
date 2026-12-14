@@ -136,6 +136,17 @@
    "source_date": "2025-01-18",
    "excerpt": "If this is 20 feet long, then the ridges are 10 inches apart. (23 ridges is the length of the egg)",
    "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). Mick West's own posts on the egg footage: suggests it could be an actual egg on fishing line (post 333707), shows ridge spacing implies 10 in ridges if 20 ft long (333712), and after stabilizing notes the sling releases after landing, so not tape (333724). No firm identification; scale unresolved. Notes: Thread is 16 pages; page 3 and 13 (fetched) show posters raising provenance (no HUD, filmed off a monitor, no chain of custody) and scale doubts; no consensus. West did not publish a full analysis that r2 found."
+  },
+  {
+   "claim_id": "jake-barber-2025-program-confirmed-nhi",
+   "relationship": "contextual",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "AARO has found no evidence that U.S. companies ever possessed off-world technology.",
+   "notes": "HRR p.8. Barber says he worked for a contractor. The HRR covers 1945 to 31 October 2023; the date of Barber's event is not public, so whether it falls inside that window is unknown.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -146,6 +157,7 @@
   "Barber's claim that AARO has seen his videos, data and report appeared only in secondary sources, so it is not used.",
   "AARO's response to the Barber claims: the only sources found for a Pentagon or AARO statement (Feb 2025, 'AARO is aware of Barber's claims and is investigating them') were on Liberation Times and similar sites, which are not used. No primary AARO or DoD statement was fetched; aaro.mil and war.gov returned HTTP 403.",
   "Name variant: at least one secondary source spells the name 'Jacob' Barber. The Burlison release uses 'Jake'.",
-  "The egg-shaped footage's provenance and the metallic object's identity were not examined. Metabunk discussion was not used because it is a forum."
+  "The egg-shaped footage's provenance and the metallic object's identity were not examined. Metabunk discussion was not used because it is a forum.",
+  "Date of the recovery Barber describes is not public, so it is unknown whether AARO's HRR Vol. I (findings to 31 October 2023) covers it."
  ]
 }

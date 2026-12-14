@@ -48,7 +48,7 @@
    "primary_source_title": "Guardian: sceptics push back on The Age of Disclosure",
    "claim_type": "second_hand",
    "verification_status": "unverified",
-   "verification_notes": "RECORD: he said this on Fox News and did not disavow the film. It corroborates that his on-screen nuclear-facility claim was relayed second-hand, which is how it is recorded in the film file. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. It is his own account of where his information came from, with no independent record on file.",
+   "verification_notes": "RECORD: he said this on Fox News and did not disavow the film. It corroborates that his on-screen nuclear-facility claim was relayed second-hand, which is how it is recorded in the film file. VERDICT RULE (2026-11-26): a verdict rates whether a claim is true, and needs a source other than the person making it. Was corroborated on the strength of the interview alone. It is his own account of where his information came from, with no independent record on file. UPDATE (2026-12-10): Quote re-checked against the repo copy of the Guardian article.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -64,7 +64,7 @@
    "primary_source_title": "Fox News: Rubio says national security is more important than UFO stigma",
    "claim_type": "first_hand_witness",
    "verification_status": "corroborated",
-   "verification_notes": "The ODNI preliminary assessment, released three weeks later, reports 144 UAP reports from U.S. government sources, most describing objects that interrupted military training. It confirms the reporting, not what the objects were.",
+   "verification_notes": "The ODNI preliminary assessment, released three weeks later, reports 144 UAP reports from U.S. government sources, most describing objects that interrupted military training. It confirms the reporting, not what the objects were. UPDATE (2026-12-10): The Fox News article gives the full sentence as continuing 'with superior capabilities'; that part is not tested by ODNI and the corroborated status covers only the reporting of encounters.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -187,6 +187,8 @@
   "The NewsNation transcript was not available. Only the amp page was fetched and it is undated, so the June 2023 date rests on the Miami Herald/Yahoo article.",
   "The Axios 60 Minutes interview (May 2021) returned HTTP 403, so it was not used. The Newsweek quotes were undated and were not used.",
   "No independent source was found confirming or contradicting Rubio's statements about the clearance histories of people who approached Congress.",
-  "No claims were added from the Dec 2025 Washington Times or later remarks by Rubio as Secretary of State, since they are outside the period covered by the requested claims."
+  "No claims were added from the Dec 2025 Washington Times or later remarks by Rubio as Secretary of State, since they are outside the period covered by the requested claims.",
+  "2026-12-10: Fox News (June 5, 2021) attributes the 'installations' and 'technological advancement' quotes to Rubio's Fox News Radio (Fox Across America) interview, which the article links to a June 1, 2021 episode. The claim_date (article date) was left unchanged because the episode date is not stated in the text.",
+  "2026-12-10: the ODNI Preliminary Assessment was read at archive.dni.gov (odni.gov redirects there); the excerpts on file match."
  ]
 }

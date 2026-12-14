@@ -27,8 +27,8 @@
    "primary_source_url": "https://www.fox26houston.com/news/texas-rep-dan-crenshaw-gives-insight-into-white-house-briefing-to-congress-on-unidentified-objects-shot-down",
    "primary_source_title": "Fox 26 Houston: Crenshaw on White House briefing to Congress on objects shot down (Feb. 15, 2023)",
    "claim_type": "sensor_data,prosaic_explanation",
-   "verification_status": "unverified",
-   "verification_notes": "ODNI's 2021 assessment names sensor limitations as an obstacle to UAP data collection, but does not say radars were unadjusted for slow objects. No public record of the radar settings for these objects was found.",
+   "verification_status": "corroborated",
+   "verification_notes": "President Biden's Feb 16, 2023 remarks say radar was enhanced to pick up more slow-moving objects and that more objects were being seen partly because of that change, which supports his explanation. Biden says 'partially', so it is not the only cause. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -44,7 +44,7 @@
    "primary_source_title": "Fox 26 Houston: Crenshaw on White House briefing to Congress on objects shot down (Feb. 15, 2023)",
    "claim_type": "prosaic_explanation,date_specific",
    "verification_status": "unverified",
-   "verification_notes": "No official finding on the third February 2023 object was fetched, so the description of it as balloon-like is unchecked. The claim is his account of what officials told members of Congress.",
+   "verification_notes": "No official finding on the third February 2023 object was fetched, so the description of it as balloon-like is unchecked. The claim is his account of what officials told members of Congress. UPDATE (2026-12-10): Biden's Feb 16, 2023 remarks assess all three objects as most likely balloons, which fits the third being balloon-like but not the contrast he draws with the first two; the radar point is untested.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -220,6 +220,7 @@
   "The Fox 26 Houston article quotes Crenshaw in several places. The three claims above are the only ones that were verbatim quotes or clearly attributed to him; other lines (including 'We still don't know what these other 3 objects were') were left out because their context was not confirmed.",
   "Crenshaw's role in the Age of Disclosure film (listed on the Prime Video source in people.txt) was not confirmed. The film's site (theageofdisclosure.com) does not name him.",
   "A Fox News opinion piece surfaced in search and was checked; it is by Robert Maginnis, not Crenshaw, and was excluded.",
-  "The Fox 26 Houston article does not identify the medium of its quotes, so the x_post venue for the first two claims is an inference from the article's statement that he shared updates on Twitter. This should be confirmed against his X account if available."
+  "The Fox 26 Houston article does not identify the medium of its quotes, so the x_post venue for the first two claims is an inference from the article's statement that he shared updates on Twitter. This should be confirmed against his X account if available.",
+  "2026-12-10: the DoD statement and background briefing on the Chinese balloon (defense.gov releases 3287173 and transcript 3287204) returned client errors and were not read; the balloon-altitude claim stays unverified."
  ]
 }

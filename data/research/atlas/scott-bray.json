@@ -35,8 +35,8 @@
    "primary_source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "primary_source_title": "Hearing transcript, May 17 2022",
    "claim_type": "sensor_data",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: an official statement of the database size at that date; consistent with ODNI's 2021 preliminary assessment (144 reports) and later AARO counts (FY2023 291 new reports, FY2024 757, FY2025 319 new).",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2022 annual report gives 144 reports at June 2021 and 510 at 30 Aug 2022 (247 new plus 119 found later). The 'approximately 400' figure for May 2022 falls between those dates, but no public count for May 2022 was found, so the figure itself is untested. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -101,5 +101,7 @@
    "notes": "Counter-research 2026-12-14 (supporting_source_missing, medium). Mick West's April 2021 Metabunk analysis concluded the triangle shape is a camera artifact (bokeh through a triangular aperture), matching Bray's explanation of the shape. West suspected stars and a plane as light sources, not UAS, so it supports the shape artifact only. Notes: Independent of the Navy. Enough to back the optics part; the UAS identification still rests on Bray."
   }
  ],
- "gaps": []
+ "gaps": [
+  "2026-12-10: all three quotes re-checked against the repo copy of the May 17, 2022 transcript and match. No ODNI or DoD count of UAP reports as of May 2022 was found."
+ ]
 }

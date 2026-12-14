@@ -22,6 +22,14 @@
     {
       "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
       "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    },
+    {
+      "title": "Department of the Navy FOIA response DON-NAVY-2022-010360, September 7, 2022",
+      "url": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2022/09/DON-NAVY-2022-010360.pdf"
+    },
+    {
+      "title": "ODNI FOIA DF-2025-00021 (current location after odni.gov redirect)",
+      "url": "https://archive.dni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf"
     }
   ],
   "claims": [
@@ -334,6 +342,7 @@
     "Whistleblower report (hearing doc HHRG-118-GO06-20241113-SD003 per secondary sources) not fetched/parsed.",
     "Black Vault Navy Sept 2022 FOIA letter not fetched directly.",
     "Later FOIA trail (OSW/JS Jan 2026 \"subject matter does not exist\" reply; NSA Glomar) seen only in secondary summary; not cited.",
-    "Q&A not mined."
+    "Q&A not mined.",
+    "The odni.gov URL for FOIA DF-2025-00021 now redirects to archive.dni.gov; the archive.dni.gov copy was read (approved for release Nov 6, 2024). The document repeats DoD's denial and is sourced to open press."
   ]
 }

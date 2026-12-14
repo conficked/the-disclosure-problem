@@ -28,7 +28,7 @@
    "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
    "claim_type": "program_name",
    "verification_status": "corroborated",
-   "verification_notes": "Procedural: report entered into the hearing record. Content status: see michael-shellenberger.json. UPDATE (2026-12-04): The official printed hearing record (CHRG-118hhrg57440) lists the Immaculate Constellation report among items submitted by Rep. Mace. This confirms only that it was entered into the record, not what it says.",
+   "verification_notes": "Procedural: report entered into the hearing record. Content status: see michael-shellenberger.json. UPDATE (2026-12-04): The official printed hearing record (CHRG-118hhrg57440) lists the Immaculate Constellation report among items submitted by Rep. Mace. This confirms only that it was entered into the record, not what it says. Re-checked 2026-12-10: index entry and Mace's 'without objection, entered into the record' both in the govinfo text; witnesses were sworn.",
    "related_record_ids": "",
    "person_id": "nancy-mace",
    "ingested_at": "2026-11-22T18:43:00Z"
@@ -48,7 +48,7 @@
   }
  ],
  "gaps": [
-  "Member statements (Mace, Burchett, Luna, Burlison, Moskowitz, Garcia) not mined; nancy-mace not in people.csv (unseeded person_id).",
+  "Member statements (Mace, Burchett, Luna, Burlison, Moskowitz, Garcia) not mined. nancy-mace is now seeded in people.csv (checked 2026-12-10).",
   "Questions for the Record to Elizondo (Burlison) listed in transcript front matter; not parsed."
  ],
  "hearing_metadata": {

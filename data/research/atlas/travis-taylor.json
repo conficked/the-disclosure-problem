@@ -52,7 +52,7 @@
    "primary_source_title": "8 News Now (George Knapp): UFO scientist speaks publicly for the first time on decades of work",
    "claim_type": "program_name",
    "verification_status": "corroborated",
-   "verification_notes": "ODNI's June 2021 preliminary assessment was prepared for the congressional intelligence and armed services committees, so a report to Congress on UAP evidence was written. Whether writing it was the task force's primary job is not established by this source.",
+   "verification_notes": "ODNI's June 2021 preliminary assessment was prepared for the congressional intelligence and armed services committees, so a report to Congress on UAP evidence was written. Whether writing it was the task force's primary job is not established by this source. 2026-12-10: ODNI's report also states the UAPTF and the ODNI National Intelligence Manager for Aviation drafted it.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -154,6 +154,17 @@
    "source_date": "2021-06-25",
    "excerpt": "the majority of which are a result of this new tailored process",
    "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). ODNI 2021: the 144 reports were the available USG reports, mostly from the new 2019-onward reporting process, with limited data; not described as a whittled-down best-case set. Notes: Undercuts the best-cases framing; status unverified is fine."
+  },
+  {
+   "claim_id": "travis-taylor-2022-asked-to-be-chief-scientist",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Pentagon spokesperson Susan Gough written reply, relayed by The Black Vault (June 29 2022), answer A2",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-releases-details-about-dr-travis-taylors-uap-task-force-involvement/",
+   "source_date": "2022-06-29",
+   "excerpt": "Dr. Taylor worked with the UAPTF as a contributing scientist and engineer",
+   "notes": "Official description of his formal role; the chief-scientist title was informal (answer A1).",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -164,6 +175,7 @@
   "Quotes from 8 News Now were taken from a WebFetch summary rather than a raw page copy; verbatim wording should be re-checked against the raw article before publication.",
   "ODNI 2021 PDF was fetched after a redirect to archive.dni.gov. Its text was extracted from the saved binary with pdftotext, so excerpts reflect that extraction (line breaks removed).",
   "AARO Historical Record Report Vol. 1 was fetched from a govinfo copy; aaro.mil and media.defense.gov returned HTTP 403 and were not used.",
-  "Wikipedia (Travis S. Taylor) was used only to find leads and was not cited as evidence."
+  "Wikipedia (Travis S. Taylor) was used only to find leads and was not cited as evidence.",
+  "2026-12-10: The Pentagon's 'contributing scientist and engineer' line was read on the fetched Black Vault page (Gough written reply, answer A2) and is now used; the earlier gap about it appearing only in a search snippet is resolved."
  ]
 }

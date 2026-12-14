@@ -66,6 +66,30 @@
   {
    "title": "Washington Examiner 2023-07-26 (Burchett, 'war pimps')",
    "url": "https://www.washingtonexaminer.com/news/2581430/tim-burchett-calls-the-pentagon-a-bunch-of-war-pimps-amid-house-ufo-hearing/"
+  },
+  {
+   "title": "ODNI Preliminary Assessment: UAP (2021)",
+   "url": "https://www.intelligence.gov/assets/documents/702 Documents/declassified/Prelimary-Assessment-UAP-20210625.pdf"
+  },
+  {
+   "title": "CIA, Haines 1997, CIA's Role in the Study of UFOs",
+   "url": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf"
+  },
+  {
+   "title": "National Archives, Project BLUE BOOK",
+   "url": "https://www.archives.gov/research/military/air-force/ufos"
+  },
+  {
+   "title": "Congressional Record, SA 797 (UAPDA 2023)",
+   "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf"
+  },
+  {
+   "title": "SASC AARO hearing transcript, Nov 19 2024",
+   "url": "https://www.armed-services.senate.gov/download/11-19-24_-sub---transcript?download=1"
+  },
+  {
+   "title": "OSD FOIA 21-F-0938 Elizondo public affairs emails",
+   "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Public_Affairs/21-F-0938-PA-Elizondo-Emails.pdf"
   }
  ],
  "claims": [
@@ -161,7 +185,7 @@
    "primary_source_title": "The New York Times (2025-11-20)",
    "claim_type": "sensor_data,location",
    "verification_status": "unverified",
-   "verification_notes": "Real incursions over US military and nuclear sites are documented in general terms (ODNI/AARO reports note UAP near sensitive sites). But Rubio gives no specific incident, and identity is unknown by his own framing. Unknown does not mean non-human. Drones, balloons or other parties remain possible; no specific attribution is in the record.",
+   "verification_notes": "Real incursions over US military and nuclear sites are documented in general terms (ODNI/AARO reports note UAP near sensitive sites). But Rubio gives no specific incident, and identity is unknown by his own framing. Unknown does not mean non-human. Drones, balloons or other parties remain possible; no specific attribution is in the record. Re-tested 2026-12-10: in the State Dept transcript of his Dec 2, 2025 Hannity interview Rubio says he was relaying what others told him and has no independent way to verify it. AARO's FY2024 report categorized all 18 nuclear-site reports in its period as drones.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -177,7 +201,7 @@
    "primary_source_title": "NYT (2025-11-20)",
    "claim_type": "classified_program_misID",
    "verification_status": "unverified",
-   "verification_notes": "NYT notes ODNI's 2021 report said it lacked data explaining sightings as US classified programs, adversary tech or ET. But AARO 2024 found that some sightings were misidentified US experimental and stealth systems, and that witnesses misassociated real classified programs. Historically, CIA attributed many 1950s-60s reports to U-2 flights. A US-program explanation is documented for some cases, not shown for the film's cases.",
+   "verification_notes": "NYT notes ODNI's 2021 report said it lacked data explaining sightings as US classified programs, adversary tech or ET. But AARO 2024 found that some sightings were misidentified US experimental and stealth systems, and that witnesses misassociated real classified programs. Historically, CIA attributed many 1950s-60s reports to U-2 flights. A US-program explanation is documented for some cases, not shown for the film's cases. Re-tested 2026-12-10 against the primary ODNI 2021 assessment (could not confirm that U.S. programs accounted for any of 144 reports) and CIA's 1997 history (U-2 flights accounted for over half of late-1950s/1960s reports). Mixed record; status holds.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -305,7 +329,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "government_coverup,retaliation",
    "verification_status": "contradicted",
-   "verification_notes": "Speaker: labeled Jay in the Google Docs transcript. The Pentagon's 2019 statements did not say Elizondo did not work there. They said he had no (later: no assigned) responsibilities for AATIP while he worked in OUSD(I). Whether that narrower statement was accurate is a separate, disputed question.",
+   "verification_notes": "Speaker: labeled Jay in the Google Docs transcript. The Pentagon's 2019 statements did not say Elizondo did not work there. They said he had no (later: no assigned) responsibilities for AATIP while he worked in OUSD(I). Whether that narrower statement was accurate is a separate, disputed question. Re-tested 2026-12-10: DoD's own FOIA release of public-affairs emails shows the Pentagon wording addressed his AATIP duties, not his employment.",
    "related_record_ids": "",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -321,7 +345,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "sensor_data,location,date_specific",
    "verification_status": "contradicted",
-   "verification_notes": "Speaker: labeled Jay in the Google Docs transcript. This is the 2013 Aguadilla, Puerto Rico CBP thermal video. AARO's case resolution reconstructs the sensor geometry and finds the objects drifted at wind speed over land and never entered the water; the apparent speed is motion parallax.",
+   "verification_notes": "Speaker: labeled Jay in the Google Docs transcript. This is the 2013 Aguadilla, Puerto Rico CBP thermal video. AARO's case resolution reconstructs the sensor geometry and finds the objects drifted at wind speed over land and never entered the water; the apparent speed is motion parallax. Re-tested 2026-12-10: AARO's SASC slides and Kosloski's testimony (object floating at about 7 knots over the airport) meet the same claim; status holds.",
    "related_record_ids": "DVIDS 944204,DVIDS 955936",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -497,7 +521,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "sensor_data",
    "verification_status": "contradicted",
-   "verification_notes": "Speaker: a Metabunk thread places this line with Davis at about 1:19:55; Elizondo's book gives the same 1.1 TW figure. The comparison is wrong by EIA's figures: 2025 U.S. utility-scale generation of about 4.43 trillion kWh averages about 506 GW, so 1,100 GW is about 2.2 times U.S. average generation, not 100 times. The 1.1 TW estimate itself comes from a 2019 paper on the Nimitz object and is not checked here.",
+   "verification_notes": "Speaker: a Metabunk thread places this line with Davis at about 1:19:55; Elizondo's book gives the same 1.1 TW figure. The comparison is wrong by EIA's figures: 2025 U.S. utility-scale generation of about 4.43 trillion kWh averages about 506 GW, so 1,100 GW is about 2.2 times U.S. average generation, not 100 times. The 1.1 TW estimate itself comes from a 2019 paper on the Nimitz object and is not checked here. EIA figure re-read 2026-12-10.",
    "related_record_ids": "",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -513,7 +537,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "program_name,location",
    "verification_status": "unverified",
-   "verification_notes": "Speaker: self-identifies as former chief of Air Force Intelligence and DIA director. Clapper's Air Force career (1963-1995) overlaps Project Blue Book, which ended in 1969, but he gives no program name or dates. AARO describes a roughly 40-year gap in UAP investigation programs after Blue Book. The Air Force could not confirm or deny the claim to reporters.",
+   "verification_notes": "Speaker: self-identifies as former chief of Air Force Intelligence and DIA director. Clapper's Air Force career (1963-1995) overlaps Project Blue Book, which ended in 1969, but he gives no program name or dates. AARO describes a roughly 40-year gap in UAP investigation programs after Blue Book. The Air Force could not confirm or deny the claim to reporters. Re-tested 2026-12-10: National Archives confirms Project Blue Book ran until Dec 1969, so an Air Force program existed during part of his service; nothing official ties it to Area 51, and CIA's history attributes many such sightings to U.S. reconnaissance flights. Partial support only; status holds.",
    "related_record_ids": "",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -545,7 +569,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "government_coverup",
    "verification_status": "contradicted",
-   "verification_notes": "Speaker: same speech turn as the self-introduction that follows. The FAA still operates primary (non-cooperative) radar alongside transponder-based secondary radar, and its 2024 modernization proposal calls non-cooperative radar the only means to detect aircraft with transponders off. A narrower point, that primary-only returns are often filtered from controllers' displays, may have merit, but the claim as stated is wrong.",
+   "verification_notes": "Speaker: same speech turn as the self-introduction that follows. The FAA still operates primary (non-cooperative) radar alongside transponder-based secondary radar, and its 2024 modernization proposal calls non-cooperative radar the only means to detect aircraft with transponders off. A narrower point, that primary-only returns are often filtered from controllers' displays, may have merit, but the claim as stated is wrong. FAA pages re-read 2026-12-10: the FAA lists 230 non-cooperative radars in service (Aug 2024).",
    "related_record_ids": "",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -705,7 +729,7 @@
    "primary_source_title": "The Age of Disclosure (2025), transcript at Scraps from the Loft (film on Prime Video)",
    "claim_type": "government_coverup",
    "verification_status": "unverified",
-   "verification_notes": "Speaker: unlabeled in both transcripts. The CIA-sponsored Robertson Panel (1953) did recommend using mass media to debunk UFO reports, but no evidence is given that the CIA funded films.",
+   "verification_notes": "Speaker: unlabeled in both transcripts. The CIA-sponsored Robertson Panel (1953) did recommend using mass media to debunk UFO reports, but no evidence is given that the CIA funded films. Re-tested 2026-12-10: CIA's 1997 history says the panel suggested using mass media 'and even the Disney corporation'; still no record of CIA funding films.",
    "related_record_ids": "CIA-UAP-002",
    "ingested_at": "2026-11-24T15:02:07Z"
   },
@@ -828,12 +852,12 @@
   {
    "claim_id": "dan-farah-2025-reverse-engineering",
    "relationship": "official_finding",
-   "source_kind": "dod_statement",
+   "source_kind": "news",
    "source_title": "DefenseScoop: Kosloski on AARO FY2024 report",
    "source_url": "https://defensescoop.com/2024/11/14/aaro-ufo-uap-annual-report-2024/",
    "source_date": "2024-11-14",
    "excerpt": null,
-   "notes": "AARO director: no evidence of ET technology."
+   "notes": "AARO director: no evidence of ET technology. source_kind corrected from dod_statement to news (DefenseScoop article), 2026-12-10."
   },
   {
    "claim_id": "jay-stratton-2025-seen-nhi-craft-beings",
@@ -864,16 +888,6 @@
    "source_date": "2025-12",
    "excerpt": "We had repeated instances of something operating in the airspace over restricted nuclear facilities. It’s not ours. And presidents operate on a need-to-know basis.",
    "notes": "Hannity quotes the film; Rubio replies 'So a couple points on it. First of all, I’m not disavowing' and continues. Read the full transcript for his qualification."
-  },
-  {
-   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
-   "relationship": "official_finding",
-   "source_kind": "odni_report",
-   "source_title": "ODNI/AARO FY2024 Consolidated Annual Report on UAP",
-   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
-   "source_date": "2024-11",
-   "excerpt": null,
-   "notes": "Context on reports near sensitive sites; excerpt not captured locally."
   },
   {
    "claim_id": "dan-farah-2025-no-us-program-explanation",
@@ -1124,26 +1138,6 @@
    "source_date": "2025-11",
    "excerpt": "",
    "notes": "Reports the Air Force could not confirm or deny the claim."
-  },
-  {
-   "claim_id": "brett-feddersen-2025-faa-stopped-radar",
-   "relationship": "contradicts",
-   "source_kind": "dod_statement",
-   "source_title": "FAA: Radar Surveillance Terminology",
-   "source_url": "https://www.faa.gov/air_traffic/technology/radardivestiture/terminology",
-   "source_date": "",
-   "excerpt": "",
-   "notes": "FAA definitions of primary (non-cooperative) radar, which tracks aircraft without onboard avionics, and secondary radar. source_kind is the nearest allowed value for an FAA page."
-  },
-  {
-   "claim_id": "brett-feddersen-2025-faa-stopped-radar",
-   "relationship": "contradicts",
-   "source_kind": "dod_statement",
-   "source_title": "FAA: Radar Modernization Proposal",
-   "source_url": "https://www.faa.gov/newsroom/radar-modernization-proposal",
-   "source_date": "2024",
-   "excerpt": "",
-   "notes": "Describes the FAA's current non-cooperative radars and plans to replace them, so the FAA has not stopped using radar."
   },
   {
    "claim_id": "dan-farah-2025-roswell-four-bodies",
@@ -1787,16 +1781,6 @@
    "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Syndicated report of the WSJ findings: Air Force colonel distributed fake saucer photos near Area 51 on orders to divert attention from the F-117; Kirkpatrick quoted that myths trace back to efforts to conceal real capabilities. Notes: Open-access alternative to the WSJ link. Does not test whether Clapper's described tracking program existed."
   },
   {
-   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
-   "relationship": "official_finding",
-   "source_kind": "news",
-   "source_title": "DoD/AARO FY2024 Consolidated Annual Report on UAP (DOE public domain copy)",
-   "source_url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC DOMAIN - FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508- PUBLIC DOMAIN.pdf",
-   "source_date": "2024-11",
-   "excerpt": "AARO received a total of 18 reports ... categorized all of these incidents as UAS",
-   "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). AARO FY2024 report: 18 reports at nuclear/sensitive sites in the period, all categorized as UAS (drones). Identity unknown, but the prosaic category is not shown on the claim. Notes: Report already cited for the claim but the specific p.11 nuclear-site finding is not surfaced. Does not identify operators, consistent with 'we don't know whose it is'."
-  },
-  {
    "claim_id": "tim-gallaudet-2025-underwater-tracking",
    "relationship": "contextual",
    "source_kind": "news",
@@ -1885,6 +1869,59 @@
    "source_date": "2023-09-05",
    "excerpt": "nearly all other Italian UFOlogists dismiss them as a hoax",
    "notes": "Counter-research round 2 2026-12-14 (missing_counter_source, medium). The main public Vatican-UFO thread (1933 Magenta crash, Pius XII back-channel, repeated by Grusch) traces to anonymous 1996 documents most Italian ufologists dismiss and a papal element first added in 2010. Notes: Elizondo names no evidence; this addresses the best-known Vatican claim chain, not his private knowledge. Line confirmed in film transcript (unlabeled)."
+  },
+  {
+   "claim_id": "brett-feddersen-2025-faa-stopped-radar",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "FAA: Radar Surveillance Terminology",
+   "source_url": "https://www.faa.gov/air_traffic/technology/radardivestiture/terminology",
+   "source_date": "",
+   "excerpt": "No cooperation is required from the aircraft.",
+   "notes": "FAA definitions of primary (non-cooperative) radar, which tracks aircraft without onboard avionics, and secondary radar. source_kind is the nearest allowed value for an FAA page. Excerpt (primary radar definition) added 2026-12-10."
+  },
+  {
+   "claim_id": "brett-feddersen-2025-faa-stopped-radar",
+   "relationship": "contradicts",
+   "source_kind": "dod_statement",
+   "source_title": "FAA: Radar Modernization Proposal",
+   "source_url": "https://www.faa.gov/newsroom/radar-modernization-proposal",
+   "source_date": "2024",
+   "excerpt": "The non-cooperative radars are the only means to detect those aircraft.",
+   "notes": "Describes the FAA's current non-cooperative radars and plans to replace them, so the FAA has not stopped using radar. Page dated Aug 7, 2024; lists 230 non-cooperative radars. Excerpt added 2026-12-10."
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "contextual",
+   "source_kind": "news",
+   "source_title": "State Dept transcript: Rubio with Sean Hannity, Fox News (Dec 2, 2025)",
+   "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/12/secretary-of-state-marco-rubio-with-sean-hannity-of-fox-news-hannity",
+   "source_date": "2025-12-02",
+   "excerpt": "I just don’t have any independent way to verify the things they said.",
+   "notes": "Rubio says the film used an interview from about three or four years earlier, that he was relaying what others told him, and 'I don’t know the answer.' Official transcript; source_kind kept as for the other row on this URL.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "marco-rubio-2025-nuclear-facility-incursions",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
+   "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "source_date": "2024-11-14",
+   "excerpt": "categorized all of these incidents as UAS.",
+   "notes": "The 18 reports of incidents near U.S. nuclear sites in May 2023 to June 2024 were categorized as drones by NNSA and the NRC. Covers a later period than Rubio's Senate-era interview; does not identify who operated them. p.11.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2025-atomic-sites",
+   "relationship": "contextual",
+   "source_kind": "odni_report",
+   "source_title": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+   "source_url": "https://www.intelligence.gov/assets/documents/702 Documents/declassified/Prelimary-Assessment-UAP-20210625.pdf",
+   "source_date": "2021-06-25",
+   "excerpt": "UAP sightings also tended to cluster around U.S. training and testing grounds,",
+   "notes": "ODNI: 'we assess that this may result from a collection bias as a result of focused attention'.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -1895,6 +1932,11 @@
   "No Pentagon response to the film found (NYT: no initial response).",
   "Neither transcript is official. Scraps from the Loft has no speaker labels; the Google Docs transcript labels only some turns. Speakers were matched from labels, self-introductions and news coverage, and each claim's notes say how. No timestamps except where a source gives one.",
   "Not added because the speaker could not be identified: the 32,000 mph Tic Tac speed (follows Fravor's account but no source ties the figure to him), the missile-site 'Super Walmart' object (closely matches retired Air Force security policeman Mario Woods' 1977 Ellsworth AFB account, but he is not in any cast list found), the 'contractor labels' account, the whistleblowers 'shooting themselves in the back of the head' comment, and 'I don't believe they're coming from foreign adversaries'. Checked 2026-11-24 against the TV Guide cast list, Wikipedia and news coverage.",
-  "Hearing clips in the film (Grusch, Graves, Fravor in 2023; Elizondo, Gallaudet in 2024; Nuccetelli in 2025) are already in the database from the hearing transcripts and were not duplicated."
+  "Hearing clips in the film (Grusch, Graves, Fravor in 2023; Elizondo, Gallaudet in 2024; Nuccetelli in 2025) are already in the database from the hearing transcripts and were not duplicated.",
+  "2026-12-10 round: aaro.mil (HRR Vol. I and case resolutions) returned errors to the fetch tool, so HRR excerpts already in this file were not re-read; mirrors were not used. HRR-based ratings were re-tested on their existing excerpts only.",
+  "Unsettled: the HRR excerpt already on file ('no empirical evidence that any UAP investigatory effort since 1945 ... regarding the recovery or existence of extraterrestrial beings or crafts') appears to meet jay-stratton-2025-legacy-nonhuman-bodies, dan-farah-2025-soviet-1989-recovery and dan-farah-2025-two-nonhuman-species directly; left unverified until the HRR text can be re-read.",
+  "Two rows mark the HRR as 'contradicts' on claims rated unfalsifiable (jay-stratton-2025-seen-nhi-craft-beings, eric-davis-2025-80-years-data). Left unchanged; the relationship and the rating disagree.",
+  "Rubio's full Hannity reply was read 2026-12-10 (state.gov); gap above is closed.",
+  "The Roswell evidence row citing archive.org (DTIC ADA326148) is a mirror; an official DTIC or DAF URL was not found this round."
  ]
 }

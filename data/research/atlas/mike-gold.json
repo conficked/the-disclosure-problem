@@ -15,7 +15,7 @@
   "claims": [
     {
       "claim_id": "mike-gold-2024-team-harassed",
-      "claim_date": "2023",
+      "claim_date": "2024-11-13",
       "venue": "congressional_testimony",
       "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
       "quote_text": "members of the NASA UAP independent study team, particularly those in academia, were mocked and even threatened",
@@ -24,14 +24,14 @@
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "first_hand_witness,retaliation",
       "verification_status": "corroborated",
-      "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.] UPDATE (2026-12-04): At NASA's May 31, 2023 public meeting, NASA officials said several panel members had been subjected to online abuse and that NASA security was addressing it. The remarks describe abuse rather than specific threats.",
+      "verification_notes": "NASA publicly acknowledged online harassment of panel members at the time of the May 31, 2023 public meeting (NASA Administrator/Science leadership remarks, widely reported). [NASA remarks not fetched in this pass; upgrade to corroborated once a NASA primary link is attached.] UPDATE (2026-12-04): At NASA's May 31, 2023 public meeting, NASA officials said several panel members had been subjected to online abuse and that NASA security was addressing it. The remarks describe abuse rather than specific threats. UPDATE (2026-12-10): claim_date corrected from 2023 to 2024-11-13, the date of the testimony.",
       "related_record_ids": "",
       "person_id": "mike-gold",
       "ingested_at": "2026-11-22T18:43:00Z"
     },
     {
       "claim_id": "mike-gold-2024-asrs-recommend",
-      "claim_date": "2023-09-14",
+      "claim_date": "2024-11-13",
       "venue": "congressional_testimony",
       "venue_detail": "House Oversight joint subcommittees, Nov 13, 2024, oral testimony (sworn)",
       "quote_text": "the independent study team recommended the use of NASA's aviation safety reporting system, or ASRS.",
@@ -40,7 +40,7 @@
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "first_hand_witness",
       "verification_status": "corroborated",
-      "verification_notes": "RECORD: NASA UAP IST final report discusses harnessing ASRS (which NASA administers for the FAA) for UAP reporting.",
+      "verification_notes": "RECORD: NASA UAP IST final report discusses harnessing ASRS (which NASA administers for the FAA) for UAP reporting. UPDATE (2026-12-10): claim_date corrected from 2023-09-14 to 2024-11-13, the date of the testimony.",
       "related_record_ids": "",
       "person_id": "mike-gold",
       "ingested_at": "2026-11-22T18:43:00Z"
@@ -144,6 +144,7 @@
     }
   ],
   "gaps": [
-    "Gold claims are mostly policy; NASA harassment acknowledgement link not fetched."
+    "Gold claims are mostly policy; NASA harassment acknowledgement link not fetched.",
+    "2026-12-10: all four quotes re-checked against the repo copy of the Nov 13, 2024 transcript and match. Two claim_dates were corrected to the testimony date. No NASA primary text using the word 'threatened' was found."
   ]
 }

@@ -79,8 +79,8 @@
    "primary_source_url": "https://www.gillibrand.senate.gov/?p=29738",
    "primary_source_title": "Gillibrand, Rubio lead 16 senators in bipartisan push for full funding of AARO (Feb. 16, 2023)",
    "claim_type": "legacy_program,program_name",
-   "verification_status": "corroborated",
-   "verification_notes": "Her office's own release makes this claim. The DoD memo establishing AARO, which secondary reports say cites FY2022 NDAA section 1683, returned 403 and could not be read, so the link between her amendment and the office is not independently confirmed here. UPDATE (2026-12-04): ODNI's 2022 annual report states that section 1683 of the FY2022 NDAA established the office later named AARO. The report does not name the section's sponsors.",
+   "verification_status": "unverified",
+   "verification_notes": "ODNI's 2022 annual report confirms that section 1683 of the FY2022 NDAA established the office later named AARO, but no primary record read shows that section came from a Gillibrand-Rubio amendment; the attribution rests on her office's own release. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   }
@@ -169,6 +169,8 @@
   "The DoD memo establishing AARO (media.defense.gov) returned 403 and was not retried. The congressional text of the FY2022 NDAA (including section 1683) was not reached.",
   "Gillibrand's June 23, 2023 press release was read through a text-extraction tool; its quotes are about funding and are opinion, so they were not used as claims.",
   "No Gillibrand statement on crash retrieval, non-human biologics, or specific incidents was found in the sources reached.",
-  "No Gillibrand op-ed, interview, or X post on UAP was found in this pass."
+  "No Gillibrand op-ed, interview, or X post on UAP was found in this pass.",
+  "2026-12-10: Congressional Record pages for Nov 2021 (H.R. 4350 amendments) were searched for a Gillibrand UAP office amendment; the pages read listed other Gillibrand amendments (SA 4136 to 4138) and were cut off. The sponsor link to section 1683 remains unconfirmed.",
+  "2026-12-10: April 19, 2023 quotes re-checked against the repo copy of the SASC transcript and match. No FY2023 or FY2024 AARO budget justification was found to test the funding claim."
  ]
 }

@@ -36,13 +36,13 @@
  "evidence": [
   {
    "claim_id": "hearing-2024-11-13-mace-immaculate-constellation",
-   "relationship": "supports",
+   "relationship": "contextual",
    "source_kind": "hearing_transcript",
    "source_title": "House Oversight joint subcommittee transcript, Nov 13 2024",
    "source_url": "https://docs.house.gov/meetings/GO/GO06/20241113/117722/HHRG-118-GO06-Transcript-20241113.pdf",
    "source_date": "2024-11-13",
    "excerpt": "And Representative Luna just told me, if I say, 'Immaculate Constellation,' I will be on some list.",
-   "notes": "Verbatim from the transcript that carries the claim."
+   "notes": "Verbatim from the transcript that carries the claim. Relationship changed from supports to contextual (2026-12-10): the speaker's own words in the same transcript cannot corroborate the claim."
   },
   {
    "claim_id": "hearing-2024-11-13-mace-immaculate-constellation",
@@ -55,5 +55,7 @@
    "notes": "Counter-research 2026-12-14 (missing_counter_source, high). DoD denied the program five weeks before the hearing; denial not linked. Notes: Statement by DoD spokesperson Sue Gough, Oct 8 2024. Bears on the program, not on whether Luna made the remark."
   }
  ],
- "gaps": []
+ "gaps": [
+  "2026-12-10: quote re-checked against the repo copy of the Nov 13, 2024 transcript and matches. No record of Rep. Luna's remark exists outside Mace's account."
+ ]
 }

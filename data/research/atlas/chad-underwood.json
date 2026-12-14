@@ -5,6 +5,10 @@
   {
    "title": "The Independent: Pilot who spotted the famous Tic Tac UFO breaks silence after 15 years (2019)",
    "url": "https://www.the-independent.com/news/science/ufo-tic-tac-flying-saucer-chad-underwoord-dave-fravor-a9254671.html"
+  },
+  {
+   "title": "DoD Apr 27, 2020 video release statement (local copy)",
+   "url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
   }
  ],
  "claims": [
@@ -75,7 +79,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official testimony that the 2004 Nimitz incident remains unresolved; does not address what Underwood saw.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -118,7 +122,20 @@
    "source_date": "2019-12-20",
    "excerpt": "attached to the 'little green men' crazies that are out there",
    "notes": "Counter-research 2026-12-14 (supporting_source_missing, high). Quote verified at NYMag republication; cite original NYMag Q&A rather than The Independent. Status fine."
+  },
+  {
+   "claim_id": "chad-underwood-2019-bolo-task",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "DoD statement on the release of historical Navy videos, Apr 27, 2020",
+   "source_url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "source_date": "2020-04-27",
+   "excerpt": "The Department of Defense has authorized the release of three unclassified Navy videos, one taken in November 2004 and the other two in January 2015",
+   "notes": "Confirms a Navy video from November 2004 exists; does not name who recorded it or how the crew was tasked.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
- "gaps": []
+ "gaps": [
+  "The Independent (primary_source_url for all three claims) blocked access on 2026-12-10; quotes could not be re-checked this round."
+ ]
 }

@@ -31,8 +31,8 @@
    "primary_source_url": "https://www.foxnews.com/us/aliens-have-been-earth-long-time-stanford-professor.amp",
    "primary_source_title": "Fox News: 'Aliens have been on Earth long time: Stanford Professor' (May 27, 2023)",
    "claim_type": "nhi_craft",
-   "verification_status": "unverified",
-   "verification_notes": "A factual assertion with no public evidence offered. AARO's historical review found no verifiable evidence of extraterrestrial beings or craft.",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's FY2024 consolidated report states it 'has discovered no evidence of extraterrestrial beings, activity, or technology,' and its Historical Record Report Vol. I found no verifiable information on the recovery or existence of extraterrestrial beings or craft since 1945. Nolan offered no evidence with the statement (SALT iConnections, May 2023, per Fox News). (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -130,6 +130,7 @@
   "The 2022 Progress in Aerospace Sciences paper (Nolan, Vallee, Jiang, Lemke) could not be read: ScienceDirect returned 403. Only search summaries were available, so none of its findings are cited.",
   "The 2021 Vice interview about roughly 10 to 12 metal fragments was not fetched. Only search summaries were available, so the fragment claims are not included.",
   "The Debrief article and Stanford Magazine article were fetched but contain no statement about the Council Bluffs sample. No claim about that sample is recorded.",
-  "The arXiv review (co-authored by Nolan) was fetched; its abstract contains no assertion by Nolan specific to UAP materials, so it is not cited as a claim source."
+  "The arXiv review (co-authored by Nolan) was fetched; its abstract contains no assertion by Nolan specific to UAP materials, so it is not cited as a claim source.",
+  "2026-12-10: Fox News quotes re-read on the article page (May 27 2023): 'Aliens have been on Earth for a long time and are still here.' and the reverse-engineering sentence appear as quotations of Nolan at SALT iConnections; the SALT session video itself was not checked."
  ]
 }

@@ -26,6 +26,14 @@
     {
       "title": "DoD AARO FY2024 Consolidated Annual Report on UAP",
       "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+    },
+    {
+      "title": "HPSCI UAP hearing transcript, May 17, 2022",
+      "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
+    },
+    {
+      "title": "SASC AARO hearing transcript, Nov 19, 2024 (local copy)",
+      "url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf"
     }
   ],
   "claims": [
@@ -55,8 +63,8 @@
       "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
       "primary_source_title": "Hearing transcript, Nov 13, 2024 (Serial No. 118-135)",
       "claim_type": "second_hand,date_specific",
-      "verification_status": "corroborated",
-      "verification_notes": "Paraphrase-of-a-paraphrase: Gallaudet said the email text was 'words to the effect' of this. Navy hazard reports from 2014-2015 East Coast ranges (see ryan-graves.json) document near-miss reports with unknown objects in the same era, which is context, not confirmation of this email. UPDATE (2026-12-03): ODNI's 2021 assessment records 11 documented near misses between pilots and UAP, which supports the claim that multiple near misses occurred. It does not identify the objects.",
+      "verification_status": "unverified",
+      "verification_notes": "Gallaudet's recollection of the wording ('words to the effect') of an unreleased Jan 2015 email. ODNI 2021 and Navy testimony (Bray, May 2022) confirm at least 11 UAP near misses between 2004 and 2021, and 2013-2014 Naval Safety Center hazard reports describe near-midair concerns in W-72, but no record places near midair collisions in the Jan 2015 exercise or confirms the email. (status changed from corroborated, 2026-12-10)",
       "related_record_ids": "",
       "person_id": "tim-gallaudet",
       "ingested_at": "2026-11-22T18:41:21Z"
@@ -374,8 +382,8 @@
       "source_title": "SASC Emerging Threats subcommittee hearing on AARO, Nov 19, 2024, transcript (Dr. Jon Kosloski, AARO Director)",
       "source_url": "https://www.armed-services.senate.gov/imo/media/doc/11-19-24_-_sub_-_transcript.pdf",
       "source_date": "2024-11-19",
-      "excerpt": "Through a very careful geospatial intelligence analysis, using trigonometry, we assessed with high confidence that the object is not actually close to the water but is rather closer ...",
-      "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.16.",
+      "excerpt": "Through a very careful geospatial intelligence analysis, using trigonometry, we assessed with high confidence that the object is not actually close to the water but is rather closer to 13,000 feet.",
+      "notes": "Found by Duet research; quote confirmed by Hermes and checked against an Internet Archive copy 2026-12-11. p.16. AARO Director in open testimony one week after Gallaudet's statement; same hearing: 'a trick of the eye called parallax makes it look like the object is moving much faster.'",
       "added_at": "2026-12-11T00:00:00Z"
     },
     {
@@ -452,6 +460,7 @@
   "gaps": [
     "No FOIA result found for the Jan 2015 Fleet Forces Command email; Black Vault/Navy FOIA not searched in depth.",
     "Q&A portion of Gallaudet testimony not mined for additional claims.",
-    "SOL Foundation and Age of Disclosure statements not covered (other worker / not fetched)."
+    "SOL Foundation and Age of Disclosure statements not covered (other worker / not fetched).",
+    "Navy NewsStand / navy.mil record of Gallaudet's start date as Commander, Naval Meteorology and Oceanography Command not located; navy.mil release of July 28, 2017 confirms he was relieved in that post on July 27, 2017."
   ]
 }

@@ -5,6 +5,10 @@
   {
    "title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
    "url": "https://www.cbsnews.com/news/navy-ufo-sighting-60-minutes-2021-05-16/"
+  },
+  {
+   "title": "HPSCI UAP hearing transcript, May 17, 2022",
+   "url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf"
   }
  ],
  "claims": [
@@ -20,7 +24,7 @@
    "primary_source_title": "60 Minutes: Navy pilots recall 'unsettling' 2004 UAP sighting (transcript, May 16 2021)",
    "claim_type": "first_hand_witness",
    "verification_status": "corroborated",
-   "verification_notes": "RECORD: the transcript corroborates that she said it and that this was her first public account ('Dietrich, a former F/A-18F pilot, has never before spoken publicly about what she saw that day'). Her account is consistent with Fravor's and with the Princeton radar operators' descriptions, but no sensor record of the visual object has been released.",
+   "verification_notes": "RECORD: the Deputy Director of Naval Intelligence testified in May 2022 that 'the 2004 incident from Nimitz' remains unresolved, and DoD's Apr 2020 statement says the phenomenon in the Nov 2004 video remains 'unidentified'. That supports 'It was unidentified'; the feelings described are her own. No sensor record of the visual object has been released.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -91,7 +95,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Official Navy testimony that the 2004 Nimitz incident remains unresolved.",
    "added_at": "2026-12-11T00:00:00Z"
   },
@@ -102,7 +106,7 @@
    "source_title": "House Intelligence (HPSCI) subcommittee open hearing on UAP, May 17, 2022, transcript (Scott Bray, Deputy Director of Naval Intelligence)",
    "source_url": "https://www.congress.gov/117/meeting/house/114761/documents/HHRG-117-IG05-Transcript-20220517.pdf",
    "source_date": "2022-05-17",
-   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on ...",
+   "excerpt": "the example that I would say that it is still unresolved that I think everyone understands quite well is the 2004 incident from Nimitz. We have data on that, and that simply remains unresolved.",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). Shows the government holds data on the incident by 2022; does not say whether an investigation was opened in 2004.",
    "added_at": "2026-12-11T00:00:00Z"
   },

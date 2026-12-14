@@ -49,6 +49,26 @@
   {
    "title": "AARO FY2024 Consolidated Annual Report on UAP",
    "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  },
+  {
+   "title": "DoD FOIA release 23-F-0946/0958/1317: David Grusch DOPSR requests (ESD reading room)",
+   "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/23-F-0946-0958-1317-David_Grusch_DOPSR_Request_09-15-23.pdf"
+  },
+  {
+   "title": "ICIG Semiannual Report to Congress, April to September 2022",
+   "url": "https://www.oversight.gov/sites/default/files/oig-sa-reports/April-Sept%202022%20ICIG%20SAR_UNCLASS_FINAL_10312022.pdf"
+  },
+  {
+   "title": "House Oversight hearing transcript, November 13, 2024",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
+  },
+  {
+   "title": "House Oversight hearing transcript, September 9, 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+  },
+  {
+   "title": "AARO Historical Record Report, Volume I (govinfo copy)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
   }
  ],
  "claims": [
@@ -239,8 +259,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "government_coverup,second_hand",
-   "verification_status": "unverified",
-   "verification_notes": "ANECDOTE: Grusch's rebuttal of AARO Director Sean Kirkpatrick's prior testimony that there had been 'no credible evidence thus far of extraterrestrial activity' or of 'off-world technology brought to the attention of the office' (as quoted by Rep. Foxx at the hearing). Whether those overlapping witnesses provided empirical evidence to AARO is not public. AARO's later Historical Record Report is an official finding on the broader recovery/reverse-engineering claim, not a transcript of those interviews.",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's Historical Record Report Vol. I (p.10) says it disproved the majority of its interviewees' claims, that none of the programs they named are UAP reverse-engineering programs, and (p.9) that none had firsthand knowledge. It also says some claims were still under evaluation. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -287,8 +307,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "non_human_biologics,second_hand,crash_retrieval",
-   "verification_status": "unfalsifiable",
-   "verification_notes": "ANECDOTE: explicitly second-hand from unnamed people 'currently still on the program.' He said the supporting documentation could only be discussed in a SCIF. Public evidence cannot test this. AARO later reported no empirical evidence of recovered extraterrestrial biological remains.",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's Historical Record Report Vol. I tested the narrative that the USG recovered 'extraterrestrial biological remains' and found no USG investigation 'has ever uncovered verifiable information regarding the recovery or existence of extraterrestrial beings'. The claim stays second-hand from unnamed people. (status changed from unfalsifiable, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -319,8 +339,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
    "primary_source_title": "House Oversight hearing transcript, July 26, 2023",
    "claim_type": "reverse_engineering,second_hand",
-   "verification_status": "unfalsifiable",
-   "verification_notes": "ANECDOTE: answer to whether he is aware of individuals participating in reverse-engineering programs for non-terrestrial craft. No names in public session.",
+   "verification_status": "contradicted",
+   "verification_notes": "AARO's Historical Record Report Vol. I found no empirical evidence of USG or contractor reverse-engineering of extraterrestrial technology (p.7) and that none of the programs interviewees named are UAP reverse-engineering programs (p.10). No participant is named publicly. (status changed from unfalsifiable, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -367,8 +387,8 @@
    "primary_source_url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/",
    "primary_source_title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin (The Debrief)",
    "claim_type": "government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "RECORD (journalism only): The Debrief says it was shown DOPSR 'cleared for open publication' documents. Those documents are not in this intake. DOPSR clearance, if genuine, means the Department did not find that the specific text contained classified information it would block; it is not a finding that the underlying claims are true. Grusch also testified that as a former intelligence officer he is 'required by law' to use prepublication review 'or I go to jail for revealing classified information.'",
+   "verification_status": "corroborated",
+   "verification_notes": "DoD's own FOIA release (23-F-0946/0958/1317) shows DOPSR approved his summary paper on April 4, 2023 and his interview questions on April 6, 2023 for public release. The letters state approval 'does not imply DoD endorsement or factual accuracy', so this confirms clearance only, not the content. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -504,7 +524,7 @@
    "source_url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf",
    "source_date": "2024-03-08",
    "excerpt": "AARO has no evidence for the USG reverse-engineering narrative provided by interviewees and has been able to disprove the majority of the interviewees’ claims. Some claims are still under evaluation.",
-   "notes": "Later official finding consistent with the Kirkpatrick testimony Grusch disputed, with the same residual caveat that some claims remained under evaluation."
+   "notes": "Later official finding consistent with the Kirkpatrick testimony Grusch disputed, with the same residual caveat that some claims remained under evaluation. Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.10, which also says 'None of the programs mentioned by interviewees are UAP reverse-engineering programs.'"
   },
   {
    "claim_id": "david-grusch-2023-icig-credible-and-urgent",
@@ -652,17 +672,6 @@
    "source_date": "2024-03-08",
    "excerpt": "none of the interviewees had firsthand knowledge of these programs",
    "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.9. AARO reports interviewing about 30 people as of September 17, 2023 (p.28). Does not show whether Grusch's interviewees are among them.",
-   "added_at": "2026-12-11T00:00:00Z"
-  },
-  {
-   "claim_id": "david-grusch-2023-kirkpatrick-not-accurate",
-   "relationship": "contradicts",
-   "source_kind": "aaro_report",
-   "source_title": "AARO Historical Record Report, Volume I (govinfo copy)",
-   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
-   "source_date": "2024-03-08",
-   "excerpt": "has been able to disprove the majority of the interviewees’ claims.",
-   "notes": "Found by Duet research; quote checked against the source 2026-12-11 (exact). HRR p.10, which also says 'None of the programs mentioned by interviewees are UAP reverse-engineering programs' and 'Some claims are still under evaluation.'",
    "added_at": "2026-12-11T00:00:00Z"
   },
   {
@@ -883,10 +892,17 @@
  ],
  "gaps": [
   "The ICIG 'credible and urgent' determination and the PPD-19/reprisal complaint text are not in the local set; they are cited from The Debrief.",
-  "DOPSR 'cleared for open publication' letters dated April 4 and 6, 2023 were not fetched.",
   "NewsNation interview transcript (the biologics claim's first public outing, per his hearing answer) was not fetched; the hearing quote is used as the primary.",
   "The Intercept June 9, 2023 Grusch article and Scientific American / Politico / NYT coverage of the AARO report were listed in the source index but not successfully fetched (ok=False).",
   "No official NGA/NRO personnel record or University of Pittsburgh registrar confirmation was obtained.",
-  "AARO Historical Record Report Volume II was not available in this intake."
+  "AARO Historical Record Report Volume II was not available in this intake.",
+  "DOPSR letters now read in DoD's FOIA release (2026-12-10). The release covers a one-page summary and interview questions, not his July 2023 testimony.",
+  "The ICIG determination letter on the 'credible and urgent' finding is not public. The ICIG April to September 2022 semiannual report counts one urgent-concern filing meeting the ICWPA threshold but names no one.",
+  "DoD OIG FOIA on Grusch's reprisal complaint (DODOIG-2024-000205) was reported denied in full; no official record of the reprisal investigation outcome was read.",
+  "Rep. Crane's July 24, 2025 letter to the Secretary of Defense is listed in the September 9, 2025 hearing record but was not fetched.",
+  "aaro.mil HRR PDF fetch failed (client error) on 2026-12-10; the govinfo copy was read instead.",
+  "The quote_text on dopsr-cleared-statements, icig-credible-and-urgent and us-possesses-uaps is The Debrief's wording (Kean and Blumenthal), not Grusch's own words.",
+  "The FY2024 consolidated annual report row on informed-of-crash-retrievals does not address crash retrievals and should not be read as contradicting that claim.",
+  "The Liberation Times reprisal complaint row is Grusch's own complaint text, so it is a claim, not support."
  ]
 }

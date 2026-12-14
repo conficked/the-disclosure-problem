@@ -90,6 +90,14 @@
   {
    "title": "Los Alamos Monitor, June 27 1982 (transcription)",
    "url": "https://otherhand.org/home-page/area-51-and-other-strange-places/bluefire-main/bluefire/the-bob-lazar-corner/bobs-jetcar-article/"
+  },
+  {
+   "title": "Los Alamos National Laboratory reply to Robert Lazar, 1990",
+   "url": "https://papooselake.org/media/pdfs/los-alamos-reply.pdf"
+  },
+  {
+   "title": "Peabody Awards winner page, Crossfire (KLAS-TV)",
+   "url": "https://peabodyawards.com/?p=10870"
   }
  ],
  "claims": [
@@ -120,8 +128,8 @@
    "primary_source_url": "http://www.lasvegasnow.com/news/bob-lazar-the-man-behind-element-115/80762696",
    "primary_source_title": "KLAS: Bob Lazar: The Man Behind Element 115",
    "claim_type": "credential,first_hand_witness",
-   "verification_status": "unverified",
-   "verification_notes": "Rests on Knapp/KLAS's own reporting; a phonebook image is widely circulated but no primary scan was fetched. LANL denied having records, per Knapp.",
+   "verification_status": "corroborated",
+   "verification_notes": "LANL's own 1990 reply to Lazar acknowledges that its 1982 Laboratory Alphabetical Telephone Directory listed him as a Kirk-Mayer (contractor) employee. The same letter reports no laboratory personnel record, consistent with Knapp's account of denials. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -544,16 +552,6 @@
    "notes": ""
   },
   {
-   "claim_id": "george-knapp-2014-lanl-phonebook",
-   "relationship": "supports",
-   "source_kind": "foia",
-   "source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
-   "source_url": "https://papooselake.org/documents/1990-03-14-bob-lazar-los-alamos-correspondence",
-   "source_date": "1990-04-06",
-   "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
-   "notes": "LANL itself confirms the 1982 phone-book entry Knapp described. Confirms the document, not the physicist title."
-  },
-  {
    "claim_id": "george-knapp-2014-los-alamos-newspaper",
    "relationship": "supports",
    "source_kind": "news",
@@ -589,11 +587,11 @@
    "claim_id": "george-knapp-2014-lanl-phonebook",
    "relationship": "supports",
    "source_kind": "foia",
-   "source_title": "Los Alamos National Laboratory reply to Robert Lazar, 1990 (Information Practices)",
+   "source_title": "Los Alamos National Laboratory to Robert S. Lazar, April 6 1990",
    "source_url": "https://papooselake.org/media/pdfs/los-alamos-reply.pdf",
    "source_date": "1990-04-06",
    "excerpt": "This directory also listed you as a Kirk-Mayer employee.",
-   "notes": "Found by Duet research; quote verified by OCR against the live PDF 2026-12-11. LANL's letter acknowledges page 21 from the 1982 Laboratory Alphabetical Telephone Directory listing Lazar as a Kirk-Mayer contractor employee.",
+   "notes": "LANL itself confirms the 1982 phone-book entry Knapp described. Confirms the document, not the physicist title. Found by Duet research; quote verified by OCR against the live PDF 2026-12-11. LANL's letter acknowledges page 21 from the 1982 Laboratory Alphabetical Telephone Directory listing Lazar as a Kirk-Mayer contractor employee.",
    "added_at": "2026-12-11T00:00:00Z"
   },
   {
@@ -652,6 +650,7 @@
   "Original 1989 KLAS broadcasts not transcribed. Exact wording of the claims in Skinwalkers at the Pentagon not fetched (rows paraphrased).",
   "Primary LANL phonebook image and Los Alamos Monitor 1982 scan not fetched.",
   "Knapp's 1990s Russian UFO file claims are not covered.",
-  "D172 BAASS ten-month report (investigations section, pp. 50-109) not reviewed in full: the DB holds only an 8,000-char excerpt."
+  "D172 BAASS ten-month report (investigations section, pp. 50-109) not reviewed in full: the DB holds only an 8,000-char excerpt.",
+  "george-knapp-2023-reverse-engineering-program has no exact quote, only a paraphrase; it should be checked against a primary transcript."
  ]
 }

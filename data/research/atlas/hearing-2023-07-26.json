@@ -32,7 +32,7 @@
       "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
       "claim_type": "government_coverup",
       "verification_status": "unfalsifiable",
-      "verification_notes": "Opinion by member; no specifics.",
+      "verification_notes": "Opinion by member; no specifics. Quote re-checked against the govinfo transcript 2026-12-10.",
       "related_record_ids": "",
       "person_id": "tim-burchett",
       "ingested_at": "2026-11-22T18:45:02Z"
@@ -48,7 +48,7 @@
       "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
       "claim_type": "legacy_program,program_name",
       "verification_status": "corroborated",
-      "verification_notes": "RECORD: The DIRD entered into the record is one of the AAWSAP contract reports; DIA's Dec 2010 memo (Nov 2026 DOW release D186) lists it as enclosure 2 and says DIA found the reports 'of limited value'. CLASSIFIED-PROGRAM (documented): AAWSAP was a real DIA-managed contract with BAASS, not a crash-retrieval program.",
+      "verification_notes": "RECORD: The DIRD entered into the record is one of the AAWSAP contract reports; DIA's Dec 2010 memo (Nov 2026 DOW release D186) lists it as enclosure 2 and says DIA found the reports 'of limited value'. CLASSIFIED-PROGRAM (documented): AAWSAP was a real DIA-managed contract with BAASS, not a crash-retrieval program. Re-checked 2026-12-10: govinfo transcript has Burchett entering the document 'without objection'; DIA's reading room copy confirms the DIRD (29 March 2010). war.gov D186 not re-read.",
       "related_record_ids": "DOW-UAP-D186",
       "person_id": "tim-burchett",
       "ingested_at": "2026-11-22T18:45:02Z"
@@ -64,7 +64,7 @@
       "primary_source_title": "Hearing transcript, July 26, 2023 (Serial No. 118-53)",
       "claim_type": "second_hand",
       "verification_status": "unfalsifiable",
-      "verification_notes": "Anonymous members.",
+      "verification_notes": "Anonymous members. Quote re-checked against the govinfo transcript 2026-12-10.",
       "related_record_ids": "",
       "person_id": "tim-burchett",
       "ingested_at": "2026-11-22T18:45:02Z"
@@ -97,9 +97,9 @@
       "source_kind": "foia",
       "source_title": "DIA Defense Intelligence Reference Document: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
       "source_url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/237647/",
-      "source_date": null,
-      "excerpt": null,
-      "notes": "DIA hosts this DIRD in its own reading room, so the document read into the hearing record is an agency product that exists independently of the hearing. Establishes the artifact, not the physics.",
+      "source_date": "2010-03-29",
+      "excerpt": "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
+      "notes": "DIA hosts this DIRD in its own reading room, so the document read into the hearing record is an agency product that exists independently of the hearing. Establishes the artifact, not the physics. Re-read 2026-12-10: cover marks it a Defense Intelligence Reference Document prepared by DIA, dated 29 March 2010.",
       "added_at": "2026-11-23T17:41:16Z"
     },
     {

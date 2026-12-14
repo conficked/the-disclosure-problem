@@ -37,6 +37,18 @@
   {
    "title": "Burlison press release: Commends President Trump's release of UAP files (fetched, no quote used)",
    "url": "https://burlison.house.gov/media/press-releases/burlison-commends-president-trumps-historic-release-uap-files-0"
+  },
+  {
+   "title": "Amendment to Rules Committee Print 119-8 offered by Rep. Burlison: Unidentified Anomalous Phenomena Disclosure Act of 2025 (filed Sept 8, 2025 per file timestamp)",
+   "url": "https://amendments-rules.house.gov/amendments/BURLIS_052_xml250908141949800.pdf"
+  },
+  {
+   "title": "House Rules Committee, rule for H.R. 3838 (FY2026 NDAA) and H.R. 3486, as amended, list of amendments made in order (Sept 2025)",
+   "url": "https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/final-rule_hr3838hr3486_as-amended.pdf"
+  },
+  {
+   "title": "H. Rept. 118-551, Rules Committee report on H. Res. 1287, rule for H.R. 8070 (FY2025 NDAA), list of amendments made in order",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt551/html/CRPT-118hrpt551.htm"
   }
  ],
  "claims": [
@@ -68,9 +80,25 @@
    "primary_source_title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
    "claim_type": "government_coverup",
    "verification_status": "unverified",
-   "verification_notes": "Space.com reports the core Schumer-Rounds language, including the review board, was dropped from the final FY2024 NDAA. It does not establish which chamber removed it or what happened to the 2024 version he refers to.",
+   "verification_notes": "The second half is supported: Burlison filed a UAP Disclosure Act amendment on Sept 8, 2025, and the House rule for H.R. 3838 (FY2026 NDAA) did not make it in order. The first half is not settled: the 2024 House rule for H.R. 8070 made no UAP disclosure amendment in order, and the enacted FY2025 NDAA has no review board, but no primary record shows the House removing the Senate language in conference. UPDATE (2026-12-10): previously rested on Space.com only; Rules Committee documents added.",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-ndaa-amendment-last-night",
+   "person_id": "eric-burlison",
+   "claim_date": "2025-09-09",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight Task Force hearing, Sept 9, 2025, Burlison questioning period",
+   "quote_text": "Just last night, I tried to get an amendment onto the National Defense Authorization Act that fit in the germaneness of that bill to have UAP disclosure.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
+   "primary_source_title": "House Oversight Task Force hearing transcript, Sept 9, 2025 (CHRG-119hhrg61718)",
+   "claim_type": "government_coverup",
+   "verification_status": "corroborated",
+   "verification_notes": "The House Rules Committee amendment file BURLIS_052 (timestamped Sept 8, 2025) is a Burlison amendment adding the UAP Disclosure Act of 2025 to the NDAA print, and the rule for H.R. 3838 does not make it in order. That supports the attempt. His view that it was germane, and that staff deemed it nongermane, is not tested by the documents read.",
+   "related_record_ids": "",
+   "ingested_at": "2026-12-10T00:00:00Z"
   }
  ],
  "evidence": [
@@ -115,6 +143,50 @@
    "source_date": "2024-12-19",
    "excerpt": "failed to be included in the omnibus 'managers package,' and ran aground.",
    "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). The Debrief: the 2024 UAPDA failed by not being included in the omnibus manager's package, attributed to weak bipartisan support; no House stripping described."
+  },
+  {
+   "claim_id": "eric-burlison-2025-uapda-stripped-out",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "H. Rept. 118-551, Rules Committee report on H. Res. 1287, rule for H.R. 8070 (FY2025 NDAA), list of amendments made in order",
+   "source_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt551/html/CRPT-118hrpt551.htm",
+   "source_date": "2024-06-11",
+   "excerpt": "Authorizes the President to award the Medal of Honor to Chief Warrant Officer Gregory McManus.",
+   "notes": "Burlison amendment #229 in the 2024 rule. The rule's 350 made-in-order amendments include none on UAP disclosure; Rep. Garcia's UAP Disclosure amendment (GARCRO_115) was not made in order. Shows the House kept the language out in 2024, not that it 'stripped' Senate text in conference. Report dated June 11, 2024.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-ndaa-amendment-last-night",
+   "relationship": "supports",
+   "source_kind": "hearing_transcript",
+   "source_title": "Amendment to Rules Committee Print 119-8 offered by Rep. Burlison: Unidentified Anomalous Phenomena Disclosure Act of 2025 (filed Sept 8, 2025 per file timestamp)",
+   "source_url": "https://amendments-rules.house.gov/amendments/BURLIS_052_xml250908141949800.pdf",
+   "source_date": "2025-09-08",
+   "excerpt": "OFFERED BY MR. BURLISON OF MISSOURI",
+   "notes": "The amendment inserts a subtitle titled 'Unidentified Anomalous Phenomena Disclosure Act of 2025' with a Records Review Board (sec. 1745). Date taken from the file timestamp (250908).",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-ndaa-amendment-last-night",
+   "relationship": "contextual",
+   "source_kind": "hearing_transcript",
+   "source_title": "House Rules Committee, rule for H.R. 3838 (FY2026 NDAA) and H.R. 3486, as amended, list of amendments made in order (Sept 2025)",
+   "source_url": "https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/final-rule_hr3838hr3486_as-amended.pdf",
+   "source_date": "2025-09-09",
+   "excerpt": "Inserts the text of H.R. 1488, repealing the 2002 and 1991 AUMFs.",
+   "notes": "Amendment #806, which Burlison cosponsored, is one of only two Burlison entries made in order; neither concerns UAP.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "eric-burlison-2025-ndaa-amendment-last-night",
+   "relationship": "contextual",
+   "source_kind": "testimony",
+   "source_title": "Rep. Burlison press release: House adopts Burlison amendment establishing UAP disclosure framework (July 22, 2026)",
+   "source_url": "https://burlison.house.gov/media/press-releases/house-adopts-burlison-amendment-establishing-uap-disclosure-framework",
+   "source_date": "2026-07-22",
+   "excerpt": "as an amendment to the Fiscal Year 2027 National Defense Authorization Act",
+   "notes": "Later development: the House adopted his UAP Disclosure Act amendment to the FY2027 NDAA. His own release, so context only.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -125,6 +197,8 @@
   "Missourinet (2023 'angels or manmade' remark) and the Yahoo 'Have you seen alien bodies?' piece were located in search results but not fetched; not used.",
   "The NewsNation article has no date in the fetched copy, so the two NewsNation claims have blank claim_date; the 2026 year in their claim_ids comes from a search snippet and is unconfirmed.",
   "The 2026 Burlison press releases (UAP Disclosure Act amendment, House adoption, NDA directive, PURSUE file release) were fetched; they contain proposals and commendations, not checkable factual claims, so no claims were drawn from them.",
-  "NewsNation Reality Check remarks (videos in secure briefings; 25-year declassification files) were reported only in paraphrase, so not recorded."
+  "NewsNation Reality Check remarks (videos in secure briefings; 25-year declassification files) were reported only in paraphrase, so not recorded.",
+  "2026-12-10: the Rules Committee bill page for H.R. 3838 lists amendments in pages; the UAP amendment's own row and any stated reason it was not made in order were not found. Whether it was ruled nongermane is unconfirmed.",
+  "2026-12-10: the 'blocked from a full AARO briefing' claim was not tested; no House Administration or AARO record was found."
  ]
 }

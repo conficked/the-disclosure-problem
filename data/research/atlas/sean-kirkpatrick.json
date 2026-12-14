@@ -37,6 +37,14 @@
   {
    "title": "Congressional Record, July 29, 2025 (SA 3111, Schumer/Rounds/Gillibrand): searched, no Rounds statement found",
    "url": "https://www.congress.gov/119/crec/2025/07/29/171/130/modified/CREC-2025-07-29-pt1-PgS4847-3.htm"
+  },
+  {
+   "title": "SASC hearing transcript, April 19, 2023 (repo copy)",
+   "url": "https://www.armed-services.senate.gov/imo/media/doc/23-31_04-19-2023.pdf"
+  },
+  {
+   "title": "DoD/AARO, Consolidated Annual Report on UAP, FY2024 (Nov 2024) (repo copy)",
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
   }
  ],
  "claims": [
@@ -51,8 +59,8 @@
    "primary_source_url": "https://armed-services.senate.gov/imo/media/doc/Dr.%20Kirkpatrick%20Oral%20Remarks%20-%20SASC%20ETC%20Open%20Hearing%204.19.23%20FINAL.pdf",
    "primary_source_title": "Dr. Sean Kirkpatrick, Statement for the Record, SASC ETC, April 19, 2023 (official PDF)",
    "claim_type": "nhi_craft",
-   "verification_status": "corroborated",
-   "verification_notes": "This is AARO's own assessment of its research, and no public record independent of AARO tests it. The same office later reached a similar conclusion in its 2024 Historical Record Report briefing, but that is still an AARO finding. UPDATE (2026-12-03): NASA's independent study team found no conclusive evidence of an extraterrestrial origin for UAP in the peer-reviewed literature, which supports the core of his statement. His wider point about objects that defy physics rests on AARO's own case work.",
+   "verification_status": "unverified",
+   "verification_notes": "This states what AARO's own research found; AARO and ODNI/AARO reports come from the same office and cannot corroborate it. NASA's independent study team found no conclusive evidence of an extraterrestrial origin in the peer-reviewed literature, which is a related claim about a different body of evidence and is kept as context. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-12-03T00:00:00Z"
   },
@@ -178,13 +186,13 @@
   },
   {
    "claim_id": "sean-kirkpatrick-2023-no-credible-evidence",
-   "relationship": "supports",
-   "source_kind": "nasa_statement",
+   "relationship": "contextual",
+   "source_kind": "academic",
    "source_title": "NASA UAP Independent Study Team, Final Report (2023), p. 24",
    "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
    "source_date": "2023-09-14",
    "excerpt": "To date, in the peer-reviewed scientific literature, there is no conclusive evidence suggesting an extraterrestrial origin for UAP.",
-   "notes": "NASA's study team was independent of AARO.",
+   "notes": "NASA's study team was independent of AARO. Relationship changed from supports to contextual (2026-12-10): NASA's finding covers the peer-reviewed literature, not AARO's case holdings, so it is a related claim. source_kind changed from nasa_statement to academic (2026-12-10), matching other rows citing the NASA study report.",
    "added_at": "2026-12-03T00:00:00Z"
   },
   {
@@ -303,6 +311,8 @@
   "Scientific American op-ed (Jan 2024): text read through a summarizing fetch, so quoted sentences were checked against the extraction, not the printed page. The date Jan 19, 2024 came from a search snippet, not the fetched page.",
   "The 2023 hearing's written Q&A with Sen. Rounds, Gillibrand and Ernst was not reviewed beyond the passages cited.",
   "AARO Historical Record Report Vol. 1 (2024) PDF was not read, so there is no independent check of AARO's 'no credible/verifiable evidence' statements.",
-  "No public record was found that independently confirms or refutes the 650-case count or the 'foreign capabilities' indicators."
+  "No public record was found that independently confirms or refutes the 650-case count or the 'foreign capabilities' indicators.",
+  "2026-12-10: all five April 19, 2023 quotes re-checked against the repo copy of the SASC transcript and match. The FY2023 Consolidated Annual Report (archive.dni.gov) returned only a definitions page through the fetch tool, so its report totals could not be compared with the 650-case figure.",
+  "2026-12-10: no public record outside AARO tests the no-credible-evidence, mundane-majority, foreign-indicator or case-count statements. AARO's later reports are the same office."
  ]
 }

@@ -39,8 +39,8 @@
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm",
    "primary_source_title": "Hearing transcript, Sept 9 2025",
    "claim_type": "government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "A member assertion without evidence introduced at the hearing; recorded as a member claim, not corroborated.",
+   "verification_status": "unfalsifiable",
+   "verification_notes": "'The government has something' names no object, program or record, so public evidence cannot test it; the rest is a demand, not a factual claim. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   }
@@ -57,5 +57,7 @@
    "notes": "Counter-research 2026-12-14 (missing_counter_source, medium). Agree with round6 unfalsifiable. No evidence linked; HRR Vol I official finding of no reverse-engineering programs is the relevant counter. Notes: Quote verified verbatim in hearing record CHRG-119hhrg61718."
   }
  ],
- "gaps": []
+ "gaps": [
+  "2026-12-10: quote re-checked against the repo copy of the Sept 9, 2025 transcript and matches."
+ ]
 }

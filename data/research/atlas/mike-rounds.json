@@ -9,6 +9,10 @@
   {
    "title": "Pub. L. 118-31 (govinfo)",
    "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm"
+  },
+  {
+   "title": "Congressional Record, July 13, 2023, S2953 to S2958: text of SA 797 (Schumer, Rounds et al.) to S. 2226, UAP Disclosure Act of 2023",
+   "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgS2953.pdf"
   }
  ],
  "claims": [
@@ -141,6 +145,7 @@
   }
  ],
  "gaps": [
-  "The July 2023 Schumer-Rounds press release only describes the amendment; its statements of purpose were not recorded as claims."
+  "The July 2023 Schumer-Rounds press release only describes the amendment; its statements of purpose were not recorded as claims.",
+  "2026-12-10: Dec 13, 2023 colloquy quotes re-checked on democrats.senate.gov and match. The Congressional Record version of the colloquy was not read."
  ]
 }

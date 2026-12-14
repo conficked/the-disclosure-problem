@@ -32,8 +32,16 @@
    "url": "https://thehill.com/opinion/congress-blog/4712445-key-senators-believe-the-pentagons-ufo-office-is-lying/"
   },
   {
-   "title": "DefenseScoop: Former defense officials raise concerns about unexplained drone and UAP threats (May 2 2025)",
+   "title": "DefenseScoop, May 2 2025 (Mellon remarks on the classification guide)",
    "url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/"
+  },
+  {
+   "title": "DoD FOIA release 18-F-0324: Reid memoranda on Elizondo (Aug 17 2022)",
+   "url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf"
+  },
+  {
+   "title": "Navy UAP Security Classification Guide ID#04-030, FOIA DON-NAVY-2022-000883",
+   "url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-000883.pdf"
   }
  ],
  "claims": [
@@ -192,8 +200,8 @@
    "primary_source_url": "https://defensescoop.com/2025/05/02/former-defense-officials-raise-concerns-about-unexplained-drone-and-uap-threats-to-u-s-airspace/",
    "primary_source_title": "DefenseScoop: Former defense officials raise concerns...",
    "claim_type": "government_coverup",
-   "verification_status": "unverified",
-   "verification_notes": "He asserts that after he gave three videos to the New York Times in 2017, a classification guide was created inside government. No guide has been released or cited by name; the claim is checkable in principle but unsupported in public records here.",
+   "verification_status": "corroborated",
+   "verification_notes": "The Navy's UAP Security Classification Guide (ID#04-030, Naval Intelligence Activity), released under FOIA DON-NAVY-2022-000883, carries an original date of April 16 2020, so a UAP classification guide was created after his 2017 release of the videos. His characterization that it classifies 'anything having to do with UAP' in contradiction of the executive order is opinion and is not tested. (status changed from unverified, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -435,6 +443,8 @@
  "gaps": [
   "Mellon 2023-2025 op-eds (Politico, The Hill, The Debrief) and testimony-adjacent submissions not covered.",
   "Mellon's own role in passing videos to NYT/TTSA not sourced to a primary statement in this pass.",
-  "No AARO Nimitz/Princeton resolution located."
+  "No AARO Nimitz/Princeton resolution located.",
+  "2026-12-10: The 'Mellon Hearing Letter' submitted for the Nov 13 2024 House Oversight record (listed in the transcript front matter) is not in the transcript text layer read; his own wording on the 2017 satellite imagery remains unlocated.",
+  "2026-12-10: No NORAD or FAA primary record of the Oct 2017 Pacific Northwest F-15 scramble was found; only the War Zone report citing NORAD."
  ]
 }

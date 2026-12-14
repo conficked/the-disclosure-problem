@@ -180,6 +180,7 @@
   "The Politico and other press remarks in which Gallagher described NDA-bound witnesses were not fetched.",
   "No Gallagher op-eds, interviews with major outlets, or floor statements from 2022 were fetched, beyond the hearing transcript and the two items above.",
   "The Jan. 13, 2023 quote was taken from a WebFetch extraction of the WisPolitics page; it is recorded as a paraphrase for that reason.",
-  "The Malmstrom and AATIP statements have no independent corroboration in this pass; the DoD witness answers in the same transcript are not independent evidence."
+  "The Malmstrom and AATIP statements have no independent corroboration in this pass; the DoD witness answers in the same transcript are not independent evidence.",
+  "2026-12-10: the three hearing quotes were re-checked against the repo copy of the May 17, 2022 transcript and match; the TWZ article (July 7, 2022) confirms the bend-space-and-time remark was made on The Pat McAfee Show on May 18, 2022."
  ]
 }

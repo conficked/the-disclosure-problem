@@ -1,9 +1,9 @@
 {
  "person_id": "luis-elizondo",
- "prepared_at": "2026-11-22T18:50:00Z",
+ "prepared_at": "2026-12-10T00:00:00Z",
  "sources_consulted": [
   {
-   "title": "House Oversight hearing transcript, November 13, 2024 (local verified copy)",
+   "title": "House Oversight Nov 13 2024 transcript, official PDF text layer (repo site/data/site/ocr_text.jsonl)",
    "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm"
   },
   {
@@ -53,6 +53,38 @@
   {
    "title": "AARO FY2025 Consolidated Annual Report on UAP",
    "url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf"
+  },
+  {
+   "title": "DoD FOIA release 18-F-0324: Reid memoranda and Elizondo resignation letters (Aug 17 2022)",
+   "url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf"
+  },
+  {
+   "title": "DoD OIG FOIA release DODOIG-2024-000130 / DODOIG-2023-000516: Elizondo hotline complaint case file",
+   "url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2024-000130-DODOIG-2023-000516.pdf"
+  },
+  {
+   "title": "DoD FOIA release 21-FR-0964: Elizondo and Tipton email chain, draft DepSecDef AATIP memo",
+   "url": "https://documents2.theblackvault.com/documents/dod/21-FR-0964.pdf"
+  },
+  {
+   "title": "Black Vault: AATIP Memo Unveiled After FOIA Battle (Aug 23 2024, Gough statement)",
+   "url": "https://www.theblackvault.com/documentarchive/aatip-memo-unveiled-after-foia-battle-dod-inconsistencies-exposed/"
+  },
+  {
+   "title": "Black Vault: The Pentagon Corrects Record on Secret UFO Program (Dec 6 2019, Gough statement)",
+   "url": "https://www.theblackvault.com/documentarchive/the-pentagon-corrects-record-on-secret-ufo-program/"
+  },
+  {
+   "title": "Black Vault: Pentagon Reinforces Elizondo Had No Responsibilities on AATIP (June 14 2019, Gough statement)",
+   "url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing/"
+  },
+  {
+   "title": "AARO Historical Record Report Vol. I, govinfo copy (aaro.mil copy not read this pass)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf"
+  },
+  {
+   "title": "DoD OIG FOIA release DODOIG-2023-000010: Elizondo interview transcript, May 19 2021",
+   "url": "https://documents2.theblackvault.com/documents/dod/DODOIG-2023-000010.pdf"
   }
  ],
  "claims": [
@@ -286,13 +318,13 @@
    "claim_date": "2024-11-13",
    "venue": "hearing_qa",
    "venue_detail": "House Oversight, November 13, 2024, hearing Q&A",
-   "quote_text": "I am, sir, aware of the reporting that biologics",
+   "quote_text": "I am, sir, aware of the reporting that biologics have been recovered.",
    "quote_type": "exact",
    "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
    "primary_source_title": "House Oversight hearing transcript, November 13, 2024",
    "claim_type": "non_human_biologics,second_hand",
    "verification_status": "unverified",
-   "verification_notes": "ANECDOTE: he said he was aware of reporting that biologics were collected, not that he had first-hand access. The transcript line is cut at a column break in the local file; the question was whether biologics were collected. Unnamed reporting only. AARO found no empirical evidence of recovered extraterrestrial biological remains.",
+   "verification_notes": "ANECDOTE: he said he was aware of reporting that biologics were collected, not that he had first-hand access. Quote completed 2026-12-10 from the official transcript PDF text layer (CHRG-118hhrg57440.pdf): asked by Rep. Burlison whether he was aware biologics were collected, he answered with this sentence and added that his focus was 'more nuts and bolts.' Unnamed reporting only. AARO found no empirical evidence of recovered extraterrestrial biological remains.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T18:50:00Z"
   },
@@ -499,8 +531,8 @@
    "primary_source_url": "https://www.theblackvault.com/documentarchive/aatip-and-the-pentagon-the-struggle-over-ufo-program-records/",
    "primary_source_title": "AATIP and the Pentagon: The Struggle Over UFO Program Records (Black Vault)",
    "claim_type": "program_name",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: DoD released the email in FOIA case 21-FR-0964 after an appeal, though the release letter states the department 'cannot validate the authenticity of the material contained in this record.' The text as released supports that he was handing AATIP responsibilities to Neill Tipton. This corroborates the email's content, not the scope of his role.",
+   "verification_status": "unverified",
+   "verification_notes": "DoD FOIA release 21-FR-0964 confirms Elizondo sent this email to Neill Tipton on Sept 25 2017 and that Tipton replied Oct 3 2017 that he would read it. That shows the speaker wrote it, not that SECDEF's Front Office gave the guidance or assigned AATIP duties; Pentagon spokesperson Gough said in Aug 2024 the draft 'appears to have been unsolicited.' No independent record of the guidance is public. The earlier note's quoted release-letter line on authenticity was not found in the 21-FR-0964 PDF as read. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -515,8 +547,8 @@
    "primary_source_url": "https://www.politico.com/news/2021/05/26/ufo-whistleblower-ig-complaint-pentagon-491098",
    "primary_source_title": "POLITICO: Ex-official who revealed UFO project accuses Pentagon of 'disinformation' campaign",
    "claim_type": "retaliation",
-   "verification_status": "corroborated",
-   "verification_notes": "RECORD: the filing and its central allegation are documented by two outlets and by the Black Vault's document archive. That the conduct occurred is unverified; the existence of the complaint is not. The DoD IG opened an evaluation into Pentagon UAP 'actions' the day after the filing (POLITICO). The Black Vault later reported the complaint was closed with no action taken.",
+   "verification_status": "contradicted",
+   "verification_notes": "The complaint exists (DoD OIG hotline case 20210505-071182, received May 4 2021). Its allegations against senior officials were closed by DoD OIG: Investigations of Senior Officials recommended closure because it 'found no indication of misconduct' (approved July 28 2022, without an investigation); reprisal allegations were declined Feb 16 2022 (DoD OIG FOIA release DODOIG-2024-000130). A screening closure, not a full adjudication. (status changed from corroborated, 2026-12-10)",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
   },
@@ -551,6 +583,22 @@
    "verification_notes": "Paraphrase of the book's conclusion as characterized by AP. No supporting data release accompanies it.",
    "related_record_ids": "",
    "ingested_at": "2026-11-22T20:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-part-of-aawsap-aatip",
+   "person_id": "luis-elizondo",
+   "claim_date": "2024-11-13",
+   "venue": "hearing_qa",
+   "venue_detail": "House Oversight, November 13, 2024, hearing Q&A (answer to Rep. Moskowitz)",
+   "quote_text": "And then, in 2009 timeframe, when I came back to the Pentagon after a tour with the Director of National Intelligence, I quickly became part of a program that was originally called AAWSAP. That evolved into the program now called AATIP, which is where those videos that we now see, the GOFAST, the GIMBAL, the FLIR, that was part of our effort, sir.",
+   "quote_type": "exact",
+   "primary_source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg57440/html/CHRG-118hhrg57440.htm",
+   "primary_source_title": "Hearing transcript, House Oversight Subcommittee on Cybersecurity, IT, and Government Innovation, Nov 13 2024 (CHRG-118hhrg57440)",
+   "claim_type": "program_name,first_hand_witness,date_specific",
+   "verification_status": "unverified",
+   "verification_notes": "DoD records place him at OUSD(I) from Sept 28 2008 (Reid memo, FOIA 18-F-0324) and a spokesperson said in 2019 he 'did interact with the DIA office managing the program' but did not lead it; no record lists him as AAWSAP staff. AARO says post-2012 'AATIP' was informal with no dedicated personnel, and DoD's 2020 video statement does not tie the three videos to AATIP.",
+   "related_record_ids": "DOW-UAP-D186",
+   "ingested_at": "2026-12-10T00:00:00Z"
   }
  ],
  "evidence": [
@@ -696,13 +744,13 @@
   },
   {
    "claim_id": "luis-elizondo-2024-government-ran-crash-retrievals",
-   "relationship": "contradicts",
+   "relationship": "contextual",
    "source_kind": "aaro_report",
    "source_title": "AARO FY2025 Consolidated Annual Report on UAP",
    "source_url": "https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
    "source_date": "2025-11-01",
    "excerpt": "AARO assesses that all resolved cases are attributable to prosaic objects such as balloons, satellites, birds, aircraft, and unmanned aerial systems (UAS).",
-   "notes": "AARO's cumulative resolutions. Does not address his specific classified-program assertions, which are not testable from public data."
+   "notes": "AARO's cumulative resolutions. Does not address his specific classified-program assertions, which are not testable from public data. Relationship changed from contradicts to contextual on review, 2026-12-10: a statistic on resolved sighting cases does not address a crash-retrieval program."
   },
   {
    "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
@@ -1287,6 +1335,50 @@
    "source_date": "2017-10-04",
    "excerpt": "certain individuals in the Department remain staunchly opposed to further research on what could be a tactical threat",
    "notes": "Counter-research round 2 2026-12-14 (supporting_source_missing, medium). Elizondo's Memorandum for Record resigning effective 4 Oct 2017 gives his reasons: bureaucratic challenges, inflexible mindsets, and individuals staunchly opposed to further research on anomalous aerospace threats. Matches the NYT internal opposition part; excessive secrecy is not in the letter. The same release has Garry Reid's memo that he had no AATIP job responsibilities. Notes: Corroborates his contemporaneous characterization (which is what the NYT sentence reports), not that the opposition existed. The site cites the Black Vault copy of 18-F-0324 for the 3 Oct letter, which gives no reasons; link the 4 Oct memo. Page numbers not mapped by the fetch."
+  },
+  {
+   "claim_id": "luis-elizondo-2017-aatip-memo-tipton",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 21-FR-0964 (release letter Mar 29 2024): Tipton reply of Oct 3 2017, 8:19 AM",
+   "source_url": "https://documents2.theblackvault.com/documents/dod/21-FR-0964.pdf",
+   "source_date": "2017-10-03",
+   "excerpt": "Getting spun back up. Will read and get thoughts back today or tomorrow",
+   "notes": "Neill Tipton's reply in the same chain (subject \"DRAFT DepSECDEF letter\"). Shows the recipient received and engaged with the draft; it does not confirm or deny the Front Office guidance.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-part-of-aawsap-aatip",
+   "relationship": "contextual",
+   "source_kind": "foia",
+   "source_title": "DoD FOIA release 18-F-0324 (DoD FOIA Division letter Aug 17 2022): Garry Reid memoranda (OUSD(I)) and Elizondo resignation letters, Reid memorandum for record (undated, late Dec 2017)",
+   "source_url": "https://documents2.theblackvault.com/documents/osd/18-F-0324.pdf",
+   "source_date": "2022-08-17",
+   "excerpt": "Mr. Elizondo was assigned to OUSDI from September 28, 2008 to October 4, 2017.",
+   "notes": "Confirms his Pentagon assignment dates, which fit the 2009 timeframe he gives; the same memo says he had no job responsibilities related to AATIP to Reid's knowledge. Text read from the released scan; OCR spacing and letter errors normalized.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-part-of-aawsap-aatip",
+   "relationship": "contextual",
+   "source_kind": "dod_statement",
+   "source_title": "Pentagon spokesperson Susan Gough statement of June 13 2019, relayed by The Black Vault",
+   "source_url": "https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing/",
+   "source_date": "2019-06-13",
+   "excerpt": "Elizondo did interact with the DIA office managing the program while the program was still ongoing, but he did not lead it.",
+   "notes": "Concedes contact with the AAWSAP office during the program; does not say he was part of it.",
+   "added_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "claim_id": "luis-elizondo-2024-part-of-aawsap-aatip",
+   "relationship": "official_finding",
+   "source_kind": "aaro_report",
+   "source_title": "AARO Historical Record Report Vol. I (govinfo copy), p. 22",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo223327/pdf/GOVPUB-PREX28-PURL-gpo223327.pdf",
+   "source_date": "2024-03-08",
+   "excerpt": "This effort was not a recognized, official program, and had no dedicated personnel or budget.",
+   "notes": "AARO on the informal post-2012 AATIP; the GOFAST and GIMBAL videos are from 2015, after AAWSAP ended in 2012.",
+   "added_at": "2026-12-10T00:00:00Z"
   }
  ],
  "gaps": [
@@ -1296,6 +1388,11 @@
   "Susan Gough's 'no assigned responsibilities for AATIP' statement to The Black Vault, and the Black Vault 'Pentagon effort to align messaging' FOIA emails, were not fetched. Sherwood's on-the-record Intercept statement is used instead; Gough is quoted in secondary pieces in the local set.",
   "DoD IG records on Elizondo's complaint were not fetched.",
   "The DOPSR-approved document he said was submitted for the Nov 13, 2024 hearing record (AAWSAP/material of unknown origin) was not located.",
-  "Questions for the Record to Elizondo from Rep. Burlison, listed in the transcript front matter, were not parsed."
+  "Questions for the Record to Elizondo from Rep. Burlison, listed in the transcript front matter, were not parsed.",
+  "2026-12-10: Elizondo's Oct 4 2017 resignation memorandum (Tab C of 18-F-0324) is a degraded scan; only its first paragraph and closing lines were legible through the fetch, so no excerpt is taken from its body.",
+  "2026-12-10: Whether Pentagon PAO's UAP point of contact (Susan Gough) is a psychological operations officer was not settled. Her 2003 Army War College paper (DTIC ADA420183) identifies her only as LTC, United States Army; no official biography naming her branch was found.",
+  "2026-12-10: The 21-FR-0964 release letter as read (Mar 29 2024) contains no sentence saying DoD 'cannot validate the authenticity' of the record; that wording in the earlier note may come from another release (21-F-1154 not read).",
+  "2026-12-10: aaro.mil HRR PDF fetch failed this session; the govinfo copy was used. Burlison's Questions for the Record to Elizondo are listed in the transcript but answers do not appear in the official PDF text.",
+  "2026-12-10: DoD OIG case files were read only through the WebFetch rendering of the released scans; quotes are short and OCR-normalized."
  ]
 }
