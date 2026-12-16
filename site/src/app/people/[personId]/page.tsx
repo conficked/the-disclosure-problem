@@ -103,9 +103,17 @@ export default async function PersonPage({ params }: Params) {
       {claims.total ? (
         <Section n={++n} title={`claims · ${claims.total}`} id="claims" aside={claims.total > claims.rows.length ? <a href={`/claims?person=${p.personId}`}>all on the board →</a> : undefined}>
           <AsciiBar label={`${p.name}'s claims by status`} rows={mix.map((m) => ({ label: `${VERDICTS[m.status as Verdict]?.glyph ?? "[ ]"} ${m.status}`, value: m.n }))} width={24} />
-          <div style={{ height: 16 }} />
-          <ClaimLedger rows={claims.rows} showPerson={false} />
-          <ClaimLedgerNotes />
+          <details className="person-collapse">
+            <summary>
+              {claims.total > claims.rows.length
+                ? `show ${claims.rows.length} of ${claims.total} claims`
+                : `show ${claims.total === 1 ? "1 claim" : `all ${claims.total} claims`}`}
+            </summary>
+            <div className="person-collapse-body">
+              <ClaimLedger rows={claims.rows} showPerson={false} />
+              <ClaimLedgerNotes />
+            </div>
+          </details>
         </Section>
       ) : null}
 
@@ -247,15 +255,34 @@ export default async function PersonPage({ params }: Params) {
 
       {cited.length ? (
         <Section n={++n} title={`records behind these claims · ${cited.length}`} id="records">
-          <Ledger
-            rows={cited}
-            rowKey={(r) => r.slug}
-            columns={[
-              { key: "record", label: "record", className: "main", render: (r) => <a href={`/records/${r.slug}`}>{r.title}</a> },
-              { key: "n", label: "claims citing it", className: "nowrap", render: (r) => r.n },
-            ]}
-          />
-          <p className="ledger-notes">records on file that one or more of these claims cite as a source.</p>
+          {cited.length > 5 ? (
+            <details className="person-collapse person-collapse-flush">
+              <summary>show all {cited.length} cited records</summary>
+              <div className="person-collapse-body">
+                <Ledger
+                  rows={cited}
+                  rowKey={(r) => r.slug}
+                  columns={[
+                    { key: "record", label: "record", className: "main", render: (r) => <a href={`/records/${r.slug}`}>{r.title}</a> },
+                    { key: "n", label: "claims citing it", className: "nowrap", render: (r) => r.n },
+                  ]}
+                />
+                <p className="ledger-notes">records on file that one or more of these claims cite as a source.</p>
+              </div>
+            </details>
+          ) : (
+            <>
+              <Ledger
+                rows={cited}
+                rowKey={(r) => r.slug}
+                columns={[
+                  { key: "record", label: "record", className: "main", render: (r) => <a href={`/records/${r.slug}`}>{r.title}</a> },
+                  { key: "n", label: "claims citing it", className: "nowrap", render: (r) => r.n },
+                ]}
+              />
+              <p className="ledger-notes">records on file that one or more of these claims cite as a source.</p>
+            </>
+          )}
         </Section>
       ) : null}
 
@@ -276,14 +303,19 @@ export default async function PersonPage({ params }: Params) {
 
       {posts.length ? (
         <Section n={++n} title={`posts on x · ${posts.length}`} id="posts">
-          <ul className="posts">
-            {posts.map((x) => (
-              <li key={x.postId}>
-                <span className="dim">{x.createdAt?.slice(0, 10)}</span> <a href={x.postUrl} rel="noreferrer">view on x ↗</a>
-                <p>{x.text}</p>
-              </li>
-            ))}
-          </ul>
+          <details className="person-collapse person-collapse-flush">
+            <summary>show {posts.length === 1 ? "1 archived post" : `all ${posts.length} archived posts`}</summary>
+            <div className="person-collapse-body">
+              <ul className="posts">
+                {posts.map((x) => (
+                  <li key={x.postId}>
+                    <span className="dim">{x.createdAt?.slice(0, 10)}</span> <a href={x.postUrl} rel="noreferrer">view on x ↗</a>
+                    <p>{x.text}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </details>
         </Section>
       ) : null}
 

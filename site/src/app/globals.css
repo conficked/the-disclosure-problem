@@ -623,6 +623,24 @@ figure { margin: 0; }
 .person-disclosures .lede-more-body a { color: var(--mid); border-bottom: 1px solid var(--faint-strong); }
 .person-disclosures .lede-more-body a:hover { color: var(--ink); border-bottom-color: var(--ink); }
 
+.person-collapse { margin-top: 14px; }
+.person-collapse.person-collapse-flush { margin-top: 0; }
+.person-collapse > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--mid);
+  cursor: pointer;
+  list-style: none;
+  transition: color .12s;
+}
+.person-collapse > summary::-webkit-details-marker { display: none; }
+.person-collapse > summary:hover { color: var(--ink); }
+.person-collapse > summary::before { content: "+"; color: var(--dim); }
+.person-collapse[open] > summary::before { content: "−"; }
+.person-collapse-body { margin-top: 14px; }
+
 /* Search Page */
 .search-form { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 16px 0; }
 input { font: inherit; color: var(--ink); background: var(--surface); border: 0; padding: 7px 12px; min-width: 0; }
@@ -828,12 +846,12 @@ a, .top-nav a { transition: color .15s, border-color .15s; }
   @keyframes develop { from { filter: brightness(.4) grayscale(1); } }
 
   /* The section eases open to its height where the browser can animate to auto (Chrome, Edge); elsewhere it opens at once and only fades. */
-  .method-block, .dvids-desc, .lede-more { interpolate-size: allow-keywords; }
-  .method-block::details-content, .dvids-desc::details-content, .lede-more::details-content {
+  .method-block, .dvids-desc, .lede-more, .person-collapse { interpolate-size: allow-keywords; }
+  .method-block::details-content, .dvids-desc::details-content, .lede-more::details-content, .person-collapse::details-content {
     block-size: 0; overflow: clip;
     transition: block-size .35s cubic-bezier(.25, .8, .25, 1), content-visibility .35s allow-discrete;
   }
-  .method-block[open]::details-content, .dvids-desc[open]::details-content, .lede-more[open]::details-content { block-size: auto; }
-  .method-block[open] > .method, .dvids-desc[open] > p, .lede-more[open] > .lede-more-body { animation: settle .4s cubic-bezier(.25, .8, .25, 1) both; }
+  .method-block[open]::details-content, .dvids-desc[open]::details-content, .lede-more[open]::details-content, .person-collapse[open]::details-content { block-size: auto; }
+  .method-block[open] > .method, .dvids-desc[open] > p, .lede-more[open] > .lede-more-body, .person-collapse[open] > .person-collapse-body { animation: settle .4s cubic-bezier(.25, .8, .25, 1) both; }
   @keyframes settle { from { opacity: 0; transform: translateY(-4px); } }
 }
