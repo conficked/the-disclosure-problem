@@ -31,14 +31,13 @@ export const RECORD_NOTES: Record<string, RecordNote> = {
           state-police colleagues, and the friend who supposedly guarded a body is never named.
         </p>
         <p>
-          <strong>Clues inside the email.</strong> The message reads like friendly teasing between two former
-          colleagues, with the subject line &quot;By the way...&quot; and a smiley face at the end. Biby lists things
-          the body supposedly was not, including &quot;a high altitude test dummy from Project Mogul.&quot; That mixes
-          up two separate Air Force explanations for the 1947 Roswell incident in New Mexico: Project Mogul balloons
-          (made public in 1994) and high-altitude crash dummies (published in 1997). Project Mogul did not use test
-          dummies, and neither program took place in North Dakota in the 1960s. The email also claims that whenever
-          anyone questioned the friend&apos;s clearance, he simply had them phone his boss at the Pentagon, who would
-          tell them &quot;he&apos;s cleared for that.&quot; Real classified clearances do not work that way.
+          <strong>Details in the text.</strong> In ruling out ordinary explanations, Biby refers to &quot;a high
+          altitude test dummy from Project Mogul.&quot; That combines two separate Air Force explanations for the 1947
+          Roswell incident in New Mexico: Project Mogul balloons (made public in 1994) and high-altitude test dummies
+          (published in 1997). Project Mogul did not use test dummies, and neither program took place in North Dakota in
+          the 1960s. The email also claims that when anyone questioned the friend&apos;s clearance, he had them call his
+          boss at the Pentagon, who would confirm &quot;he&apos;s cleared for that.&quot; Classified access is verified
+          through formal security channels, not informal phone calls.
         </p>
         <p>
           <strong>What the records show.</strong> Project Blue Book files for North Dakota from 1963 to 1968 record no
