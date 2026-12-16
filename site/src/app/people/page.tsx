@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
 import { Ledger } from "@/components/Ledger";
 import { getDb } from "@/db/client";
+import { getPersonProfile, personInitials } from "@/lib/peopleProfiles";
 import { listPeople } from "@/lib/queries/people";
 
 export const metadata: Metadata = pageMeta("people in UAP disclosure", "/people", "UAP whistleblowers, Navy pilots, AARO officials and members of Congress: everyone whose statements are on the UAP claims board, plus witnesses from the congressional UFO hearings.");
@@ -16,7 +17,24 @@ export default async function PeoplePage() {
         rows={people}
         rowKey={(p) => p.personId}
         columns={[
-          { key: "name", label: "name", className: "nowrap", render: (p) => <a href={`/people/${p.personId}`}>{p.name}</a> },
+          {
+            key: "name",
+            label: "name",
+            className: "nowrap",
+            render: (p) => {
+              const prof = getPersonProfile(p.personId);
+              return (
+                <a className="people-row-name" href={`/people/${p.personId}`}>
+                  {prof?.portrait ? (
+                    <img className="avatar-sm" src={prof.portrait.src} alt="" loading="lazy" />
+                  ) : (
+                    <span className="avatar-sm avatar-mono" aria-hidden="true">{personInitials(p.name)}</span>
+                  )}
+                  <span>{p.name}</span>
+                </a>
+              );
+            },
+          },
           { key: "affiliation", label: "affiliation", className: "main", render: (p) => p.affiliation },
           { key: "roles", label: "roles", render: (p) => p.roles.split(",").map((r) => r.trim().replace(/_/g, " ")).join(", ") },
           { key: "claims", label: "claims", tag: "claims", render: (p) => p.nClaims || <span className="dim">0</span> },
