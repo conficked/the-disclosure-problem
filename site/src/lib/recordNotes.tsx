@@ -43,9 +43,10 @@ export const RECORD_NOTES: Record<string, RecordNote> = {
           <strong>What the records show.</strong> Project Blue Book files for North Dakota from 1963 to 1968 record no
           crash, wreckage, or recovery. The closest report is a{" "}
           <a href="/records/bluebook-302554913">disc that &quot;appeared to land&quot; near Donnybrook in August 1966</a>
-          , left as unidentified. We also found nothing in Canada&apos;s digitized federal UFO files, the Minot AFB unit
-          history catalogue for 1963 to 1968, Leonard Stringfield&apos;s seven crash-retrieval reports, or the Minot
-          Daily News for those years.
+          , left as unidentified. We also found nothing pointing to a crash or recovery in Canada&apos;s digitized
+          federal UFO files (including 1966 to 1967 RCMP and NRC light sightings from Carnduff, Weyburn, and Estevan),
+          the Minot AFB unit history catalogue for 1963 to 1968, Leonard Stringfield&apos;s seven crash-retrieval
+          reports, the Minot Daily News, the Winnipeg Tribune, or the Winnipeg Free Press for those years.
         </p>
         <p>
           <strong>An earlier story.</strong> Forest Crawford&apos;s 1991 article{" "}
@@ -57,8 +58,10 @@ export const RECORD_NOTES: Record<string, RecordNote> = {
           very similar story was already circulating years before this email.
         </p>
         <p className="dim">
-          Not yet checked: Canadian border newspapers, the live Library and Archives Canada search, and the Minot unit
-          histories, which are held only on microfilm.
+          Incoming research: paywalled and microfilm Saskatchewan and Manitoba border papers (Regina Leader-Post,
+          Brandon Sun, Estevan Mercury, Weyburn Review, Carnduff Gazette-Post, and Melita New Era), the live Library
+          and Archives Canada search, and the 1963 to 1968 Minot AFB unit histories held on microfilm at the Air Force
+          Historical Research Agency.
         </p>
       </>
     ),
