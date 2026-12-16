@@ -54,10 +54,10 @@ export function ProvenanceLine({ media }: {
 }) {
   return (
     <div className="prov">
-      <div><span className="dim">file</span> {media.filename}{media.bytes != null ? <> · {formatBytes(media.bytes)}</> : null}</div>
-      <div><span className="dim">source</span> {SOURCE[media.sourceKind ?? ""] ?? media.sourceKind ?? "unknown"}</div>
-      {media.officialUrl ? <div><span className="dim">{LINK_LABEL[media.sourceKind ?? ""] ?? "official"}</span> <a href={media.officialUrl} rel="noreferrer">{new URL(media.officialUrl).host}</a></div> : null}
-      {media.sha256 ? <div className="hash"><span className="dim">sha256</span> {media.sha256}</div> : null}
+      <div className="prov-row"><span className="dim">file</span><span>{media.filename}{media.bytes != null ? <> · {formatBytes(media.bytes)}</> : null}</span></div>
+      <div className="prov-row"><span className="dim">source</span><span>{SOURCE[media.sourceKind ?? ""] ?? media.sourceKind ?? "unknown"}</span></div>
+      {media.officialUrl ? <div className="prov-row"><span className="dim">{LINK_LABEL[media.sourceKind ?? ""] ?? "official"}</span><span><a href={media.officialUrl} rel="noreferrer">{new URL(media.officialUrl).host}</a></span></div> : null}
+      {media.sha256 ? <div className="prov-row"><span className="dim">sha256</span><span className="hash">{media.sha256}</span></div> : null}
     </div>
   );
 }

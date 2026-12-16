@@ -126,17 +126,21 @@ export function DocViewer({ src, bytes, title, pages }: { src: string; bytes: nu
   return (
     <figure className="doc">
       <figcaption>
-        {doc && doc.numPages > 1 ? (
-          <span className="pager-inline">
-            <button type="button" className="btn" onClick={() => goToPage(page - 1)} disabled={page <= 1}>[ prev ]</button>
-            {" "}page {page} of {doc.numPages}{" "}
-            <button type="button" className="btn" onClick={() => goToPage(page + 1)} disabled={page >= doc.numPages}>[ next ]</button>
-            {" "}
-            <button type="button" className="btn" onClick={copyPageLink}>{copiedLink ? "[ link copied ]" : "[ copy page link ]"}</button>
-            {" · "}
-          </span>
-        ) : total ? <>{total} {total === 1 ? "page" : "pages"} · </> : null}
-        <a href={src} target="_blank" rel="noreferrer">open pdf</a> · <a href={src} download>download</a> · {formatBytes(bytes)}
+        <span>
+          {doc && doc.numPages > 1 ? (
+            <span className="pager-inline">
+              <button type="button" className="btn" onClick={() => goToPage(page - 1)} disabled={page <= 1}>[ prev ]</button>
+              {" "}page {page} of {doc.numPages}{" "}
+              <button type="button" className="btn" onClick={() => goToPage(page + 1)} disabled={page >= doc.numPages}>[ next ]</button>
+              {" "}
+              <button type="button" className="btn" onClick={copyPageLink}>{copiedLink ? "[ link copied ]" : "[ copy page link ]"}</button>
+            </span>
+          ) : total ? <>{total} {total === 1 ? "page" : "pages"} · {formatBytes(bytes)}</> : formatBytes(bytes)}
+        </span>
+        <span>
+          <a className="doc-open" href={src} target="_blank" rel="noreferrer">open pdf ↗</a> · <a href={src} download>download</a>
+          {doc && doc.numPages > 1 ? <> · {formatBytes(bytes)}</> : null}
+        </span>
       </figcaption>
       <div ref={frame} className={`doc-frame${state === "ready" ? "" : " empty"}`}>
         {state === "error" ? (

@@ -28,13 +28,26 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
       <div className="score-legend">
         {ORDER.map((v) => (
           <a key={v} href={`/claims?status=${v}`}>
-            <span className={`seg swatch v-${v}`} /> {glyph(v)} {v} <b>{overall[v]}</b>
+            <span className={`seg swatch v-${v}`} />
+            <span className={v === "corroborated" ? "v-corroborated" : "dim"}>{glyph(v)}</span>{" "}
+            {v} <b>{overall[v]}</b>
           </a>
         ))}
       </div>
       <p className="score-all">
         <Bar counts={overall} total={total} />
       </p>
+
+      <div className="score-head" aria-hidden="true">
+        <span>person</span>
+        <span className="n">total</span>
+        <span>distribution</span>
+        <span className="mix-head">
+          {ORDER.map((v) => (
+            <span key={v} className={v === "corroborated" ? "v-corroborated" : ""}>{glyph(v)}</span>
+          ))}
+        </span>
+      </div>
 
       <div className="score-people" role="list">
         {top.map((p) => (
@@ -43,11 +56,20 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
             <span className="n">{p.total}</span>
             <Bar counts={p.counts} total={p.total} width={(100 * p.total) / max} />
             <span className="mix">
-              {ORDER.filter((v) => p.counts[v]).map((v) => (
-                <a key={v} href={`/claims?person=${p.personId}&status=${v}`} aria-label={`${p.counts[v]} ${v}`}>
-                  {p.counts[v]}{glyph(v)}
-                </a>
-              ))}
+              {ORDER.map((v) =>
+                p.counts[v] ? (
+                  <a
+                    key={v}
+                    className={`v-${v}`}
+                    href={`/claims?person=${p.personId}&status=${v}`}
+                    aria-label={`${p.counts[v]} ${v}`}
+                  >
+                    {p.counts[v]}
+                  </a>
+                ) : (
+                  <span key={v} className="zero" aria-hidden="true">·</span>
+                ),
+              )}
             </span>
           </div>
         ))}

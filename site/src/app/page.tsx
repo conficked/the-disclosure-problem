@@ -76,7 +76,7 @@ export default async function Home() {
           <div key={type}>
             <RecordLedger caption={`${type.toLowerCase()} · ${rows.length}`} rows={rows.slice(0, HOME_ROWS)} />
             {rows.length > HOME_ROWS ? (
-              <p className="dim"><a href={`/records?tranche=${latest.tranche}&type=${type}`}>see all {rows.length} {type.toLowerCase()} records</a></p>
+              <p className="ledger-more"><a href={`/records?tranche=${latest.tranche}&type=${type}`}>see all {rows.length} {type.toLowerCase()} records →</a></p>
             ) : null}
           </div>
         ))}

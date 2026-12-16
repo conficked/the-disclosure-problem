@@ -7,6 +7,7 @@ import { DocViewer } from "@/components/DocViewer";
 import { Ledger } from "@/components/Ledger";
 import { PageSources } from "@/components/PageSources";
 import { ProvenanceLine } from "@/components/ProvenanceLine";
+import { RecordDescription } from "@/components/RecordDescription";
 import { NotArchived, Redacted } from "@/components/Redacted";
 import { StatuteText } from "@/components/StatuteText";
 import { Section } from "@/components/Section";
@@ -17,7 +18,7 @@ import { YouTubeEmbed, youtubeId } from "@/components/YouTubeEmbed";
 import { getDb } from "@/db/client";
 import { COLLECTIONS, SITE_NAME, SITE_URL } from "@/lib/config";
 import { mediaBaseUrl } from "@/lib/env";
-import { formatBytes, formatDuration, formatIncidentDate, pad2, sameWords } from "@/lib/format";
+import { formatBytes, formatDuration, formatIncidentDate, pad2, plural, sameWords } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
 import { getRecord } from "@/lib/queries/records";
 import { RECORD_NOTES } from "@/lib/recordNotes";
@@ -49,24 +50,10 @@ export default async function RecordPage({ params }: Params) {
   const summaryByDoc = new Map(summaries.map((s) => [s.subjectId, s]));
   const analyses = related.filter((l) => l.assessment);
   const others = related.filter((l) => !l.assessment);
-  // On a video record the player comes first and the description sits under it, where a viewer looks next.
   const isVideo = (m: (typeof media)[number]) => m.kind === "video" || m.kind === "audio_video" || (m.status === "external" && !!youtubeId(m.officialUrl));
   const firstVideo = media.find(isVideo);
-  // The description and any editor's note sit under the first file, so the record itself comes first.
-  const anchor = firstVideo ?? media.find((m) => m.path);
+  const primaryMedia = firstVideo ?? media.find((m) => m.path) ?? media[0] ?? null;
   const note = RECORD_NOTES[r.slug];
-  const description = (
-    <>
-      {r.description ? <p className={anchor ? "lede after-media" : "lede"}>{r.description}{r.releaseTranche != null ? <span className="lede-src">description from the war.gov release listing</span> : null}</p> : null}
-      {note ? (
-        <div className="analysis research-note">
-          <h3>context from our research · {note.date}</h3>
-          {note.body}
-          <p className="dim">written by the editor of this archive, not part of the released record.</p>
-        </div>
-      ) : null}
-    </>
-  );
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
@@ -98,80 +85,127 @@ export default async function RecordPage({ params }: Params) {
     `Accessed ${new Date().toISOString().slice(0, 10)}.`,
   ].filter(Boolean).join(" ");
 
+  const showDocumentsSection =
+    documents.length > 1 ||
+    documents.some((d) => summaryByDoc.has(String(d.id)) || !d.hasText);
+
+  let sectionNum = 0;
+  const nextSection = () => ++sectionNum;
+
   return (
     <main>
       <div className="crumbs dim">
         <a href="/records">records</a> / {releaseLink} / {r.recordKey ?? r.slug}
       </div>
       <h1>{r.title}</h1>
-      {anchor ? null : description}
 
-      <Section n={1} title={media.length > 1 ? "files" : "file"} id="file">
-        {!media.length ? (
-          <NotArchived officialUrl={r.officialUrl} note={COLLECTIONS[r.collection ?? ""]?.held}
-            linkLabel={COLLECTIONS[r.collection ?? ""]?.heldLink} />
-        ) : null}
-        {media.map((m) => {
-          const label = `${r.title}${m.role === "variant" ? ` (${m.filename})` : ""}`;
-          const src = m.path ? mediaUrl(base, m.path) : null;
-          const yt = m.status === "external" ? youtubeId(m.officialUrl) : null;
-          return (
-            <div key={m.id} className="media-item">
-              {m.role === "variant" ? <p className="dim">also on file: {m.filename}</p> : null}
-              {yt && m.officialUrl ? (
-                <YouTubeEmbed id={yt} title={label} url={m.officialUrl} />
-              ) : !src ? (
-                <NotArchived officialUrl={m.officialUrl} note={m.notes} />
-              ) : m.kind === "pdf" ? (
-                <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />
-              ) : m.kind === "text" ? (
-                <StatuteText src={src} bytes={m.bytes} />
-              ) : m.kind === "image" ? (
-                <figure className="image">
-                  <img src={src} alt={r.imageAlt ?? r.title} loading="lazy" />
-                  <figcaption><a href={src} download>download</a> · {formatBytes(m.bytes)}</figcaption>
-                </figure>
-              ) : (
-                <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
-              )}
-              {m === anchor ? description : null}
-              <ProvenanceLine media={m} />
-              <PageSources pages={pages.filter((p) => p.mediaId === m.id)} source={m.sourceKind === "archives-nz" ? "archives-nz" : "nara"} />
-            </div>
-          );
-        })}
-        {analyses.length ? (
-          <div className="analysis">
-            <h3>AARO&apos;s analysis</h3>
-            {analyses.map((l) => (
-              <div key={l.slug} className="analysis-item">
-                <p><a href={`/records/${l.slug}`}>{l.title}</a> <span className="dim">· {l.relation}</span></p>
-                <p>{l.assessment}</p>
+      <section className={media.length ? "record-dossier" : "record-dossier single-col"} id="file" aria-label="Record dossier">
+        <div className="record-primary">
+          {!media.length ? (
+            <NotArchived officialUrl={r.officialUrl} note={COLLECTIONS[r.collection ?? ""]?.held}
+              linkLabel={COLLECTIONS[r.collection ?? ""]?.heldLink} />
+          ) : null}
+          {media.map((m) => {
+            const label = `${r.title}${m.role === "variant" ? ` (${m.filename})` : ""}`;
+            const src = m.path ? mediaUrl(base, m.path) : null;
+            const yt = m.status === "external" ? youtubeId(m.officialUrl) : null;
+            return (
+              <div key={m.id} className="media-item">
+                {m.role === "variant" ? <p className="dim">also on file: {m.filename}</p> : null}
+                {yt && m.officialUrl ? (
+                  <YouTubeEmbed id={yt} title={label} url={m.officialUrl} />
+                ) : !src ? (
+                  <NotArchived officialUrl={m.officialUrl} note={m.notes} />
+                ) : m.kind === "pdf" ? (
+                  <DocViewer src={src} bytes={m.bytes} title={label} pages={documents.find((d) => d.filename === m.filename)?.pdfPages} />
+                ) : m.kind === "text" ? (
+                  <StatuteText src={src} bytes={m.bytes} />
+                ) : m.kind === "image" ? (
+                  <figure className="image">
+                    <img src={src} alt={r.imageAlt ?? r.title} loading="lazy" />
+                    <figcaption><a href={src} download>download</a> · {formatBytes(m.bytes)}</figcaption>
+                  </figure>
+                ) : (
+                  <VideoPlayer src={src} poster={dvids?.thumbnail} bytes={m.bytes} officialUrl={m.officialUrl} label={label} />
+                )}
+                {m !== primaryMedia ? <ProvenanceLine media={m} /> : null}
+                <PageSources pages={pages.filter((p) => p.mediaId === m.id)} source={m.sourceKind === "archives-nz" ? "archives-nz" : "nara"} />
               </div>
-            ))}
-            <p className="dim">summarised from AARO&apos;s own wording; the report gives its data and method.</p>
+            );
+          })}
+          {analyses.length ? (
+            <div className="analysis">
+              <h3>AARO&apos;s analysis</h3>
+              {analyses.map((l) => (
+                <div key={l.slug} className="analysis-item">
+                  <p><a href={`/records/${l.slug}`}>{l.title}</a> <span className="dim">· {l.relation}</span></p>
+                  <p>{l.assessment}</p>
+                </div>
+              ))}
+              <p className="dim">summarised from AARO&apos;s own wording; the report gives its data and method.</p>
+            </div>
+          ) : null}
+        </div>
+
+        <aside className="record-aside" id="record" aria-label="Record summary and metadata">
+          {r.description ? (
+            <div>
+              <div className="aside-k">
+                <span>official summary</span>
+                {r.releaseTranche != null ? <span>war.gov listing</span> : null}
+              </div>
+              <RecordDescription text={r.description} />
+            </div>
+          ) : null}
+
+          <div>
+            <div className="aside-k"><span>record details</span></div>
+            <table className="facts">
+              <tbody>
+                {facts.filter(([, v]) => v != null && v !== "").map(([k, v]) => (
+                  <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>
+                ))}
+                {r.officialUrl ? (
+                  <tr>
+                    <th scope="row">{COLLECTIONS[r.collection ?? ""]?.heldLink ?? "official page"}</th>
+                    <td><a href={r.officialUrl} rel="noreferrer">{new URL(r.officialUrl).host} ↗</a></td>
+                  </tr>
+                ) : null}
+              </tbody>
+            </table>
           </div>
-        ) : null}
-      </Section>
 
-      <Section n={2} title="record" id="record">
-        <table className="facts">
-          <tbody>
-            {facts.filter(([, v]) => v != null && v !== "").map(([k, v]) => (
-              <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>
-            ))}
-            {r.officialUrl ? <tr><th scope="row">{COLLECTIONS[r.collection ?? ""]?.heldLink ?? "official page"}</th><td><a href={r.officialUrl} rel="noreferrer">{new URL(r.officialUrl).host}</a></td></tr> : null}
-          </tbody>
-        </table>
-      </Section>
+          {primaryMedia ? (
+            <div>
+              <div className="aside-k"><span>provenance &amp; integrity</span></div>
+              <ProvenanceLine media={primaryMedia} />
+            </div>
+          ) : null}
+        </aside>
+      </section>
 
-      {documents.length ? (
-        <Section n={3} title="documents" id="documents">
+      {note ? (
+        <Section n={nextSection()} title="context from our research" id="context" aside={<>{note.date} · editorial note</>}>
+          <div className="analysis research-note">
+            {note.body}
+            <p className="dim">written by the editor of this archive, not part of the released record.</p>
+          </div>
+        </Section>
+      ) : null}
+
+      {showDocumentsSection ? (
+        <Section n={nextSection()} title="documents" id="documents">
           {documents.map((d) => {
             const s = summaryByDoc.get(String(d.id));
             return (
               <div key={d.id} className="doc-entry">
-                <div>{d.filename} <span className="dim">· {d.pdfPages ?? "?"} pages · {formatBytes(d.bytes)}{d.hasText ? "" : " · image-only scan, no text layer"}</span></div>
+                <div>
+                  {d.filename}{" "}
+                  <span className="dim">
+                    · {d.pdfPages != null ? plural(d.pdfPages, "page") : "? pages"} · {formatBytes(d.bytes)}
+                    {d.hasText ? "" : " · image-only scan, no text layer"}
+                  </span>
+                </div>
                 {s ? <SummaryBlock summary={s} sourceLabel={d.filename} pages={d.pdfPages} />
                   : !d.hasText ? <p className="dim">no summary: image-only scan.</p> : null}
               </div>
@@ -181,13 +215,13 @@ export default async function RecordPage({ params }: Params) {
       ) : null}
 
       {dvids ? (
-        <Section n={4} title="dvids entry" id="dvids">
+        <Section n={nextSection()} title="dvids entry" id="dvids">
           <table className="facts">
             <tbody>
               <tr><th scope="row">title</th><td>{dvids.title}</td></tr>
               <tr><th scope="row">published</th><td>{dvids.datePublished?.slice(0, 10) ?? dvids.date}</td></tr>
               <tr><th scope="row">duration</th><td>{formatDuration(dvids.duration)}</td></tr>
-              {dvids.url ? <tr><th scope="row">page</th><td><a href={dvids.url} rel="noreferrer">dvidshub.net</a></td></tr> : null}
+              {dvids.url ? <tr><th scope="row">page</th><td><a href={dvids.url} rel="noreferrer">dvidshub.net ↗</a></td></tr> : null}
             </tbody>
           </table>
           {dvids.description && !sameWords(dvids.description, r.description) ? (
@@ -199,8 +233,8 @@ export default async function RecordPage({ params }: Params) {
         </Section>
       ) : null}
 
-      <Section n={5} title="claims citing this record" id="claims">
-        {claims.length ? (
+      {claims.length ? (
+        <Section n={nextSection()} title="claims citing this record" id="claims">
           <Ledger
             rows={claims}
             rowKey={(c) => c.claimId}
@@ -210,11 +244,11 @@ export default async function RecordPage({ params }: Params) {
               { key: "status", label: "status", render: (c) => <VerdictBadge status={c.verificationStatus} /> },
             ]}
           />
-        ) : <p className="dim">no claim on the board cites this record.</p>}
-      </Section>
+        </Section>
+      ) : null}
 
       {others.length ? (
-        <Section n={6} title="related records" id="related">
+        <Section n={nextSection()} title="related records" id="related">
           <table className="fates related">
             <tbody>
               {others.map((l) => (
@@ -228,13 +262,28 @@ export default async function RecordPage({ params }: Params) {
         </Section>
       ) : null}
 
-      <Section n={7} title="cite this record" id="cite">
+      <Section
+        n={nextSection()}
+        title="cite this record"
+        id="cite"
+        aside={claims.length === 0 ? "0 claims cite this record" : undefined}
+      >
         <CiteBox text={citation} title={r.title} recordUrl={recordUrl} />
       </Section>
 
       <nav className="pager" aria-label="Tranche neighbours">
-        {prev ? <a href={`/records/${prev.slug}`}>← {prev.title.slice(0, 48)}</a> : <span />}
-        {next ? <a href={`/records/${next.slug}`}>{next.title.slice(0, 48)} →</a> : <span />}
+        {prev ? (
+          <a href={`/records/${prev.slug}`}>
+            <span aria-hidden="true">←</span>
+            <span className="pager-title">{prev.title}</span>
+          </a>
+        ) : <span />}
+        {next ? (
+          <a className="pager-next" href={`/records/${next.slug}`}>
+            <span className="pager-title">{next.title}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        ) : <span />}
       </nav>
     </main>
   );
