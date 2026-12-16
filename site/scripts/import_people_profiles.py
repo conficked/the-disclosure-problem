@@ -113,12 +113,37 @@ def normalize_works(items):
     return out
 
 
+# Keep the archive strictly non-partisan: exclude political/election/culture-war
+# controversies while retaining UAP-relevant disputes and credibility/grift records.
+PARTISAN_EXCLUDE_RE = re.compile(
+    r"\b("
+    r"stolen|2020 presidential election|charlie kirk|bernice king|naranja|jfk|oswald|"
+    r"electoral votes|capitol attack|covenant school|gun violence|loudermill|"
+    r"george soros|thomas crooks|mkultra|tucker carlson|musgrave|burner social|"
+    r"gubernatorial primary|marilyn thomas|covid market crash|shell company|"
+    r"biden-family|impeachment|palantir|tiktok|primary to challenger|"
+    r"secretary of everything|northern beef|eb-5|mamdani|global jihad|"
+    r"long beach post|elon musk|snowden|nsa collects|ssci staff memo|rockefeller|"
+    r"climate feedback|michael mann|twitter files|genspect|transgender|"
+    r"registry of election finance|bowman|bryant|charleston county|fbi inquiry|"
+    r"resigned from the house mid-term|harber v\."
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def is_in_scope(text):
+    if not text:
+        return False
+    return not bool(PARTISAN_EXCLUDE_RE.search(text))
+
+
 def normalize_controversies(items):
     out = []
     for it in items or []:
         if isinstance(it, str):
             t = clean_text(it)
-            if t:
+            if t and is_in_scope(t):
                 out.append({"title": None, "detail": t, "source": None})
             continue
         if not isinstance(it, dict):
@@ -126,6 +151,9 @@ def normalize_controversies(items):
         title = clean_text(it.get("issue") or it.get("title"))
         detail = clean_text(it.get("detail") or it.get("summary") or it.get("description"))
         if not detail and not title:
+            continue
+        combined = f"{title or ''} {detail or ''}"
+        if not is_in_scope(combined):
             continue
         out.append({
             "title": title,
@@ -140,7 +168,7 @@ def normalize_legal(items):
     for it in items or []:
         if isinstance(it, str):
             t = clean_text(it)
-            if t:
+            if t and is_in_scope(t):
                 out.append({"case": "Public legal record", "detail": t, "source": None})
             continue
         if not isinstance(it, dict):
@@ -157,6 +185,9 @@ def normalize_legal(items):
         if detail and not detail.endswith("."):
             detail += "."
         if not case and not detail:
+            continue
+        combined = f"{case or ''} {detail or ''}"
+        if not is_in_scope(combined):
             continue
         out.append({
             "case": case or "Public legal record",
