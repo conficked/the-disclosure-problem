@@ -266,6 +266,27 @@ def normalize_monetization(m):
     }
 
 
+def build_portrait_sprite(portraits):
+    """Build a single 8xN grayscale 72x72 sprite sheet so /people makes 1 image request."""
+    from PIL import Image
+
+    cols = 8
+    tile = 72
+    pids = sorted(portraits.keys())
+    rows = (len(pids) + cols - 1) // cols
+    sheet = Image.new("L", (cols * tile, rows * tile), 10)
+    for idx, pid in enumerate(pids):
+        src = os.path.join(OUT_PORTRAITS, f"{pid}.jpg")
+        im = Image.open(src).convert("L").resize((tile, tile), Image.LANCZOS)
+        x = (idx % cols) * tile
+        y = (idx // cols) * tile
+        sheet.paste(im, (x, y))
+        portraits[pid]["spriteIndex"] = idx
+    sprite_path = os.path.join(OUT_PORTRAITS, "sprite.jpg")
+    sheet.save(sprite_path, format="JPEG", quality=82, optimize=True)
+    print(f"Built {sprite_path} ({cols}x{rows} tiles, {os.path.getsize(sprite_path)} bytes)")
+
+
 def load_portraits():
     os.makedirs(OUT_PORTRAITS, exist_ok=True)
     for existing in glob.glob(os.path.join(OUT_PORTRAITS, "*.jpg")):
@@ -292,6 +313,8 @@ def load_portraits():
                 "credit": credit,
                 "sourceUrl": clean_text(row.get("source_page")),
             }
+    if portraits:
+        build_portrait_sprite(portraits)
     return portraits
 
 

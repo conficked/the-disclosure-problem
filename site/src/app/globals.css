@@ -530,6 +530,12 @@ figure { margin: 0; }
   flex-shrink: 0;
   display: inline-block;
 }
+.avatar-sm.avatar-sprite {
+  background-image: url("/portraits/sprite.jpg");
+  background-repeat: no-repeat;
+  background-size: 288px 216px;
+  filter: contrast(1.06);
+}
 .avatar-sm.avatar-mono {
   display: inline-flex;
   align-items: center;

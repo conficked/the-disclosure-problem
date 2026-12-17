@@ -23,10 +23,15 @@ export default async function PeoplePage() {
             className: "nowrap",
             render: (p) => {
               const prof = getPersonProfile(p.personId);
+              const idx = prof?.portrait?.spriteIndex;
               return (
                 <a className="people-row-name" href={`/people/${p.personId}`}>
-                  {prof?.portrait ? (
-                    <img className="avatar-sm" src={prof.portrait.src} alt="" loading="lazy" />
+                  {idx != null ? (
+                    <span
+                      className="avatar-sm avatar-sprite"
+                      aria-hidden="true"
+                      style={{ backgroundPosition: `${-(idx % 8) * 36}px ${-Math.floor(idx / 8) * 36}px` }}
+                    />
                   ) : (
                     <span className="avatar-sm avatar-mono" aria-hidden="true">{personInitials(p.name)}</span>
                   )}

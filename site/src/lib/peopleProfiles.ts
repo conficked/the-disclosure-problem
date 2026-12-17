@@ -5,6 +5,7 @@ export type PersonPortrait = {
   license: string | null;
   credit: string | null;
   sourceUrl: string | null;
+  spriteIndex?: number;
 };
 
 export type PersonMonetization = {
