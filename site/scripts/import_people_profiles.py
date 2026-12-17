@@ -14,6 +14,17 @@ OUT_JSON = os.path.join(SITE_DIR, "src", "lib", "peopleProfiles.generated.json")
 OUT_PORTRAITS = os.path.join(SITE_DIR, "public", "portraits")
 
 
+PROMO_SUBS = [
+    (re.compile(r"\bthe\s+#1\s+New York Times\s+bestseller\s+", re.IGNORECASE), ""),
+    (re.compile(r"\b#1\s+New York Times\s+bestseller\b", re.IGNORECASE), ""),
+    (re.compile(r";\s*Wikipedia calls it a\s*[^;]*bestseller\b", re.IGNORECASE), ""),
+    (re.compile(r";\s*listed as a New York Times bestseller[^;]*", re.IGNORECASE), ""),
+    (re.compile(r"\ba\s+central\s+UAP\s+disclosure\s+figure\b", re.IGNORECASE), "a UAP media figure"),
+    (re.compile(r"\ba\s+central\s+UAP\s+disclosure\s+advocate\b", re.IGNORECASE), "a UAP disclosure advocate"),
+    (re.compile(r"\bprominent\s+(advocate|UAP|House\s+UAP)\b", re.IGNORECASE), r"\1"),
+]
+
+
 def clean_text(val):
     if val is None:
         return None
@@ -23,6 +34,9 @@ def clean_text(val):
     # Replace em-dashes and en-dashes used as separators with plain punctuation.
     s = re.sub(r"\s*\u2014\s*", " - ", s)
     s = re.sub(r"\s*\u2013\s*", "-", s)
+    for pat, repl in PROMO_SUBS:
+        s = pat.sub(repl, s)
+    s = re.sub(r"\s{2,}", " ", s).strip()
     return s
 
 
