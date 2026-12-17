@@ -53,7 +53,7 @@ export default async function PersonPage({ params }: Params) {
     ...(eduText ? [["education", eduText] as [string, React.ReactNode]] : []),
     ...(p.xHandle ? [["x", <a key="x" href={`https://x.com/${p.xHandle}`} rel="noreferrer">@{p.xHandle}</a>] as [string, React.ReactNode]] : []),
     ...(prof?.website ? [["website", <a key="web" href={prof.website} rel="noreferrer">{safeHost(prof.website)} ↗</a>] as [string, React.ReactNode]] : []),
-    ["source", <a key="src" href={p.primarySourceUrl} rel="noreferrer">{safeHost(p.primarySourceUrl)} ↗</a>],
+    ...(p.primarySourceUrl ? [["source", <a key="src" href={p.primarySourceUrl} rel="noreferrer">{safeHost(p.primarySourceUrl)} ↗</a>] as [string, React.ReactNode]] : []),
   ];
 
   const hasAffOrWorks = Boolean(prof && (prof.affiliations.length || prof.keyWorks.length));

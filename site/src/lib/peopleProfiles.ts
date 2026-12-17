@@ -46,10 +46,18 @@ export const CHANNEL_CATEGORY_LABEL: Record<string, string> = {
   company_venture: "venture",
   nonprofit_role: "nonprofit",
   consulting: "consulting",
+  advertising: "advertising",
+  donation: "donations",
+  other_business: "other business",
 };
 
 export type PersonProfile = {
   personId: string;
+  name: string;
+  affiliation: string | null;
+  roles: string | null;
+  xHandle: string | null;
+  primarySourceUrl: string | null;
   summary: string | null;
   lastResearched: string | null;
   born: string | null;

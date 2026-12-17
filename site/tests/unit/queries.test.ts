@@ -131,7 +131,7 @@ describe.skipIf(!built)("queries against build/site.db", () => {
   });
 
   it("people, hearings, findings", async () => {
-    expect(await listPeople(db)).toHaveLength(58);
+    expect(await listPeople(db)).toHaveLength(59);
     const p = await getPerson(db, "david-fravor");
     expect(p?.claims.total).toBeGreaterThan(0);
     const h = await listHearings(db);

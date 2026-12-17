@@ -328,26 +328,45 @@ def main():
             d = json.load(f)
         pid = d["person_id"]
         contacts = d.get("public_contacts") or {}
-        website = clean_text(contacts.get("website")) if isinstance(contacts, dict) else None
+        website = None
+        x_handle = None
+        if isinstance(contacts, dict):
+            website = clean_text(contacts.get("website"))
+            if not website and isinstance(contacts.get("websites"), list) and contacts["websites"]:
+                website = clean_text(contacts["websites"][0])
+            if website and not re.match(r"^https?://", website):
+                website = f"https://{website}"
+            x_handle = clean_text(contacts.get("x"))
+            if x_handle:
+                x_handle = x_handle.lstrip("@")
         born = clean_text(d.get("born"))
         birthplace = clean_text(d.get("birthplace"))
         born_display = ", ".join([p for p in [born, birthplace] if p]) or None
+        sources = normalize_sources(d.get("sources"))
+        affs = [clean_text(a) for a in (d.get("affiliations") or []) if clean_text(a)]
+        career = normalize_career(d.get("career"), d.get("timeline"))
+        primary_aff = affs[0] if affs else (career[0]["text"] if career else "")
 
         profiles[pid] = {
             "personId": pid,
+            "name": clean_text(d.get("name")) or pid,
+            "affiliation": primary_aff,
+            "roles": "foia researcher, archivist, author" if pid == "john-greenewald" else None,
+            "xHandle": x_handle,
+            "primarySourceUrl": sources[0]["url"] if sources else None,
             "summary": clean_text(d.get("summary")),
             "lastResearched": clean_text(d.get("last_researched")),
             "born": born_display,
             "website": website,
             "portrait": portraits.get(pid),
             "education": normalize_education(d.get("education")),
-            "career": normalize_career(d.get("career"), d.get("timeline")),
-            "affiliations": [clean_text(a) for a in (d.get("affiliations") or []) if clean_text(a)],
+            "career": career,
+            "affiliations": affs,
             "keyWorks": normalize_works(d.get("key_works")),
             "controversies": normalize_controversies(d.get("controversies")),
             "legal": normalize_legal(d.get("legal")),
             "monetization": normalize_monetization(d.get("monetization")),
-            "sources": normalize_sources(d.get("sources")),
+            "sources": sources,
             "openQuestions": [clean_text(q) for q in (d.get("open_questions") or []) if clean_text(q)],
             "nameCollisions": [clean_text(c) for c in (d.get("name_collisions") or []) if clean_text(c)],
         }
