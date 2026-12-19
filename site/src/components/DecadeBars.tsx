@@ -24,9 +24,9 @@ export function DecadeBars({ decades, undated, width = 16 }: {
       <span className="k">records by incident decade</span>
       <pre className="bars" aria-label="Records per decade of the incident">
         {decades.map((d, i) => (
-          <a className="row" key={d.decade} href={`/records?decade=${d.decade}&sort=incident`}>{cells[i]}</a>
+          <a className="row" key={d.decade} href={`/records?decade=${d.decade}&sort=incident`} rel="nofollow">{cells[i]}</a>
         ))}
-        <a className="row dim" href="/records?decade=0">{cells[decades.length]}</a>
+        <a className="row dim" href="/records?decade=0" rel="nofollow">{cells[decades.length]}</a>
       </pre>
       <p className="decades-note">
         {formatCount(total)} records, by when the incident happened (records with no incident date: when written), not when released. pick a decade to list it.

@@ -101,7 +101,7 @@ export default async function PersonPage({ params }: Params) {
       </section>
 
       {claims.total ? (
-        <Section n={++n} title={`claims · ${claims.total}`} id="claims" aside={claims.total > claims.rows.length ? <a href={`/claims?person=${p.personId}`}>all on the board →</a> : undefined}>
+        <Section n={++n} title={`claims · ${claims.total}`} id="claims" aside={claims.total > claims.rows.length ? <a href={`/claims?person=${p.personId}`} rel="nofollow">all on the board →</a> : undefined}>
           <AsciiBar label={`${p.name}'s claims by status`} rows={mix.map((m) => ({ label: `${VERDICTS[m.status as Verdict]?.glyph ?? "[ ]"} ${m.status}`, value: m.n }))} width={24} />
           <details className="person-collapse">
             <summary>

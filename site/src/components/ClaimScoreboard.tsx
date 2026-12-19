@@ -27,7 +27,7 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
     <div className="score">
       <div className="score-legend">
         {ORDER.map((v) => (
-          <a key={v} href={`/claims?status=${v}`}>
+          <a key={v} href={`/claims?status=${v}`} rel="nofollow">
             <span className={`seg swatch v-${v}`} />
             <span className={v === "corroborated" ? "v-corroborated" : "dim"}>{glyph(v)}</span>{" "}
             {v} <b>{overall[v]}</b>
@@ -62,6 +62,7 @@ export function ClaimScoreboard({ overall, total, top, peopleCount }: {
                     key={v}
                     className={`v-${v}`}
                     href={`/claims?person=${p.personId}&status=${v}`}
+                    rel="nofollow"
                     aria-label={`${p.counts[v]} ${v}`}
                   >
                     {p.counts[v]}

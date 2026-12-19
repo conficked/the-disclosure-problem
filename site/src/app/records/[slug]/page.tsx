@@ -57,7 +57,7 @@ export default async function RecordPage({ params }: Params) {
 
   const releaseLink = r.releaseTranche != null
     ? <a href={`/releases/${r.releaseTranche}`}>tranche {pad2(r.releaseTranche)}</a>
-    : <a href={`/records?collection=${r.collection}`}>{COLLECTIONS[r.collection ?? ""]?.short ?? "other release"}</a>;
+    : <a href={`/records?collection=${r.collection}`} rel="nofollow">{COLLECTIONS[r.collection ?? ""]?.short ?? "other release"}</a>;
   const facts: [string, React.ReactNode][] = [
     ["id", r.recordKey ?? "none published"],
     ...(r.recordIdRaw && r.recordIdRaw !== r.recordKey ? [["published id", r.recordIdRaw] as [string, React.ReactNode]] : []),

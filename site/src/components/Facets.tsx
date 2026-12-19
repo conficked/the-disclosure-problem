@@ -10,9 +10,14 @@ function current(sp: SearchParams, name: string) {
   return Array.isArray(v) ? v[0] : v;
 }
 
+function relFor(href: string) {
+  return href.includes("?") ? "nofollow" : undefined;
+}
+
 function Option({ o, name, sp, path }: { o: FacetOption; name: string; sp: SearchParams; path: string }) {
+  const href = withParam(sp, name, o.value, path);
   return (
-    <a href={withParam(sp, name, o.value, path)} aria-current={current(sp, name) === String(o.value) ? "true" : undefined}>
+    <a href={href} rel={relFor(href)} aria-current={current(sp, name) === String(o.value) ? "true" : undefined}>
       {o.label ?? String(o.value)}{o.n != null ? <span className="n"> {o.n}</span> : null}
     </a>
   );
@@ -23,11 +28,12 @@ export function Facet({ name, label, options, sp, path, allLabel = "all", cap = 
   const cur = current(sp, name);
   const folded = options.length > cap + 1 ? options.slice(cap - 1) : [];
   const shown = folded.length ? options.slice(0, cap - 1) : options;
+  const allHref = withParam(sp, name, undefined, path);
   return (
     <div className="facet">
       <span className="facet-label">{label}</span>
       <div className="facet-opts">
-        <a href={withParam(sp, name, undefined, path)} aria-current={cur == null ? "true" : undefined}>[ {allLabel} ]</a>
+        <a href={allHref} rel={relFor(allHref)} aria-current={cur == null ? "true" : undefined}>[ {allLabel} ]</a>
         {shown.map((o) => <Option key={String(o.value)} o={o} name={name} sp={sp} path={path} />)}
         {folded.length ? (
           <details className="facet-more" open={folded.some((o) => String(o.value) === cur) || undefined}>
@@ -58,6 +64,7 @@ export function FilterPanel({ sp, path, total, noun, sort, sortDefault, main, mo
     return [{ name: f.name, facet: f.label, label: o?.label ?? cur }];
   });
   const sortCur = current(sp, "sort");
+  const sortDefaultHref = withParam(sp, "sort", undefined, path);
   const clear = sortCur ? withParam({}, "sort", sortCur, path) : path;
   return (
     <div className="filterbar">
@@ -66,15 +73,18 @@ export function FilterPanel({ sp, path, total, noun, sort, sortDefault, main, mo
         {sort ? (
           <span className="fb-sort">
             <span className="dim">sort</span>
-            <a href={withParam(sp, "sort", undefined, path)} aria-current={sortCur == null ? "true" : undefined}>{sortDefault}</a>
+            <a href={sortDefaultHref} rel={relFor(sortDefaultHref)} aria-current={sortCur == null ? "true" : undefined}>{sortDefault}</a>
             {sort.map((o) => <Option key={String(o.value)} o={o} name="sort" sp={sp} path={path} />)}
           </span>
         ) : null}
       </div>
       {active.length ? (
         <div className="fb-line fb-active">
-          {active.map((a) => <a key={a.name} href={withParam(sp, a.name, undefined, path)} aria-label={`remove ${a.facet} ${a.label}`}><span className="dim">{a.facet}</span> {a.label} ×</a>)}
-          <a href={clear} className="dim">[ clear all ]</a>
+          {active.map((a) => {
+            const href = withParam(sp, a.name, undefined, path);
+            return <a key={a.name} href={href} rel={relFor(href)} aria-label={`remove ${a.facet} ${a.label}`}><span className="dim">{a.facet}</span> {a.label} ×</a>;
+          })}
+          <a href={clear} rel={relFor(clear)} className="dim">[ clear all ]</a>
         </div>
       ) : null}
       <details className="filters">
@@ -101,11 +111,13 @@ export function Pager({ page, pages, sp, path, total, noun }: {
   total: number;
   noun: string;
 }) {
+  const prevHref = page > 1 ? withParam(sp, "page", page > 2 ? page - 1 : undefined, path) : null;
+  const nextHref = page < pages ? withParam(sp, "page", page + 1, path) : null;
   return (
     <nav className="pages" aria-label="Pages">
       <span className="dim">{total} {noun} · page {page} of {pages}</span>
-      {page > 1 ? <a href={withParam(sp, "page", page > 2 ? page - 1 : undefined, path)}>[ prev ]</a> : null}
-      {page < pages ? <a href={withParam(sp, "page", page + 1, path)}>[ next ]</a> : null}
+      {prevHref ? <a href={prevHref} rel={relFor(prevHref)}>[ prev ]</a> : null}
+      {nextHref ? <a href={nextHref} rel={relFor(nextHref)}>[ next ]</a> : null}
     </nav>
   );
 }
