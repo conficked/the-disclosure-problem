@@ -1,6 +1,7 @@
 import { and, asc, between, count, desc, eq, inArray, isNull, notInArray, or, sql, type SQL } from "drizzle-orm";
 import type { Db } from "@/db/client";
 import { dvids, records } from "@/db/schema";
+import { cached } from "@/lib/cached";
 import { KNOWN_LOCATIONS, REGIONS, regionOf, type RegionKey } from "@/lib/regions";
 
 export const VIDEO_PAGE_SIZE = 48;
@@ -79,10 +80,12 @@ export type VideoItem = Awaited<ReturnType<typeof listVideos>>["rows"][number];
 
 // Counts over the whole video set, not the current filter, to match the records page.
 export async function videoFacets(db: Db) {
-  const rows = await db.select({
-    type: records.type, agency: records.agency, tranche: records.releaseTranche, collection: records.collection,
-    year: records.incidentYear, location: records.location,
-  }).from(records).where(playable);
+  const rows = await cached("videos:facets", () =>
+    db.select({
+      type: records.type, agency: records.agency, tranche: records.releaseTranche, collection: records.collection,
+      year: records.incidentYear, location: records.location,
+    }).from(records).where(playable),
+  );
   const tally = <K extends string | number>(keys: (K | null)[]) => {
     const m = new Map<K, number>();
     for (const k of keys) if (k != null) m.set(k, (m.get(k) ?? 0) + 1);

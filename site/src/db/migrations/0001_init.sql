@@ -30,6 +30,7 @@ CREATE INDEX records_tranche ON records(release_tranche);
 CREATE INDEX records_agency ON records(agency);
 CREATE INDEX records_type ON records(type);
 CREATE INDEX records_year ON records(incident_year);
+CREATE INDEX records_collection ON records(collection);
 
 CREATE TABLE media (
   id INTEGER PRIMARY KEY,
@@ -48,6 +49,8 @@ CREATE TABLE media (
   notes TEXT,
   duration_s REAL
 );
+CREATE INDEX media_official_url ON media(official_url);
+CREATE INDEX media_kind_status ON media(kind, status);
 
 CREATE TABLE record_media (
   record_id INTEGER NOT NULL REFERENCES records(id),

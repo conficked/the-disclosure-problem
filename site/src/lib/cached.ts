@@ -1,6 +1,6 @@
 // Bot bursts of thousands of list-page requests a minute overload D1, so list data is
-// held per isolate and in the colo's Cache API for a few minutes. Data only changes on deploy.
-const TTL = 300;
+// held per isolate and in the colo's Cache API. Data only changes on deploy.
+const TTL = 3600;
 const mem = new Map<string, { at: number; value: unknown }>();
 
 export async function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
