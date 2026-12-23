@@ -16,6 +16,13 @@ export const VERDICTS = {
 
 export type Verdict = keyof typeof VERDICTS;
 
+// Verdicts for the site's own physics breakdowns. Kept apart from claim verdicts and official findings.
+export const BREAKDOWN_VERDICTS = {
+  fits_mundane: { glyph: "[o]", label: "fits a mundane object", definition: "The measured inputs fit an ordinary object or effect. Identity may still be unknown." },
+  does_not_fit: { glyph: "[!]", label: "doesn't fit a mundane object", definition: "No ordinary object fits the measured inputs within their error bars." },
+  not_enough_data: { glyph: "[ ]", label: "not enough data", definition: "The inputs that would decide it are not in the video or the record." },
+} as const;
+
 export const EVIDENCE_LABELS: Record<string, string> = {
   has_evidence: "has evidence rows",
   contextual_only: "context only",

@@ -861,3 +861,10 @@ a, .top-nav a { transition: color .15s, border-color .15s; }
   .method-block[open] > .method, .dvids-desc[open] > p, .lede-more[open] > .lede-more-body, .person-collapse[open] > .person-collapse-body { animation: settle .4s cubic-bezier(.25, .8, .25, 1) both; }
   @keyframes settle { from { opacity: 0; transform: translateY(-4px); } }
 }
+
+/* site analysis (physics breakdowns): always visibly separate from official findings */
+.site-analysis-tag { margin: 18px 0 0; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+.site-analysis-tag::before { content: "▚ "; color: var(--mid); }
+.plain { list-style: none; padding: 0; margin: 12px 0 0; color: var(--mid); max-width: 74ch; line-height: 1.68; }
+.plain li::before { content: "· "; color: var(--dim); }
+.math { color: var(--mid); white-space: pre-wrap; border-left: 1px solid var(--faint-strong); padding-left: 16px; margin: 14px 0; max-width: 74ch; line-height: 1.7; }

@@ -7,6 +7,8 @@ import { LedgerNotes, RecordLedger } from "@/components/RecordLedger";
 import { Section } from "@/components/Section";
 import { getDb } from "@/db/client";
 import { getCase } from "@/lib/queries/cases";
+import { breakdownsForCase } from "@/lib/queries/breakdowns";
+import { BREAKDOWN_VERDICTS } from "@/lib/config";
 import { claimsByIds } from "@/lib/queries/claims";
 import { recordsBySlugs } from "@/lib/queries/records";
 
@@ -25,7 +27,7 @@ export default async function CasePage({ params }: Params) {
   const db = getDb();
   const c = await loadCase((await params).caseId);
   if (!c) notFound();
-  const [recs, claims] = await Promise.all([recordsBySlugs(db, c.records), claimsByIds(db, c.claim_ids)]);
+  const [recs, claims, breakdowns] = await Promise.all([recordsBySlugs(db, c.records), claimsByIds(db, c.claim_ids), breakdownsForCase(db, c.id)]);
   const order = new Map(c.records.map((s, i) => [s, i]));
   recs.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0));
 
@@ -58,12 +60,29 @@ export default async function CasePage({ params }: Params) {
         )}
       </Section>
 
-      <Section n={2} title="videos and documents" id="records">
+      {breakdowns.length ? (
+        <Section n={2} title="site analysis" aside="not an official finding" id="site-analysis">
+          <div className="analysis">
+            {breakdowns.map((b) => {
+              const v = BREAKDOWN_VERDICTS[b.verdict];
+              return (
+                <div key={b.id} className="analysis-item">
+                  <p><a href={`/breakdowns/${b.id}`}>{b.title}</a> <span className="dim">· {b.analysed}</span></p>
+                  <p><span className="verdict"><span className="g" aria-hidden="true">{v.glyph}</span>{v.label}</span> · {b.verdict_line}</p>
+                </div>
+              );
+            })}
+            <p className="dim">our own math on the video, with every input and error bar on its page.</p>
+          </div>
+        </Section>
+      ) : null}
+
+      <Section n={3} title="videos and documents" id="records">
         <RecordLedger rows={recs} showType />
         <LedgerNotes />
       </Section>
 
-      <Section n={3} title="timeline" id="timeline">
+      <Section n={4} title="timeline" id="timeline">
         <ul className="feed">
           {c.events.map((e, i) => (
             <li key={i}>
@@ -75,7 +94,7 @@ export default async function CasePage({ params }: Params) {
         </ul>
       </Section>
 
-      <Section n={4} title={`claims about this case · ${claims.length}`} id="claims">
+      <Section n={5} title={`claims about this case · ${claims.length}`} id="claims">
         {claims.length ? (
           <>
             <ClaimLedger rows={claims} />

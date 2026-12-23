@@ -42,6 +42,7 @@ AARO_MEDIA = ROOT / "data" / "site" / "aaro_media.json"
 AARO_VIDEOS = ROOT / "data" / "site" / "aaro_videos.json"
 AARO_PRESS = ROOT / "data" / "site" / "aaro_press.json"
 CASES = ROOT / "data" / "site" / "cases.json"
+BREAKDOWNS = ROOT / "data" / "site" / "breakdowns.json"
 BLUEBOOK = ROOT / "data" / "site" / "bluebook_records.json"
 BLUEBOOK_MEDIA = ROOT / "data" / "site" / "bluebook_media.json"
 BLUEBOOK_SOURCES = ROOT / "data" / "site" / "bluebook_sources.jsonl"
@@ -1108,6 +1109,33 @@ def build_record_links(records, media, record_media):
     return [{"from_slug": a, "to_slug": b, "relation": rel, "assessment": why} for (a, b), (rel, why) in sorted(out.items())]
 
 
+# breakdowns.json is hand-written: the site's own physics breakdowns of videos, kept apart from official
+# findings. Each one names its case, records, claims and (optionally) the official finding it is compared with.
+BREAKDOWN_VERDICTS = {"fits_mundane", "does_not_fit", "not_enough_data"}
+
+
+def build_breakdowns(records, claims, findings):
+    rec = {r["slug"] for r in records}
+    clm = {c["claim_id"] for c in claims}
+    fnd = {f["finding_id"] for f in findings}
+    cases = {c["id"] for c in json.loads(CASES.read_text())} if CASES.exists() else set()
+    out = []
+    for b in json.loads(BREAKDOWNS.read_text()) if BREAKDOWNS.exists() else []:
+        missing = ([x for x in b["records"] if x not in rec] + [x for x in b["claims"] if x not in clm]
+                   + ([b["case"]] if b["case"] not in cases else [])
+                   + ([b["official"]["finding"]] if b["official"].get("finding") and b["official"]["finding"] not in fnd else []))
+        if missing:
+            raise SystemExit(f"breakdown {b['id']} names what does not exist: {missing}")
+        if b["verdict"] not in BREAKDOWN_VERDICTS:
+            raise SystemExit(f"breakdown {b['id']} has unknown verdict {b['verdict']}")
+        for r in b["results"]:
+            lo, hi = r["axis"]
+            if not (lo <= r["low"] <= r["high"] <= hi) or (r["value"] is not None and not r["low"] <= r["value"] <= r["high"]):
+                raise SystemExit(f"breakdown {b['id']} result {r['label']} is outside its band or axis")
+        out.append(b)
+    return out
+
+
 # cases.json is hand-written: each case names its records, findings and hearings. Everything else on a case
 # page (AARO's conclusion, the claims, the timeline) is derived from those links, so it stays in step.
 def build_cases(records, record_links, claim_records, claims, people, findings, hearings):
@@ -1672,6 +1700,7 @@ def main():
     }
     for name, items in tables.items():
         meta[f"count_{name}"] = str(len(items))
+    meta["breakdowns"] = json.dumps(build_breakdowns(records, claims, findings), ensure_ascii=False)
     meta["cases"] = json.dumps(build_cases(records, tables["record_links"], claim_records, claims, people, findings, hearings),
                                ensure_ascii=False)
     # Aggregates that only change with the data, so pages read one site_meta row instead of scanning records.

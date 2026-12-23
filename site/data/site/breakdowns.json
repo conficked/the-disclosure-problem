@@ -1,0 +1,578 @@
+[
+ {
+  "id": "gofast-geometry",
+  "case": "gofast-2015",
+  "records": [
+   "gofast"
+  ],
+  "claims": [
+   "jon-kosloski-2024-gofast-altitude",
+   "hearing-2024-11-19-sasc-aaro-gofast-resolved",
+   "tim-gallaudet-2024-gofast-unlike-arsenal"
+  ],
+  "title": "GoFast: range geometry, altitude and speed",
+  "analysed": "2026-12-23",
+  "verdict": "fits_mundane",
+  "verdict_line": "about 13,300 to 13,900 ft, under 1.3 m long, 2 to 51 m/s through the air. a balloon fits within wind error; so does a slow flier.",
+  "official": {
+   "body": "AARO",
+   "finding": "aaro-gofast-resolution",
+   "line": "about 13,000 ft; 2 to 41 m/s; high confidence not anomalous; cannot identify"
+  },
+  "inputs": [
+   {
+    "name": "jet altitude",
+    "value": "25,000 to 25,010 ft (pressure); 25,594 ft true (ERA5)",
+    "kind": "on-screen",
+    "source": "video; ERA5"
+   },
+   {
+    "name": "jet speed",
+    "value": "Mach 0.61 to 0.62 (TAS 192 m/s)",
+    "kind": "on-screen",
+    "source": "video; ERA5 temperature"
+   },
+   {
+    "name": "azimuth",
+    "value": "35L to 58L, 1° steps",
+    "kind": "on-screen",
+    "source": "read twice: Sitrec, Sensor Forensics Lab (99.2% agree)"
+   },
+   {
+    "name": "elevation",
+    "value": "-22° to -36°, 1° steps",
+    "kind": "on-screen",
+    "source": "read twice (99.7% agree)"
+   },
+   {
+    "name": "range",
+    "value": "4.4 to 3.3 nm, 0.1 nm steps",
+    "kind": "on-screen",
+    "source": "read twice (99.2% agree)"
+   },
+   {
+    "name": "closure (Vc)",
+    "value": "210 to 150 kt",
+    "kind": "on-screen",
+    "source": "Sensor Forensics Lab OCR"
+   },
+   {
+    "name": "bank",
+    "value": "12° to 14°",
+    "kind": "measured",
+    "source": "horizon bar, two measurements"
+   },
+   {
+    "name": "wind at jet",
+    "value": "51.0 m/s from 261°",
+    "kind": "official",
+    "source": "ERA5 (AARO 52.0 from 255°)"
+   },
+   {
+    "name": "wind at object",
+    "value": "29.7 m/s from 262°",
+    "kind": "official",
+    "source": "ERA5 (AARO 30.9 from 265°)"
+   },
+   {
+    "name": "object blob",
+    "value": "6.4 x 3.4 px; point spread 5.5 px",
+    "kind": "measured",
+    "source": "Sensor Forensics Lab"
+   },
+   {
+    "name": "jet true heading",
+    "value": "unknown, swept 0° to 359°",
+    "kind": "assumed",
+    "source": "none published"
+   }
+  ],
+  "assumptions": [
+   "the range readout measures the object; the closure readout matches the range rate within 5 ± 6 kt",
+   "angles level and heading-referenced; body-frame angles tested",
+   "jet turning left, as AARO's geometry implies; right turn tested",
+   "display rounds to the nearest step; truncation tested"
+  ],
+  "math": [
+   "h = h_jet + R·sin(el) + (R·cos el)² / 2R_earth",
+   "on the water at el -29° the range would read h_jet / sin 29° = 8.5 nm; it reads 4.0",
+   "turn rate ω = g·tan(bank) / TAS",
+   "airspeed = object velocity + (wind at jet − wind at object), all headings",
+   "size < blob px × (0.7° / 426 px) × R"
+  ],
+  "results": [
+   {
+    "label": "altitude",
+    "unit": "ft",
+    "value": 13880,
+    "low": 12900,
+    "high": 13970,
+    "axis": [
+     0,
+     25000
+    ]
+   },
+   {
+    "label": "speed in jet's air",
+    "unit": "m/s",
+    "value": 26,
+    "low": 17,
+    "high": 27,
+    "axis": [
+     0,
+     200
+    ]
+   },
+   {
+    "label": "airspeed, all winds",
+    "unit": "m/s",
+    "value": null,
+    "low": 1.7,
+    "high": 51,
+    "axis": [
+     0,
+     200
+    ]
+   },
+   {
+    "label": "length (upper bound)",
+    "unit": "m",
+    "value": null,
+    "low": 0,
+    "high": 1.3,
+    "axis": [
+     0,
+     20
+    ]
+   },
+   {
+    "label": "speed if on the water",
+    "unit": "m/s",
+    "value": 175,
+    "low": 161,
+    "high": 188,
+    "axis": [
+     0,
+     200
+    ]
+   }
+  ],
+  "sensitivity": [
+   "jet at pressure altitude: 13,280 ft",
+   "right turn: 141 m/s (275 kt), still not anomalous",
+   "body-frame angles: altitude drifts 13,000 to 9,500 ft (or up to 18,000 ft)"
+  ],
+  "comparisons": [
+   {
+    "who": "AARO, 2025-02-06",
+    "reading": "~13,000 ft; 2 to 41 m/s; ≤1 m",
+    "verdict": "not anomalous; cannot identify"
+   },
+   {
+    "who": "our rerun of AARO's two-point",
+    "reading": "13,217 / 13,161 ft; 20.2 m/s",
+    "verdict": "matches"
+   },
+   {
+    "who": "Sensor Forensics Lab, 2026",
+    "reading": "~13,200 ft; balloon, slow flier, glare all fit",
+    "verdict": "can't separate"
+   },
+   {
+    "who": "Gallaudet, 2024",
+    "reading": "\"unlike anything in our arsenal\"",
+    "verdict": "anomalous"
+   }
+  ],
+  "would_change": [
+   "evidence the range readout is not the object",
+   "jet true heading and position",
+   "local wind at ~13,900 ft good to ~4 kt"
+  ],
+  "script": "scripts/physics/gofast.py",
+  "sources": [
+   {
+    "title": "AARO GoFast case resolution and methodology",
+    "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf"
+   },
+   {
+    "title": "Sensor Forensics Lab (Stewart Gregerson, MIT)",
+    "url": "https://github.com/Samizdat-Publications/sensor-forensics"
+   },
+   {
+    "title": "Sitrec frame logs (Mick West, MIT)",
+    "url": "https://github.com/MickWest/sitrec"
+   }
+  ]
+ },
+ {
+  "id": "gimbal-geometry",
+  "case": "gimbal-2015",
+  "records": [
+   "gimbal"
+  ],
+  "claims": [],
+  "title": "GIMBAL: bearings, range and rotation",
+  "analysed": "2026-12-23",
+  "verdict": "not_enough_data",
+  "verdict_line": "fits a distant object (15 nm or more) seen as a glare that turns with the pod. a close object fits only if it maneuvers. the video shows no range.",
+  "official": {
+   "body": "AARO",
+   "finding": null,
+   "line": "no resolution published"
+  },
+  "inputs": [
+   {
+    "name": "jet altitude",
+    "value": "25,000 ft",
+    "kind": "on-screen",
+    "source": "video"
+   },
+   {
+    "name": "jet speed",
+    "value": "Mach 0.58 to 0.59 (TAS 359 kt)",
+    "kind": "on-screen",
+    "source": "video; ERA5 temperature"
+   },
+   {
+    "name": "elevation",
+    "value": "-2°",
+    "kind": "on-screen",
+    "source": "video"
+   },
+   {
+    "name": "azimuth",
+    "value": "54L to 7R, 61 steps",
+    "kind": "on-screen",
+    "source": "read twice (97.3% agree)"
+   },
+   {
+    "name": "bank",
+    "value": "22.6° to 38° to 29.9°",
+    "kind": "measured",
+    "source": "horizon bar, two measurements"
+   },
+   {
+    "name": "heading change",
+    "value": "65.8° (bank) / 65.1° (clouds)",
+    "kind": "derived",
+    "source": "our turn model; Sensor Forensics Lab"
+   },
+   {
+    "name": "jet pitch",
+    "value": "3.6° / cos(bank)",
+    "kind": "assumed",
+    "source": "Sitrec"
+   },
+   {
+    "name": "range",
+    "value": "not shown",
+    "kind": "assumed",
+    "source": "aircrew recollection 6 to 10 nm"
+   }
+  ],
+  "assumptions": [
+   "work in the jet's air mass, so shared wind drops out",
+   "azimuth relative to heading, no sideslip",
+   "bank equals horizon tilt"
+  ],
+  "math": [
+   "heading ψ' = -g·tan(bank) / TAS, or cloud-derived",
+   "air-mass bearing β = ψ − az; fit fixed-in-air and straight objects at each range",
+   "pod roll = atan2(LOS·right, −LOS·up) in body axes"
+  ],
+  "results": [
+   {
+    "label": "object turns, last 11 s",
+    "unit": "°",
+    "value": 115,
+    "low": 114,
+    "high": 115,
+    "axis": [
+     0,
+     180
+    ]
+   },
+   {
+    "label": "pod must roll, last 11 s",
+    "unit": "°",
+    "value": 117,
+    "low": 114,
+    "high": 121,
+    "axis": [
+     0,
+     180
+    ]
+   },
+   {
+    "label": "fit error, straight, 10 nm",
+    "unit": "°",
+    "value": 0.52,
+    "low": 0.26,
+    "high": 0.81,
+    "axis": [
+     0,
+     3
+    ]
+   },
+   {
+    "label": "fit error, straight, 30 nm",
+    "unit": "°",
+    "value": 0.11,
+    "low": 0.11,
+    "high": 0.68,
+    "axis": [
+     0,
+     3
+    ]
+   },
+   {
+    "label": "fit error, drifter, 10 nm",
+    "unit": "°",
+    "value": 1.45,
+    "low": 1.41,
+    "high": 2.53,
+    "axis": [
+     0,
+     3
+    ]
+   },
+   {
+    "label": "altitude at 30 nm",
+    "unit": "ft",
+    "value": 19430,
+    "low": 17840,
+    "high": 21020,
+    "axis": [
+     0,
+     25000
+    ]
+   }
+  ],
+  "sensitivity": [
+   "pitch 0°: pod roll 153° to 166°, worse match",
+   "bank turn vs cloud turn; Sitrec vs Sensor Forensics Lab readings",
+   "speed along the line of sight is unconstrained"
+  ],
+  "comparisons": [
+   {
+    "who": "Peings and von Rennenkampff, 2023",
+    "reading": "8 to 10 nm, vertical U-turn",
+    "verdict": "anomalous if the range holds"
+   },
+   {
+    "who": "Mick West, Sitrec",
+    "reading": "~30 nm, straight, glare",
+    "verdict": "mundane"
+   },
+   {
+    "who": "Sensor Forensics Lab, 2026",
+    "reading": "15+ nm at 0.35° FOV; models fit about equally",
+    "verdict": "undetermined"
+   }
+  ],
+  "would_change": [
+   "any measured range",
+   "pod metadata (roll, pitch, derotation)",
+   "a close object with rotation independent of the pod"
+  ],
+  "script": "scripts/physics/gimbal.py",
+  "sources": [
+   {
+    "title": "Peings and von Rennenkampff, arXiv 2306.08773",
+    "url": "https://arxiv.org/abs/2306.08773"
+   },
+   {
+    "title": "Sensor Forensics Lab (Stewart Gregerson, MIT)",
+    "url": "https://github.com/Samizdat-Publications/sensor-forensics"
+   },
+   {
+    "title": "Sitrec frame logs (Mick West, MIT)",
+    "url": "https://github.com/MickWest/sitrec"
+   }
+  ]
+ },
+ {
+  "id": "flir1-geometry",
+  "case": "nimitz-2004",
+  "records": [
+   "flir1"
+  ],
+  "claims": [
+   "david-fravor-2004-later-crew-video",
+   "chad-underwood-2019-did-not-see-object"
+  ],
+  "title": "FLIR1: drift, exit and zoom",
+  "analysed": "2026-12-23",
+  "verdict": "not_enough_data",
+  "verdict_line": "no range on screen. the object sits 5° to 6° above the jet's horizon, so it is above 20,000 ft. the drift fits an ordinary aircraft; the exit can't be told apart from the pod moving.",
+  "official": {
+   "body": "AARO",
+   "finding": null,
+   "line": "no resolution published"
+  },
+  "inputs": [
+   {
+    "name": "jet altitude",
+    "value": "19,990 to 20,000 ft",
+    "kind": "on-screen",
+    "source": "Sensor Forensics Lab OCR"
+   },
+   {
+    "name": "jet speed",
+    "value": "Mach 0.53 to 0.55 (TAS 338 kt)",
+    "kind": "on-screen",
+    "source": "video; ERA5 temperature"
+   },
+   {
+    "name": "bank",
+    "value": "-0.7° to +1.8°",
+    "kind": "measured",
+    "source": "horizon bar"
+   },
+   {
+    "name": "azimuth",
+    "value": "4R to 8L, 1° steps",
+    "kind": "on-screen",
+    "source": "read twice (99.7% agree)"
+   },
+   {
+    "name": "elevation",
+    "value": "+6° then +5°",
+    "kind": "on-screen",
+    "source": "read twice (100% agree)"
+   },
+   {
+    "name": "range readout",
+    "value": "blank, then 99.9",
+    "kind": "on-screen",
+    "source": "meaning undocumented; not used"
+   },
+   {
+    "name": "field of view",
+    "value": "NAR 0.7° / 0.35°, MFOV 3°, WFOV 6°",
+    "kind": "official",
+    "source": "ATFLIR specs; Knuth et al."
+   },
+   {
+    "name": "object blob (IR, NAR 1x)",
+    "value": "8.1 x 1.8 px of 244",
+    "kind": "measured",
+    "source": "Sensor Forensics Lab"
+   }
+  ],
+  "assumptions": [
+   "elevation from the local horizon; nose-referenced tested",
+   "exit = half a field of view from rest",
+   "glare enlarges the blob, so a given size gives a minimum range"
+  ],
+  "math": [
+   "h = h_jet + R·sin(el) + (R·cos el)² / 2R_earth",
+   "exit: a = R·2θ/t²; 8 g at 2 nm to 329 g at 40 nm",
+   "range ≥ length / 0.41 mrad"
+  ],
+  "results": [
+   {
+    "label": "altitude at 10 nm",
+    "unit": "ft",
+    "value": 25910,
+    "low": 21680,
+    "high": 26970,
+    "axis": [
+     0,
+     50000
+    ]
+   },
+   {
+    "label": "altitude at 30 nm",
+    "unit": "ft",
+    "value": 38260,
+    "low": 25570,
+    "high": 41420,
+    "axis": [
+     0,
+     50000
+    ]
+   },
+   {
+    "label": "min range, 40 ft object",
+    "unit": "nm",
+    "value": null,
+    "low": 11,
+    "high": 16,
+    "axis": [
+     0,
+     40
+    ]
+   },
+   {
+    "label": "exit, g at 10 nm",
+    "unit": "g",
+    "value": 41,
+    "low": 10,
+    "high": 82,
+    "axis": [
+     0,
+     340
+    ]
+   },
+   {
+    "label": "exit, g at 30 nm",
+    "unit": "g",
+    "value": 123,
+    "low": 30,
+    "high": 246,
+    "axis": [
+     0,
+     340
+    ]
+   }
+  ],
+  "sensitivity": [
+   "nose-referenced elevation (+1.5°): 21,680 ft at 10 nm",
+   "zoom 1 or 2; 0.53 s or 1.07 s exit"
+  ],
+  "comparisons": [
+   {
+    "who": "Knuth, Powell, Reali, 2019",
+    "reading": "75.9 g, pod assumed fixed",
+    "verdict": "anomalous"
+   },
+   {
+    "who": "Mick West, Metabunk",
+    "reading": "distant jet; zoom switch plus loss of lock",
+    "verdict": "mundane"
+   },
+   {
+    "who": "Sensor Forensics Lab, 2026",
+    "reading": "hinges on rotation-noise estimate",
+    "verdict": "undetermined"
+   },
+   {
+    "who": "Fravor, 2023",
+    "reading": "object \"sitting in space at 20,000 feet\"",
+    "verdict": "conflicts with el +5° unless very close"
+   }
+  ],
+  "would_change": [
+   "any range from radar logs",
+   "whether elevation is horizon- or nose-referenced",
+   "higher-quality copy for an exit measurement"
+  ],
+  "script": "scripts/physics/flir1.py",
+  "sources": [
+   {
+    "title": "Knuth, Powell, Reali, Entropy 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7514271/"
+   },
+   {
+    "title": "Sensor Forensics Lab (Stewart Gregerson, MIT)",
+    "url": "https://github.com/Samizdat-Publications/sensor-forensics"
+   },
+   {
+    "title": "Sitrec frame logs (Mick West, MIT)",
+    "url": "https://github.com/MickWest/sitrec"
+   }
+  ]
+ }
+]
