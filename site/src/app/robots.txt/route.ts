@@ -14,20 +14,19 @@ Disallow: /
 User-agent: facebookexternalhit
 Disallow: /
 
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Claude-SearchBot
-Disallow: /
-
+# Fetches a page when someone asks their Claude about it, like a visitor.
 User-agent: Claude-User
-Disallow: /
+Allow: /
 
-User-agent: anthropic-ai
-Disallow: /
+# Anthropic crawlers: record, claim and API pages, slowly. Filtered listings stay off.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+Crawl-delay: 10
+Allow: /
+Allow: /api/v1
+Disallow: /search
+Disallow: /random
+Disallow: /*?
 
 User-agent: *
 Allow: /

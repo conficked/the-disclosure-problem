@@ -1,7 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const BLOCKED_UA =
-  /meta-externalagent|meta-externalfetcher|facebookbot|facebookexternalhit|claudebot|claude-web|claude-searchbot|claude-user|anthropic-ai/i;
+// Anthropic bots are allowed again (2026-12-23). robots.txt gives ClaudeBot and Claude-SearchBot a
+// Crawl-delay and keeps them off filtered URLs; a Cloudflare WAF rule enforces that at the edge.
+const BLOCKED_UA = /meta-externalagent|meta-externalfetcher|facebookbot|facebookexternalhit/i;
 
 export function proxy(request: NextRequest) {
   if (request.nextUrl.pathname === "/robots.txt") {
