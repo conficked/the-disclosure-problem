@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/CasePhysicsLabMode.tsx","./src/components/ClaimAuditMode.tsx","./src/components/CommandPalette.tsx","./src/components/DocumentOcrMode.tsx","./src/components/IncentiveMatrixMode.tsx","./src/components/ProvenanceInspector.tsx"],"version":"5.9.3"}
