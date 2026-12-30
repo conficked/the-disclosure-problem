@@ -217,5 +217,32 @@
       "path": "foia/21-FR-0964.pdf",
       "duration_s": null
     }
+  },
+  {
+    "id": 100009,
+    "slug": "foia-0533f-26",
+    "record_key": "FOIA-0533F-26",
+    "title": "FOIA release 0533F-26, Army INSCOM drone and UAP reports, 2015 to 2025",
+    "type": "PDF",
+    "agency": "U.S. Army Intelligence and Security Command (INSCOM)",
+    "collection": "foia",
+    "release_date": "2026-12-21",
+    "incident_date": null,
+    "incident_year": null,
+    "location": null,
+    "description": "A U.S. Army Intelligence and Security Command (INSCOM) FOIA release, sent on December 21, 2026 to requester Kyle Warfel and published by Liberation Times; copied here from that publication because the Army has posted no reading-room copy. 232 pages of Army intelligence reports on drones and unidentified objects seen over Army installations from 2015 to 2025, released in part under FOIA exemptions (b)(1), (b)(3) and (b)(6). Page 62 of the PDF is a CONFIDENTIAL//NOFORN report that on September 13, 2025, at 2206 hours, a U.S. military helicopter nearly collided with a UAP near the Sandia Mountains, New Mexico: a stationary, vertically oriented black cylinder about three feet tall and one foot wide, about 1,420 feet above ground and about 15 feet from the rotor blades, colder than the surrounding air, with no visible propulsion or tether.",
+    "official_url": null,
+    "media": {
+      "id": 100009,
+      "filename": "0533F-26.pdf",
+      "kind": "pdf",
+      "status": "hosted",
+      "source_kind": "foia-liberationtimes",
+      "official_url": "https://www.liberationtimes.com/s/0533F-26-Final-Deliverable-6nst.pdf",
+      "bytes": 16305998,
+      "sha256": "386607403d7546a8b8209855fb5bb75adc94b68fea466c44a65d14fd2458ac0a",
+      "path": "foia/0533F-26.pdf",
+      "duration_s": null
+    }
   }
 ]

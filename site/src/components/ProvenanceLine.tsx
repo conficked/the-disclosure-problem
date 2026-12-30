@@ -9,6 +9,7 @@ const SOURCE: Record<string, string> = {
   "war.gov-bundle": "extracted from the official war.gov release bundle",
   "navair-foia": "downloaded from the NAVAIR FOIA reading room, the Navy's official posting",
   "foia-blackvault": "a Defense Department FOIA release, copied from The Black Vault, the requester's published archive; no official reading-room copy could be reached",
+  "foia-liberationtimes": "an Army FOIA release, copied from Liberation Times, which published the requester's copy with the requester's home address masked; the Army has posted no reading-room copy",
   "nara-catalog": "downloaded from the National Archives catalog, the official posting of Record Group 615",
   "cia-wayback": "fetched from an Internet Archive capture of the CIA reading room's own file, matched to the CIA's listed size and page count and to the capture's checksum, because cia.gov blocks automated downloads",
   "dia-wayback": "fetched from an Internet Archive capture of the DIA reading room's own file, matched to the capture's checksum and checked against the DIA's title, because dia.mil blocks automated downloads",
@@ -47,7 +48,7 @@ const SOURCE: Record<string, string> = {
 };
 
 // What the outside link is: the government's own posting, or wherever a non-official copy came from.
-const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "youtube-publisher": "original", "internet-archive-nzdf": "copied from" };
+const LINK_LABEL: Record<string, string> = { "foia-blackvault": "copied from", "foia-liberationtimes": "copied from", "youtube-publisher": "original", "internet-archive-nzdf": "copied from" };
 
 export function ProvenanceLine({ media }: {
   media: { filename: string; sourceKind: string | null; officialUrl: string | null; bytes: number | null; sha256: string | null; status: string };
