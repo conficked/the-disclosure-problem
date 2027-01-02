@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.png
+*.tsbuildinfo
+*.jpg.bak
+.DS_Store
